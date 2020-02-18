@@ -1,7 +1,5 @@
 
 # Tutorials
-### Installation:
-* [Telemetry Bin Installation](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Installation)
-
-### Fleet Management:
-* [Telemetry Device Tracking Basics](https://github.com/directedmachines/customer-support/wiki/Tracking-Telemetry-Devices)
+* [Installation](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Installation)
+* [Tracking Basics](https://github.com/directedmachines/customer-support/wiki/Tracking-Telemetry-Devices)
+* [Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Troubleshooting)
