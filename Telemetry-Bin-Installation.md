@@ -8,7 +8,7 @@ The TLBN telemetry module consists of the following components:
  * temperature, humidity and barometric pressure sensors
  * a 12V to 50V DC->DC down converter powering the 5V logic circuits (computer, modem, sensors) from a battery (50V is the absolute max so do not use higher than a 36V nominal battery stack)
 
-![TLBN A2](media/TLBNA2.jpg)
+![TLBNA2](https://user-images.githubusercontent.com/59940201/74787249-8d0e8380-5263-11ea-83a8-edd7622b8305.jpg)
 
 ## Wiring
 
