@@ -1,4 +1,4 @@
-This tutorial will help teach you how to use the basic functionality for our fleet tracking web application, called Demeter Control Plane. By the end, you should be able to generate a summary report for all the devices in your fleet, as well as track any individual device.
+Our fleet management software, called [Demeter Control Plane](https://directedmachines.com/dashboard/ui/), supplies the user interface for all Directed Machines devices. This tutorial focuses on how to generate a summary report of the activity and stats for your fleet of devices, as well as how to track an individual device in your fleet.
 
 ### [Click here to watch the instructional video.](https://www.youtube.com/watch?v=n_8PuLvX8ho)
 
