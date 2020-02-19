@@ -1,4 +1,4 @@
-Telemetry Bins are the hardware that connects to our fleet management software, [Demeter Control Plane](https://directedmachines.com/dashboard/ui), and tracks the location, speed, distance, and other attributes of the asset to which it is connected. The guides below will give you a basic understanding of how to begin using your Telemetry Bin:
+Telemetry Bins are the hardware bins that connect to our fleet management software, [Demeter Control Plane](https://directedmachines.com/dashboard/ui), and track the location, speed, distance, and various other attributes of the asset to which they are connected. The guides below will give you a basic understanding of how to begin using your Telemetry Bin:
 * [Installation & First Use](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Installation-&-First-Use)
 * [Tracking Basics](https://github.com/directedmachines/customer-support/wiki/Tracking-Telemetry-Devices)
 * [Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Troubleshooting)
