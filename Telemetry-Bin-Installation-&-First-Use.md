@@ -1,15 +1,3 @@
-# Overview
-
-The TLBN telemetry module consists of the following components:
- * a small board computer with several interconnects for extensibility: USB, I2C, SPI, serial/UART, GPIO (digital I/O) 
- * a LTE/4G/3G/2G modem with WiFi Access Point capabilities
- * a multi constellation GPS plus high gain antenna
- * inertial measurement sensors (accelerometer, magnetometer, gyro)
- * temperature, humidity and barometric pressure sensors
- * a 12V to 50V DC->DC down converter powering the 5V logic circuits (computer, modem, sensors) from a battery (50V is the absolute max so do not use higher than a 36V nominal battery stack)
-
-![TLBNA2](https://user-images.githubusercontent.com/59940201/74787249-8d0e8380-5263-11ea-83a8-edd7622b8305.jpg)
-
 ## Wiring
 
 The A2 case will have two power leads coming of the side that should be wired to the battery negative (black) and positive (red) terminals. A single pole, single throw toggle switch can be used on the red wire to toggle power. Attach quick disconnect terminals on the short power leads and attach to a longer set of 14->16AWG wires that are then wired into the power source (battery) in a robust, semi permanent configuration.
