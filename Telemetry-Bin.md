@@ -13,5 +13,5 @@ Telemetry Bins are the hardware bins that connect to our fleet management softwa
 
 ### Guides:
 * [Installation & First Use](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Installation-&-First-Use)
-* [Tracking Basics](https://github.com/directedmachines/customer-support/wiki/Tracking-Telemetry-Devices)
+* [Fleet Tracking Basics](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
 * [Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin-Troubleshooting)
