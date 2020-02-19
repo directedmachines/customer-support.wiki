@@ -1,8 +1,10 @@
-## Wiring
+### Initial Wiring
 
-The A2 case will have two power leads coming of the side that should be wired to the battery negative (black) and positive (red) terminals. A single pole, single throw toggle switch can be used on the red wire to toggle power. Attach quick disconnect terminals on the short power leads and attach to a longer set of 14->16AWG wires that are then wired into the power source (battery) in a robust, semi permanent configuration.
+**Option 1:** Micro USB cable powers the entire Telemetry Bin and can be easily plugged into and unplugged from any standard USB port. The positive attribute of this power supply method is that you can move the device from one power source to another (even a portable battery pack) to track just about any person or asset on the fly. The negative attribute of this method is that most USB ports in automobiles lose power within a few minutes of the automobile powering off.
 
-### Power Toggle
+Option 2: Hardwired power leads can be wired to an automobile's battery terminals - negative >> black and positive >> red. Attach quick disconnect terminals on the Telemetry Bin's power leads and connect to a longer set of 14->16AWG wires that should be wired into the automobile battery in a robust, semi-permanent configuration. Additionally, a single pole, single throw toggle switch can optionally be added between the positive battery terminal and the red wire to allow for powering the Telemetry Bin without requiring disconnection.
+
+### I
 Once the unit is powered up *do not* power off until at least 5 minutes have passed since power on. Toggling power quickly will lead to SD card corruption and prevent over the air updates and normal operation. The unit can be powered off at any time after the initial 5 minutes.
 
 ### Power Draw
