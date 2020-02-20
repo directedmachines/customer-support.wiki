@@ -1,6 +1,7 @@
 ## GPS Location Is Wrong
 
  * Check the USB connection of GPS unit the Raspberry Pi (small computer). It may be hard to determine if the cable is fully inserted because it will likely be partially hidden by LTE modem connection.
+
  * Make sure the GPS antenna's (magnetic) bottom is on a metal surface and the top has a clear view of the sky (southern exposure is best).
 
 ## Telemetry Data Is Not Reporting
