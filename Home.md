@@ -4,6 +4,6 @@ Thank you for being a valued Directed Machines customer. This support wiki was d
 
 To begin learning about your device, please select your **Device Type** from the right sidebar menu 👉
 
-**If you need to reach us:**
-e: info@directedmachines.com
+**If you need to reach us:**<br>
+e: info@directedmachines.com<br>
 p: 360-77-ROBOT (76268)
