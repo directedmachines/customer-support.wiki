@@ -8,8 +8,8 @@ To begin learning about your device, please select your **Device Type** from the
 e: info@directedmachines.com<br>
 p: 360-77-ROBOT (76268)<br>
 <br>
-[<img src="https://user-images.githubusercontent.com/59940201/75489095-3bf34380-5977-11ea-84cd-831049e018b2.png">](http://google.com.au/)
-[<img src="https://user-images.githubusercontent.com/59940201/75489089-3ac21680-5977-11ea-8425-525cbd6b2b09.png">](http://google.com.au/)
-[<img src="https://user-images.githubusercontent.com/59940201/75489090-3ac21680-5977-11ea-85be-6f71b15781ee.png">](http://google.com.au/)
-[<img src="https://user-images.githubusercontent.com/59940201/75489092-3b5aad00-5977-11ea-8f18-943d2ac074c5.png">](http://google.com.au/)
-[<img src="https://user-images.githubusercontent.com/59940201/75489093-3bf34380-5977-11ea-8639-e94511ed186d.png">](http://google.com.au/)
+[<img src="https://user-images.githubusercontent.com/59940201/75489095-3bf34380-5977-11ea-84cd-831049e018b2.png">](http://google.com.au/) 
+[<img src="https://user-images.githubusercontent.com/59940201/75489089-3ac21680-5977-11ea-8425-525cbd6b2b09.png">](http://google.com.au/) 
+[<img src="https://user-images.githubusercontent.com/59940201/75489092-3b5aad00-5977-11ea-8f18-943d2ac074c5.png">](http://google.com.au/) 
+[<img src="https://user-images.githubusercontent.com/59940201/75489090-3ac21680-5977-11ea-85be-6f71b15781ee.png">](http://google.com.au/) 
+[<img src="https://user-images.githubusercontent.com/59940201/75489093-3bf34380-5977-11ea-8639-e94511ed186d.png">](http://google.com.au/) 
