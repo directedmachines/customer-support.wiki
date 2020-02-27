@@ -8,7 +8,7 @@ To begin learning about your device, please select your **Device Type** from the
 e: info@directedmachines.com<br>
 p: 360-77-ROBOT (76268)<br>
 <br>
-[https://user-images.githubusercontent.com/59940201/75488668-65f83600-5976-11ea-825c-b5fe81ffad21.png](https://user-images.githubusercontent.com/59940201/75488668-65f83600-5976-11ea-825c-b5fe81ffad21.png)
+[<img src="https://user-images.githubusercontent.com/59940201/75488668-65f83600-5976-11ea-825c-b5fe81ffad21.png">](http://google.com.au/)
 ![Facebook-128](https://user-images.githubusercontent.com/59940201/75488668-65f83600-5976-11ea-825c-b5fe81ffad21.png)
 ![Intsagram-128](https://user-images.githubusercontent.com/59940201/75488670-65f83600-5976-11ea-9c36-7ee7f43cd281.png)
 ![LinkedIn-128](https://user-images.githubusercontent.com/59940201/75488672-6690cc80-5976-11ea-908e-5a70092bad87.png)
