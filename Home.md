@@ -2,7 +2,9 @@ Thank you for being a valued Directed Machines customer. This support wiki was d
 
 ### [Click here to open an issue not addressed in our Support Wiki.](https://github.com/directedmachines/customer-support/issues/new)
 
-To begin learning about your device, please select your **Device Type** from the available options. On a mobile browser, Device Type options will be down below 👇 or, on a desktop browser, they'll be located to the right 👉
+To begin learning about your device, please select your **Device Type** from the available options.<br>
+On a desktop browser: **Device Type** options will be located to the right 👉<br>
+On a mobile browser: **Device Type** options will be located down below 👇
 
 **If you need to reach us:**<br>
 e: info@directedmachines.com<br>
