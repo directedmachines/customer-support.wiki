@@ -41,7 +41,8 @@ Example code in navClient.js (line 921)
 
 #### PATCH
 
-Toggle global enable, or various options
+* toggle global enable
+* various options (obstacle avoidance, zero turn, active pose)
 
 #### Enable / disable toggle
 ```
@@ -63,3 +64,125 @@ See navClient.js patchNavOptions (line 799)
 	]
 }
 ```
+
+## Autonomous Ground Task Service
+
+Top level autonomous task planner integrating topological, area coverage, obstacle avoidance planner outputs. Relies on selected navigation graph instance to inform planner what waypoints / areas to use for path planning
+
+### URI Path
+
+```/navigation/autonomous-ground-tasks/default```
+
+### HTTP Verbs
+
+#### PATCH
+
+ * Enable / disable autonomous task
+ * global task speed
+ * set destination and route
+ * Set active navigation graph
+
+Example code in agtClient.js patchRoute(), patchEnable()
+
+##### Enable / Disable toggle
+If destination and/or route is set, toggle to true to enable autonomous motion
+
+```
+{
+	"isEnabled": true,
+	"velocityGains": {
+		"x": 0.2,
+		"y": 1,
+		"z": 0.2
+	}
+}
+```
+
+##### Route and Destination update
+
+Send list of waypoint, in order you want them to be visited. Do so when task is disabled, but can be done when enabled as well.
+```
+{
+	"route": [
+		"w2",
+		"w4"
+	]
+}
+```
+
+##### Set active navigation graph
+
+Example code in ngClient.js createGraph() and agtClient.js patchNavigationGraphReference()
+```
+{
+	"navigationGraphReference": "http://54.213.97.10:8001/navigation/graphs/north-south"
+}
+```
+
+## Navigation Graph Service
+
+Data structure representing a topology of waypoints, paths between them and work areas (plus other markers, such as obstacle markers).
+
+### URI Path
+
+```/navigation/graphs/default```
+
+Note that each robot can have multiple graphs, which you can create dynamically by doing a POST to the factory path ```/navigation/graphs/```
+
+Each graph instance supports the following requests. The active graph is set by doing a PATCH to the the autonomous ground task instance.
+
+### HTTP Verbs
+
+#### PATCH
+
+ * Add/Update/Remove graph elements (Nodes, Edges, Markers)
+ * global graph settings and tags
+
+Example code in ngClient.js which is most of the graph manipulation client code.
+
+##### Upsert waypoint (graph node)
+
+You can add, remove or update an existing node. The service will look at the label tag, and if the node exists, it will update it, otherwise it will add a new one
+
+```
+{
+	"kind": "UpsertNodeRequest",
+	"node": {
+		"scalars": {
+			"widthMM": 1828.5
+		},
+		"tags": {
+			"label": "west",
+			"reqGenerateEdgeSamples": "true"
+		},
+		"defaultPose": {
+			"x": -120.78049108226247,
+			"y": 47.196856539364724,
+			"options": [
+				"GLOBAL"
+			]
+		}
+	}
+}
+```
+
+##### Upsert path (graph edge)
+
+The source and destination tags must already exist as nodes in the graph. You will need to issue two PATCH requests if you want a bi-direction path enabled between waypoints.
+```
+{
+	"kind": "UpsertEdgeRequest",
+	"edge": {
+		"tags": {
+			"label": "west:north",
+			"source": "west",
+			"target": "north"
+		},
+		"scalars": {
+			"widthMM": 1828.5
+		},
+		"poses": []
+	}
+}
+```
+
