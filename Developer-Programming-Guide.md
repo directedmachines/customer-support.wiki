@@ -8,6 +8,26 @@ Work in progress, summary of HTTP APIs for integrators
 Please review at least the example core runtime [tutorial](https://github.com/dCentralizedSystems/core/wiki/Example-Service-Tutorial) to get an understanding of the HTTP/REST service model for all robot services. You just need to pay attention to how you interact with a service, from a remote agent.
 General communication protocol is HTTP framing with JSON payloads (set content-type to application/json). Login using basic authentication header and supply xenon auth token as a request header on every request after login. Please review core runtime [tutorial on basic auth](https://github.com/dCentralizedSystems/core/wiki/Authentication-and-Authorization-Tutorial)
 
+## External agent state machine
+
+An external agent will need to track a state machine, with the following states at its level:
+ * IDLE - dont send any messages, to anyone. Our stack will do the right thing
+ * TRANSITION_TO_ACTIVE - set the graph, set your destination to AGT (autonomous ground task), enable
+ * LCR_ACTIVE - if AGT sample reports ACTIVE and ENABLED just monitor it until ...
+ * SERVO (non LCR agent is active) -> AGT has transitioned to IDLE, start sending 5Hz velocity update to Navigation service to rotate in place, to find rock
+
+In general, its not a good idea to send any requests to the AGT unless you want to patch it to a new destination, route, or toggle enable. For safety reasons, you enable / disable autonomy essentially at very long time scales compared to fine nav velocity requests.
+There is no centralized notion of robot.
+### LCR Idle determination
+There is a set of services, and you decide what services to send requests too and collect data samples from, to determine the overall state.
+ * Autonomous Ground Task service - Tells you if autonomy is enabled / Active, configures waypoint destination, route, etc
+ * Navigation Service - Gives the active velocity, safety flags, all active planner velocities and allows you to micro control motion if you send it POST with velocity requests.
+
+you determine if the robot planners are idle if
+* navigation service data sample reports IDLE
+* navigation service data sample defaultVelocity magnitude is zero
+* AGT service data sample reports IDLE
+
 ## Navigation Service
 Top level motion controller, fusing velocity vectors from planner and operator. Accessible through its UI front end or programmatically.
 
