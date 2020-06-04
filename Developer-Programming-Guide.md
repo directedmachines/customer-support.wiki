@@ -59,6 +59,9 @@ Example code in navClient.js (line 921)
 }
 ```
 
+* **version* - must be incremented on every request, use a counter on the sender side, millisecond timestamp, etc
+
+
 #### PATCH
 
 * toggle global enable
