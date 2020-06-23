@@ -30,6 +30,100 @@ you determine if the robot planners are idle if
 * navigation service data sample defaultVelocity magnitude is zero
 * AGT service data sample reports IDLE
 
+# Data stream vs configuration
+
+Every service has an associated data stream where it publishes its data. Planners consume streams from each other and from other key services. The service parameters can be adjusted through its configuration URI and the associated JSON state (configuration) file on disk, loaded on runtime start.
+
+There is a deterministic way to derive the data stream URI from the configuration URI and vice versa, append **/data-streams/** to the configuration URI
+
+## Pose Estimation Service
+Sensor fusion and aggregator for inertial and position sensors. Its data stream will report GPS position, if available, and magnetic heading, compensated for errors.
+
+### URI Path
+
+ * ```/sensors/pose-estimators/default```
+ * ```/data-streams/sensors/pose-estimators/default```
+
+### HTTP Verbs
+We discuss the data stream since updates to the pose estimator configuration are not recommended.
+
+#### (data stream) GET
+```
+{
+  "timeMicros": 1592947918960001,
+  "scalars": {
+    "gpsMagCorrectionDeg": 0.0,
+    "estDeltaXDeg": 0.0,
+    "gpsHeadingDeg": 0.0,
+    "pitchAvgDeg": 1.6171555145416325,
+    "ZDeltaMeters": 0.0,
+    "estDeltaZMeters": 0.0,
+    "rollDeg": 1.4319562858659216,
+    "XDeltaDeg": 0.0,
+    "pitchDeg": 4.75633974865186,
+    "headingDeg": 0.0,
+    "magHeadingDeg": 0.0,
+    "rollAvgDeg": 0.4868651371944133,
+    "qual": 4.0,
+    "inMotion": 0.0
+  },
+  "vectors": {
+    "magXYZ": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+    },
+    "rawMagXYZ": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+    },
+    "angVel": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "accel": {
+      "x": -0.03,
+      "y": -0.99,
+      "z": 0.1
+    }
+  },
+  "tags": {
+    "id": "SIMEDGS0-64181017690acc661"
+  },
+  "defaultPose": {
+    "options": [
+      "GLOBAL"
+    ],
+    "accuracyMeters": 1.0,
+    "x": -120.78081982209017,
+    "y": 47.19631873166257,
+    "z": 0.0,
+    "angle": 0.0,
+    "axis": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+    }
+  },
+  "defaultVelocity": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}
+```
+### Data Stream Discussion
+
+The pose estimator data sample will contain a ```"flags":["UNSAFE"] array field if any of the required sensors is not reporting data or is late. Other key key fields:
+
+* defaultPose - Latest GPS pose, with accuracy meters reflecting the HDOP (dilution of precision) and GPS accuracy
+* defaultVelocity - latest commanded velocity to the drive service
+* defaultPose.angle - filtered heading, a combination of magnetic heading and learned adjustment from GPS moving baseline
+* pitchDeg, rollDeg - unfiltered pitch and roll. Negative pitch is looking towards ground, negative roll is rolling to the right
+* estDeltaXXX fields - open loop estimation of rotation and translation used to enable stall correction
+
 ## Navigation Service
 Top level motion controller, fusing velocity vectors from planners and external users. Accessible through its UI front end or programmatically.
 
