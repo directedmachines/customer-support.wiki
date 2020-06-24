@@ -39,7 +39,7 @@ There is a deterministic way to derive the data stream URI from the configuratio
 ## Pose Estimation Service
 Sensor fusion and aggregator for inertial and position sensors. Its data stream will report GPS position, if available, and magnetic heading, compensated for errors.
 
-### URI Path
+### URI Paths
 
  * ```/sensors/pose-estimators/default```
  * ```/data-streams/sensors/pose-estimators/default```
@@ -127,9 +127,10 @@ The pose estimator data sample will contain a ```"flags":["UNSAFE"] array field 
 ## Navigation Service
 Top level motion controller, fusing velocity vectors from planners and external users. Accessible through its UI front end or programmatically.
 
-### URI Path
+### URI Paths
 
-```/actuators/navigators/default```
+* ```/actuators/navigators/default```
+* ```/data-streams/actuators/navigators/default```
 
 ### HTTP Verbs
 
@@ -157,6 +158,65 @@ Example code in navClient.js (line 921)
 
 * **version** - must be incremented on every request, use a counter on the sender side, millisecond timestamp, etc
 
+### Data Stream discussion
+
+The navigation service data stream is a key indicator of robot behavior. In particular, the ```"flags"``` field and the ```defaultVelocity``` fields will indicate if the robot is in motion, idle or an UNSAFE condition is detected. Notice that the navigation service will flow through stream data from the pose estimators and any active planner samples, to its sample, acting as an aggregator.
+
+Example data sample from a GET to the data stream, when robot is idle
+```
+{
+  "timeMicros": 1593037213189020,
+  "flags": [
+    "IDLE",
+    "ENABLED",
+    "INTERNAL"
+  ],
+  "scalars": {
+    "XDeltaDeg": 0.0,
+    "pitchDeg": 5.765260301396192,
+    "freqHz": 6.9948657685259015,
+    "estDeltaXDeg": 0.0,
+    "ZDeltaMeters": 0.0,
+    "estDeltaZMeters": 0.0,
+    "rollDeg": 1.73570458892839
+  },
+  "vectors": {
+    "angVel": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "accel": {
+      "x": -0.03,
+      "y": -0.99,
+      "z": 0.1
+    }
+  },
+  "tags": {
+    "id": "SIMEDGS0-64181017690acc661"
+  },
+  "defaultPose": {
+    "options": [
+      "GLOBAL"
+    ],
+    "accuracyMeters": 1.0,
+    "x": -120.78081982209017,
+    "y": 47.19631873166257,
+    "z": 0.0,
+    "angle": 0.0,
+    "axis": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+    }
+  },
+  "defaultVelocity": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}
+```
 
 #### PATCH
 
@@ -188,9 +248,10 @@ See navClient.js patchNavOptions (line 799)
 
 Top level autonomous task planner integrating topological, area coverage, obstacle avoidance planner outputs. Relies on selected navigation graph instance to inform planner what waypoints / areas to use for path planning
 
-### URI Path
+### URI Paths
 
 ```/navigation/autonomous-ground-tasks/default```
+```/data-streams/navigation/autonomous-ground-tasks/default```
 
 ### HTTP Verbs
 
@@ -219,7 +280,9 @@ If destination and/or route is set, toggle to true to enable autonomous motion
 
 ##### Route and Destination update
 
-Send list of waypoint, in order you want them to be visited. Do so when task is disabled, but can be done when enabled as well.
+Send list of waypoint **labels**, in order you want them to be visited. Do so when task is disabled, but can be done when enabled as well.
+Example below uses the labels w2 and w4 from two waypoints on the active graph.
+
 ```
 {
 	"route": [
@@ -238,6 +301,45 @@ Example code in ngClient.js createGraph() and agtClient.js patchNavigationGraphR
 }
 ```
 
+### Data Stream discussion
+
+The AGT data stream should be used to determine the state of autonomous planning. Below are examples of stream samples in various states. Most fields have been removed for clarity
+
+#### Idle state
+```
+....
+....
+"flags": [
+     "IDLE",
+     "ENABLED"
+],
+....
+....
+"tags": {
+  "stage": "IDLE",
+  "id": "SIMEDGS0-64181017690acc661"
+}
+```
+
+#### Active state (autonomous navigation in progress)
+```
+....
+....
+"flags": [
+     "ACTIVE",
+     "ENABLED"
+],
+....
+....
+"tags": {
+  "stage": "NAVIGATING",
+  "destination": "w4",
+  "action": "NAVIGATE_ON_EDGE",
+  "driveDirection": "AXLE_FWD",
+  "id": "SIMEDGS0-64181017690acc661",
+  "graph": "default"
+ },
+```
 ## Navigation Graph Service
 
 Data structure representing a topology of waypoints, paths between them and work areas (plus other markers, such as obstacle markers).
