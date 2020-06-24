@@ -45,10 +45,21 @@ Sensor fusion and aggregator for inertial and position sensors. Its data stream 
  * ```/data-streams/sensors/pose-estimators/default```
 
 ### HTTP Verbs
-We discuss the data stream since updates to the pose estimator configuration are not recommended.
+Updates to the pose estimator configuration are not recommended so not yet documented.
 
-#### (data stream) GET
+### Data Stream Discussion
+
+The pose estimator data sample will contain a ```"flags":["UNSAFE"] array field if any of the required sensors is not reporting data or is late. Other key key fields:
+
+* defaultPose - Latest GPS pose, with accuracy meters reflecting the HDOP (dilution of precision) and GPS accuracy
+* defaultVelocity - latest commanded velocity to the drive service
+* defaultPose.angle - filtered heading, a combination of magnetic heading and learned adjustment from GPS moving baseline
+* pitchDeg, rollDeg - unfiltered pitch and roll. Negative pitch is looking towards ground, negative roll is rolling to the right
+* estDeltaXXX fields - open loop estimation of rotation and translation used to enable stall correction
+
 ```
+GET /data-streams/sensors/pose-estimators/default
+
 {
   "timeMicros": 1592947918960001,
   "scalars": {
@@ -114,15 +125,6 @@ We discuss the data stream since updates to the pose estimator configuration are
   }
 }
 ```
-### Data Stream Discussion
-
-The pose estimator data sample will contain a ```"flags":["UNSAFE"] array field if any of the required sensors is not reporting data or is late. Other key key fields:
-
-* defaultPose - Latest GPS pose, with accuracy meters reflecting the HDOP (dilution of precision) and GPS accuracy
-* defaultVelocity - latest commanded velocity to the drive service
-* defaultPose.angle - filtered heading, a combination of magnetic heading and learned adjustment from GPS moving baseline
-* pitchDeg, rollDeg - unfiltered pitch and roll. Negative pitch is looking towards ground, negative roll is rolling to the right
-* estDeltaXXX fields - open loop estimation of rotation and translation used to enable stall correction
 
 ## Navigation Service
 Top level motion controller, fusing velocity vectors from planners and external users. Accessible through its UI front end or programmatically.
@@ -164,6 +166,8 @@ The navigation service data stream is a key indicator of robot behavior. In part
 
 Example data sample from a GET to the data stream, when robot is idle
 ```
+GET /data-streams/actuators/navigators/default
+
 {
   "timeMicros": 1593037213189020,
   "flags": [
@@ -307,6 +311,9 @@ The AGT data stream should be used to determine the state of autonomous planning
 
 #### Idle state
 ```
+GET /data-streams/navigation/autonomous-ground-tasks/default
+
+{
 ....
 ....
 "flags": [
@@ -319,10 +326,14 @@ The AGT data stream should be used to determine the state of autonomous planning
   "stage": "IDLE",
   "id": "SIMEDGS0-64181017690acc661"
 }
+}
 ```
 
 #### Active state (autonomous navigation in progress)
 ```
+GET /data-streams/navigation/autonomous-ground-tasks/default
+
+{
 ....
 ....
 "flags": [
@@ -339,6 +350,9 @@ The AGT data stream should be used to determine the state of autonomous planning
   "id": "SIMEDGS0-64181017690acc661",
   "graph": "default"
  },
+....
+....
+}
 ```
 ## Navigation Graph Service
 
