@@ -254,8 +254,8 @@ Top level autonomous task planner integrating topological, area coverage, obstac
 
 ### URI Paths
 
-```/navigation/autonomous-ground-tasks/default```
-```/data-streams/navigation/autonomous-ground-tasks/default```
+* ```/navigation/autonomous-ground-tasks/default```
+* ```/data-streams/navigation/autonomous-ground-tasks/default```
 
 ### HTTP Verbs
 
