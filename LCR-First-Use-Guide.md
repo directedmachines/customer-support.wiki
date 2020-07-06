@@ -2,7 +2,7 @@
 
 This guide will help use your Land Care Robot for the first time. It complements the documentation you received on email, along with your access credentials.
 
-# Safety Warning
+## Safety
 The Land Care Robot is a large, heavy vehicle that should be given a wide berth when in operation. The environment the robot operates in is challenging and unpredictable. Both the software and the sensors have severe limitations:  
 
  * **The robot cannot detect small objects (less then 12”) or objects within 24” of the ground plane**
@@ -20,4 +20,29 @@ Please always keep in mind the following:
 
 * Stay clear of any implement or attachment since a robot turn can move the implement rapidly. 
 
-If the robot is not reacting to your input, or exhibits unpredictable behavior, **press the e-stop button** when it is safe to do so, and contact customer support 
+If the robot is not reacting to your input, or exhibits unpredictable behavior, **press the e-stop button** when it is safe to do so, and contact customer support
+
+## Connectivity
+
+The robot broadcasts a **WiFi** signal, allowing the user to connect to it using any electronic device. Once connected the robot interactive user interface is available through your web browser. The robot has an LTE (cellular) modem, connecting to the internet when a signal is available, uploading its latest sensor data (position, motion, energy use) and synchronizing data with the cloud service so it can update its software, on demand. 
+
+### WiFi join using QR Codes and your phone's camera
+
+The robot has a sticker with two images (also in the onboarding email you received) which can be used to easily connect and control the robot. You can print these images at any time or use the pre-printed sheets that came with your robot. 
+
+ 1. Scan the Wi Fi QR image using your phone photo application (Apple phones) or a QR Scanner application (Android) 
+
+ 1. Once Wi Fi connection is established, you can use your web browser to control the robot 
+
+ 1. Alternatively, you can manually select the robot Wi Fi SSID and input the Wi Fi password 
+
+### User Interface / Web Browser
+
+You have two ways to start the web browser and the robot application:
+ 1. Start your web browser and type the following in the address bar: edge.directedmachines.com:8000 or 192.168.50.10:8000
+ 1. Scan the sticker on the robot (named "dashboard") using your camera application
+ 1. You will be prompted to open a web browser (Safari on Apple devices, Chrome on Android). Accept the prompt. 
+
+### Credentials
+Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation
+
