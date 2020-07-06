@@ -5,7 +5,7 @@ This guide will help use your Land Care Robot for the first time. It complements
 # Safety Warning
 The Land Care Robot is a large, heavy vehicle that should be given a wide berth when in operation. The environment the robot operates in is challenging and unpredictable. Both the software and the sensors have severe limitations:  
 
- * **The robot cannot detect small objects (less then 12”) or objects within 24” of the ground plane **
+ * **The robot cannot detect small objects (less then 12”) or objects within 24” of the ground plane**
 
  * **The robot cannot detect objects, including living things such as humans and animals that are on its side, or react always in time if a person or animal suddenly appears next or in front of it**
 
