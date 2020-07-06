@@ -5,4 +5,4 @@
 
 
 ## Fleet Management:
-* [Fleet Management Basics](https://github.com/directedmachines/customer-support/wiki/Tracking-Telemetry-Devices)
+* [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Management-Guide)
