@@ -49,5 +49,5 @@ You have two ways to start the web browser and the robot application:
 ### Credentials
 Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
 ### Login Screen
-[login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
+![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 
