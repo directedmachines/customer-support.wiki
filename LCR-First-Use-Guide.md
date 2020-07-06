@@ -30,7 +30,7 @@ The robot broadcasts a **WiFi** signal, allowing the user to connect to it using
 
 ### WiFi join using QR Codes and your phone's camera
 
-The robot has a sticker with two images (also in the onboarding email you received) which can be used to easily connect and control the robot. You can print these images at any time or use the pre-printed sheets that came with your robot. 
+You received an email with a credentials document. You can print the document and scan the image to connect to your robot. Please keep the image at a safe location, away from the robot so others do not gain access.
 
  1. Scan the Wi Fi QR image using your phone photo application (Apple phones) or a QR Scanner application (Android) 
 
