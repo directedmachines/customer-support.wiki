@@ -10,7 +10,6 @@ The Land Care Robot is a large, heavy vehicle that should be given a wide berth 
  * **The robot cannot detect objects, including living things such as humans and animals that are on its side, or react always in time if a person or animal suddenly appears next or in front of it**
 
  * **During turns, the robot can swing its solar panel, and any attachment, quickly and has limited ability to detect obstacles to its side**
-
  
 For all those reasons, plus unforeseen circumstances (including software flaws not yet known), please operate the robot a safe distance (at least 10 feet) from property, animals and humans, especially small children. 
 
@@ -23,6 +22,9 @@ Please always keep in mind the following:
 If the robot is not reacting to your input, or exhibits unpredictable behavior, **press the e-stop button** when it is safe to do so, and contact customer support
 
 ## Connectivity
+
+### Video Tutorial                        
+Video tutorial of this guide is available [here]()
 
 The robot broadcasts a **WiFi** signal, allowing the user to connect to it using any electronic device. Once connected the robot interactive user interface is available through your web browser. The robot has an LTE (cellular) modem, connecting to the internet when a signal is available, uploading its latest sensor data (position, motion, energy use) and synchronizing data with the cloud service so it can update its software, on demand. 
 
