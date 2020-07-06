@@ -2,8 +2,7 @@
 
 This guide will help use your Land Care Robot for the first time. It complements the documentation you received on email, along with your access credentials.
 
-# ** Safety **
-
+# Safety Warning
 The Land Care Robot is a large, heavy vehicle that should be given a wide berth when in operation. The environment the robot operates in is challenging and unpredictable. Both the software and the sensors have severe limitations:  
 
  * **The robot cannot detect small objects (less then 12”) or objects within 24” of the ground plane **
@@ -14,8 +13,6 @@ The Land Care Robot is a large, heavy vehicle that should be given a wide berth 
 
  
 For all those reasons, plus unforeseen circumstances (including software flaws not yet known), please operate the robot a safe distance (at least 10 feet) from property, animals and humans, especially small children. 
-
-## Safe Operation Guidelines 
 
 Please always keep in mind the following: 
 
