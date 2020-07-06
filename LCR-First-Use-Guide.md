@@ -32,7 +32,8 @@ The robot broadcasts a **WiFi** signal, allowing the user to connect to it using
 
 You received an email with a credentials document. You can print the document and scan the image to connect to your robot. Please keep the image at a safe location, away from the robot so others do not gain access.
 
- 1. Scan the Wi Fi QR image using your phone photo application (Apple phones) or a QR Scanner application (Android). Example: ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialWiFiQR.PNG)
+ 1. Scan the Wi Fi QR image using your phone photo application (Apple phones) or a QR Scanner application (Android).
+   1. ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialWiFiQR.PNG)
 
  1. Once Wi Fi connection is established, you can use your web browser to control the robot 
 
