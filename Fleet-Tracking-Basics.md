@@ -7,7 +7,7 @@ Our software [management service](https://directedmachines.com/dashboard/ui/), g
 1.  Open any web browser.
 2.  Navigate to https://directedmachines.com/dashboard/ui/.
 3.  Enter the login credentials provided in your onboarding email.
-![Screen Shot 2020-02-15 at 2 53 01 PM](https://user-images.githubusercontent.com/59940201/74595374-1e80ba00-5006-11ea-9602-2b18e65d8bcf.png)
+![screenshot](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 ## Fleet Management
 1.  Click **Fleet Management** in the upper left corner.
 2.  OPTIONAL: Narrow down the fleet using **Group** selections or **Search Fleet** keywords.
