@@ -40,9 +40,11 @@ The robot has a sticker with two images (also in the onboarding email you receiv
 
 You have two ways to start the web browser and the robot application:
  1. Start your web browser and type the following in the address bar: edge.directedmachines.com:8000 or 192.168.50.10:8000
- 1. Scan the ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) on the robot (named "dashboard") using your camera application
+ 1. Scan this image ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png)
+ 1. The above image is also available on the sticker attached to your robot
  1. You will be prompted to open a web browser (Safari on Apple devices, Chrome on Android). Accept the prompt. 
 
 ### Credentials
-Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation
+Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
+ * Login Screen: ![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 
