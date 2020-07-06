@@ -40,7 +40,7 @@ The robot has a sticker with two images (also in the onboarding email you receiv
 
 You have two ways to start the web browser and the robot application:
  1. Start your web browser and type the following in the address bar: edge.directedmachines.com:8000 or 192.168.50.10:8000
- 1. Scan the sticker on the robot (named "dashboard") using your camera application
+ 1. Scan the [QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) on the robot (named "dashboard") using your camera application
  1. You will be prompted to open a web browser (Safari on Apple devices, Chrome on Android). Accept the prompt. 
 
 ### Credentials
