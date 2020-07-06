@@ -1,10 +1,10 @@
 Thank you for being a valued Directed Machines customer. This support wiki was designed to help you quickly get started using your Directed Machines robots / devices. If you have any issues not addressed by our support materials, please open an issue.
 
-### [Click here to open an issue not addressed in our Support Wiki.](https://github.com/directedmachines/customer-support/issues/new)
-
 To begin learning about your device, please select your **Device Type** from the available options.<br>
 On a desktop browser: **Device Type** options will be located to the right 👉<br>
 On a mobile browser: **Device Type** options will be located down below 👇
+
+[Open a customer support Issue](https://github.com/directedmachines/customer-support/issues/new)
 
 **If you need to reach us:**<br>
 e: info@directedmachines.com<br>
