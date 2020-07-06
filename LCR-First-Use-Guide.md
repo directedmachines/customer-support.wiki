@@ -2,6 +2,9 @@
 
 This guide will help use your Land Care Robot for the first time. It complements the documentation you received on email, along with your access credentials.
 
+## Video Tutorial                        
+Video tutorial of this guide is available [here]()
+
 ## Safety
 The Land Care Robot is a large, heavy vehicle that should be given a wide berth when in operation. The environment the robot operates in is challenging and unpredictable. Both the software and the sensors have severe limitations:  
 
@@ -22,9 +25,6 @@ Please always keep in mind the following:
 If the robot is not reacting to your input, or exhibits unpredictable behavior, **press the e-stop button** when it is safe to do so, and contact customer support
 
 ## Connectivity
-
-### Video Tutorial                        
-Video tutorial of this guide is available [here]()
 
 The robot broadcasts a **WiFi** signal, allowing the user to connect to it using any electronic device. Once connected the robot interactive user interface is available through your web browser. The robot has an LTE (cellular) modem, connecting to the internet when a signal is available, uploading its latest sensor data (position, motion, energy use) and synchronizing data with the cloud service so it can update its software, on demand. 
 
