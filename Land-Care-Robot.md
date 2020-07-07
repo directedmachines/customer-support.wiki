@@ -1,8 +1,12 @@
 
 # Tutorials
-## General
+
+## Robot Operation
+
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
+* [User Directed Navigation Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Navigation-Service-Guide)
+* [Autonomous Task Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide)
 
 
-## Fleet Management:
+## Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
