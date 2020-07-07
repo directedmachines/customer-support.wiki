@@ -1,6 +1,6 @@
 # Overview
 
-The navigation user interface allows direct control of robot motion using your devices touch screen or mouse. It also supports motion control using a phone / tablet's device tilt. Several settings allow you to tune sensitivity to user controls, enable / disable advanced functions and monitor robot state.
+The navigation user interface allows direct control of robot motion using your device's touch screen or mouse. It also supports motion control using a phone's / tablet's device tilt. Several controls allow you to tune sensitivity to user motion commands, enable / disable advanced functions and monitor robot state.
 
 ## Prerequisites
 
