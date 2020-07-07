@@ -48,16 +48,19 @@ You have two ways to start the web browser and the robot application:
  1. Alternatively, start your web browser and type the following in the address bar: **edge.directedmachines.com:8000**
 
 ### Credentials
+
 Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
+
 ### Login Screen
 ![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 Enter your credentials, the touch / click on the "submit" button. If the credentials are accepted, your screen will load the robot dashboard.
 
 ### Dashboard
-The dashboard web page renders the robots current position, has shortcuts to other robot functions and allows you to analyze robot telemetry.
+
+  The dashboard web page renders the robots current position, has shortcuts to other robot functions and allows you to analyze robot telemetry.
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
 
-## Suggested Guide
-You can continue on to the [Directed Motion Guide](LCR-Navigation-Service-Guide)
+## Suggested Next Guide
+You can continue on to the [Navigation Service Guide](LCR-Navigation-Service-Guide)
 
 
