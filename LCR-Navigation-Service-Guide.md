@@ -15,7 +15,8 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 
 * From the dashboard page, touch / click the gamepad icon
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
-* ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
+* Bottom of the page includes buttons for common services, including navigation
+![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
 
 ## User Interface Overview
 The navigation service presents this interface:
