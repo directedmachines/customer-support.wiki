@@ -20,5 +20,5 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 
 ## User Interface Overview
 The navigation service presents this interface:
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/NavUI.png)
+![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUI.png)
 
