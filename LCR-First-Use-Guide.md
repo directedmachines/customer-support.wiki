@@ -51,4 +51,6 @@ You have two ways to start the web browser and the robot application:
 Each robot has unique wireless credentials but by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
 ### Login Screen
 ![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
+Enter your credentials, the touch / click on the "submit" button. If the credentials are accepted, your screen will load the robot dashboard which allows you to see the robots position, jump to other functions, like autonomous navigation our manual control and analyze robot telemetry.
+![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
 
