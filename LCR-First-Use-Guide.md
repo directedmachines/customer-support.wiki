@@ -58,7 +58,9 @@ Enter your credentials, the touch / click on the "submit" button. If the credent
 ### Dashboard
 
   The dashboard web page renders the robots current position, has shortcuts to other robot functions and allows you to analyze robot telemetry.
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
+
+* ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
+* The game pad icon, on the bottom right corner is the shortcut to the navigation user interface.
 
 ## Suggested Next Guide
 You can continue on to the [Navigation Service Guide](LCR-Navigation-Service-Guide)
