@@ -3,7 +3,7 @@
 This guide will help use your Land Care Robot for the first time. It complements the documentation you received on email, along with your access credentials.
 
 ## Video Tutorial                        
-Video tutorial of this guide is available [here]()
+Video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59)
 
 ## Safety
 The Land Care Robot is a large, heavy vehicle that should be given a wide berth when in operation. The environment the robot operates in is challenging and unpredictable. Both the software and the sensors have severe limitations:  
