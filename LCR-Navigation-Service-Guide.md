@@ -9,6 +9,10 @@ The navigation user interface allows direct control of robot motion using your d
 * Web Browser is open and robot dashboard page is loaded
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 
+## Video Tutorial
+
+Video tutorial for this guide is available [here](https://photos.app.goo.gl/Wyw1oJsLC9nti9CdA)
+
 ## Loading the Navigation Page
 
 You can switch to the navigation screen by pressing the "gamepad" icon at the bottom right corner of most other UI pages, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
