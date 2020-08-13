@@ -6,7 +6,7 @@
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
 * [Navigation Service Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Navigation-Service-Guide)
-* [Autonomous Task Service Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide)
+* [Autonomous Task Service Guide](LCR-Autonomous-Ground-Task-Guide-Level-One)
 
 ## Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
