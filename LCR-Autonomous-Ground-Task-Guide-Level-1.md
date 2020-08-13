@@ -10,7 +10,7 @@ The LCR supports multiple modes of autonomous work, coordinated at the top level
 
 * [First Use Guide](LCR-First-Use-Guide)
 * [Navigation Guide](LCR-Navigation-Service-Guide)
-* [Calibration Task Guide](LCR-Calibration-Task-Guide)
+* [Calibration Guide](LCR-Calibration-Guide)
 * User device (phone, tablet, PC) is connected to robot WiFi
 * Web Browser is open and robot dashboard page is loaded
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
