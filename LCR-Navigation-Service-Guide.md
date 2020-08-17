@@ -11,7 +11,7 @@ The navigation user interface allows direct control of robot motion using your d
 
 ## Video Tutorial
 
-Video tutorial for this guide is available [here](https://photos.app.goo.gl/Wyw1oJsLC9nti9CdA)
+Video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
 
 ## Loading the Navigation Page
 
