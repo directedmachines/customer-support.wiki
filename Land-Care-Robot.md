@@ -16,3 +16,4 @@
 
 * [Troubleshooting](LCR-Troubleshooting)
 * [Field Maintenance](LCR-Field-Maintenance)
+* [Mowing Deck Installation](LCR-Mowing-Deck-Install)
