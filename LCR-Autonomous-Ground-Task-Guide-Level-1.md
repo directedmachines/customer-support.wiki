@@ -16,3 +16,18 @@ The LCR supports multiple modes of autonomous work, coordinated at the top level
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
+## Adjusting Work Area Settings
+
+[Video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
+
+In the video you can see how to adjust the key parameters for a work area. Assuming you are in the autonomous task UI screen, follow these steps:
+* Touch/Click the "Edit Plan" button to allow plan modifications
+* Touch/Click on the light gray part of the work area polygon you want to configure (not the center blue waypoint)
+* A dialog comes up. The key settings are:
+  * Grid Resolution - You want to set this slightly less than your implement width if you have precision GPS installed, or half your implement width, to force multiple passes, if you have regular GPS
+  * Path policy - The spiral pattern is a robust policy for most work area shapes. For parallelograms you can use row scan which implements a "snake" pattern. Explore can be used for difficult areas with lots of physical and user defined obstacles.
+  * Wheel Side AUX Power - This is the power setting for your PTO, mower which is usually attached on the axle side 3PT hitch. When the robot is inside the work area, it will turn the implement on, at this power level. It will turn the implement off, outside the area
+
+Close the dialog after you are done with the changes, "Freeze" the plan and if it is safe to do so, touch the work are to make it the destination and start the task.
+
+
