@@ -13,11 +13,14 @@ This is the second tutorial on autonomous tasks. It covers the use of user defin
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
+## Video
+
+[Drawing an exclusion area](https://photos.app.goo.gl/CbM9MFF7DQvPaLmZ9)
+
 ## Exclusion areas
 
 An exclusion area is a polygon with any number of sides that describes an area that the robot should avoid.
 
-[Video](https://photos.app.goo.gl/CbM9MFF7DQvPaLmZ9)
 
 **Safety Note** - Due to GPS noise or limitation of other sensors, always draw a larger area, one with at least six foot safety margin around the physical obstacle or region you want the LCR to avoid. The LCR will keep at least six feet away but obstacle avoidance parameters can be changed by the user so careful trial and error is required.
 
