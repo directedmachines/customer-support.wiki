@@ -38,6 +38,6 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 * Zero turn - Disable if you want radius turns, if you have an implement ot cart attached
 
 ## Suggested Next Guide
-You can continue on to the [Autonomous task, level one guide](LCR-Navigation-Service-Guide)
+You can continue on to the [Autonomous task, level one guide](LCR-Autonomous-Ground-Task-Guide-Level-1)
 
 
