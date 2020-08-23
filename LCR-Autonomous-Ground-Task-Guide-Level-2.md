@@ -11,7 +11,7 @@ This is the second tutorial on autonomous tasks. It covers the use of user defin
 * [First Use Guide](LCR-First-Use-Guide)
 * [Navigation Guide](LCR-Navigation-Service-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
-* [Calibration Guide](LCR-Autonomous-Ground-Task-Level-1)
+* [Autonomous Task Level One](LCR-Autonomous-Ground-Task-Level-1)
 * User device (phone, tablet, PC) is connected to robot WiFi
 * Web Browser is open and robot dashboard page is loaded
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
