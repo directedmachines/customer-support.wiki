@@ -12,6 +12,7 @@
 
 ## Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
+* [Telemetry Visualization Guide](LCR-Telemetry-Guide)
 
 ## Troubleshooting / Field Maintenance
 
