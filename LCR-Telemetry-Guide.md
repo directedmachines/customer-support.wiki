@@ -10,7 +10,7 @@ To inspect robot telemetry, click on the robot icon you want to inspect, in the 
 
 In the robot specific page, called the Details View, click on the "Telemetry Settings" button to expose the following controls
 
-![Telemetry Settings](https://user-images.githubusercontent.com/978440/91235048-80bf2380-e6e9-11ea-9a8d-6d22544f0c80.png)
+![Telemetry Settings](https://user-images.githubusercontent.com/978440/91236514-fa0c4580-e6ec-11ea-8539-d3dbb73d27cb.png)
 
 A more detailed walkthrough of the sequence can be seen in the video:
 
