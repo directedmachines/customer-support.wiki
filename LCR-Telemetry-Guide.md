@@ -21,4 +21,6 @@ A more detailed walkthrough of the sequence can be seen in the video:
 The user can select a timespan, touch/click refresh, then inspect the motion path of the robot. Be clicking on the path itself you can see relevant metrics for that point in time and quickly traverse the timeseries +/- a minute around that point in space and time.
 ![](https://user-images.githubusercontent.com/978440/91234801-e959d080-e6e8-11ea-8a38-cec605f42048.png)
 
+The video below shows the sequence from fleet management page all the way to clicking on the robot motion path and typing in the metrics you want to visualize for that point in the path:
+
 [Visualizing metrics on motion path](https://photos.app.goo.gl/JLUZzDVU6eaUot45A)
