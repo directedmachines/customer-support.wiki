@@ -5,5 +5,20 @@ This tutorial is an introduction to the telemetry user interface.
 
 # Telemetry Details View
 
+To inspect robot telemetry, click on the robot icon you want to inspect, in the fleet management list
+![Fleet view](https://user-images.githubusercontent.com/978440/91235201-e57a7e00-e6e9-11ea-8c43-206eb67b8770.png)
+
+In the robot specific page, called the Details View, click on the "Telemetry Settings" button to expose the following controls
+
+![Telemetry Settings](https://user-images.githubusercontent.com/978440/91235048-80bf2380-e6e9-11ea-9a8d-6d22544f0c80.png)
+
+A more detailed walkthrough of the sequence can be seen in the video:
+
 [Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
 
+## Metrics and motion path
+
+The user can select a timespan, touch/click refresh, then inspect the motion path of the robot. Be clicking on the path itself you can see relevant metrics for that point in time and quickly traverse the timeseries +/- a minute around that point in space and time.
+![](https://user-images.githubusercontent.com/978440/91234801-e959d080-e6e8-11ea-8a38-cec605f42048.png)
+
+[Visualizing metrics on motion path](https://photos.app.goo.gl/JLUZzDVU6eaUot45A)
