@@ -11,6 +11,10 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 * Use panel support rod (kick stand) to keep panel in open position, carefully placing bottom end between bolts in strut channel
 * Follow instructions in this [video](https://photos.app.goo.gl/n7QRuCTzb6e1GX2E9)
 
+## Diagnosing chassis shorts
+
+Please review the [chassis short mitigation]() document
+
 ## Tensioning Drive Train Chain
 
 After 50 hours of use, both left and right #50-2 chains, connecting output shaft of reduction, to driven axles, might need re-tensioning.
