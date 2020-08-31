@@ -13,7 +13,7 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 
 ## Diagnosing chassis shorts
 
-Please review the [chassis short mitigation](ChassisShortMitigation) document
+Please review the [chassis short mitigation](ChassisShortMitigation.pdf) document
 
 ## Tensioning Drive Train Chain
 
