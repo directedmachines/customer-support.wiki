@@ -18,7 +18,11 @@ The LCR supports multiple modes of autonomous work, coordinated at the top level
 
 ## Adjusting Work Area Settings
 
-[Video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
+You must set a couple of settings before a work area (WA) is usable. The most important settings are:
+* grid spacing - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
+* AUX power setting - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
+
+    - [Work area edit video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
 
 In the video you can see how to adjust the key parameters for a work area. Assuming you are in the autonomous task UI screen, follow these steps:
 * Touch/Click the "Edit Plan" button to allow plan modifications
