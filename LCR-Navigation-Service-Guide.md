@@ -27,7 +27,6 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 
 ## Joystick (Touch motion control)
 * The circle in the middle of the screen is the motion "joystick". On a phone, touch and hold, then slide up, down, left, right to control motion. Please **gently** slide and make sure there are no obstacles or people / animals close by when you first attempt motion control
-* Always keep slightly moving the finger touching the joystick, just slightly, so the LCR does not abruptly stop: we require that the touch varies and the user is paying attention
 * If the finger is lifted from the screen, the LCR will stop
 
 ## Settings
