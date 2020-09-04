@@ -16,11 +16,21 @@ The LCR supports multiple modes of autonomous work, coordinated at the top level
 
 [Placing a waypoint and a work area](https://photos.app.goo.gl/qZVwQYUpUNhDGn5U6)
 
-## Adjusting Work Area Settings
+## Adjusting Task And Work Area Settings
 
-You must set a couple of settings before a work area (WA) is usable. The most important settings are:
-* grid spacing - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
-* AUX power setting - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
+You must set a couple of task and work area settings required before first use
+
+### Task Settings
+The task settings are accessible by touching the "Edit" button, then touching the "Configure Task" button
+* **Coverage Width** - This is a task wide setting,  Set the **coverage width** slide to match the implement width.
+* **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks
+
+### Work Area Settings
+The work area settings are accessible by touching the "Edit" button, then touching the gray/transparent part of a work area (which selects it)
+* **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
+* **AUX power setting** - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
+
+### Work Area Edit Step by Step
 
 [Work area edit video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
 
