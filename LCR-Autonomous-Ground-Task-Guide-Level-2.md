@@ -24,7 +24,7 @@ Before any work area or exclusion area can be modified, you must select it, by c
 1. Touch and drag any corner circle to adjust the area shape.
 1. When done with changes touch / click the **Freeze** button
 
-![Video with area position adjustment, disabling motion path so area can be selected](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialAGTUIWorkAreaClickAndDrag.mov)
+[Video with area position adjustment, disabling motion path so area can be selected](https://photos.app.goo.gl/rdw1QH6qp5GbkGG39)
 
 ## Exclusion areas
 
