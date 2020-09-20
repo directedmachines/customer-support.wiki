@@ -31,10 +31,12 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 
 ## Settings
  You can touch / click the "Controls / Settings" button to reveal navigation controls
+![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
+
 * Axle side / caster side - The LCR is fully bi directional and these buttons let you control which direction is "forward". You will notice the camera view change
-* The user turn sensitivity slider allows you to drive the LCR in straight lines (reduce the number to make turning harder)
-* The autonomous turn slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
-* Zero turn - Disable if you want radius turns, if you have an implement ot cart attached
+* **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low
+* **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
+* **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
 ## Suggested Next Guide
 You can continue on to the [Autonomous task, level one guide](LCR-Autonomous-Ground-Task-Guide-Level-1)
