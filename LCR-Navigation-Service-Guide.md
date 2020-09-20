@@ -15,11 +15,9 @@ Video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8K
 
 ## Loading the Navigation Page
 
-You can switch to the navigation screen by pressing the "gamepad" icon at the bottom right corner of most other UI pages, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
+You can switch to the navigation screen by touch / click on the "gamepad" icon at the bottom right corner of most UI pages, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
-* From the dashboard page, touch / click the gamepad icon
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
-* Bottom of the page includes buttons for common services, including navigation
+***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
 
 # User Interface Overview
@@ -30,11 +28,12 @@ You can switch to the navigation screen by pressing the "gamepad" icon at the bo
 * If the finger is lifted from the screen, the LCR will stop
 
 ## Settings
- You can touch / click the "Controls / Settings" button to reveal navigation controls
+
+![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
 
 ***
 
-![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
+Touch / click the **Controls / Settings** button to reveal the navigation controls:
 
 * **Axle side / caster side** - The LCR is bi-directional and these buttons let you control which direction is "forward". You will notice the camera view change when selecting caster side vs axle side. The direction of motion is independently controlled by the autonomous task, these buttons are used for setting direction in manual control only
 * **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low
