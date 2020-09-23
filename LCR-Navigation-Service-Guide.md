@@ -33,7 +33,7 @@ You can switch to the navigation screen by touch / click on the "gamepad" icon a
 
 ***
 
-Touch / click the **Controls / Settings** button to reveal the navigation controls:
+Touch / click the **Configure** button to reveal the user motion control settings:
 
 * **Axle side / caster side** - The LCR is bi-directional and these buttons let you control which direction is "forward". You will notice the camera view change when selecting caster side vs axle side. The direction of motion is independently controlled by the autonomous task, these buttons are used for setting direction in manual control only
 * **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low
