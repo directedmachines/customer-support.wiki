@@ -26,7 +26,7 @@ The task settings are accessible by touching the **Edit** button, then touching 
 * **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks
 
 ### Work Area Settings
-The work area settings are accessible by touching the **Edit** button (inly required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it)
+The work area settings are accessible by touching the **Edit** button (inly required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it), then touching one more time to bring up the dialog.
 * **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
 * **AUX power setting** - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
 
@@ -37,12 +37,29 @@ The work area settings are accessible by touching the **Edit** button (inly requ
 In the video you can see how to adjust the key parameters for a work area. Assuming you are in the autonomous task UI screen, follow these steps:
 * Touch/Click the "Edit Plan" button to allow plan modifications
 * Touch/Click on the light gray part of the work area polygon you want to configure (not the center blue waypoint)
-* A dialog comes up. The key settings are:
+* Touch/Click one more time to bring up the dialog
+* The key settings are:
   * Grid Resolution - You want to set this slightly less than your implement width if you have precision GPS installed, or half your implement width, to force multiple passes, if you have regular GPS
   * Path policy - The spiral pattern is a robust policy for most work area shapes. For parallelograms you can use row scan which implements a "snake" pattern. Explore can be used for difficult areas with lots of physical and user defined obstacles.
   * Wheel Side AUX Power - This is the power setting for your PTO, mower which is usually attached on the axle side 3PT hitch. When the robot is inside the work area, it will turn the implement on, at this power level. It will turn the implement off, outside the area
 
 Close the dialog after you are done with the changes, "Freeze" the plan and if it is safe to do so, touch the work are to make it the destination and start the task.
+
+### Work or Exclusion Area Copy and Paste
+
+[Copy and Paste Video](https://photos.app.goo.gl/ePtpHkQMtNXU66rw9)
+
+To duplicate an area, follow these steps:
+
+* Touch/Click the **Edit** button to unfreeze the plan
+* Touch/Click the work or exclusion area to select it
+* Touch/Click to bring up dialog
+* Touch/Click the **Copy** button
+* Close dialog
+* Click anywhere on the map outside an existing area or waypoint
+* Dialog comes up, select **Paste**
+* New area has the same shape as source area but in the new location. Click on the center icon of the area to connect it to another area or waypoint
+
 
 ## Suggested Next Guide
 You can continue on to the [Autonomous task, level two guide](LCR-Autonomous-Ground-Task-Guide-Level-2)
