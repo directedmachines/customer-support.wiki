@@ -18,4 +18,5 @@
 
 * [Troubleshooting](LCR-Troubleshooting)
 * [Field Maintenance](LCR-Field-Maintenance)
+* [AC Charger Current Limit](LCR-AC-Charger-Adjustment)
 * [Mowing Deck Installation](LCR-Mowing-Deck-Install)
