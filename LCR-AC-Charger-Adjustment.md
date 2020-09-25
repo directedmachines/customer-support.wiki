@@ -4,11 +4,11 @@ The following instructions allow the user to reduce the current draw from the AC
 
 # Safety
 
-Please do not do this unless you get permission from a Directed Machines employee and you understand the risks on working on high current electronics.
+Please do not do this unless you get permission from a Directed Machines employee and you understand the risks of working on high current electronics.
 
 # Instructions 
 
-* Place robot in e-stop mode
+* Place robot in e-stop mode. Press e-stop button.
 * disconnect charger from AC power and from the robot electronics (unplug gray Anderson connector going into the electronics tray)
 * disconnect charger AC plug from little AC extension cord inside robot
 * Remove charger from Robot (might need to remove caster side logo plate)
