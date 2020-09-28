@@ -2,6 +2,9 @@ Valued Directed Machines Customer,
 
 This support wiki was designed to help you get started using your Directed Machines Land Care Robot or other device quickly. If you encounter a problem not addressed in our support materials, please [open a customer support issue](https://github.com/directedmachines/customer-support/issues/new).
 
+Begin learning:
+ * [Land Care Robot](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot)
+
 To begin learning about your device, please select your **Device Type** from the available options.<br>
 On a desktop browser: **Device Type** options will be located to the right 👉<br>
 On a mobile browser: **Device Type** options will be located down below 👇
