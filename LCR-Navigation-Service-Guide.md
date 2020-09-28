@@ -5,6 +5,7 @@ The navigation user interface allows direct control of robot motion using your d
 ## Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
+* [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
 * User device (phone, tablet, PC) is connected to robot WiFi
 * Web Browser is open and robot dashboard page is loaded
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
