@@ -6,7 +6,7 @@ This guide will help you use your LCR (Land Care Robot) for the first time. It c
 A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
 
 ## Safety
-The LCR is a large, powerful, heavy machine that must be given a large open area in which to operate. The environment your LCR operates in is challenging and unpredictable. The LCR's software and sensors have severe limitations:  
+The LCR is a large, powerful, heavy machine that must be given a large open area in which to operate. The environment in which your LCR operates is challenging and unpredictable. The LCR's software and sensors have severe limitations:  
 
  * **The LCR cannot detect small objects (fewer than 12” long) or objects within 24” of the ground plane.**
  * **The LCR cannot detect any objects that are on its side, including living things such as humans and animals.**
