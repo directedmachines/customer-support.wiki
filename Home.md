@@ -2,13 +2,19 @@ Valued Directed Machines Customer,
 
 This support wiki was designed to help you get started using your Directed Machines Land Care Robot or other device quickly. If you encounter a problem not addressed in our support materials, please [open a customer support issue](https://github.com/directedmachines/customer-support/issues/new).
 
-Begin Learning:
+<details>
+  <summary>Begin Learning</summary>
+  
  * [Land Care Robot](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot)
  * [Telemetry Bin](https://github.com/directedmachines/customer-support/wiki/Telemetry-Bin)
+</details>
 
-Contact Us:
+<details>
+  <summary>Contact Us</summary>
+  
  * e: support@directedmachines.com
- * p: 360-77-ROBOT (360-777-6268)
+ * p: 360-77-ROBOT (360-777-6268)</details>
+</details>
 
 Visit Us on Social Media:<br>
 
