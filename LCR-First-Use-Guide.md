@@ -32,10 +32,10 @@ There are two ways to connect to WiFi:
 #### 1. Use QR Codes and Your Phone's Camera
 You received a credentials document by email. _Print_ this document and _scan_ the QR Code in it to connect your phone to your LCR. Keep the QR Code in a safe location, away from the LCR, so others do not gain access.
 
- a. _Scan_ the WiFi QR image using your phone's photo app (Apple phones) or a QR Scanner app (Android).<br><br>
+ * _Scan_ the WiFi QR image using your phone's photo app (Apple phones) or a QR Scanner app (Android).<br><br>
    ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialWiFiQR.PNG)
 
- b. Once connected, you can use the LCR user interface in your phone's web browser to control the LCR.
+ * Once connected, you can use the LCR user interface in your phone's web browser to control the LCR.
 
 #### 2. Connect Manually
 Alternatively, you can _manually_ connect your phone to the LCR's WiFi. _Go to_ your phone's WiFi settings, _select_ the LCR's WiFi SSID and _enter_ the WiFi password.
@@ -44,10 +44,10 @@ Alternatively, you can _manually_ connect your phone to the LCR's WiFi. _Go to_ 
 
 There are two ways to launch the LCR user interface:
 #### 1. **QR Code Scan** <br>
-   a. _Scan_ this image into your your phone's photo app (Apple phones) or a QR Scanner app (Android): <br>
-   ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) <br>
-   b. _Accept_ the prompt to to open a web browser (Safari on Apple devices, Chrome on Android). <br><br>
-   ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBrowserQR.PNG) <br><br>
+   * _Scan_ this image into your your phone's photo app (Apple phones) or a QR Scanner app (Android): <br>
+    ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) <br>
+   * _Accept_ the prompt to to open a web browser (Safari on Apple devices, Chrome on Android). <br><br>
+    ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBrowserQR.PNG) <br><br>
 #### 2. **Type It In**
   Alternatively, _open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
 
@@ -56,14 +56,13 @@ There are two ways to launch the LCR user interface:
 Each LCR has unique wireless credentials but, by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
 
 ### Login Screen
-_Enter_ your credentials and _tap_/_click_ on the "Submit" button. If the credentials are accepted, your screen will load the LCR's dashboard.<br><br>
+* _Enter_ your credentials and _tap_/_click_ on the "Submit" button. If the credentials are accepted, your screen will load the LCR's dashboard.<br><br>
 ![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 
 ### Dashboard
 
-  The dashboard shows the LCR's current position. It has shortcuts to other LCR functions and allows you to analyze LCR telemetry.
-
-* ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
+* The dashboard shows the LCR's current position. It has shortcuts to other LCR functions and allows you to analyze LCR telemetry.<br><br>
+  ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
 * The game pad icon on the bottom right corner is the shortcut to the navigation user interface.
 
 ## Suggested Next Guide
