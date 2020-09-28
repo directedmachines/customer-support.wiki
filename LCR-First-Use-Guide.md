@@ -3,7 +3,7 @@
 This guide will help use your LCR (Land Care Robot) for the first time. It complements the documentation you received via email, along with your access credentials.
 
 ## Video Tutorial                        
-Video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59)
+A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59)
 
 ## Safety
 The LCR is a large, heavy vehicle that should be given a wide berth when in operation. The environment the LCR operates in is challenging and unpredictable. The LCR's software and the sensors have severe limitations:  
