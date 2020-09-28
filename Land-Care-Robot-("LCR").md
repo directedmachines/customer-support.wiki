@@ -1,7 +1,7 @@
 
 # Tutorials
 
-## Robot Operation
+## LCR Operation
 
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
