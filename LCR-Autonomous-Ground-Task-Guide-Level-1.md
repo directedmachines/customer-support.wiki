@@ -62,5 +62,4 @@ To duplicate an area, follow these steps:
 
 
 ## Suggested Next Guide
-You can continue on to the [Autonomous task, level two guide](LCR-Autonomous-Ground-Task-Guide-Level-2)
-
+[Autonomous Task Guide, Level 2](LCR-Autonomous-Ground-Task-Guide-Level-2)
