@@ -48,6 +48,7 @@ There are two ways to launch the LCR user interface:
     ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) <br>
    * _Accept_ the prompt to to open a web browser (Safari on Apple devices, Chrome on Android). <br><br>
     ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBrowserQR.PNG) <br><br>
+   <!-- @Dan this is an iPhone picture that should be replaced b/c we are giving Android devices  -->
 #### 2. **Type It In**
   Alternatively, _open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
 
