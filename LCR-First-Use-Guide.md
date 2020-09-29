@@ -66,6 +66,7 @@ Each LCR has unique wireless credentials but, by default, uses a standard set of
 * The game pad icon on the bottom right corner is the shortcut to the navigation user interface.
 
 ## Suggested Next Guide
+[Calibration Guide](LCR-Calibration-Guide)
 [Navigation Service Guide](LCR-Navigation-Service-Guide)
 
 
