@@ -1,22 +1,22 @@
 # Overview
 
-The navigation user interface allows direct control of robot motion using your device's touch screen or mouse. It also supports motion control using a phone's / tablet's device tilt. Several controls allow you to tune sensitivity to user motion commands, enable / disable advanced functions and monitor robot state.
+The navigation user interface allows you to directly control your LCR using your device's touch screen or mouse. Use it to manually "drive" the LCR whenever appropriate. Various controls allow you to tune the sensitivity of motion commands, enable/disable advanced functions and the LCR's robot state.
 
 ## Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
-* User device (phone, tablet, PC) is connected to robot WiFi
-* Web Browser is open and robot dashboard page is loaded
-* Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
+* A device (phone, tablet, PC) connected to the LCR WiFi
+* The device locked in portrait mode (to prevent page refreshes when it is tilted)
+* A web browser open with the LCR dashboard page loaded
 
 ## Video Tutorial
 
-Video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
+A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
 
 ## Loading the Navigation Page
 
-You can switch to the navigation screen by touch / click on the "gamepad" icon at the bottom right corner of most UI pages, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
+_Tap_/_click _the "gamepad" icon at the bottom right corner of most UI pages to load the navigation screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
 ***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
@@ -42,6 +42,6 @@ Touch / click the **Configure** button to reveal the user motion control setting
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
 ## Suggested Next Guide
-You can continue on to the [Autonomous task, level one guide](LCR-Autonomous-Ground-Task-Guide-Level-1)
+[Autonomous task, level one guide](LCR-Autonomous-Ground-Task-Guide-Level-1)
 
 
