@@ -42,4 +42,4 @@ Touch / click the **Configure** button to reveal the user motion control setting
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
 ## Suggested Next Guide
-[Autonomous task, Level 1 Guide](LCR-Autonomous-Ground-Task-Guide-Level-1)
+[Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
