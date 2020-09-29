@@ -1,41 +1,50 @@
+<!-- This wiki page has been heavily edited - @George should confirm OK -->
 # Overview
 
-The magnetic sensor used by the robot is calibrated at the factory but for best performance should be calibrated at the deployment site. This tutorial describes simple, brief task of self calibration
+The magnetic sensor used by the LCR is calibrated at the factory. But, for best performance, it should be calibrated at its work site. This tutorial describes the simple, brief task of self calibration.
 
 ## Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
-* User device (phone, tablet, PC) is connected to robot WiFi
-* Web Browser is open and robot dashboard page is loaded
-* Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
+* A device (phone, tablet, PC) connected to the LCR WiFi
+* The device locked in portrait mode (to prevent page refreshes when it is tilted)
+* A web browser open with the LCR dashboard page loaded
 
 ## Video Tutorial
 
-Video tutorial for this guide is available [here](https://photos.app.goo.gl/U3ycjmLRnoVMQ7Qf7)
+A video tutorial of this guide is available [here](https://photos.app.goo.gl/U3ycjmLRnoVMQ7Qf7)
 
 ## Safety
 
-Please make sure the robot is free to rotate in place, far from any obstacles, people or animals. Level ground away from ferro-magnetic pieces is preferred.
+Please make sure the LCR is free to rotate in place, far from any people, animals or obstacles. Level ground away from ferro-magnetic objects is preferred.
 
-## Loading the Calibration Service Page
+## Loading the "Calibration Sensors" Page
 
-* From any screen with a compass (bar magnet) indicator on the upper right, touch / click the compass widget
+* From any screen in the LCR UI that has a compass (bar magnet) indicator on the upper right, _tap_/_click_ the compass indicator <br><br>
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUITopBar.png)
-* The Pose estimator service will load. Touch the "Settings" button to expand the settings options
+<!-- @Dan, picture not up to date or needs highlighting -->
+
+* The Pose estimator service will load. _Tap_/_click_ the "Configure" button to expand the options. <br><br>
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialPoseEstimatorSettingsUI.png)
-* Touch the "calibrate sensors" button
+<!-- @Dan, picture not up to date or needs highlighting -->
 
-## User Interface Overview
+* _Tap_/_click_ the "calibrate sensors" button.
+<!-- @Dan, picture not up to date or needs highlighting -->
+
+## Calibration UI Overview
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialCalibrationTaskUI.png)
+<!-- @Dan, picture not up to date or needs highlighting -->
 
-The calibration task will initiate an in place rotation to collect magnetic field data. The robot will rotate for approximately 30 seconds and needs to complete at least 2 full rotations.
+The calibration task will initiate an in-place rotation to collect magnetic field data. The LCR will rotate for approximately 30 seconds and needs to complete at least 2 full rotations.
 
-### Instructions
+### Calibrations Instructions
 
-* In the Calibration UI, press the "Clear all data" button. It will self disable in a few seconds
-* Adjust the rotation speed from 0.1 (10% power, the default) to something higher if the terrain makes zero turn difficult. A 0.2 (20% power) rotation speed should be enough even in challenging terrain. Start with 0.15 if 0.1 is not enough
-* Stand clear of the robot and press the "Calibrate" Button. 
-* Wait 30 seconds.
-* The navigation service has been disabled. Touch the gamepad icon to go back to the navigation UI and enable navigation
-* Verify compass indicator points towards the approximate magnetic heading the robot is facing
+* In the Calibration UI, _tap_/_click_ the "clear all data" button. It will self-disable in a few seconds.
+* _Stand_ and _remain_ at last 10 feet clear of the LCR. _Press_ the "calibrate" button. 
+* Wait thirty (30) seconds and until the LCR stops. The calibration is complete.
+* The default rotation speed is 0.10 (10% power, the default). If the LCR was not able to rotate smoothly at this speed on its current terrain, _raise_ the rotation speed to 0.15 and so on. A 0.20 (20% power) rotation speed should be enough even in challenging terrain.
+* The navigation service has been disabled for safety reasons. To enable it, _Tap_/_click_ the game pad icon to go back to the navigation UI and "Enable" navigation.
+* Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
+## Suggested Next Guide
+* [Navigation Service Guide](LCR-Navigation-Service-Guide)
