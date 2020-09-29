@@ -41,7 +41,7 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 * In the Calibration UI, _tap_/_click_ the "clear all data" button. It will self-disable in a few seconds.
 * _Stand_ and _remain_ at least 10 feet clear of the LCR. _Press_ the "calibrate" button. 
 * Wait 30 seconds and until the LCR stops. The calibration is complete.
-* The navigation service has been disabled for safety reasons. To enable it, _Tap_/_click_ the game pad icon to go back to the navigation UI and "Enable" navigation.
+* The navigation service has been disabled for safety reasons. To enable it, _Tap_/_click_ the gamepad icon to go back to the navigation UI and "Enable" navigation.
 * Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
 * Troubleshooting: If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions and so on. A 0.20 (20% power) rotation speed should be enough even in very challenging terrain.
