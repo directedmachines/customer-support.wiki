@@ -12,7 +12,7 @@ This support wiki was designed to help you get started using your Directed Machi
 <details>
   <summary>Contact Us</summary>
   
- * e: support@directedmachines.com
+ * e: [support@directedmachines.com](mailto:support@directedmachines.com)
  * p: 360-77-ROBOT (360-777-6268)</details>
 </details>
 
