@@ -1,7 +1,7 @@
 <!-- @Dan: Change links from other pages b/c page URL will change -->
 # Overview
 
-In Human-Assist Mode, you can directly control the LCR with your device's touch screen. Use it to "drive" the LCR semi-manually whenever appropriate. Various controls allow you to tune the sensitivity of motion commands, enable/disable advanced functions and the LCR's robot state.
+In Human Assist Mode, you can directly control the LCR with your device's touch screen. Use it to "drive" the LCR semi-manually whenever appropriate. Various controls allow you to tune the sensitivity of motion commands, enable/disable advanced functions and the LCR's robot state.
 
 ## Prerequisites
 
@@ -15,9 +15,9 @@ In Human-Assist Mode, you can directly control the LCR with your device's touch 
 
 A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8).
 
-## Enter Human-Assist Mode
+## Enter Human Assist Mode
 
-_Tap_/_click_ the "gamepad" icon at the bottom right corner of most UI pages to enter Human-Assist Mode.
+_Tap_/_click_ the "gamepad" icon at the bottom right corner of most UI pages to enter Human Assist Mode.
 
 ***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
