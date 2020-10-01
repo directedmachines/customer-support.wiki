@@ -54,5 +54,5 @@ Note: These settings are used for Human Assist Mode only. They do not effect the
 * **3PT Up** - tap to raise an implement attached to the 3PT hitch
 * **3PT Down** - tap to lower an implement attached to the 3PT hitch
 
-## Suggested Next Guide
+## What's Next
 [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
