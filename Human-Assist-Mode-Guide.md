@@ -20,22 +20,23 @@ A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et
 _Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your device to enter Human Assist Mode.
 
 ***
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
-<!-- @Dan: change this to: ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBarHighlighted.png) -->
+![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/TutorialBottomBarHighlighted.png)
+<!-- @Dan: move this picture into directory -->
 
 # User Interface Overview
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUI.png)
-<!-- @Dan: Picture needs to be updated -->
 
 ## Motion Control (Touch Joystick)
 * The white circle in the middle of your device's screen is the motion "joystick". _Touch_ and _hold_ the circle. While continuing to touch the circle, _slide_ up, down, left, right to control the LCR's motion. Slide **gently** and make sure there are no obstacles or people, animals or obstacles anywhere near when you first attempt motion control.
-* If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger.
+* If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger. <br>
 
-## Settings
+![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIWhiteCircle+ConfigureHighlighted.png)
+<!-- @Dan: move this picture into directory -->
+
+## Configure
 
 _Tap_/_click_ the **Configure** button to expose the motion control settings:
-![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
-<!-- @Dan: Smaller picture needed -->
+![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIConfigure.png)
+<!-- @Dan: move this picture into directory -->
 ***
 
 Note: These settings are used for Human Assist Mode only. They do not effect the control of an autonomous task.
