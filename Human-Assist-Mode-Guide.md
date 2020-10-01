@@ -36,7 +36,7 @@ _Tap_/_click_ the "gamepad" icon at the bottom right corner of most UI pages to 
 _Touch_/_click_ the **Controls / Settings** button to expose the motion control settings:
 <!-- @Dan: Why not name the button "Settings" -->
 ![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
-
+<!-- @Dan: Smaller picture needed -->
 ***
 
 Note: These settings are used for Human Assist Mode only. They do not effect the control of an autonomous task.
