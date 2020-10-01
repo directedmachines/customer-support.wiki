@@ -29,7 +29,7 @@ _Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your devi
 * The white circle in the middle of your device's screen is the motion "joystick". _Touch_ and _hold_ the circle. While continuing to touch the circle, _slide_ up, down, left, right to control the LCR's motion. Slide **gently** and make sure there are no obstacles or people, animals or obstacles anywhere near when you first attempt motion control.
 * If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger. <br>
 
-![](https://raw.githubusercontent.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIWhiteCircle+ConfigureHighlighted.png)
+![](https://raw.githubusercontent.com/directedmachines/customer-support/master/documentation/media/HumanAssistUIWhiteCircle%2BConfigureHighlighted.png)
 
 ## Configure
 
