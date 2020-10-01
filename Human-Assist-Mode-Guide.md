@@ -14,6 +14,7 @@ In Human Assist Mode, you can directly control the LCR with your device's touch 
 ## Video Tutorial
 
 A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8).
+<!-- @Dan: move this movie into a DM directory so that we have all wiki assets in one place-->
 
 ## Enter Human Assist Mode
 
@@ -21,7 +22,6 @@ _Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your devi
 
 ***
 ![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/TutorialBottomBarHighlighted.png)
-<!-- @Dan: move this picture into directory -->
 
 # User Interface Overview
 
@@ -30,13 +30,12 @@ _Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your devi
 * If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger. <br>
 
 ![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIWhiteCircle+ConfigureHighlighted.png)
-<!-- @Dan: move this picture into directory -->
 
 ## Configure
 
 _Tap_/_click_ the **Configure** button to expose the motion control settings:
 ![](https://github.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIConfigure.png)
-<!-- @Dan: move this picture into directory -->
+
 ***
 
 Note: These settings are used for Human Assist Mode only. They do not effect the control of an autonomous task.
