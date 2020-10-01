@@ -18,25 +18,21 @@ A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et
 
 ## Enter Human Assist Mode
 
-_Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your device to enter Human Assist Mode.
-
-***
-![](https://raw.githubusercontent.com/directedmachines/customer-support/master/documentation/media/TutorialBottomBarHighlighted.png)
+_Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your device to enter Human Assist Mode.<br><br>
+   ![](https://raw.githubusercontent.com/directedmachines/customer-support/master/documentation/media/TutorialBottomBarHighlighted.png)
 
 # User Interface Overview
 
 ## Motion Control (Touch Joystick)
 * The white circle in the middle of your device's screen is the motion "joystick". _Touch_ and _hold_ the circle. While continuing to touch the circle, _slide_ up, down, left, right to control the LCR's motion. Slide **gently** and make sure there are no obstacles or people, animals or obstacles anywhere near when you first attempt motion control.
-* If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger. <br>
-
+* If you lift your finger from the screen, the LCR will stop nearly immediately and un-smoothly. To stop the LCR smoothly, _slide_ the circle to the center of the screen, then _lift_ your finger. <br><br>
 ![](https://raw.githubusercontent.com/directedmachines/customer-support/master/documentation/media/HumanAssistUIWhiteCircle%2BConfigureHighlighted.png)
 
 ## Configure
 
-_Tap_/_click_ the **Configure** button to expose the motion control settings:
-![](https://raw.githubusercontent.com/directedmachines/customer-support/tree/master/documentation/media/HumanAssistUIConfigure.png)
-
-***
+_Tap_/_click_ the **Configure** button to expose the motion control settings:<br><br>
+![](https://raw.githubusercontent.com/directedmachines/customer-support/master/documentation/media/HumanAssistUIConfigure.png)
+<!-- @George: The dialog in this picture should not be transparent - artifacts are showing through from the layer below  -->
 
 Note: These settings are used for Human Assist Mode only. They do not effect the control of an autonomous task.
 <!-- @Dan: I do not think this is true for Enable, PTO, 3PT up/down and possibly others  -->
