@@ -33,8 +33,7 @@ _Tap_/_click_ the "gamepad" icon at the bottom right corner of most UI pages to 
 
 ## Settings
 
-_Touch_/_click_ the **Controls / Settings** button to expose the motion control settings:
-<!-- @Dan: Why not name the button "Settings" -->
+_Tap_/_click_ the **Configure** button to expose the motion control settings:
 ![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
 <!-- @Dan: Smaller picture needed -->
 ***
