@@ -17,7 +17,7 @@ A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et
 
 ## Enter Human Assist Mode
 
-_Tap_/_click_ the "gamepad" icon at the bottom right corner of most UI pages to enter Human Assist Mode.
+_Tap_/_click_ the "gamepad" icon at the bottom of most LCR UI pages on your device to enter Human Assist Mode.
 
 ***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
