@@ -46,7 +46,7 @@ Note: These settings are used for Human Assist Mode only. They do not effect the
 * **Turn Sensitivity** - lower this value to make the LCR easier to drive straight. Raise this value to make the LCR easier to turn. Note: Zero Turn is disabled if this value is very low. <!-- @Dan: At what value is Zero Turn disabled? -->
 * **Turn For Obstacle** - lower this value reduce the LCRs propensity to navigate around obstacles, cause it to stop or slow down. Raise this value to cause the LCR to navigate around obstacles, blending obstacle avoidance with human input. 
 * **PTO** - turns the PTO on/off
-* **PTO Power** - raise/lower this value to increase/decrease the power that the LCR gives to the PTO.
+* **PTO Power** - raise/lower this value to increase/decrease the power that the LCR supplies the PTO
 * **3PT Up** - tap to raise an implement attached to the 3PT hitch
 * **3PT Down** - tap to lower an implement attached to the 3PT hitch
 
