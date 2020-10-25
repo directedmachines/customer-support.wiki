@@ -15,7 +15,7 @@ This is the second tutorial on autonomous tasks. It covers selecting and draggin
 
 ## Selecting a work area to adjust position
 
-Before any work area or exclusion area can be modified, you must select it, by clicking / touching it first. This will up a dialog with area settings, which you can close.
+Before any work area or exclusion area can be modified, you must select it, by clicking / touching it first. The corners will be highlighted. Touch area again to bring up a dialog box with area settings.
 
 1. Touch / click on the **Edit** button to "unfreeze" the plan
 1. Touch / click on the gray/transparent part of the work area polygon, **not** its center.
@@ -33,6 +33,15 @@ An exclusion area is a polygon with any number of sides that describes an area t
 **Safety Note** - Due to GPS noise or limitation of other sensors, always draw a larger area, one with at least six foot safety margin around the physical obstacle or region you want the LCR to avoid. The LCR will keep at least six feet away but obstacle avoidance parameters can be changed by the user so careful trial and error is required.
 
 [Video of drawing an exclusion area](https://photos.app.goo.gl/CbM9MFF7DQvPaLmZ9)
+
+## Creating a new plan
+
+You can add new plans at any time using the currently selected plan as a template, or creating a new empty plan
+ * Click anywhere on the map without an existing waypoint or area
+ * Click on the "Create Plan" button
+ * A new dialog opens, with an input box to type the plan name, and two buttons for creating a copy of current plan or a empty new plan
+
+[Video of plan creation steps](https://photos.app.goo.gl/ttUvfN2hyY151s2TA)
 
 ### Examples
 
