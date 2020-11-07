@@ -20,10 +20,12 @@ _Tap_/_click_ the "follow" icon at the bottom right corner of the manual control
 ![](https://user-images.githubusercontent.com/978440/98428101-cb97d880-2054-11eb-9646-5a6840fea99c.png)
 
 ## User Interface
-![](https://user-images.githubusercontent.com/978440/98428279-a061b900-2055-11eb-8976-1a91102bb0ce.png)
+
 The follow user interface has two primary functions:
  1. Configure and calibrate the robot follow algorithm
  1. Start / Stop autonomous Follow
+
+![](https://user-images.githubusercontent.com/978440/98428279-a061b900-2055-11eb-8976-1a91102bb0ce.png)
 
 We currently require a calibration after robot software updates. If the "Start" Button is disabled, calibration is required
 
