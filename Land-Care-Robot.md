@@ -4,7 +4,8 @@
 
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
-* [Navigation Service Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Navigation-Service-Guide)
+* [Manual Control Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Navigation-Service-Guide)
+* [Follow Guide](LCR-Follow-Task-Guide)
 * Autonomous Task Guides
   * [Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
   * [Level 2](LCR-Autonomous-Ground-Task-Guide-Level-2)
