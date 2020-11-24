@@ -40,7 +40,7 @@ The follow algorithm uses a combination of depth data and visual data (if the pe
 
 To enable follow, _Tap_/_click_ the "Start" button.
 
-![](https://user-images.githubusercontent.com/978440/98428282-a2c41300-2055-11eb-90b8-8279c2cbb9ec.png)
+![](https://user-images.githubusercontent.com/978440/100146514-e0df7600-2e4e-11eb-82d5-4ca4703f0feb.png)
 
 
 
