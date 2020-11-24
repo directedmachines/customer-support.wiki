@@ -10,9 +10,9 @@ The follow user interface configures and enables the autonomous follow function 
 * The device locked in portrait mode (to prevent page refreshes when it is tilted)
 * A web browser open with the LCR dashboard page loaded
 
-## Video Tutorial
+## Video Examples
 
-A video tutorial for this guide is available [here](https://photos.app.goo.gl/dCepzFmAqNpqYy688)
+[Examples of follow UI and robot behavior while in follow mode](https://photos.app.goo.gl/GSKhSJ8s4FhZYtar9)
 
 ## Loading the Follow Page
 
@@ -32,8 +32,11 @@ The follow user interface has two primary functions:
 The follow algorithm uses a combination of depth data and visual data (if the person is wearing a special tag) to locate the object it needs to follow. It takes into consideration obstacle avoidance and while following it will slow down (but not turn!) to avoid an obstacle **closer** than the object being followed
 
 * Please use follow in open spaces
-* Default distance where the robot will stop from the object being followed is 3ft (1 meter). If the object/person is further than that, the robot will move towards it
-* Follow tracks motion so when the person/object stops moving, follow is disabled shortly thereafter.
+* Default distance where the robot will stop from the object being followed is 6ft (2 meters). If the object/person is further than that, the robot will move towards it.
+* If the person is closer than 6ft / 2m from the leading edge of the robot, follow will stop
+* If the person is outside the field of view of the active camera (about 40 degrees from center, either side), follow will stop
+* Follow default settings allow the robot to safely follow a human walking at normal walking pace, about 3mph or 5Km/h
+* Maximum distance for reliable follow is approximately 18ft / 6m
 
 To enable follow, _Tap_/_click_ the "Start" button.
 
