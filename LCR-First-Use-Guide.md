@@ -68,4 +68,4 @@ Each LCR has unique wireless credentials but, by default, uses a standard set of
 
 ## What Next?
 * [Calibration Guide](LCR-Calibration-Guide)
-* [Navigation Service Guide](LCR-Navigation-Service-Guide)
+* [Manual Control Guide](LCR-Manual-Control-Guide)
