@@ -5,7 +5,7 @@ This is the second tutorial on autonomous tasks. It covers selecting and draggin
 ## Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
-* [Navigation Guide](LCR-Navigation-Service-Guide)
+* [Manual Control Guide](LCR-Manual-Control-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Level-1)
 * User device (phone, tablet, PC) is connected to robot WiFi
