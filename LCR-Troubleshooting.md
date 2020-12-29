@@ -13,7 +13,11 @@ This page provides information on how to troubleshoot various issues with the ro
 ## Motion / Electric Drive
 
 * Symptom - Robot stutters under manual motion control
- * Please check for obstacles near robot. See onboarding manual and manual control tutorial for more information
- * If obstacle avoidance is disabled and robot motion is still inconsistent, contact support
+  * Please check for obstacles near robot. See onboarding manual and manual control tutorial for more information
+  * If obstacle avoidance is disabled and robot motion is still inconsistent, contact support
 * Symptom - Moving motion control joystick does not cause wheels to move
- * TBD
+  * Check UI for warning messages (sensor faults, battery disconnected)
+  * Put robot on a jack, wheels of ground then disable obstacle avoidance
+    * If wheels do not rotate, contact support
+    * If wheels rotate, with obstacle avoidance disable, but not when enabled, check for obstacles, or occlusion to either camera
+ 
