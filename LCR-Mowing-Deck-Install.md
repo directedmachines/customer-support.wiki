@@ -5,9 +5,9 @@ Video tutorial on how to attach the Directed Machines mowing deck prototype to t
 [Video](https://photos.app.goo.gl/Bc5iE4DwqrU37JSp9)
 
 1. Begin with 3PT and mower detached from LCR
-2. Insert ePTO to 3PT using the four (4) bolts and washers 
-
-https://github.com/dCentralizedSystems/provisioning/issues/157#issuecomment-754266524
+2. Insert ePTO to 3PT using the four (4) bolts and washers as shown by dotted lines in Figure "[ePTO_2](https://github.com/directedmachines/customer-support/files/5767189/ePTO_2.PDF)"
+3. Attach 3PT to LCR by placing the 3PT to the LCR's hitch receiver, then bolting two (2) 1/2" bolts into the logo plate
+4. Attach the mower to the 3PT by sliding the link arms onto the rod as shown in Figure "[ePTO_1](https://github.com/directedmachines/customer-support/files/5767188/ePTO_1.PDF)"
 
 # Known Issues
 ## ePTO Interference - if this is an issue, please request longer mower link arms
