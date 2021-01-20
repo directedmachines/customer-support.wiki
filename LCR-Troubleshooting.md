@@ -23,5 +23,5 @@ This page provides information on how to troubleshoot various issues with the ro
   * Check UI for warning messages (sensor faults, battery disconnected)
   * Put robot on a jack, wheels of ground then disable obstacle avoidance
     * If wheels do not rotate, contact support
-    * If wheels rotate, with obstacle avoidance disable, but not when enabled, check for obstacles, or occlusion to either camera
+    * If wheels rotate, with obstacle avoidance disabled, but not when enabled, check for obstacles, or occlusion to either camera
  
