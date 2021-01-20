@@ -10,6 +10,10 @@ This page provides information on how to troubleshoot various issues with the ro
 * Symptom - WiFi is not found / broad cast
   * Robot might have powered down. Our telemetry would have notified us our support will walk you through powering up the robot CPU. Robot can power down under certain conditions (faulty sensors or electrical issues)
 
+## Internet Access
+* Symptom - Google Map Images are not loading in Autonomous Task UI
+  * Check reception in your area for [AT&T or T-Mobile](https://www.cellmapper.net/map?MCC=310&MNC=410&type=LTE&latitude=19.780464995206785&longitude=-155.09855060868438&zoom=12&showTowers=true&showTowerLabels=true&clusterEnabled=true&tilesEnabled=true&showOrphans=false&showNoFrequencyOnly=false&showFrequencyOnly=false&showBandwidthOnly=false&DateFilterType=None&showHex=false&showVerifiedOnly=false&showUnverifiedOnly=false&showLTECAOnly=false&showENDCOnly=false&showBand=0&showSectorColours=true&mapType=roadmap)
+
 ## Motion / Electric Drive
 
 * Symptom - Robot stutters under manual motion control
