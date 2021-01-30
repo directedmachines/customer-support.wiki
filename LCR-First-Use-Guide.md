@@ -21,36 +21,6 @@ Please always keep the following in mind:
 
 * If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button** [link picture of LCR and its parts] as soon as it is safe to do so, stop using the LCR and contact customer support.
 
-## Connectivity
-
-* The LCR broadcasts a **WiFi** signal, allowing you to connect to WiFi-enabled electronic devices (e.g., smartphone). Once connected, the LCR user interface is available through your device's web browser. 
-* The LCR has an LTE (cellular) modem, connecting it to the internet when a signal is available. The LCR uploads its latest sensor data (e.g., position, motion, energy use) and synchronizes data with our cloud service so that its software can be automatically updated, as new versions become available. 
-
-### Connect to WiFi
-There are two ways to connect to WiFi:
-
-#### 1. Use QR Codes and Your Phone's Camera
-You received a credentials document by email. _Print_ this document and _scan_ the QR Code in it to connect your phone to your LCR. Keep the QR Code in a safe location, away from the LCR, so others do not gain access.
-
- * _Scan_ the WiFi QR image using your phone's photo app (Apple phones) or a QR Scanner app (Android).<br><br>
-   ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialWiFiQR.PNG)
-
- * Once connected, you can use the LCR user interface in your phone's web browser to control the LCR.
-
-#### 2. Connect Manually
-Alternatively, you can _manually_ connect your phone to the LCR's WiFi. _Go to_ your phone's WiFi settings, _select_ the LCR's WiFi SSID and _enter_ the WiFi password.
-
-### User Interface / Web Browser
-
-There are two ways to launch the LCR user interface:
-#### 1. **QR Code Scan** <br>
-   * _Scan_ this image into your your phone's photo app (Apple phones) or a QR Scanner app (Android): <br>
-    ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) <br>
-   * _Accept_ the prompt to to open a web browser (Safari on Apple devices, Chrome on Android). <br><br>
-    ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBrowserQR.PNG) <br><br>
-   <!-- @Dan this is an iPhone picture that should be replaced b/c we are giving Android devices  -->
-#### 2. **Type It In**
-  Alternatively, _open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
 
 ### Credentials
 
