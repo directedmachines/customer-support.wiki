@@ -7,7 +7,7 @@
 
 The LCR comes with a Pixel XL phone that has been paired with the robot. Short cuts to the User Interface are in the home screen. No special steps are required to start using your LCR right away with the Pixel phone acting as the controller 
 
-## Method 2: Use any WiFi capable device.
+## Method 2: Use any WiFi capable device
 If you plan to use your phone, please check with Directed Machines first. Variation in WiFi performance, screen size, operating system versions will result in user experience issues.
 
 ### Connect to WiFi
