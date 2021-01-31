@@ -11,9 +11,18 @@ A video tutorial of this guide is available [here](https://photos.app.goo.gl/Krw
 
 ## Terminology
 
-## Key components
+Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
+Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
+AUX - Auxiliary motor, usually the ePTO (electric Power Take Off) or implement motor (mower, trimmer)
+E-Stop Buttons - Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
+Battery Disconnect Switch - Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
 
-## Accessories
+## Key components
+(TBD, Exploded Diagram with call outs)
+
+## Attachment / Implements
+
+The LCR can be attached to various external accessories using the 2" hitch receivers on either end or the 3PT Category 1 powered hitch. Implements driven by PTO shafts require installation of the ePTO on the 3PT hitch. The Directed Machines mower unit, pictured above, uses the high current cable and connector plus the 3PT hitch to mount on the LCR. Implements / Attachments can be connected on both ends of the LCR at the same time. For example, a mower on the axle side and a cart on the caster side.
 
 # Safety
 The LCR is a large, powerful, heavy machine that must be given a large open area in which to operate. The environment in which your LCR operates is challenging and unpredictable. The LCR's software and sensors have severe limitations:  
