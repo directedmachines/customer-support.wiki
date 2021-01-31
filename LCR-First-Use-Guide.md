@@ -34,7 +34,7 @@ Each LCR has unique wireless credentials but, by default, uses a standard set of
 
 * The dashboard shows the LCR's current position. It has shortcuts to other LCR functions and allows you to analyze LCR telemetry.<br><br>
   ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
-* The gamepad icon on the bottom right corner is the shortcut to the navigation user interface.
+* The gamepad icon on the bottom right corner is the shortcut to the Manual Control User Interface (UI).
 
 ## What Next?
 * [Calibration Guide](LCR-Calibration-Guide)
