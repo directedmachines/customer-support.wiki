@@ -20,4 +20,3 @@
 * [Field Maintenance](LCR-Field-Maintenance)
 * [AC Charger Current Limit](LCR-AC-Charger-Adjustment)
 * [ePTO and/or Mowing Deck Installation](LCR-ePTO-and-Mowing-Deck-Install)
-* [GPS RTK Base Station Installation](GPS-RTK-BaseStation-Install)
