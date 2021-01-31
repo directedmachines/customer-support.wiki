@@ -1,14 +1,9 @@
-# Overview
-
-This guide will help you use your LCR (Land Care Robot) for the first time. It complements the documentation you received via email, along with your access credentials.
-
-## Video Tutorial                        
-A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
+## Understanding your LCR
+ 
 
 ## Safety
 The LCR is a large, powerful, heavy machine that must be given a large open area in which to operate. The environment in which your LCR operates is challenging and unpredictable. The LCR's software and sensors have severe limitations:  
-
- * **The LCR cannot detect small objects (smaller than 12” width) or objects within 24” of the ground plane.**
+ * **The LCR cannot detect small objects (fewer than 12” long) or objects within 24” of the ground plane.**
  * **The LCR cannot detect any objects that are on its side, including living things such as humans and animals.**
  * **The LCR cannot always react in time if a person or animal suddenly appears in front of it.**
  * **The LCR, its solar panel, and any implement or attachment, swing quickly during turns.**
@@ -21,20 +16,23 @@ Please always keep the following in mind:
 
 * If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button** [link picture of LCR and its parts] as soon as it is safe to do so, stop using the LCR and contact customer support.
 
+## Video Tutorial                        
+A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
 
-### Credentials
+## Connectivity
 
-Each LCR has unique wireless credentials but, by default, uses a standard set of operator credentials, given to you in your onboarding documentation.
+Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LCR's WiFi and accessing the user interface through your web browser.
 
-### Login Screen
-* _Enter_ your credentials and _tap_/_click_ on the "Submit" button. If the credentials are accepted, your screen will load the LCR's dashboard.<br><br>
-![login](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
+## Community 
 
-### Dashboard
+Please join the community and follow us on twitter. We will post updates and community members can post questions, constructive feedback, and helpful tips:
+> [Twitter](https://twitter.com/directedmachin1)
 
-* The dashboard shows the LCR's current position. It has shortcuts to other LCR functions and allows you to analyze LCR telemetry.<br><br>
-  ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialDashboardUI.png)
-* The gamepad icon on the bottom right corner is the shortcut to the Manual Control User Interface (UI).
+> [LinkedIn](https://www.linkedin.com/company/directed-machines)
+
+## End User Agreement
+Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
+> [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
 
 ## What Next?
 * [Calibration Guide](LCR-Calibration-Guide)
