@@ -7,6 +7,17 @@ A video tutorial of this guide is available [here](https://photos.app.goo.gl/Krw
 
 # Understanding your LCR
 
+## Capabilities
+A collection of videos demonstrating the wide range of tasks, terrains and conditions the LCR can operate in:
+
+* [Overview (mowing, grading, snow management)](https://youtu.be/xwplyyD5fIM)
+* [Autonomous Unstructured (open area) mowing](https://youtu.be/VG3Dl5FSUPw)
+* [Brush/blackberry clearing, steep terrain](https://youtu.be/YKXyTQn6zCE)
+* [Autonomous Structured (rows) mowing, Apple orchards](https://youtu.be/2wQd1JhGW5Y)
+* [Autonomous Structured (rows) mowing, blueberries, remote activation](https://youtu.be/REk7L5zwHzI)
+* [Autonomous hauling (follow)](https://youtu.be/iEItUc3ejZ4)
+* [Autonomous mowing in heavy rain, night and with two cooperating robots](https://youtu.be/tyd8EhiFDRI)
+
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LCR24ZWithMower.jpg)
 
 ## Terminology
