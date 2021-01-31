@@ -50,6 +50,7 @@ Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LC
 Please join the community and follow us on twitter. We will post updates and community members can post questions, constructive feedback, and helpful tips:
 
 > [LinkedIn](https://www.linkedin.com/company/directed-machines)
+
 > [Twitter](https://twitter.com/directedmachin1)
 
 ## End User Agreement
