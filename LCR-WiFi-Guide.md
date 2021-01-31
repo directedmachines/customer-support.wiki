@@ -1,7 +1,14 @@
 ## Connectivity
 
 * The LCR broadcasts a **WiFi** signal, allowing you to connect to WiFi-enabled electronic devices (e.g., smartphone). Once connected, the LCR user interface is available through your device's web browser. 
-* The LCR has an LTE (cellular) modem, connecting it to the internet when a signal is available. The LCR uploads its latest sensor data (e.g., position, motion, energy use) and synchronizes data with our cloud service so that its software can be automatically updated, as new versions become available. 
+* The LCR has an LTE (cellular) modem, connecting it to the internet when a signal is available. The LCR uploads its latest sensor data (e.g., position, motion, energy use) and synchronizes data with our cloud service so that its software can be automatically updated, as new versions become available.
+
+## Method 1: Use Pixel Phone
+
+The LCR comes with a Pixel XL phone that has been paired with the robot. Short cuts to the User Interface are in the home screen. No special steps are required to start using your LCR right away with the Pixel phone acting as the controller 
+
+## Method 2: Use any WiFi capable device.
+If you plan to use your phone, please check with Directed Machines first. Variation in WiFi performance, screen size, operating system versions will result in user experience issues.
 
 ### Connect to WiFi
 There are two ways to connect to WiFi:
