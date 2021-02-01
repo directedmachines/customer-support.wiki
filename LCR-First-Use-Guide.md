@@ -23,20 +23,33 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
 
 ## Terminology
 
-* Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
-* Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
-* AUX - Auxiliary motor, usually the ePTO (electric Power Take Off) or implement motor (mower, trimmer)
-* E-Stop Buttons - Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
-* Battery Disconnect Switch - Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
-* UI - User Interface. The graphical design interface displayed on the smart phone or PC that is connected to the LCR through WiFi. The LCR supports different user interface screens, for different functions
+### Bi directional driving
+ > Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
+ > Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
 
-## Key components
+### Emergency Stop (E-Stop) Buttons
+ > Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
+
+### Battery Disconnect Switch
+ > ![](https://user-images.githubusercontent.com/77651840/106416057-6d855200-6405-11eb-9f16-414a4874aca9.png)
+ > Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
+
+### High Current Electronics
+ >
+ > The LCR has a 45KW electric drive and utilizes the Directed Machines high current motor controllers and custom charge control electronics, packaged in our IP65 high current electronics tray
+
+### AUX / PTO
+ > Auxiliary motor, usually the ePTO (electric Power Take Off) or implement motor (mower, trimmer)
+
 ### 3PT Hitch Category 1
  > ![](https://user-images.githubusercontent.com/77651840/106416002-4f1f5680-6405-11eb-9639-e4c1788d8636.png)
  > The standard way small tractors connect to power implements or regular attachments. Our 3PT hitch can be inserted on either 2" hitch receiver on the LCR (axle side or caster side)
 
+### UI - User Interface
+ > The graphical design interface displayed on the smart phone or PC that is connected to the LCR through WiFi. The LCR supports different user interface screens, for different functions
 
-## Attachment / Implements
+
+### Attachment / Implements
 
 The LCR can be attached to various external accessories using the 2" hitch receivers on either end or the 3PT Category 1 powered hitch. Implements driven by PTO shafts require installation of the ePTO on the 3PT hitch. The Directed Machines mower unit, pictured above, uses the high current cable and connector plus the 3PT hitch to mount on the LCR. Implements / Attachments can be connected on both ends of the LCR at the same time. For example, a mower on the axle side and a cart on the caster side.
 
