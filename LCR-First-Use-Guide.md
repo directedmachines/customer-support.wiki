@@ -29,6 +29,7 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
  > Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
 
 ### Emergency Stop (E-Stop) Buttons
+ > ![](https://user-images.githubusercontent.com/978440/106493295-cee10b80-646d-11eb-9c3e-0837bf764568.png)
  > Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
 
 ### Battery Disconnect Switch
