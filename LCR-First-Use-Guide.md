@@ -1,10 +1,21 @@
+# Table of Contents
+  * [Introduction](#introduction)
+  * [Product Features](#product-features)
+  * [Safety](#safety)
+  * [EULA](#end-user-agreement)
+  * [Connectivity](#connectivity)
+  * [Community](#community)
+  * [Next Steps](#next-steps)
+
+<!-- toc -->
+
 # Introduction
 
 Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty, solar-electric machine that can perform a wide variety of land care tasks (mowing, hauling, grading) either under operator control or in autonomous mode. Stainless chassis, 64HP peak power, 1400 ft.lb of torque for a fraction of the cost of conventional tractors or robots.
                        
 > A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
 
-# Understanding your LCR
+# Product Features
 
 ## Video Review
 
@@ -71,11 +82,15 @@ Please always keep the following in mind:
 
 * If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button** [link picture of LCR and its parts] as soon as it is safe to do so, stop using the LCR and contact customer support.
 
-## Connectivity
+# End User Agreement
+Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
+> [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
+
+# Connectivity
 
 Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LCR's WiFi and accessing the user interface through your web browser.
 
-## Community 
+# Community 
 
 Please join the community and follow us on twitter. We will post updates and community members can post questions, constructive feedback, and helpful tips:
 
@@ -83,9 +98,5 @@ Please join the community and follow us on twitter. We will post updates and com
 
 > [Twitter](https://twitter.com/directedmachin1)
 
-## End User Agreement
-Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
-> [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
-
-## What Next?
+# Next Steps
 * [Manual Control Guide](LCR-Manual-Control-Guide)
