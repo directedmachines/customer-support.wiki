@@ -18,7 +18,8 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
 * [Autonomous hauling (follow)](https://youtu.be/iEItUc3ejZ4)
 * [Autonomous mowing in heavy rain, night and with two cooperating robots](https://youtu.be/tyd8EhiFDRI)
 
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LCR24ZWithMower.jpg)
+ > ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LCR24ZWithMower.jpg)
+ > A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
 
 ## Terminology
 
@@ -31,8 +32,8 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
 
 ## Key components
 ### 3PT Hitch Category 1
- > The standard way small tractors connect to power implements or regular attachments. Our 3PT hitch can be inserted on either 2" hitch receiver on the LCR (axle side or caster side)
  > ![](https://user-images.githubusercontent.com/77651840/106416002-4f1f5680-6405-11eb-9639-e4c1788d8636.png)
+ > The standard way small tractors connect to power implements or regular attachments. Our 3PT hitch can be inserted on either 2" hitch receiver on the LCR (axle side or caster side)
 
 
 ## Attachment / Implements
