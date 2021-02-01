@@ -1,13 +1,13 @@
 # Introduction
 
 Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty, solar-electric machine that can perform a wide variety of land care tasks (mowing, hauling, grading) either under operator control or in autonomous mode. Stainless chassis, 64HP peak power, 1400 ft.lb of torque for a fraction of the cost of conventional tractors or robots.
-
-## Video Tutorial                        
-A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
+                       
+> A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
 
 # Understanding your LCR
 
-## Capabilities
+## Video Review
+
 A collection of videos demonstrating the wide range of tasks, terrains and conditions the LCR can operate in:
 
 * [Overview (mowing, grading, snow management)](https://youtu.be/xwplyyD5fIM)
