@@ -25,6 +25,7 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
 
 ### Bi directional driving
  > Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
+
  > Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
 
 ### Emergency Stop (E-Stop) Buttons
@@ -35,7 +36,7 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
  > Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
 
 ### High Current Electronics
- >
+ > ![](https://user-images.githubusercontent.com/978440/106488555-aefb1900-6468-11eb-8cea-ca75296b34e8.jpg)
  > The LCR has a 45KW electric drive and utilizes the Directed Machines high current motor controllers and custom charge control electronics, packaged in our IP65 high current electronics tray
 
 ### AUX / PTO
