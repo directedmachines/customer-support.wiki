@@ -5,7 +5,6 @@ The manual control user interface allows you to directly control your LCR using 
 ## Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
-* [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
 * A device (phone, tablet, PC) connected to the LCR WiFi
 * The device locked in portrait mode (to prevent page refreshes when it is tilted)
 * A web browser open with the LCR dashboard page loaded
@@ -41,5 +40,6 @@ Touch / click the **Configure** button to reveal the user motion control setting
 * **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
-## Suggested Next Guide
-[Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
+## What Next?
+* [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
+* [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
