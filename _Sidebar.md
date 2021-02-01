@@ -9,4 +9,4 @@
 
 ***
 
-* [First Use Guide]()
+* [First Use Guide](/LCR-First-Use-Guide)
