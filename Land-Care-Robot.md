@@ -1,6 +1,6 @@
 - [Tutorials](#heading)
-  * [Operation](#sub-heading)
-    + [First Use Guide](#sub-sub-heading-1)
+  * [Operation](#operation)
+    + [First Use Guide](#first-use-guide)
     + [Calibration Guide](#sub-sub-heading-1)
     + [Manual Control Guide](#sub-sub-heading-1)
     + [Follow Guide](#sub-sub-heading-1)
