@@ -25,6 +25,7 @@ A collection of videos demonstrating the wide range of tasks, terrains and condi
 * Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
 * Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
 * AUX - Auxiliary motor, usually the ePTO (electric Power Take Off) or implement motor (mower, trimmer)
+* ![3PT Hitch](https://user-images.githubusercontent.com/77651840/106416002-4f1f5680-6405-11eb-9639-e4c1788d8636.png)
 * E-Stop Buttons - Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
 * Battery Disconnect Switch - Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
 * UI - User Interface. The graphical design interface displayed on the smart phone or PC that is connected to the LCR through WiFi. The LCR supports different user interface screens, for different functions
