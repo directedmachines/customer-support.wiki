@@ -1,15 +1,7 @@
 - [Tutorials](#heading)
   * [Operation](#operation)
-    + [First Use Guide](#first-use-guide)
-    + [Calibration Guide](#sub-sub-heading-1)
-    + [Manual Control Guide](#sub-sub-heading-1)
-    + [Follow Guide](#sub-sub-heading-1)
-    + [Autonomous Task Guide One](#sub-sub-heading-1)
-    + [Autonomous Task Guide Two](#sub-sub-heading-1)
-  * [Fleet Management](#sub-heading-1)
-  * [Field Maintenance](#sub-heading-1)
-    + [Troubleshooting](#sub-sub-heading-1)
-    + [Field Maintenance](#sub-sub-heading-1)
+  * [Fleet Management](#fleet-management)
+  * [Field Maintenance](#field-maintenance)
 
 <!-- toc -->
 
@@ -29,7 +21,7 @@
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
 * [Telemetry Visualization Guide](LCR-Telemetry-Guide)
 
-## Troubleshooting / Field Maintenance
+## Field Maintenance
 
 * [Troubleshooting](LCR-Troubleshooting)
 * [Field Maintenance](LCR-Field-Maintenance)
