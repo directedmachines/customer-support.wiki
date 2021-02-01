@@ -88,5 +88,4 @@ Review the agreement carefully and reply to your onboarding email confirming you
 > [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
 
 ## What Next?
-* [Calibration Guide](LCR-Calibration-Guide)
 * [Manual Control Guide](LCR-Manual-Control-Guide)
