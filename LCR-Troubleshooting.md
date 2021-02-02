@@ -15,7 +15,6 @@ This page provides information on how to troubleshoot various issues with the ro
   * Check reception in your area for [AT&T or T-Mobile](https://www.cellmapper.net/map?MCC=310&MNC=410&type=LTE&latitude=47.58442388124752&longitude=-122.33570478764216&zoom=16.59037095914072&showTowers=true&showTowerLabels=true&clusterEnabled=false&tilesEnabled=true&showOrphans=false&showNoFrequencyOnly=false&showFrequencyOnly=false&showBandwidthOnly=false&DateFilterType=None&showHex=false&showVerifiedOnly=false&showUnverifiedOnly=false&showLTECAOnly=false&showENDCOnly=false&showBand=0&showSectorColours=true&mapType=roadmap)
 
 ## Motion / Electric Drive
-
 * Symptom - Robot stutters under manual motion control
   * Please check for obstacles near robot. See onboarding manual and manual control tutorial for more information
   * If obstacle avoidance is disabled and robot motion is still inconsistent, contact support
@@ -24,4 +23,7 @@ This page provides information on how to troubleshoot various issues with the ro
   * Put robot on a jack, wheels of ground then disable obstacle avoidance
     * If wheels do not rotate, contact support
     * If wheels rotate, with obstacle avoidance disabled, but not when enabled, check for obstacles, or occlusion to either camera
+
+> [Detailed Instructions](LCR-Electric-Drive-Troubleshooting)
+
  
