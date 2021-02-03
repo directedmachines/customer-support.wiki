@@ -83,7 +83,7 @@ Please always keep the following in mind:
 
 * Stay at least 10 feet clear of the LCR (including any implements and/or attachments) whenever it is in operation - regardless of whether it is being controlled by a human (including yourself) or performing an autonomous task. This should allow you to react in time in case the LCR turns or moves towards you. 
 
-* If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button** [link picture of LCR and its parts] as soon as it is safe to do so, stop using the LCR and contact customer support.
+* If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button**  as soon as it is safe to do so, stop using the LCR and contact customer support ( support @ directedmachines . com )
 
 # End User Agreement
 Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
