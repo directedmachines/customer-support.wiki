@@ -64,13 +64,13 @@ In addition, if the user wants to create a waypoint path that parallels some fea
 
 1. Touch / click on the **Edit** button to "unfreeze" the plan
 1. Touch / click anywhere on the faint yellow motion trace, at the start point of the segment you want to convert
- > https://user-images.githubusercontent.com/978440/106942637-449cdf80-66d9-11eb-9b06-371499439a8b.png
+ > ![](https://user-images.githubusercontent.com/978440/106942637-449cdf80-66d9-11eb-9b06-371499439a8b.png)
 1. Dialog comes up with options, select "Convert to waypoints and path"
 1. Touch / click on the end point of the segment
- > https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png
+ > ![](https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png)
 1. Touch / click end point again to bring final dialog, select "Convert to Waypoints and Path".
 1. You now have a new path between two waypoints, with many waypoints in between that match exactly the motion trace. If the robot has good GPS reception it will now attempt a faithful reproduction of the trace
-> https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png
+> ![](https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png)
 
 
 > [Video of a portion of a LCR manual motion trace to waypoint path](https://photos.app.goo.gl/Kh1Se3ANDEWsoHfj9)
