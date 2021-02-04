@@ -53,4 +53,4 @@ You can add new plans at any time using the currently selected plan as a templat
 
 # Next Steps
 
-* [Autonomous Task Guide Level 3](LCR-Autonomous-Ground-Task-Guide-Level-1)
+* [Autonomous Task Guide Level 3](LCR-Autonomous-Ground-Task-Guide-Level-3)
