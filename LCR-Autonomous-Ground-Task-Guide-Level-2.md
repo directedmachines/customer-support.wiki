@@ -51,3 +51,6 @@ You can add new plans at any time using the currently selected plan as a templat
 * [Two sided, L-shaped exclusion area, row scan work area](https://photos.app.goo.gl/oHNmL4c51FAPPs7t8)
 
 
+# Next Steps
+
+* [Autonomous Task Guide Level 3](LCR-Autonomous-Ground-Task-Guide-Level-1)
