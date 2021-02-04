@@ -33,6 +33,7 @@ An exclusion area is a polygon with any number of sides that describes an area t
 **Safety Note** - Due to GPS noise or limitation of other sensors, always draw a larger area, one with at least six foot safety margin around the physical obstacle or region you want the LCR to avoid. The LCR will keep at least six feet away but obstacle avoidance parameters can be changed by the user so careful trial and error is required.
 
 [Video of drawing an exclusion area](https://photos.app.goo.gl/CbM9MFF7DQvPaLmZ9)
+[Video with polygon area creation, adjustment, exclusion area creation](https://photos.app.goo.gl/zr6m3uN96a1B4if46)
 
 ## Creating a new plan
 
