@@ -3,16 +3,20 @@
 Various topics allowing field maintenance and repair of the Land Care Robot. Work In Progress.
 
 ## Electronics Power Cycle
+
+ > [Photo album](https://photos.app.goo.gl/J2x3m6bkB8jfcdbB8) with solar panel in the hinged configuration
+
 * Press E-Stop button on both sides, confirm in Manual Control UI screen, robot is in e-stop state
 * Reach under panel, find large red handle (battery disconnect switch) and turn
 * Wait until your Manual Control UI says "battery disconnected"
 * Using the robot user interface, shutdown robot runtime
  * In any UI screen, touch/click "Gear" icon, then touch/click "Power" icon, the touch/click "shutdown"
-* Remove panel clamps, allowing panel to [hinge upwards](https://photos.app.goo.gl/BJneX5AXiJ2fiiLF9)
+* Remove finger tight bolts through strut channel on opposite side of panel hinges, so panel can open
 * Use panel support rod (kick stand) to keep panel in open position, carefully placing bottom end between bolts in strut channel
 * Follow instructions in this [video](https://photos.app.goo.gl/n7QRuCTzb6e1GX2E9)
 * Wait for a minute, until WiFi with LCR SSID is visible and connect phone to it
 * Refresh Manual Control UI page
+
 
 ## Diagnosing chassis shorts
 
