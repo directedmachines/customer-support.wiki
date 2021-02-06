@@ -22,7 +22,8 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 
 Please review the [chassis short mitigation](ChassisShortMitigation.pdf) document
 
-## Tensioning Drive Train Chain
+## B3 Drive Reduction Tensioning
+ > Only applies to B3 revision LCRs
 
 After 50 hours of use, both left and right #50-2 chains, connecting output shaft of reduction, to driven axles, might need re-tensioning.
 
