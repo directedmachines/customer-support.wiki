@@ -21,11 +21,11 @@ Please make sure the LCR is free to rotate in place, far from any people, animal
 ## Loading the "Calibration Sensors" Page
 
 * From any screen in the LCR UI that has a compass (bar magnet) indicator on the upper right, _tap_/_click_ the compass indicator <br><br>
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUITopBar.png)
+![](https://user-images.githubusercontent.com/77651840/107157133-4532b180-6937-11eb-8b17-e8efe675f427.png)
 <!-- @Dan, picture not up to date or needs highlighting -->
 
 * The Pose estimator service will load. _Tap_/_click_ the "Configure" button to expand the options. <br><br>
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialPoseEstimatorSettingsUI.png)
+![](https://user-images.githubusercontent.com/77651840/107157253-f0436b00-6937-11eb-9820-4c2de0228173.png)
 <!-- @Dan, picture not up to date or needs highlighting -->
 
 * _Tap_/_click_ the "calibrate sensors" button.
@@ -33,13 +33,13 @@ Please make sure the LCR is free to rotate in place, far from any people, animal
 
 ## Calibration UI Overview
 The calibration task will cause the LCR to rotate in place to collect magnetic field data. The LCR will rotate for approximately 30 seconds during which it needs to complete at least 2 full rotations. <br><br>
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialCalibrationTaskUI.png)
+![](https://user-images.githubusercontent.com/77651840/107157382-b45cd580-6938-11eb-9c0f-dbd69bbcdb51.png)
 <!-- @Dan, picture not up to date or needs highlighting -->
 
 ### Calibrations Instructions
 
-* In the Calibration UI, _tap_/_click_ the "clear all data" button. It will self-disable in a few seconds.
-* _Stand_ and _remain_ at least 10 feet clear of the LCR. _Press_ the "calibrate" button. 
+* In the Calibration UI, _tap_/_click_ the "reset" button. It will self-disable in a few seconds.
+* _Stand_ and _remain_ at least 10 feet clear of the LCR. _Press_ the "start" button. 
 * Wait 2 full rotations until the LCR stops. The calibration is complete.
 * The navigation service has been disabled for safety reasons. To enable it, _Tap_/_click_ the gamepad icon to go back to the navigation UI and "Enable" navigation.
 * Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
