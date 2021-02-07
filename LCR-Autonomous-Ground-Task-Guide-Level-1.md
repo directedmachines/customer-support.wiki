@@ -1,8 +1,21 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Prerequisites](#prerequisites)
+  * [Adjusting Task and Work Area Settings](#adjusting-task-and-work-area-settings)
+  * [Task Settings](#task-settings)
+  * [Work Area Settings](#work-area-settings)
+  * [Work Area Edit Step by Step](#work-area-edit-step-by-step)
+  * [Work or Exclusion Area Copy and Paste](#work-or-exclusion-area-copy-and-paste)
+  * [Next Steps](#next-steps)
+
 # Overview
 
 The LCR supports multiple modes of autonomous work, coordinated at the top level by the Autonomous Ground Task. This is the first in a series of tutorials that describe the various features, user experience for autonomous work. The goal of this tutorial is to have the user setup a simple path and work area, on their mobile device connected to the robot, and within a minute or so have the LCR do useful work.
+### Video Tutorial
 
-## Prerequisites
+> [Placing a waypoint and a work area](https://photos.app.goo.gl/qZVwQYUpUNhDGn5U6)
+
+# Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * [Manual Control Guide](LCR-Manual-Control-Guide)
@@ -12,11 +25,7 @@ The LCR supports multiple modes of autonomous work, coordinated at the top level
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
-## Video
-
-[Placing a waypoint and a work area](https://photos.app.goo.gl/qZVwQYUpUNhDGn5U6)
-
-## Adjusting Task And Work Area Settings
+# Adjusting Task And Work Area Settings
 
 You must set a couple of task and work area settings required before first use
 
@@ -61,5 +70,5 @@ To duplicate an area, follow these steps:
 * New area has the same shape as source area but in the new location. Click on the center icon of the area to connect it to another area or waypoint
 
 
-## Next Steps
+# Next Steps
 [Autonomous Task Guide, Level 2](LCR-Autonomous-Ground-Task-Guide-Level-2)
