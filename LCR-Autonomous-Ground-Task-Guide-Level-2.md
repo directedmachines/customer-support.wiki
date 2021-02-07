@@ -27,12 +27,17 @@ This is the second tutorial on autonomous tasks. It covers selecting and draggin
 
 Before any work area or exclusion area can be modified, you must select it, by clicking / touching it first. The corners will be highlighted. Touch area again to bring up a dialog box with area settings.
 
-1. Touch / click on the **Edit** button to "unfreeze" the plan
-1. Touch / click on the gray/transparent part of the work area polygon, **not** its center.
-1. Dialog comes up with settings. Close dialog
-1. Touch and drag anywhere on work area (again, avoid the center arrow icon) to drag the area
-1. Touch and drag any corner circle to adjust the area shape.
-1. When done with changes touch / click the **Freeze** button
+> Touch / click on the **Edit** button to "unfreeze" the plan
+
+> Touch / click on the gray/transparent part of the work area polygon, **not** its center.
+
+> Dialog comes up with settings. Close dialog
+
+> Touch and drag anywhere on work area (again, avoid the center arrow icon) to drag the area
+
+> Touch and drag any corner circle to adjust the area shape.
+
+> When done with changes touch / click the **Freeze** button
 
 [Video with area position adjustment, disabling motion path so area can be selected](https://photos.app.goo.gl/rdw1QH6qp5GbkGG39)
 
@@ -48,9 +53,11 @@ An exclusion area is a polygon with any number of sides that describes an area t
 ## Creating a new plan
 
 You can add new plans at any time using the currently selected plan as a template, or creating a new empty plan
- * Click anywhere on the map without an existing waypoint or area
- * Click on the "Create Plan" button
- * A new dialog opens, with an input box to type the plan name, and two buttons for creating a copy of current plan or a empty new plan
+ > Click anywhere on the map without an existing waypoint or area
+
+ > Click on the "Create Plan" button
+
+ > A new dialog opens, with an input box to type the plan name, and two buttons for creating a copy of current plan or a empty new plan
 
 [Video of plan creation steps](https://photos.app.goo.gl/ttUvfN2hyY151s2TA)
 
