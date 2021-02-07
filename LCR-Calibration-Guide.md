@@ -13,7 +13,7 @@
 The magnetic sensor used by the LCR is calibrated at the factory. But, for best performance, it should be calibrated at its work site. This tutorial describes the simple, brief task of self calibration.
 ### Video Tutorial
 
-A video tutorial of this guide is available [here](https://photos.app.goo.gl/U3ycjmLRnoVMQ7Qf7)
+> A video tutorial of this guide is available [here](https://photos.app.goo.gl/U3ycjmLRnoVMQ7Qf7)
 
 
 # Prerequisites
