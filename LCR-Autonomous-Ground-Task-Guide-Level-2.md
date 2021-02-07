@@ -1,8 +1,18 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Prerequisites](#prerequisites)
+  * [Selecting A Work Area to Adjust Position](#selecting-a-work-area-to-adjust-position)
+  * [Exclusion Areas](#Exclusion-areas)
+  * [Creating A New Plan](#Creating-a-new-plan) 
+  * [Examples](#examples)
+  * [Next Steps](#next-steps)
+
+
 # Overview
 
 This is the second tutorial on autonomous tasks. It covers selecting and dragging the position of a work area plus the use of user defined obstacles (exclusion areas) and more settings relating to work areas
 
-## Prerequisites
+# Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * [Manual Control Guide](LCR-Manual-Control-Guide)
@@ -13,7 +23,7 @@ This is the second tutorial on autonomous tasks. It covers selecting and draggin
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
-## Selecting a work area to adjust position
+# Selecting a Work Area to Adjust Position
 
 Before any work area or exclusion area can be modified, you must select it, by clicking / touching it first. The corners will be highlighted. Touch area again to bring up a dialog box with area settings.
 
