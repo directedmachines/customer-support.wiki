@@ -44,7 +44,7 @@ Please make sure the LCR is free to rotate in place, far from any people, animal
 The calibration task will cause the LCR to rotate in place to collect magnetic field data. The LCR will rotate for approximately 30 seconds during which it needs to complete at least 2 full rotations. <br><br>
 ![](https://user-images.githubusercontent.com/77651840/107157382-b45cd580-6938-11eb-9c0f-dbd69bbcdb51.png)
 
-### Calibrations Instructions
+## Calibrations Instructions
 
 > In the Calibration UI, _tap_/_click_ the "reset" button. It will self-disable in a few seconds.
 
@@ -56,7 +56,7 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
-### Troubleshooting
+# Troubleshooting
 
 If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions.
 
