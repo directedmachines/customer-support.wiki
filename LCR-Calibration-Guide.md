@@ -37,7 +37,7 @@ Please make sure the LCR is free to rotate in place, far from any people, animal
 > The Pose estimator service will load. _Tap_/_click_ the "Configure" button to expand the options.
 <br>
 
-![](https://user-images.githubusercontent.com/77651840/107157253-f0436b00-6937-11eb-9820-4c2de0228173.png)
+![](https://user-images.githubusercontent.com/77651840/107158019-3c90aa00-693c-11eb-99f7-3e4d6db16e72.png)
 
 >  _Tap_/_click_ the "calibrate sensors" button.
 
