@@ -6,6 +6,7 @@
   * [Loading the "Calibration Sensors" Page](#loading-the-"calibration-sensors"-page)
   * [Calibration UI Overview](#calibration-ui-overview)
   * [Calibration Instructions](#calibration-instructions)
+  * [Troubleshooting](#troubleshooting)
   * [Next Steps](#next-steps)
 
 # Overview
@@ -55,7 +56,7 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
-## Troubleshooting
+### Troubleshooting
 
 If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions.
 
