@@ -44,10 +44,13 @@ The work area settings are accessible by touching the **Edit** button (inly requ
 [Work area edit video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
 
 In the video you can see how to adjust the key parameters for a work area. Assuming you are in the autonomous task UI screen, follow these steps:
-* Touch/Click the "Edit Plan" button to allow plan modifications
-* Touch/Click on the light gray part of the work area polygon you want to configure (not the center blue waypoint)
-* Touch/Click one more time to bring up the dialog
-* The key settings are:
+> Touch/Click the "Edit Plan" button to allow plan modifications
+
+> Touch/Click on the light gray part of the work area polygon you want to configure (not the center blue waypoint)
+
+> Touch/Click one more time to bring up the dialog
+
+> The key settings are:
   * Grid Resolution - You want to set this slightly less than your implement width if you have precision GPS installed, or half your implement width, to force multiple passes, if you have regular GPS
   * Path policy - The spiral pattern is a robust policy for most work area shapes. For parallelograms you can use row scan which implements a "snake" pattern. Explore can be used for difficult areas with lots of physical and user defined obstacles.
   * Wheel Side AUX Power - This is the power setting for your PTO, mower which is usually attached on the axle side 3PT hitch. When the robot is inside the work area, it will turn the implement on, at this power level. It will turn the implement off, outside the area
@@ -60,14 +63,21 @@ Close the dialog after you are done with the changes, "Freeze" the plan and if i
 
 To duplicate an area, follow these steps:
 
-* Touch/Click the **Edit** button to unfreeze the plan
-* Touch/Click the work or exclusion area to select it
-* Touch/Click to bring up dialog
-* Touch/Click the **Copy** button
-* Close dialog
-* Click anywhere on the map outside an existing area or waypoint
-* Dialog comes up, select **Paste**
-* New area has the same shape as source area but in the new location. Click on the center icon of the area to connect it to another area or waypoint
+> Touch/Click the **Edit** button to unfreeze the plan
+
+> Touch/Click the work or exclusion area to select it
+
+> Touch/Click to bring up dialog
+
+> Touch/Click the **Copy** button
+
+> Close dialog
+
+> Click anywhere on the map outside an existing area or waypoint
+
+> Dialog comes up, select **Paste**
+
+> New area has the same shape as source area but in the new location. Click on the center icon of the area to connect it to another area or waypoint
 
 
 # Next Steps
