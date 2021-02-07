@@ -1,8 +1,23 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Prerequisites](#prerequisites)
+  * [Loading the Follow Page](#loading-the-follow-page)
+  * [User Interface](#User-Interface)
+  * [Follow](#follow)
+  * [Work Area Settings](#work-area-settings)
+  * [Work Area Edit Step by Step](#work-area-edit-step-by-step)
+  * [Work or Exclusion Area Copy and Paste](#work-or-exclusion-area-copy-and-paste)
+  * [Next Steps](#next-steps)
+
+
 # Overview
 
 The follow user interface configures and enables the autonomous follow function of the robot.
+### Video Examples
 
-## Prerequisites
+> [Examples of follow UI and robot behavior while in follow mode](https://photos.app.goo.gl/GSKhSJ8s4FhZYtar9)
+
+# Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * [Manual Control Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Navigation-Service-Guide)
@@ -10,16 +25,12 @@ The follow user interface configures and enables the autonomous follow function 
 * The device locked in portrait mode (to prevent page refreshes when it is tilted)
 * A web browser open with the LCR dashboard page loaded
 
-## Video Examples
-
-[Examples of follow UI and robot behavior while in follow mode](https://photos.app.goo.gl/GSKhSJ8s4FhZYtar9)
-
-## Loading the Follow Page
+# Loading the Follow Page
 
 _Tap_/_click_ the "follow" icon at the bottom right corner of the manual control screen
 ![](https://user-images.githubusercontent.com/978440/98428101-cb97d880-2054-11eb-9646-5a6840fea99c.png)
 
-## User Interface
+# User Interface
 
 The follow user interface has two primary functions:
  1. Configure the robot follow algorithm
@@ -27,7 +38,7 @@ The follow user interface has two primary functions:
 
 ![](https://user-images.githubusercontent.com/978440/98888149-3fb6ef80-244c-11eb-9876-fc18ed2ea32b.png)
 
-## Follow
+# Follow
 
 The follow algorithm uses a combination of depth data and visual data (if the person is wearing a special tag) to locate the object it needs to follow. It takes into consideration obstacle avoidance and while following it will slow down (but not turn!) to avoid an obstacle **closer** than the object being followed
 
