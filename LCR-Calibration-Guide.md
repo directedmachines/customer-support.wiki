@@ -1,4 +1,14 @@
 <!-- This wiki page has been heavily edited - @George should confirm OK -->
+# Table of Contents
+  * [Overview](#overview)
+  * [Prerequisites](#prerequisites)
+  * [Video Tutorial](#video-tutorial)
+  * [Safety](#safety)
+  * [Loading the "Calibration Sensors" Page](#loading-the-"calibration-sensors"-page)
+  * [Calibration UI Overview](#calibration-ui-overview)
+  * [Calibration Instructions](#calibration-instructions)
+  * [Next Steps](#next-steps)
+
 # Overview
 
 The magnetic sensor used by the LCR is calibrated at the factory. But, for best performance, it should be calibrated at its work site. This tutorial describes the simple, brief task of self calibration.
