@@ -31,9 +31,12 @@ Please make sure the LCR is free to rotate in place, far from any people, animal
 ## Loading the "Calibration Sensors" Page
 
 > From any screen in the LCR UI that has a compass (bar magnet) indicator on the upper right, _tap_/_click_ the compass indicator <br><br>
+
 ![](https://user-images.githubusercontent.com/77651840/107157133-4532b180-6937-11eb-8b17-e8efe675f427.png)
 
-> The Pose estimator service will load. _Tap_/_click_ the "Configure" button to expand the options. <br><br>
+> The Pose estimator service will load. _Tap_/_click_ the "Configure" button to expand the options.
+<br>
+
 ![](https://user-images.githubusercontent.com/77651840/107157253-f0436b00-6937-11eb-9820-4c2de0228173.png)
 
 >  _Tap_/_click_ the "calibrate sensors" button.
@@ -48,13 +51,15 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 
 > _Stand_ and _remain_ at least 10 feet clear of the LCR. _Press_ the "start" button. 
 
-> Wait 2 full rotations until the LCR stops. The calibration is complete.
+> Wait until the LCR performs about 2 full rotations. The LCR will stop when calibration is complete.
 
 > The navigation service has been disabled for safety reasons. To enable it, _Tap_/_click_ the gamepad icon to go back to the navigation UI and "Enable" navigation.
 
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
-* Troubleshooting: If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions.
+## Troubleshooting
+
+If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions.
 
 ## Next Steps
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
