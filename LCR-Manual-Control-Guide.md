@@ -1,19 +1,28 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Prerequisites](#prerequisites)
+  * [Loading the Navigation Page](#loading-the-navigation-page)
+  * [User Interface Overview](#User-Interface-Overview)
+  * [Joystick (Touch motion control)](#Joystick-(Touch-motion-control))
+  * [Settings](#Settings)
+  * [Next Steps](#next-steps)
+
+
 # Overview
 
 The manual control user interface allows you to directly control your LCR using your device's touch screen or mouse. Use it to manually "drive" the LCR whenever appropriate. Various controls allow you to tune the sensitivity of motion commands, enable/disable advanced functions and the LCR's robot state.
+### Video Tutorial
 
-## Prerequisites
+> A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
+
+# Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * A device (phone, tablet, PC) connected to the LCR WiFi
 * The device locked in portrait mode (to prevent page refreshes when it is tilted)
 * A web browser open with the LCR dashboard page loaded
 
-## Video Tutorial
-
-A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
-
-## Loading the Navigation Page
+# Loading the Navigation Page
 
 _Tap_/_click _the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
@@ -40,6 +49,6 @@ Touch / click the **Configure** button to reveal the user motion control setting
 * **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
-## Next Steps
+# Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
