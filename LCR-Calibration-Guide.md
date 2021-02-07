@@ -59,5 +59,5 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 
 If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to _raise_ the rotation speed and try again. The default rotation speed is 0.10 (10% power). Raise it to 0.15 and redo the Calibrations Instructions.
 
-## Next Steps
+# Next Steps
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
