@@ -28,7 +28,7 @@ A video tutorial of this guide is available [here](https://photos.app.goo.gl/U3y
 
 Please make sure the LCR is free to rotate in place, far from any people, animals or obstacles. Level ground away from ferro-magnetic objects is preferred.
 
-## Loading the "Calibration Sensors" Page
+## Instructions
 
 > From any screen in the LCR UI that has a compass (bar magnet) indicator on the upper right, _tap_/_click_ the compass indicator <br><br>
 
