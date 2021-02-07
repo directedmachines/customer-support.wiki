@@ -13,22 +13,22 @@
 
 The magnetic sensor used by the LCR is calibrated at the factory. But, for best performance, it should be calibrated at its work site. This tutorial describes the simple, brief task of self calibration.
 
-## Prerequisites
+# Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
 * A device (phone, tablet, PC) connected to the LCR WiFi
 * The device locked in portrait mode (to prevent page refreshes when it is tilted)
 * A web browser open with the LCR dashboard page loaded
 
-## Video Tutorial
+# Video Tutorial
 
 A video tutorial of this guide is available [here](https://photos.app.goo.gl/U3ycjmLRnoVMQ7Qf7)
 
-## Safety
+# Safety
 
 Please make sure the LCR is free to rotate in place, far from any people, animals or obstacles. Level ground away from ferro-magnetic objects is preferred.
 
-## Instructions
+# Instructions
 
 > From any screen in the LCR UI that has a compass (bar magnet) indicator on the upper right, _tap_/_click_ the compass indicator <br><br>
 
