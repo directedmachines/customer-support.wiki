@@ -20,15 +20,7 @@ Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty,
 
 ## Video Review
 
-A collection of videos demonstrating the wide range of tasks, terrains and conditions the LCR can operate in:
-
-* [Overview (mowing, grading, snow management)](https://youtu.be/xwplyyD5fIM)
-* [Autonomous Unstructured (open area) mowing](https://youtu.be/VG3Dl5FSUPw)
-* [Brush/blackberry clearing, steep terrain](https://youtu.be/YKXyTQn6zCE)
-* [Autonomous Structured (rows) mowing, Apple orchards](https://youtu.be/2wQd1JhGW5Y)
-* [Autonomous Structured (rows) mowing, blueberries, remote activation](https://youtu.be/REk7L5zwHzI)
-* [Autonomous hauling (follow)](https://youtu.be/iEItUc3ejZ4)
-* [Autonomous mowing in heavy rain, night and with two cooperating robots](https://youtu.be/tyd8EhiFDRI)
+ > [Overview video of different tasks, operating conditions](https://www.youtube.com/watch?v=xinofsK_3oc)
 
  > ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LCR24ZWithMower.jpg)
  > A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
