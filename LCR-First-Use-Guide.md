@@ -1,11 +1,11 @@
 # Table of Contents
   * [Introduction](#introduction)
+  * [Community](#community)
   * [Product Features](#product-features)
   * [Safety](#safety)
   * [EULA](#end-user-agreement)
   * [Unpacking](#unpacking)
   * [Connectivity](#connectivity)
-  * [Community](#community)
   * [Next Steps](#next-steps)
 
 <!-- toc -->
@@ -13,6 +13,16 @@
 # Introduction
 
 Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty, solar-electric machine that can perform a wide variety of land care tasks (mowing, hauling, grading) either under operator control or in autonomous mode. Stainless chassis, 64HP peak power, 1400 ft.lb of torque for a fraction of the cost of conventional tractors or robots.
+
+# Community 
+
+Please join our community:
+
+> [LinkedIn](https://www.linkedin.com/company/directed-machines)
+
+> [YouTube](https://www.youtube.com/channel/UCAnMuMdebAxr092zvSMPA9g)
+
+> [Twitter](https://twitter.com/directedmachin1)
 
 ### Video Tutorial                       
 > A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
@@ -103,14 +113,6 @@ If your Land Care Robot arrived in a crate, please follow these steps:
 # Connectivity
 
 Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LCR's WiFi and accessing the user interface through your web browser.
-
-# Community 
-
-Please join the community and follow us on twitter. We will post updates and community members can post questions, constructive feedback, and helpful tips:
-
-> [LinkedIn](https://www.linkedin.com/company/directed-machines)
-
-> [Twitter](https://twitter.com/directedmachin1)
 
 # Next Steps
 * [Manual Control Guide](LCR-Manual-Control-Guide)
