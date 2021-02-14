@@ -85,7 +85,7 @@ Review the agreement carefully and reply to your onboarding email confirming you
 
 # Unpacking
 
-If your LandCare Robot arrived in a crate, follow these steps
+If your Land Care Robot arrived in a crate, please follow these steps:
 
 1. Check for any signs of damage during shipment and report to directed machines. Do not use LCR if visible damage to sensors, drive train, solar panel or electronics
 1. Remove straps that hold casters together
