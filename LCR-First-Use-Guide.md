@@ -3,6 +3,7 @@
   * [Product Features](#product-features)
   * [Safety](#safety)
   * [EULA](#end-user-agreement)
+  * [Unpacking](#unpacking)
   * [Connectivity](#connectivity)
   * [Community](#community)
   * [Next Steps](#next-steps)
@@ -81,6 +82,23 @@ Please always keep the following in mind:
 # End User Agreement
 Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
 > [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
+
+# Unpacking
+
+If your LandCare Robot arrived in a crate, follow these steps
+
+1. Check for any signs of damage during shipment and report to directed machines. Do not use LCR if visible damage to sensors, drive train, solar panel or electronics
+1. Remove straps that hold casters together
+1. Remove straps that hold chassis to crate / base
+1. Remove straps and protective material around solar panel. Be careful of nails.
+1. Remove any packing material surrounding the robot
+1. Remove the RTK Base Station from under the panel. See image below.
+1. Remove the bubble wrapped Pixel XL phone, tucked in the side of batteries, inside the frame. See image below.
+1. Power on your Pixel phone.
+1. Your LCR will be in E-Stop mode and will require you to release one or more E-Stop buttons, then enable manual control.
+1. Please review the Connectivity section, then Manual Control Tutorial
+
+ > ![](https://user-images.githubusercontent.com/978440/107871277-e3050f80-6e54-11eb-83de-649d0746dec0.jpg)
 
 # Connectivity
 
