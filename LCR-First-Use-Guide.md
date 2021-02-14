@@ -16,7 +16,7 @@ Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty,
 
 # Community 
 
-Please join our community:
+Join us!
 
 > [LinkedIn](https://www.linkedin.com/company/directed-machines)
 
