@@ -4,7 +4,9 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 
 ## Electronics Power Cycle
 
- > [Photo album](https://photos.app.goo.gl/J2x3m6bkB8jfcdbB8) with solar panel in the hinged configuration
+ > [Hinged Panel and IP65 Electronics](https://photos.app.goo.gl/J2x3m6bkB8jfcdbB8)
+
+ > [Electronics Wiring](https://photos.app.goo.gl/vWmaemEhZYNBkgDC9)
 
 * Press E-Stop button on both sides, confirm in Manual Control UI screen, robot is in e-stop state
 * Reach under panel, find large red handle (battery disconnect switch) and turn
