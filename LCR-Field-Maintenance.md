@@ -15,10 +15,15 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
  * In any UI screen, touch/click "Gear" icon, then touch/click "Power" icon, the touch/click "shutdown"
 * Remove finger tight bolts through strut channel on opposite side of panel hinges, so panel can open
 * Use panel support rod (kick stand) to keep panel in open position, carefully placing bottom end between bolts in strut channel
-* Follow instructions in this [video](https://photos.app.goo.gl/n7QRuCTzb6e1GX2E9)
+* Remove polycarb cover
+* Remove pink fuse on the 12V output that connect to the PI HubHAT (top board on the Pi CPU stack)
+* Follow instructions in this [video](https://photos.app.goo.gl/zXQoa912zx6PYfnC8)
+
+ > At this point the CPU is powered down. To restart
+
+* Put Pink Blade Fuse back in
 * Wait for a minute, until WiFi with LCR SSID is visible and connect phone to it
 * Refresh Manual Control UI page
-
 
 ## Diagnosing chassis shorts
 
