@@ -24,7 +24,7 @@ The manual control user interface allows you to directly control your LCR using 
 
 # Loading the Navigation Page
 
-_Tap_/_click _the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
+_Tap_/_click _ the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
 ***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
