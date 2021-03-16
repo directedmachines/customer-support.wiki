@@ -12,7 +12,7 @@
 
 # Introduction
 
-Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty, solar-electric machine that can perform a wide variety of land care tasks (mowing, hauling, grading) either under operator control or in autonomous mode. Stainless chassis, 64HP peak power, 1400 ft.lb of torque for a fraction of the cost of conventional tractors or robots.
+Welcome to the first in a series of guides on the Land Care Robot: a heavy-duty, solar-electric machine that can perform a wide variety of land care tasks (mowing, hauling, grading) either under operator control or in autonomous mode. Stainless chassis, 60HP peak power, 1400 ft.lb of torque for a fraction of the cost of conventional tractors or robots.
 
 # Community 
 
