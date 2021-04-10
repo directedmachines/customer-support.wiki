@@ -49,13 +49,14 @@ Updates to the pose estimator configuration are not recommended so not yet docum
 
 ### Data Stream Discussion
 
-The pose estimator data sample will contain a ```"flags":["UNSAFE"] array field if any of the required sensors is not reporting data or is late. Other key key fields:
+The pose estimator data sample will contain a ```"flags":["UNSAFE"]``` array field if any of the required sensors is not reporting data or is late. Other key key fields:
 
 * defaultPose - Latest GPS pose, with accuracy meters reflecting the HDOP (dilution of precision) and GPS accuracy
 * defaultVelocity - latest commanded velocity to the drive service
 * defaultPose.angle - filtered heading, a combination of magnetic heading and learned adjustment from GPS moving baseline
 * pitchDeg, rollDeg - unfiltered pitch and roll. Negative pitch is looking towards ground, negative roll is rolling to the right
-* estDeltaXXX fields - open loop estimation of rotation and translation used to enable stall correction
+* estRotationDPS, estTranslationMPS - open loop estimation of rotation and translation used to enable stall correction
+* rotationDPS, translationMPS - rotation and translation derived from sensors (IMU, GPS)
 
 ```
 GET /data-streams/sensors/pose-estimators/default
@@ -64,13 +65,13 @@ GET /data-streams/sensors/pose-estimators/default
   "timeMicros": 1592947918960001,
   "scalars": {
     "gpsMagCorrectionDeg": 0.0,
-    "estDeltaXDeg": 0.0,
+    "estRotationDPS": 0.0,
     "gpsHeadingDeg": 0.0,
     "pitchAvgDeg": 1.6171555145416325,
-    "ZDeltaMeters": 0.0,
-    "estDeltaZMeters": 0.0,
+    "translationMPS": 0.0,
+    "estTranslationMPS": 0.0,
     "rollDeg": 1.4319562858659216,
-    "XDeltaDeg": 0.0,
+    "rotationDPS": 0.0,
     "pitchDeg": 4.75633974865186,
     "headingDeg": 0.0,
     "magHeadingDeg": 0.0,
