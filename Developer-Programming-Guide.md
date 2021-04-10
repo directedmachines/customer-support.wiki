@@ -21,8 +21,8 @@ In general, it is **not** a good idea to send any requests to the AGT unless you
 There is no single API / component representing the robot, just a collection of cooperating planners that can be used at the right level of abstraction depending on the time scale and space complexity of the task. The closest to a single entry point is the Autonomous Ground Task, explained later.
 
 ### LCR Idle determination
-There is a set of services, and you decide what services to send requests too and collect data samples from, to determine the overall state.
- * Autonomous Ground Task service - Tells you if autonomy is enabled / Active, configures waypoint destination, route, etc
+There is a set of services, and you decide what services to send requests to and collect data samples from, to determine the overall state.
+ * Autonomous Ground Task (AGT) service - Tells you if autonomy is enabled / Active, configures waypoint destination, route, etc
  * Navigation Service - Gives the active velocity, safety flags, all active planner velocities and allows you to micro control motion if you send it POST with velocity requests.
 
 you determine if the robot planners are idle if
