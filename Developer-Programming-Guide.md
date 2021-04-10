@@ -14,9 +14,9 @@ An external agent will need to track a state machine, with the following states 
  * IDLE - dont send any messages, to anyone. Our stack will do the right thing
  * TRANSITION_TO_ACTIVE - set the graph, set your destination to AGT (autonomous ground task), enable
  * LCR_ACTIVE - if AGT sample reports ACTIVE and ENABLED just monitor it until ...
- * SERVO (non LCR agent is active) -> AGT has transitioned to IDLE, start sending 5Hz velocity update to Navigation service to rotate in place, to find rock
+ * SERVO (non LCR agent is active) -> AGT has transitioned to IDLE, start sending 5Hz velocity update to Navigation service to perform custom motion required by your application. Obstacle avoidance will be used with the velocity request sent to the navigation service.
 
-In general, its not a good idea to send any requests to the AGT unless you want to patch it to a new destination, route, or toggle enable. For safety reasons, you enable / disable autonomy essentially at very long time scales compared to fine nav velocity requests.
+In general, it is **not** a good idea to send any requests to the AGT unless you want to patch it to a new destination, route, or toggle enable. For safety reasons, you enable / disable autonomy essentially at very long time scales compared to fine nav velocity requests.
 
 There is no single API / component representing the robot, just a collection of cooperating planners that can be used at the right level of abstraction depending on the time scale and space complexity of the task. The closest to a single entry point is the Autonomous Ground Task, explained later.
 
