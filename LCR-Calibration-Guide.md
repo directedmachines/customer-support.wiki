@@ -25,7 +25,7 @@ The magnetic sensor used by the LCR is calibrated at the factory. But, for best 
 * A web browser open with the LCR dashboard page loaded
 # Safety
 
-Please make sure the LCR is free to rotate in place, far from any people, animals or obstacles. Level ground away from ferro-magnetic objects is preferred.
+Please make sure the LCR is free to rotate in place, far from any people, animals or obstacles. Level ground away from ferro-magnetic objects is preferred. The LCR will rotate first clockwise, then it will rotate counter clock wise. Please select an area where in place rotation for a minute or more will not damage the ground.
 
 # Instructions
 
@@ -50,7 +50,7 @@ The calibration task will cause the LCR to rotate in place to collect magnetic f
 
 > _Stand_ and _remain_ at least 10 feet clear of the LCR. _Press_ the "start" button. 
 
-> Wait until the LCR performs about 3 full rotations. The LCR will stop when calibration is complete.
+> Wait until the LCR stops rotating. It will first do a clockwise rotation for a minimum of 30 seconds, then a counter clockwise rotation for another 30 second minimum. Rotations will stop when calibration is complete.
 
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
