@@ -51,7 +51,7 @@ Previous tutorials covered work areas which are used for open spaces of arbitrar
 
 Counter example below: Complex plan, overlapping edges, too large a span causing zoom to be very far to keep all waypoints in view:
 
-![](https://user-images.githubusercontent.com/978440/118571352-b2be5d00-b732-11eb-8d86-95339180a7c7.png)https://user-
+![](https://user-images.githubusercontent.com/978440/118571352-b2be5d00-b732-11eb-8d86-95339180a7c7.png)
 
 ## Instructions
 To create a waypoint path
