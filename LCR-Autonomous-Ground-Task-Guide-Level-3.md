@@ -35,6 +35,25 @@ Previous tutorials covered work areas which are used for open spaces of arbitrar
 
 ![](https://user-images.githubusercontent.com/978440/106844261-eaf6cf80-665c-11eb-91c4-2fbc7062690d.png)
 
+## Best practices
+
+> Satellite images are out of date and of low resolution so placing waypoints using them is risky
+
+> Drive the robot in manual control, creating a trace, then use that trace to place waypoints and paths
+
+> Always observe the robot when laying out a new path and be ready to stop the task. Slight adjustments to plans are expected, required initialy
+
+> Be patient. Use the user interface slowly, use UNDO button when making a mistake.
+
+> Create different plans! Keep plans simple and close in space. Split large distance plans from local, detail oriented plans
+
+> Do not overlap paths. If you want to specify an order of visitation, use our "route" feature
+
+Counter example below: Complex plan, overlapping edges, too large a span causing zoom to be very far to keep all waypoints in view:
+
+![](https://user-images.githubusercontent.com/978440/118571352-b2be5d00-b732-11eb-8d86-95339180a7c7.png)https://user-
+
+## Instructions
 To create a waypoint path
 
 > Touch / click on the **Edit** button to "unfreeze" the plan
