@@ -33,7 +33,7 @@ This is the third tutorial on autonomous tasks. It covers:
 
 Previous tutorials covered work areas which are used for open spaces of arbitrary shape. This tutorial covers the creation of a connected graph of waypoints useful when the LCR needs to navigate rows, roads, along fences or features.
 
-![](https://user-images.githubusercontent.com/978440/106844261-eaf6cf80-665c-11eb-91c4-2fbc7062690d.png)
+![Screen Shot 2021-05-17 at 5 14 32 PM](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
 
 ## Best practices
 
