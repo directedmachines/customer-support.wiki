@@ -33,8 +33,6 @@ This is the third tutorial on autonomous tasks. It covers:
 
 Previous tutorials covered work areas which are used for open spaces of arbitrary shape. This tutorial covers the creation of a connected graph of waypoints useful when the LCR needs to navigate rows, roads, along fences or features.
 
-![Screen Shot 2021-05-17 at 5 14 32 PM](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
-
 ## Best practices
 
 > Satellite images are out of date and of low resolution so placing waypoints using them is risky
@@ -51,7 +49,7 @@ Previous tutorials covered work areas which are used for open spaces of arbitrar
 
 Counter example below: Complex plan, overlapping edges, too large a span causing zoom to be very far to keep all waypoints in view:
 
-![](https://user-images.githubusercontent.com/978440/118571352-b2be5d00-b732-11eb-8d86-95339180a7c7.png)
+![Complex plan with overlapping paths, counter example to best practices](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
 
 ## Instructions
 To create a waypoint path
