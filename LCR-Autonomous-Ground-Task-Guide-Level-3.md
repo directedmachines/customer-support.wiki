@@ -70,29 +70,30 @@ To create a waypoint path
 
 # Routes
 
-A route specifies a sequence of waypoints and work areas to visit.
+A route specifies a sequence of waypoints (including work areas). The robot will visit the waypoints / work areas in the order they were added to the route.
 
 ## Single Destination
 The simplest route is a single destination which is done by simply clicking on a waypoint or the center of a work area.
 
-## Complex Routes
-The first step is to clear any existing route or selected destination.
+## Routes between two or more waypoints
 
-> Touch / click on the **Edit** button to "unfreeze" the plan
+### Clearing a route
+If a destination or route is already set, the first step is to clear the route
 
 > Touch / click anywhere on the map
 
 > Dialog comes up with options, select "Clear Route"
 
+### Specifying a route
 The second step is to select the waypoints and destination to visit. The order you select them, defines the route
 
 > Touch / click on a waypoint or the center of a work area to start the route
 
 > Continue selecting other waypoints or work areas. For work areas touch the center circle, e.g "A0"
 
-> When done with selecting the route touch / click the **Freeze** button
+> If you touch / click a waypoint already in the route, nothing happens.
 
-[Video with route clear and creation](https://photos.app.goo.gl/YFe2H2tkxR4wzR81A)
+[Video with route clear and creation](https://photos.app.goo.gl/tmpNaRM9fm24pfvp9)
 
 # Converting LCR Motion Trace To Waypoints
 
