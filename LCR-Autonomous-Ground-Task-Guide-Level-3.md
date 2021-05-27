@@ -2,6 +2,7 @@
   * [Overview](#overview)
   * [Prerequisites](#prerequisites)
   * [Waypoint Paths](#Waypoint-paths)
+  * [Best Practices](#Waypoint-paths)
   * [Routes](#Routes)
   * [Single Destination](#single-destination)
   * [Complex Routes](#complex-routes)
@@ -33,6 +34,23 @@ This is the third tutorial on autonomous tasks. It covers:
 
 Previous tutorials covered work areas which are used for open spaces of arbitrary shape. This tutorial covers the creation of a connected graph of waypoints useful when the LCR needs to navigate rows, roads, along fences or features.
 
+## Instructions
+To create a waypoint path:
+
+> Touch / click on the **Edit** button to "unfreeze" the plan
+
+> Touch / click anywhere open on the map
+
+> Dialog comes up with options, select "Draw path"
+
+> Touch / click on the map where you want to lay down waypoints. These can be dragged and moved at any time
+
+> To finish path creation touch the last waypoint again, which will bring a dialog to "complete" the path
+
+> You can connect existing waypoints to each other or work areas
+
+[Video of path creation and connection to existing work area](https://photos.app.goo.gl/UvG8MfxfYerLpQsj7)
+
 ## Best practices
 
 > Satellite images are out of date and of low resolution so placing waypoints using them is risky
@@ -50,23 +68,6 @@ Previous tutorials covered work areas which are used for open spaces of arbitrar
 Counter example below: Complex plan, overlapping edges, too large a span causing zoom to be very far to keep all waypoints in view:
 
 ![Complex plan with overlapping paths, counter example to best practices](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
-
-## Instructions
-To create a waypoint path
-
-> Touch / click on the **Edit** button to "unfreeze" the plan
-
-> Touch / click anywhere open on the map
-
-> Dialog comes up with options, select "Draw path"
-
-> Touch / click on the map where you want to lay down waypoints. These can be dragged and moved at any time
-
-> To finish path creation touch the last waypoint again, which will bring a dialog to "complete" the path
-
-> You can connect existing waypoints to each other or work areas
-
-[Video of path creation and connection to existing work area](https://photos.app.goo.gl/UvG8MfxfYerLpQsj7)
 
 # Routes
 
