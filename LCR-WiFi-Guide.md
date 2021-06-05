@@ -35,3 +35,12 @@ There are two ways to launch the LCR user interface:
    <!-- @Dan this is an iPhone picture that should be replaced b/c we are giving Android devices  -->
 #### 2. **Type It In**
   Alternatively, _open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
+
+# Troubleshooting
+
+## Android phones
+
+Android phones will sometimes display the robot modem (Huawei) page, requesting to "connect to network". Ignore the prompt, instead select "Connect Anyway" on the "..." menu that is on the right side of the prompt.
+
+
+
