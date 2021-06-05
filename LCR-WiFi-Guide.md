@@ -38,6 +38,13 @@ There are two ways to launch the LCR user interface:
 
 # Troubleshooting
 
+# No Internet Connectivity
+If the robot is not connected to the internet, please use the following address to your web browser, to get to the robot dashboard:
+
+ > http://192.168.50.10:8000
+
+You will see black page but the Gamepad (Manual Control) icon will be at the bottom of your screen. Touch that to go to manual control.
+
 ## Android phones
 
 Android phones will sometimes display the robot modem (Huawei) page, requesting to "connect to network". Ignore the prompt, instead select "Connect Anyway" on the "..." menu that is on the right side of the prompt.
