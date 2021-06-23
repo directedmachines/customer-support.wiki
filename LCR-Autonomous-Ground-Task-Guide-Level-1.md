@@ -11,6 +11,16 @@
 # Overview
 
 The LCR supports multiple modes of autonomous work, coordinated at the top level by the Autonomous Ground Task. This is the first in a series of tutorials that describe the various features, user experience for autonomous work. The goal of this tutorial is to have the user setup a simple path and work area, on their mobile device connected to the robot, and within a minute or so have the LCR do useful work.
+
+# Safety
+
+Please follow the recommendations below, it is **critical** you do so to reduce the chance of harm to living things and structures
+ > Design work areas so they do not include known obstacles.
+ > Add exclusion areas around known obstacles, with a **10ft margin** between work area and paths, from the obstacles
+ > Always observe the robot the first time you design a work area and be ready to stop it and adjust the work area and path if its getting too close to obstacles
+ > Do not rely on the robot dynamic obstacle avoidance: The robot can not always see things, especially things close to ground or skinny posts.
+ > Do not enable autonomy in areas where there are people and animals
+
 ### Video Tutorial
 
 > [Placing a waypoint and a work area](https://photos.app.goo.gl/qZVwQYUpUNhDGn5U6)
