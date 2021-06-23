@@ -1,5 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
+  * [Safety](#safety)
   * [Prerequisites](#prerequisites)
   * [Selecting A Work Area to Adjust Position](#selecting-a-work-area-to-adjust-position)
   * [Exclusion Areas](#Exclusion-areas)
