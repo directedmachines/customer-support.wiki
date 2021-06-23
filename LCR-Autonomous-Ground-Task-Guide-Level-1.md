@@ -1,5 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
+  * [Safety](#safety)
   * [Prerequisites](#prerequisites)
   * [Adjusting Task and Work Area Settings](#adjusting-task-and-work-area-settings)
   * [Task Settings](#task-settings)
