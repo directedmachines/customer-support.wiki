@@ -2,6 +2,8 @@
 
 Welcome to the Land Care Robot User Guides.
 
+Please contact support@directedmachines.com for any questions.
+
 # Operation
 
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
