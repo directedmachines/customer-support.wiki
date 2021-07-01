@@ -2,8 +2,8 @@
   * [Overview](#overview)
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
-  * [Selecting A Work Area to Adjust Position](#selecting-a-work-area-to-adjust-position)
   * [Exclusion Areas](#Exclusion-areas)
+  * [Selecting A Work Area to Adjust Position](#adjusting-position-of-work-and-exclusion-areas)
   * [Creating A New Plan](#Creating-a-new-plan) 
   * [Examples](#examples)
   * [Next Steps](#next-steps)
@@ -33,7 +33,22 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
-# Selecting a Work Area to Adjust Position
+# Exclusion areas
+
+An exclusion area is a polygon with any number of sides that describes an area that the robot should avoid.
+
+**Safety Note** - Due to GPS noise or limitation of other sensors, always draw a larger area, one with at least six foot safety margin around the physical obstacle or region you want the LCR to avoid. The LCR will keep at least six feet away but obstacle avoidance parameters can be changed by the user so careful trial and error is required.
+
+## Best practices
+
+ > Leave a **10ft** gap between robot and obstacle from all work areas and waypoint paths
+ > Place exclusion zones outside work areas. Create multiple work areas, or a complex polygon, if you need to wrap around an exclusion area on the interior of a work area
+ > Always monitor the LCR the first time you do autonomous navigation in a new area.
+ > Drive the LCR manually around obstacles or zones you want to exclude, if the satellite imagery is out of date, then use the LCR motion trace to create the exclusion area.
+
+[Video of drawing an exclusion area plus work areas](https://youtu.be/UUaYQUL5zbo)
+
+# Adjusting Position of work and exclusion areas
 
 Before any work area or exclusion area can be modified, you must select it, by clicking / touching it first. The corners will be highlighted. Touch area again to bring up a dialog box with area settings.
 
@@ -51,22 +66,7 @@ Before any work area or exclusion area can be modified, you must select it, by c
 
 [Video with area position adjustment, disabling motion path so area can be selected](https://photos.app.goo.gl/rdw1QH6qp5GbkGG39)
 
-## Exclusion areas
-
-An exclusion area is a polygon with any number of sides that describes an area that the robot should avoid.
-
-**Safety Note** - Due to GPS noise or limitation of other sensors, always draw a larger area, one with at least six foot safety margin around the physical obstacle or region you want the LCR to avoid. The LCR will keep at least six feet away but obstacle avoidance parameters can be changed by the user so careful trial and error is required.
-
-### Best practices
-
- > Leave a **10ft** gap between robot and obstacle from all work areas and waypoint paths
- > Place exclusion zones outside work areas. Create multiple work areas, or a complex polygon, if you need to wrap around an exclusion area on the interior of a work area
- > Always monitor the LCR the first time you do autonomous navigation in a new area.
- > Drive the LCR manually around obstacles or zones you want to exclude, if the satellite imagery is out of date, then use the LCR motion trace to create the exclusion area.
-
-[Video of drawing an exclusion area plus work areas](https://youtu.be/UUaYQUL5zbo)
-
-## Creating a new plan
+# Creating a new plan
 
 You can add new plans at any time using the currently selected plan as a template, or creating a new empty plan
  > Click anywhere on the map without an existing waypoint or area
@@ -77,7 +77,7 @@ You can add new plans at any time using the currently selected plan as a templat
 
 [Video of plan creation steps](https://photos.app.goo.gl/ttUvfN2hyY151s2TA)
 
-### Examples
+## Examples
 
 * [Three sided exclusion area, row scan work area](https://photos.app.goo.gl/jQp9UEhSC7vt4iT6A)
 * [Two sided, arrow shaped exclusion area, spiral work area](https://photos.app.goo.gl/ii9G5JbwmYPTtWPz6)
