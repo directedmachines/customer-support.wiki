@@ -52,7 +52,9 @@ The work area settings are accessible by touching the **Edit** button (inly requ
 
 Note:
  > Every work area must be configured after you place it. The AUX motors (mower) will **not** run by default in an area, you must enable the AUX power setting
+
  > Every work area is independent of all other areas. Configuring one will **not** configure other areas.
+
  > Manual Control settings have zero effect on autonomous tasks.
 
 ### Work Area Edit Step by Step
