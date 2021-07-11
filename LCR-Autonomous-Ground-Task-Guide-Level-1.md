@@ -50,6 +50,11 @@ The work area settings are accessible by touching the **Edit** button (inly requ
 * **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
 * **AUX power setting** - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
 
+Note:
+ > Every work area must be configured after you place it. The AUX motors (mower) will **not** run by default in an area, you must enable the AUX power setting
+ > Every work area is independent of all other areas. Configuring one will **not** configure other areas.
+ > Manual Control settings have zero effect on autonomous tasks.
+
 ### Work Area Edit Step by Step
 
 [Work area edit video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
