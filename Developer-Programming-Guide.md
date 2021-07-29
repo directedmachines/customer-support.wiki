@@ -421,4 +421,69 @@ The source and destination tags must already exist as nodes in the graph. You wi
 	}
 }
 ```
+## Charge Control Service
+Charge control service is a I/O integration service. It communicated with the solar charge control board which also provides battery cell telemetry, solar telemetry and allows control of multiple aux DC12V outputs.
+
+### URI Paths
+
+* ```/actuators/dcentralized-charge-controllers/default```
+* ```/data-streams/actuators/dcentralized-charge-controllers/default```
+
+### HTTP Verbs
+
+#### POST
+DC output control (on / off)
+
+```
+{
+	"body": {
+		"outputs": {
+			"DCOUT12V1": 1.0,
+			"DCOUT12V2": 0.0,
+			"DCOUT12V3": 1.0,
+                        "USB_DCOUT5V": 0.0
+		}
+	}
+}
+```
+
+### Data Stream discussion
+
+The charge service data stream is a key indicator of battery health, state of charge and solar telemetry. It also reports power use across all aux and logic outputs
+
+Example data sample from a GET to the data stream, when robot is idle
+```
+GET /data-streams/actuators/dcentralized-charge-controllers/default
+
+{
+  "timeMicros": 1627520801616000,
+  "scalars": {
+    "chargeState": 1.0
+  },
+  "scalarMaps": {
+    "volts": {
+      "SOLAR_PANEL": 41.96,
+      "12V4": 13.349999999999994,
+      "12V3": 13.300000000000004,
+      "12V2": 13.929999999999998,
+      "12V1": 13.15,
+      "BATTERIES": 53.73
+    },
+    "amps": {
+      "SOLAR_PANEL": 4.15,
+      "USB_HUB": 1.2,
+      "BATTERIES": 2.51
+    }
+  },
+  "tags": {
+    "id": "LCR24ZS0-6274976211dbc407f"
+  },
+  "documentVersion": 22399,
+  "documentKind": "cap-ds",
+  "documentSelfLink": "/data-streams/actuators/dcentralized-charge-controllers/default",
+  "documentUpdateTimeMicros": 1627520801616005,
+  "documentUpdateAction": "PATCH",
+  "documentExpirationTimeMicros": 0,
+  "documentAuthPrincipalLink": "/core/authz/system-user"
+}
 
