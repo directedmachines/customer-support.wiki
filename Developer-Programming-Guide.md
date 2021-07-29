@@ -422,7 +422,7 @@ The source and destination tags must already exist as nodes in the graph. You wi
 }
 ```
 ## Charge Control Service
-Charge control service is a I/O integration service. It communicated with the solar charge control board which also provides battery cell telemetry, solar telemetry and allows control of multiple aux DC12V outputs.
+Charge control service is a I/O integration service. It communicates with the solar charge control board (SCC) which provides battery cell telemetry, solar telemetry and allows control of multiple aux DC12V outputs.
 
 ### URI Paths
 
