@@ -2,6 +2,10 @@
 
 Various topics allowing field maintenance and repair of the Land Care Robot. Work In Progress.
 
+## Reduction Chain Tensioning
+
+ > [Tensioning Instructions](https://github.com/directedmachines/customer-support/blob/master/documentation/instructions/Reductions%20Chain%20Tensioning%20Instructions.PDF)
+
 ## Electronics Power Cycle
 
  > [Hinged Panel and IP65 Electronics](https://photos.app.goo.gl/J2x3m6bkB8jfcdbB8)
