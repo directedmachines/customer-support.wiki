@@ -36,9 +36,9 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
-# Adjusting Task And Work Area Settings
+# Task and Work Area Specific Settings
 
-You must set a couple of task and work area settings required before first use
+The autonomous ground task has global settings, referred to as "task settings" plus work area and path specific settings.
 
 ## Task Settings
 ![](https://user-images.githubusercontent.com/978440/128619455-1781149b-2e91-44c9-ba4d-20b3ab3bf5a3.png)
