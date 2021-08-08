@@ -41,9 +41,14 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 You must set a couple of task and work area settings required before first use
 
 ## Task Settings
+![](https://user-images.githubusercontent.com/978440/128619455-1781149b-2e91-44c9-ba4d-20b3ab3bf5a3.png)
+
 The task settings are accessible by touching the **Edit** button, then touching the **Configure Task** button
-* **Coverage Width** - This is a task wide setting,  Set the **coverage width** slide to match the implement width.
-* **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks
+ > Axle FWD vs Casters FWD - Determine if the robot will move axle forward (lead with the driven wheels or tracks) or casters forward (lead with the See Saw caster bar)  
+ > **Implement Width** - Set the **implement width** slide to match the physical implement width, for example, 
+the mowing deck width
+ > **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks, equivalent of 2 MPH
+
 
 ## Work Area Settings
 The work area settings are accessible by touching the **Edit** button (inly required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it), then touching one more time to bring up the dialog.
