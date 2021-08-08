@@ -2,7 +2,7 @@
   * [Overview](#overview)
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
-  * [Adjusting Task and Work Area Settings](#adjusting-task-and-work-area-settings)
+  * [Task and Work Area Settings](#Task-and-Work-Area-Specific-Settings)
   * [Task Settings](#task-settings)
   * [Work Area Settings](#work-area-settings)
   * [Work Area Edit Step by Step](#work-area-edit-step-by-step)
