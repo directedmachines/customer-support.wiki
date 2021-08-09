@@ -21,7 +21,7 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 * Use panel support rod (kick stand) to keep panel in open position, carefully placing bottom end between bolts in strut channel
 * Remove polycarb cover
 * Remove pink fuse on the 12V output that connect to the PI HubHAT (top board on the Pi CPU stack)
-* Follow instructions in this [video](https://photos.app.goo.gl/zXQoa912zx6PYfnC8)
+* Follow instructions in this [video](https://photos.app.goo.gl/5ZkTarULPKMTxx6e9)
 
  > At this point the CPU is powered down. To restart
 
