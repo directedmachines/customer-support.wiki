@@ -1,10 +1,6 @@
 # Overview
 
-Various topics allowing field maintenance and repair of the Land Care Robot. Work In Progress.
-
-## Reduction Chain Tensioning
-
- > [Tensioning Instructions](https://github.com/directedmachines/customer-support/blob/master/documentation/instructions/Reductions%20Chain%20Tensioning%20Instructions.PDF)
+Various topics regarding electrical subsystems of the Land Care Robot. Work In Progress.
 
 ## Electronics Power Cycle
 
@@ -35,15 +31,3 @@ Please review the [SCC reset video](https://photos.app.goo.gl/oDWrm2f9Fs4g9S8r9)
 ## Diagnosing chassis shorts
 
 Please review the [chassis short mitigation](ChassisShortMitigation.pdf) document
-
-## B3 Drive Reduction Tensioning
- > Only applies to B3 revision LCRs
-
-After 50 hours of use, both left and right #50-2 chains, connecting output shaft of reduction, to driven axles, might need re-tensioning.
-
-* Press E-Stop button on both sides, confirm in navigation UI screen, robot is in e-stop state
-* Remove 3PT, if attached to axle side hitch receiver
-* Loosen 4 hex nuts on the side grooves of chassis
-* Tighten, one full turn at a time, each of the eyebolts, feeling with your fingers the 50-2 chain. It should deflect less than 1/8" or 3mm, when properly tensioned.
-* re-tighten exterior, side hex nuts
-* If 3PT hitch was removed, you can now re-insert
