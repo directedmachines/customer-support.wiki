@@ -20,10 +20,9 @@ Please contact support@directedmachines.com for any questions.
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
 * [Telemetry Visualization Guide](LCR-Telemetry-Guide)
 
-# Field Maintenance
+# Maintenance
 
-* [Mowing deck maintenance](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 * [Troubleshooting](LCR-Troubleshooting)
-* [Field Maintenance](LCR-Field-Maintenance)
-* [AC Charger Current Limit](LCR-AC-Charger-Adjustment)
+* [Mowing deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
+* [Electronics](LCR-Electronics-Maintenance)
 * [ePTO and/or Mowing Deck Installation](LCR-ePTO-and-Mowing-Deck-Install)
