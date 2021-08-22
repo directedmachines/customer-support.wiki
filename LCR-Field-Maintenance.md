@@ -28,6 +28,10 @@ Various topics allowing field maintenance and repair of the Land Care Robot. Wor
 * Wait for a minute, until WiFi with LCR SSID is visible and connect phone to it
 * Refresh Manual Control UI page
 
+## Solar Charge Controller
+
+Please review the [SCC reset video](https://photos.app.goo.gl/oDWrm2f9Fs4g9S8r9)
+
 ## Diagnosing chassis shorts
 
 Please review the [chassis short mitigation](ChassisShortMitigation.pdf) document
