@@ -26,6 +26,7 @@ Please contact support@directedmachines.com for any questions.
 * [Mowing deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 * [Electronics](LCR-Electronics-Maintenance)
 * [ePTO and/or Mowing Deck Installation](LCR-ePTO-and-Mowing-Deck-Install)
+* [Technical Bulletins](LCR-Technical-Bulletins)
 
 ## B3 Drive Reduction Tensioning
  > Only applies to B3 revision LCRs
