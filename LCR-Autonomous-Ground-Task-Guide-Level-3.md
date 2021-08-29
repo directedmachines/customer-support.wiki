@@ -75,9 +75,38 @@ To create a waypoint path:
 
 > Do not overlap paths. If you want to specify an order of visitation, use our "route" feature
 
+## Bad Practices
+
+> Complex overlapping paths
+> Plans with too many (over 10) waypoints. Create a new plan to capture waypoints not often used with each other
+> Waypoints too close to physical obstacles or hazards. Keep a 10ft distance
+
 Counter example below: Complex plan, overlapping edges, too large a span causing zoom to be very far to keep all waypoints in view:
 
 ![Complex plan with overlapping paths, counter example to best practices](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
+
+
+# Pulling implements with restricted turn radius
+
+The LCR can pull carts or various implements that require careful turns. For example, if there is a loose connection (chain) pulling the implement the LCR can not zero turn
+
+> ![](https://user-images.githubusercontent.com/978440/131235801-71da4356-6313-4c0f-bdee-289d6587d6ba.jpeg)
+
+To avoid the situation above, disable zero turn and set the turn velocity really low:
+
+> Touch / click on the **Edit** button to "unfreeze" the plan
+> Touch / click on **Configure Task**
+> Touch / click on the zero turn button, to disable it (circle becomes empty instead of green)
+> Touch / click on slider to set turn limit to 6 degrees / sec
+
+> ![](https://user-images.githubusercontent.com/978440/131235793-6414614d-45ba-426e-907d-dca7b4e50ed9.png)
+
+## Reducing turn radius on polygon work areas
+
+A big factor in pulling implements is to make work areas with obtuse interior angles, essential approximating circles or ellipses. The LCR will then trace the polygon without having to turn sharply
+
+In the image below area A3 is preferred to A4.
+> ![](https://user-images.githubusercontent.com/978440/131235800-b7df45aa-f4cd-4c8d-83cb-581ec284ab40.png)
 
 # Routes
 
