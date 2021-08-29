@@ -5,7 +5,7 @@
   * [Waypoint Paths](#Waypoint-paths)
   * [Best Practices](#best-practices)
   * [Bad Practices](#bad-practices)
-  * [Pulling Implements / ZTR off](pulling-implements-with-restricted-turn-radius)
+  * [Pulling Implements / ZTR off](#pulling-implements-with-restricted-turn-radius)
   * [Routes](#Routes)
   * [Single Destination](#single-destination)
   * [Complex Routes](#complex-routes)
