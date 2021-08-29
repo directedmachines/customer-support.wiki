@@ -14,7 +14,6 @@ Please contact support@directedmachines.com for any questions.
   * [Level 1 - Work Areas and Task Settings](LCR-Autonomous-Ground-Task-Guide-Level-1)
   * [Level 2 - Advanced Work Areas and Exclusion Areas](LCR-Autonomous-Ground-Task-Guide-Level-2)
   * [Level 3 - Waypoint paths and routes, manual motion to waypoints](LCR-Autonomous-Ground-Task-Guide-Level-3)
-* [Mowing deck 48in Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 
 # Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
@@ -23,6 +22,7 @@ Please contact support@directedmachines.com for any questions.
 # Maintenance
 
 * [Technical Bulletins](LCR-Technical-Bulletins)
+* [Mowing deck 48in Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 * [Troubleshooting](LCR-Troubleshooting)
 * [Mowing deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 * [Electronics](LCR-Electronics-Maintenance)
