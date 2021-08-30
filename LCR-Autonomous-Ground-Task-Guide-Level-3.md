@@ -87,7 +87,6 @@ Counter example below: Complex plan, overlapping edges, too large a span causing
 
 ![Complex plan with overlapping paths, counter example to best practices](https://user-images.githubusercontent.com/978440/118571651-5f004380-b733-11eb-93a5-2bc5e6c97bd4.png)
 
-
 # Pulling implements with restricted turn radius
 
 The LCR can pull carts or various implements that require careful turns. For example, if there is a loose connection (chain) pulling the implement the LCR can not zero turn
@@ -97,8 +96,11 @@ The LCR can pull carts or various implements that require careful turns. For exa
 To avoid the situation above, disable zero turn and set the turn velocity really low:
 
 > Touch / click on the **Edit** button to "unfreeze" the plan
+
 > Touch / click on **Configure Task**
+
 > Touch / click on the zero turn button, to disable it (circle becomes empty instead of green)
+
 > Touch / click on slider to set turn limit to 6 degrees / sec
 
 > ![](https://user-images.githubusercontent.com/978440/131235793-6414614d-45ba-426e-907d-dca7b4e50ed9.png)
