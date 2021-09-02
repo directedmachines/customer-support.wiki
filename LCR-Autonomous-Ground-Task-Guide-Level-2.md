@@ -77,13 +77,6 @@ You can add new plans at any time using the currently selected plan as a templat
 
 [Video of plan creation steps](https://photos.app.goo.gl/ttUvfN2hyY151s2TA)
 
-## Examples
-
-* [Three sided exclusion area, row scan work area](https://photos.app.goo.gl/jQp9UEhSC7vt4iT6A)
-* [Two sided, arrow shaped exclusion area, spiral work area](https://photos.app.goo.gl/ii9G5JbwmYPTtWPz6)
-* [Two sided, L-shaped exclusion area, row scan work area](https://photos.app.goo.gl/oHNmL4c51FAPPs7t8)
-
-
 # Next Steps
 
 * [Autonomous Task Guide Level 3](LCR-Autonomous-Ground-Task-Guide-Level-3)
