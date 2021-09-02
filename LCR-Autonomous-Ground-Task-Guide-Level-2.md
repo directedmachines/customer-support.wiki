@@ -5,7 +5,6 @@
   * [Exclusion Areas](#Exclusion-areas)
   * [Selecting A Work Area to Adjust Position](#adjusting-position-of-work-and-exclusion-areas)
   * [Creating A New Plan](#Creating-a-new-plan) 
-  * [Examples](#examples)
   * [Next Steps](#next-steps)
 
 
