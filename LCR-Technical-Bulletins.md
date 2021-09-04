@@ -7,3 +7,5 @@ List of field upgrades that can be performed by a customer using parts supplied 
  > TB 3 - [Camera Mount Upgrade](https://github.com/directedmachines/customer-support/files/7038853/DM.Camera.Mount.Upgrade.3767.pdf)
 
  > TB 6 - [E-Stop Upgrade](https://github.com/directedmachines/customer-support/files/7038854/DM.E-Stop.Upgrade.pdf)
+
+ > TB 7 - [Power Cycles](https://github.com/directedmachines/customer-support/files/7110656/DM-HighCurrentPowerCycle.pdf)
