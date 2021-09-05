@@ -101,9 +101,9 @@ To avoid the situation above, disable zero turn and set the turn velocity really
 
 > Touch / click on the zero turn button, to disable it (circle becomes empty instead of green)
 
-> Touch / click on slider to set turn limit to 6 degrees / sec
+> Touch / click on slider to set turn limit to 45 degrees / sec. Adjust lower if robot turns too sharply.
 
-> ![](https://user-images.githubusercontent.com/978440/131235793-6414614d-45ba-426e-907d-dca7b4e50ed9.png)
+> ![](https://user-images.githubusercontent.com/978440/132141749-6c9ceb50-1050-4e81-b61d-6f421c267bbb.png)
 
 ## Reducing turn radius on polygon work areas
 
@@ -111,6 +111,12 @@ A big factor in pulling implements is to make work areas with obtuse interior an
 
 In the image below area A3 is preferred to A4.
 > ![](https://user-images.githubusercontent.com/978440/131235800-b7df45aa-f4cd-4c8d-83cb-581ec284ab40.png)
+
+## Effect on path policy
+
+With zero turn off the robot will take wider paths and will very likely miss part of the work area if the interior angles are too sharp or the task speed is set too high. For example:
+
+> ![](https://user-images.githubusercontent.com/978440/132141836-f202bddf-3476-4ab5-af96-9d92948ac30d.png)
 
 # Routes
 
