@@ -8,4 +8,4 @@ List of field upgrades that can be performed by a customer using parts supplied 
 
  > TB 6 - [E-Stop Upgrade](https://github.com/directedmachines/customer-support/files/7038854/DM.E-Stop.Upgrade.pdf)
 
- > TB 7 - [Power Cycle](https://github.com/directedmachines/customer-support/files/7110656/DM-HighCurrentPowerCycle.pdf)
+ > TB 7 - [Power Cycle](https://github.com/directedmachines/customer-support/files/7110722/DM-HighCurrentPowerCycle.pdf)
