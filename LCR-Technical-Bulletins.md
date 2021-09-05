@@ -1,6 +1,6 @@
 # Overview
 
-List of field upgrades that can be performed by a customer using parts supplied by directed machines
+List of field upgrades that can be performed by a customer using instructions plus parts supplied by directed machines
 
  > TB 2 - [SeeSaw Caster Bar Upgrade](https://github.com/directedmachines/customer-support/files/7038855/Seesaw.Caster.Sliding.Repair.pdf)
 
