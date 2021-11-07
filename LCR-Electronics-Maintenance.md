@@ -8,7 +8,7 @@ Various topics regarding electrical subsystems of the Land Care Robot. Work In P
 
  > [Electronics Wiring](https://photos.app.goo.gl/vWmaemEhZYNBkgDC9)
 
- > [Power Cycle] (https://github.com/directedmachines/customer-support/files/7110656/DM-HighCurrentPowerCycle.pdf)
+ > [Power Cycle](https://github.com/directedmachines/customer-support/files/7110656/DM-HighCurrentPowerCycle.pdf)
 
 ## Solar Charge Controller
 
