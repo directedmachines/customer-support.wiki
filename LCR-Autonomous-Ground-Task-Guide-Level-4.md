@@ -3,8 +3,11 @@
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
   * [Best Practices](#best-practices)
+  * [Bias mode]
   * [Examples](#examples)
-    * [Blueberry rows](#examples)
+    * [Blueberry rows](#blueberry-rows)
+    * [Solar rows](#solar-rows)
+  
 
 
 # Overview
@@ -50,6 +53,37 @@ The following general rules should be used as a starting point:
  * Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
  * Create additional plans, to cover different areas, or "blocks" of the rows
 
+## Bias mode
+
+In certain applications we want the robot to be offset from the center of row. For example if the row is really wide and two passes are required to mow, one close to the structure on each side of the row. The plan supports a per path settings to bias the robot to the right or left. Since "right" or "left" depends on the direction of travel, bias can be set based on which WP is the target when traversing the row.
+
+ > Bias is a normalized value, in percent (-1.0 to 1.0) indicating left (negative) or right (positive) bias towards detected structure.
+
+ > A bias of 20% (0.2) means that instead of staying centered between obstacles to left and right, robot will move 20% closer to the obstacle to the right, while still maintaining enough open space to clear the obstacle.
+
+To set bias:
+
+ * Touch / click "Edit Plan"
+ * Touch / Click a waypoint to highlight it, on the row path you want to set the bias, when the robot is moving towards that WP
+ * Touch / click the path (light gray, or green line)
+ * The path settings dialog is displayed
+ * Touch click the left/right bias slider to a percent value. Positive values are bias to right of row, negative to left.
+ * Use a conservative percent, less than 20% (0.2) when starting. **Always test with close supervision** when trying bias the first time and be prepared to stop the robot
+
+![Bias set to the right, while heading west, solar rows](https://user-images.githubusercontent.com/978440/142875639-8117a521-a99f-44a9-80f1-7dc9c46e900b.png)
+
+## Snap to row mode
+
+When in a structured row the robot can use obstacle avoidance to center left to right (short axis of row) and only loosely rely on GPS to determine where it is along the row. To enable this mode, the **min spatial accuracy** setting must be set on the path. When the robot is navigating, the UI will show the robot arrow in blue, meaning GPS is not used for precise positioning. This ability to ignore GPS helps immensely in areas with poor GPS (heavy canopy, under solar panels) since the structure guides the robot path.
+
+ > GPS can be wrong as much as a row width on the orthogonal to row axis.
+
+ > GPS is still used to determine where we are along the axis. If GPS is not available at all, robot navigation will pause
+
+ > On row exit / entry GPS accuracy of at least half the row width is required, for the robot to enter the correct row
+
+![Screenshot of active robot in autonomous mode, "snap-to-row" enabled](https://user-images.githubusercontent.com/978440/142741403-744ee845-8000-4102-ad73-b4e2df3e4875.png)
+
 # Examples
 
 ## Blueberry rows
@@ -77,5 +111,7 @@ The following general rules should be used as a starting point:
  * The robot uses obstacle avoidance sensors to stay center in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the **min spatial accuracy (mm)** parameter, on the edge settings dialog, to less than 500mm
  * The obstacle near detection range distance varies per season. In Spring its set to about 8ft, in summer, when fruit has grown and there is closure of the row, its set to 2000 mm
  * The minimum required opening should match the robot implement if wider than robot. This parameter has to be relaxed in the summer so the robot can squeeze through perceived openings just 3ft wide, of compliant branches.
+
+## Solar rows
 
  
