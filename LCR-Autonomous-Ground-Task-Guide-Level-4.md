@@ -3,7 +3,8 @@
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
   * [Best Practices](#best-practices)
-  * [Bias mode]
+  * [Bias mode](#bias-mode)
+  * [Snap-to-row mode](#snap-to-row-mode)
   * [Examples](#examples)
     * [Blueberry rows](#blueberry-rows)
     * [Solar rows](#solar-rows)
