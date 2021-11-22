@@ -74,7 +74,7 @@ The following general rules should be used as a starting point:
  > Narrow exclusion areas are set at the entry/exit of each row to create a virtual barrier that extends past the physical row end, so robot does not attempt to turn too early
 
 ### Detailed settings
- * The robot uses obstacle avoidance sensors to stay center in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the ** min spatial accuracy (mm) ** parameter, on the edge settings dialog, to less than 500mm
+ * The robot uses obstacle avoidance sensors to stay center in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the **min spatial accuracy (mm)** parameter, on the edge settings dialog, to less than 500mm
  * The obstacle near detection range distance varies per season. In Spring its set to about 8ft, in summer, when fruit has grown and there is closure of the row, its set to 2000 mm
  * The minimum required opening should match the robot implement if wider than robot. This parameter has to be relaxed in the summer so the robot can squeeze through perceived openings just 3ft wide, of compliant branches.
 
