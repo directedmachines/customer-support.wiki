@@ -45,9 +45,13 @@ When operating in structured rows waypoint navigation plans require waypoints at
 The following general rules should be used as a starting point:
 
  > Set a waypoint (WP) on the entry of each row, within the row. Repeat for the row "exit". Since the robot can enter from either end of a row an entry is also an exit
+
  > Set another WP about a ** robot + implement length ** past the row exit WP, or twice that if possible and connect to the row exit/entry WP.
+
  > Connect WPs outside the rows to each other, creating a fully connected graph.
+
  > Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
+
  > Create additional plans, to cover different areas, or "blocks" of the rows
 
 # Examples
@@ -57,14 +61,21 @@ Row width is 9ft plant center to center. As plants mature during the season para
 In early spring, min required opening is set to the width of the robot, later in the season, we relax this requirement since the plants grow into the row leaving less than 4ft of open space. Since the branches are compliant we allow the robot frame and panel to touch them
 
  > A plan is created per block (about 20 rows, 600ft long)
+
  > A path per row terminates just path the physical row end, then a smaller path is created to a WP further out
+
  > To link rows without hitting plans while exiting and turning, the WPs further out from the row are at least a robot plus mower length away
+
  > Exclusion areas (red) are created to cover adjacent blocks, to act as virtual barriers.
+
  > The robot uses obstacle avoidance sensors to stay center in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the ** min spatial accuracy (mm) ** parameter, on the edge settings dialog, to less than 500mm
+
  > The obstacle near detection range distance varies per season. In Spring its set to about 8ft, in summer, when fruit has grown and there is closure of the row, its set to 2000 mm
+
  > The minimum required opening should match the robot implement if wider than robot. This parameter has to be relaxed in the summer so the robot can squeeze through perceived openings just 3ft wide, of compliant branches.
 
-Detail of north end of plan
- > https://user-images.githubusercontent.com/978440/142871953-83489166-ea2e-48c7-9da9-270126a56ef4.png
+ > Narrow exclusion areas are set at the entry/exit of each row to create a virtual barrier that extends past the physical row end, so robot does not attempt to turn too early
+
+![Detail of north end of plan, block 4](https://user-images.githubusercontent.com/978440/142871953-83489166-ea2e-48c7-9da9-270126a56ef4.png)
 
  
