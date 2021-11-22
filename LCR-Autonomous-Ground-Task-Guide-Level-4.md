@@ -29,6 +29,16 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
  * Do not rely on the robot dynamic obstacle avoidance: The robot can not always see things, especially things close to ground or skinny posts.
  * Do not enable autonomy in areas where there are people and animals
 
+# Media
+
+ > [Autonomous mowing in apple orchard](https://www.linkedin.com/feed/update/urn:li:activity:6838999849267003392)
+
+ > [Autonomous mowing in filbert orchard, early spring](https://www.linkedin.com/feed/update/urn:li:activity:6775877191378055168)
+
+ > [Autonomous mowing in blueberry rows, dusk, remote activation](https://www.linkedin.com/posts/georgios-chrysanthakopoulos_autonomous-weeding-computervision-activity-6724930389829324800-1Wc8)
+
+ > [Autonomous navigation in solar row, at night, remote operation](https://www.linkedin.com/feed/update/urn:li:activity:6868221784022482945)
+
 # Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
@@ -89,7 +99,9 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
 ## Blueberry rows
 
-![Detail of north end of plan, block 4](https://user-images.githubusercontent.com/978440/142871953-83489166-ea2e-48c7-9da9-270126a56ef4.png)
+ > [Video of autonomous navigation in blueberry row, at dusk, remote operation](https://www.linkedin.com/feed/update/urn:li:activity:6868221784022482945)
+
+ > ![Detail of north end of plan, block 4](https://user-images.githubusercontent.com/978440/142871953-83489166-ea2e-48c7-9da9-270126a56ef4.png)
 
 ### General design
  > Row width is 9ft plant center to center.
@@ -115,9 +127,7 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
 ## Solar rows
 
- > [Video of autonomous navigation in solar row, at night, remote operation](https://photos.app.goo.gl/FE9kDSpJyN6wgHET9)
-
-![](https://user-images.githubusercontent.com/978440/142877796-74067af9-a40e-4788-a57d-54b294b1d43f.png)
+ > ![](https://user-images.githubusercontent.com/978440/142877796-74067af9-a40e-4788-a57d-54b294b1d43f.png)
 
 ### General design
  > Row width is 15ft from low side panel to high side vertical supports (north panels in this case)
