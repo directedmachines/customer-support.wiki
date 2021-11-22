@@ -3,8 +3,8 @@
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
   * [Best Practices](#best-practices)
-  * [Complex Routes](#complex-routes)
-  * [Next Steps](#next-steps)
+  * [Examples](#examples)
+    * [Blueberry rows](#examples)
 
 
 # Overview
@@ -52,7 +52,7 @@ The following general rules should be used as a starting point:
 
 # Examples
 
-## Blueberry rows (9ft width)
+## Blueberry rows
 
 ![Detail of north end of plan, block 4](https://user-images.githubusercontent.com/978440/142871953-83489166-ea2e-48c7-9da9-270126a56ef4.png)
 
