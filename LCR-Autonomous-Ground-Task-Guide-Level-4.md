@@ -46,7 +46,7 @@ The following general rules should be used as a starting point:
 
  > Set a waypoint (WP) on the entry of each row, within the row. Repeat for the row "exit". Since the robot can enter from either end of a row an entry is also an exit
 
- > Set another WP about a ** robot + implement length ** past the row exit WP, or twice that if possible and connect to the row exit/entry WP.
+ > Set another WP about a **robot + implement length** past the row exit WP, or twice that if possible and connect to the row exit/entry WP.
 
  > Connect WPs outside the rows to each other, creating a fully connected graph.
 
