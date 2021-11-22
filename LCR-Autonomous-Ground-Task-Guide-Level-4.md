@@ -115,7 +115,7 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
 ## Solar rows
 
-![](https://user-images.githubusercontent.com/978440/142875639-8117a521-a99f-44a9-80f1-7dc9c46e900b.png)
+![](https://user-images.githubusercontent.com/978440/142877796-74067af9-a40e-4788-a57d-54b294b1d43f.png)
 
 ### General design
  > Row width is 15ft from low side panel to high side vertical supports (north panels in this case)
@@ -139,5 +139,10 @@ When in a structured row the robot can use obstacle avoidance to center left to 
  * The obstacle near detection range is set to 3000 mm
  * The minimum required opening is set to 1400 mm which is less than mower width used (closer to 2100mm) since the mower is allowed to go under the low side panels
 
+### Media
+
+![Autonomy active, plan view of obstacles to right](https://user-images.githubusercontent.com/978440/142742415-8fab1d39-3df8-4192-92f2-c4dafdbeddf5.png)
+
+[Video of autonomous navigation in solar row, at night, remote operation](https://photos.app.goo.gl/FE9kDSpJyN6wgHET9)
 
  
