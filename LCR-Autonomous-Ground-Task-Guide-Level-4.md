@@ -151,6 +151,4 @@ When in a structured row the robot can use obstacle avoidance to center left to 
  * The obstacle near detection range is set to 3000 mm
  * The minimum required opening is set to 1400 mm which is less than mower width used (closer to 2100mm) since the mower is allowed to go under the low side panels
 
-### Media
-
-![Autonomy active, plan view of obstacles to right](https://user-images.githubusercontent.com/978440/142742415-8fab1d39-3df8-4192-92f2-c4dafdbeddf5.png)
+ > ![Autonomy active, plan view of obstacles to right](https://user-images.githubusercontent.com/978440/142742415-8fab1d39-3df8-4192-92f2-c4dafdbeddf5.png)
