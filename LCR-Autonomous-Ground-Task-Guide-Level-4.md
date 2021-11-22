@@ -115,6 +115,8 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
 ## Solar rows
 
+ > [Video of autonomous navigation in solar row, at night, remote operation](https://photos.app.goo.gl/FE9kDSpJyN6wgHET9)
+
 ![](https://user-images.githubusercontent.com/978440/142877796-74067af9-a40e-4788-a57d-54b294b1d43f.png)
 
 ### General design
@@ -142,7 +144,3 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 ### Media
 
 ![Autonomy active, plan view of obstacles to right](https://user-images.githubusercontent.com/978440/142742415-8fab1d39-3df8-4192-92f2-c4dafdbeddf5.png)
-
-[Video of autonomous navigation in solar row, at night, remote operation](https://photos.app.goo.gl/FE9kDSpJyN6wgHET9)
-
- 
