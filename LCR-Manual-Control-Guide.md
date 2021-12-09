@@ -3,7 +3,8 @@
   * [Prerequisites](#prerequisites)
   * [Loading the Navigation Page](#loading-the-navigation-page)
   * [User Interface Overview](#User-Interface-Overview)
-  * [Joystick (Touch motion control)](#Joystick-(Touch-motion-control))
+  * [Screen Joystick (Touch motion control)](#Screen-Joystick-(Touch-motion-control))
+  * [GamePad Control](#GamePad-Control)
   * [Settings](#Settings)
   * [Next Steps](#next-steps)
 
@@ -33,12 +34,28 @@ _Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages t
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUI.png)
 
 ## Joystick (Touch motion control)
-* The circle in the middle of the screen is the motion "joystick". On a phone, touch and hold, then slide up, down, left, right to control motion. Please **gently** slide and make sure there are no obstacles or people / animals close by when you first attempt motion control
-* If the finger is lifted from the screen, the LCR will stop
+
+ > The circle in the middle of the screen is the motion "joystick". On a phone, touch and hold, then slide up, down, left, right to control motion. Please **gently** slide and make sure there are no obstacles or people / animals close by when you first attempt motion control
+
+ > If the finger is lifted from the screen, the LCR will stop
+
+## GamePad Control
+
+A gamepad controller can be used to control robot motion, plus start / stop autonomous navigation.
+
+ > ![](https://user-images.githubusercontent.com/978440/145447787-809ee059-9502-44c3-a55e-ef4c9300b518.png)
+
+Please use the user interface to confirm navigation is enabled and the area is free of obstacles before attempting motion control with the game pad. Obstacle avoidance, if enabled, will affect the behavior of the robot while the controller is used, similar to the touch screen joystick.
+
+### Button Mapping
+
+ * Right Thumbstick is used to control LCR direction (pushing up on joystick will move LCR forward)
+ * A button (green) can initiate autonomy, if a plan is properly configured, destination / route is set
+ * B button (red) will stop autonomy
 
 ## Settings
 
-![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
+ > ![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
 
 ***
 
