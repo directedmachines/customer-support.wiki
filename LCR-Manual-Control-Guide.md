@@ -3,7 +3,7 @@
   * [Prerequisites](#prerequisites)
   * [Loading the Navigation Page](#loading-the-navigation-page)
   * [User Interface Overview](#User-Interface-Overview)
-  * [Screen Joystick (Touch motion control)](#Screen-Joystick-(Touch-motion-control))
+  * [Screen Joystick (Touch motion control)](#joystick-touch-motion-control)
   * [GamePad Control](#GamePad-Control)
   * [Settings](#Settings)
   * [Next Steps](#next-steps)
