@@ -83,6 +83,8 @@ To set bias:
 
 ![Bias set to the right, while heading west, solar rows](https://user-images.githubusercontent.com/978440/142875639-8117a521-a99f-44a9-80f1-7dc9c46e900b.png)
 
+![Bias displayed for selected destination](https://user-images.githubusercontent.com/978440/151728122-572ba6ed-efbd-4396-80a3-983535c8d32f.png)
+
 ## Snap to row mode
 
 When in a structured row the robot can use obstacle avoidance to center left to right (short axis of row) and only loosely rely on GPS to determine where it is along the row. To enable this mode, the **min spatial accuracy** setting must be set on the path. When the robot is navigating, the UI will show the robot arrow in blue, meaning GPS is not used for precise positioning. This ability to ignore GPS helps immensely in areas with poor GPS (heavy canopy, under solar panels) since the structure guides the robot path.
@@ -93,7 +95,7 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
  > On row exit / entry GPS accuracy of at least half the row width is required, for the robot to enter the correct row
 
-![Screenshot of active robot in autonomous mode, "snap-to-row" enabled](https://user-images.githubusercontent.com/978440/142741403-744ee845-8000-4102-ad73-b4e2df3e4875.png)
+![Screenshot of active robot in autonomous mode, "snap-to-row" enabled](https://user-images.githubusercontent.com/978440/151719918-335be72d-dd33-4125-9655-ec567efedd66.png)
 
 # Examples
 
