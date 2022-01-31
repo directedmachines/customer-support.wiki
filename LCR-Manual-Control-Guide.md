@@ -50,8 +50,8 @@ Please use the user interface to confirm navigation is enabled and the area is f
 ### Button Mapping
 
  * Right Thumbstick is used to control LCR direction (pushing up on joystick will move LCR forward)
- * A button (green) can initiate autonomy, if a plan is properly configured, destination / route is set
- * B button (red) will stop autonomy
+ * START button (middle of pad, black) can initiate autonomy, if a plan is properly configured, destination / route is set
+ * Any button **except** START will stop autonomy
 
 ## Settings
 
