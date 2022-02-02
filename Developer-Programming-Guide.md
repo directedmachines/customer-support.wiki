@@ -476,7 +476,7 @@ GET /data-streams/actuators/dcentralized-charge-controllers/default
     }
   },
   "tags": {
-    "id": "LCR24ZS0-6274976211dbc407f"
+    "id": "LCR24ZS0-template"
   },
   "documentVersion": 22399,
   "documentKind": "cap-ds",
