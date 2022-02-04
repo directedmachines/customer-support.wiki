@@ -33,7 +33,7 @@ Join us!
 
  > [Overview video of different tasks, operating conditions](https://www.youtube.com/watch?v=xinofsK_3oc)
 
- > ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LCR24ZWithMower.jpg)
+ > ![](https://user-images.githubusercontent.com/978440/152605036-2194374e-705d-4659-b98a-be38e144f833.jpg)
  > A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
 
 ## Terminology
