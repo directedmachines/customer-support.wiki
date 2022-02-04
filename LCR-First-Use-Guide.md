@@ -45,11 +45,11 @@ Join us!
 
 ### Emergency Stop (E-Stop) Buttons
  > ![](https://user-images.githubusercontent.com/978440/106493295-cee10b80-646d-11eb-9c3e-0837bf764568.png)
- > Small, red, mushroom shaped buttons mounted by the solar panel. Pressing the button stops motion.
+ > Small, red, mushroom shaped buttons mounted by the solar panel, one per side. Pressing the button stops motion
 
-### Battery Disconnect Switch
+### Motor Disconnect Switch
  > ![](https://user-images.githubusercontent.com/77651840/106416057-6d855200-6405-11eb-9f16-414a4874aca9.png)
- > Red Handle on the underside of the solar panel and high current electronics tray. When rotated 90 degrees it disconnects power from battery bank to motor controllers.
+ > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
 
 ### High Current Electronics
  > ![](https://user-images.githubusercontent.com/978440/106488555-aefb1900-6468-11eb-8cea-ca75296b34e8.jpg)
@@ -82,6 +82,14 @@ The LCR is a large, powerful, heavy machine that must be given a large open area
  > **The LCR, its solar panel, and any implement or attachment, swing quickly during turns.**
  
 **For all these reasons and unforeseen circumstances (including software flaws not yet known), make sure that your LCR is always at least 10 feet away from humans (especially small children), animals and property.**
+
+## Sensor Field of View
+The following images illustrate the field of view of the LCR camera sensors and the respective blinds spots on the sides of the LCR
+
+![](https://user-images.githubusercontent.com/978440/152604144-b126f837-c730-4bdb-9eab-141440257f30.PNG)
+![](https://user-images.githubusercontent.com/978440/152604150-c36bcd46-ab91-46d2-927b-d80bde0e807b.PNG)
+
+## Best practices
 
 Please always keep the following in mind: 
 
