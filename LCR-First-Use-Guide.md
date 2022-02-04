@@ -72,10 +72,12 @@ The LCR is a large, powerful, heavy machine that must be given a large open area
  
 **For all these reasons and unforeseen circumstances (including software flaws not yet known), make sure that your LCR is always at least 10 feet away from humans (especially small children), animals and property.**
 
-## Emergency Stop (E-Stop) Buttons
+## Emergency Stop / Disconnects
  > ![](https://user-images.githubusercontent.com/978440/152610324-fc11c0f2-9686-4de8-a48c-120645c536b3.PNG)
 
+### (E-Stop) Buttons
  > Small, red, mushroom shaped buttons mounted by the solar panel, one per side. Pressing the button stops motion
+### Motor Disconnect
  > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
 
 
