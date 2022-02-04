@@ -52,7 +52,7 @@ Join us!
  > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
 
 ### High Current Electronics
- > ![](https://user-images.githubusercontent.com/978440/106488555-aefb1900-6468-11eb-8cea-ca75296b34e8.jpg)
+ > ![](https://user-images.githubusercontent.com/978440/152604704-1e30db69-e076-4654-b1d8-3428e3a7816f.png)
  > The LCR has a 45KW electric drive and utilizes the Directed Machines high current motor controllers and custom charge control electronics, packaged in our IP65 high current electronics tray
 
 ### AUX / PTO
