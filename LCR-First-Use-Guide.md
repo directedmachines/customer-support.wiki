@@ -1,8 +1,8 @@
 # Table of Contents
   * [Introduction](#introduction)
   * [Community](#community)
-  * [Product Features](#product-features)
   * [Safety](#safety)
+  * [Product Features](#product-features)
   * [EULA](#end-user-agreement)
   * [Unpacking](#unpacking)
   * [Connectivity](#connectivity)
@@ -24,6 +24,9 @@ Join us!
 
 > [Twitter](https://twitter.com/directedmachin1)
 
+> ![](https://user-images.githubusercontent.com/978440/152605036-2194374e-705d-4659-b98a-be38e144f833.jpg)
+> A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
+
 ### Video Tutorial                       
 > A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
 
@@ -33,40 +36,26 @@ Join us!
 
  > [Overview video of different tasks, operating conditions](https://www.youtube.com/watch?v=xinofsK_3oc)
 
- > ![](https://user-images.githubusercontent.com/978440/152605036-2194374e-705d-4659-b98a-be38e144f833.jpg)
- > A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
-
-## Terminology
-
-### Bi directional driving
+## Bi directional driving
  > Axle Side - The driven axle end of the LCR, where the 3PT hitch is usually mounted. If the Axle Side direction is set, LCR will move wheels/tracks first
 
  > Caster Side - The caster end of the LCR. The LCR is bi directional and selecting "Caster Side" as the direction of motion will make the machine move casters first
 
-### Emergency Stop (E-Stop) Buttons
- > ![](https://user-images.githubusercontent.com/978440/106493295-cee10b80-646d-11eb-9c3e-0837bf764568.png)
- > Small, red, mushroom shaped buttons mounted by the solar panel, one per side. Pressing the button stops motion
-
-### Motor Disconnect Switch
- > ![](https://user-images.githubusercontent.com/77651840/106416057-6d855200-6405-11eb-9f16-414a4874aca9.png)
- > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
-
-### High Current Electronics
+## High Current Electronics
  > ![](https://user-images.githubusercontent.com/978440/152604704-1e30db69-e076-4654-b1d8-3428e3a7816f.png)
  > The LCR has a 45KW electric drive and utilizes the Directed Machines high current motor controllers and custom charge control electronics, packaged in our IP65 high current electronics tray
 
-### AUX / PTO
+## AUX / PTO
  > Auxiliary motor, usually the ePTO (electric Power Take Off) or implement motor (mower, trimmer)
 
-### 3PT Hitch Category 1
+## 3PT Hitch Category 1
  > ![](https://user-images.githubusercontent.com/77651840/106416002-4f1f5680-6405-11eb-9639-e4c1788d8636.png)
  > The standard way small tractors connect to power implements or regular attachments. Our 3PT hitch can be inserted on either 2" hitch receiver on the LCR (axle side or caster side)
 
-### UI - User Interface
+## UI - User Interface
  > The graphical design interface displayed on the smart phone or PC that is connected to the LCR through WiFi. The LCR supports different user interface screens, for different functions
 
-
-### Attachment / Implements
+## Attachment / Implements
 
 The LCR can be attached to various external accessories using the 2" hitch receivers on either end or the 3PT Category 1 powered hitch. Implements driven by PTO shafts require installation of the ePTO on the 3PT hitch. The Directed Machines mower unit, pictured above, uses the high current cable and connector plus the 3PT hitch to mount on the LCR. Implements / Attachments can be connected on both ends of the LCR at the same time. For example, a mower on the axle side and a cart on the caster side.
 
@@ -82,6 +71,15 @@ The LCR is a large, powerful, heavy machine that must be given a large open area
  > **The LCR, its solar panel, and any implement or attachment, swing quickly during turns.**
  
 **For all these reasons and unforeseen circumstances (including software flaws not yet known), make sure that your LCR is always at least 10 feet away from humans (especially small children), animals and property.**
+
+## Emergency Stop (E-Stop) Buttons
+ > ![](https://user-images.githubusercontent.com/978440/106493295-cee10b80-646d-11eb-9c3e-0837bf764568.png)
+ > Small, red, mushroom shaped buttons mounted by the solar panel, one per side. Pressing the button stops motion
+
+## Motor Disconnect Switch
+ > ![](https://user-images.githubusercontent.com/77651840/106416057-6d855200-6405-11eb-9f16-414a4874aca9.png)
+ > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
+
 
 ## Sensor Field of View
 The following images illustrate the field of view of the LCR camera sensors and the respective blinds spots on the sides of the LCR
