@@ -114,8 +114,6 @@ If your Land Care Robot arrived in a crate, please follow these steps:
 1. Your LCR will be in E-Stop mode and will require you to release one or more E-Stop buttons, then enable manual control.
 1. Please review the Connectivity section, then Manual Control Tutorial
 
- > ![](https://user-images.githubusercontent.com/978440/107871277-e3050f80-6e54-11eb-83de-649d0746dec0.jpg)
-
 # Connectivity
 
 Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LCR's WiFi and accessing the user interface through your web browser.
