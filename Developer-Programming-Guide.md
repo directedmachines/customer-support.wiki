@@ -269,13 +269,12 @@ Top level autonomous task planner integrating topological, area coverage, obstac
 
 Example code in agtClient.js patchRoute(), patchEnable()
 
-To enable AGT two requests must be sent, in sequence
- * send PATCH to toggle isEnable to true
- * Upon successful completion, send a PATCH to change **subStage** to **NAVIGATING**
+To enable AGT two PATCH requests must be sent, in sequence
+ * toggle isEnable to true
+ * Upon successful completion, change **subStage** to **NAVIGATING**
 
-##### Enable / Disable toggle (Step 1)
+#### Enable / Disable toggle (Step 1)
 If destination and/or route is set, toggle to true to enable autonomous motion
-
 ```
 PATCH /navigation/autonomous-ground-tasks/default
 {
@@ -287,9 +286,7 @@ PATCH /navigation/autonomous-ground-tasks/default
 	}
 }
 ```
-
-##### Set navigation subStage toggle (Step 2)
-
+#### Set navigation subStage toggle (Step 2)
 ```
 PATCH /navigation/autonomous-ground-tasks/default
 {
