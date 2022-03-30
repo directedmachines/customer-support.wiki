@@ -56,7 +56,7 @@ the mowing deck width
 
 The work area settings are accessible by touching the **Edit** button (inly required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it), then touching one more time to bring up the dialog.
 * **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
-* **AUX power setting** - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.4 (40%) or above
+* **AUX power setting** - The wheel side AUX power setting will determine how fast the PTO or mower blades spin. Please set that to 0.6 (60%) or above
 
 Note:
  > Every work area must be configured after you place it. The AUX motors (mower) will **not** run by default in an area, you must enable the AUX power setting
