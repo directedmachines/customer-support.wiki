@@ -5,7 +5,7 @@
   * [Best Practices](#best-practices)
   * [Parameter domains](#parameter-domains)
   * [Visual localization (GPS Denied)](#visual--compass-localization-mode)
-  * [Sites]
+  * [Sites](#sites)
   * [Examples](#examples)
     * [Blueberry rows](#blueberry-rows)
     * [Solar rows](#solar-rows)
@@ -92,9 +92,11 @@ When in a structured row the robot can use obstacle avoidance to center left to 
 
  > On row exit / entry GPS accuracy of at least half the row width is required, for the robot to enter the correct row
 
-To enable visual localization mode, draw a **parameter domain** over the paths you want it to include, then set its **minSpatialAccuracyMM** parameter to a value less than 400mm (its a dilution of precision value unlikely to be achieved by GPS)
+To enable visual localization mode, draw a **parameter domain** over the paths you want it to include, then set its **minSpatialAccuracyMM** parameter to a value less than 400mm (its a dilution of precision value unlikely to be achieved by GPS).
 
-![Screenshot of active robot in autonomous mode, "snap-to-row" enabled](https://user-images.githubusercontent.com/978440/151719918-335be72d-dd33-4125-9655-ec567efedd66.png)
+When the visual + compass localization is used, the robot arrow icon will change color to blue with a "fuzzy" green border.
+
+![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png)
 
 # Sites
 
