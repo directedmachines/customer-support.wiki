@@ -78,7 +78,7 @@ To create a domain:
 1. Adjust the area shape just like you would with work areas
 1. Click on the parameter domain area to modify parameters. Parameters are discussed in more detail in following sections
 
- > ![](https://user-images.githubusercontent.com/978440/160955356-d5c1de64-8813-4421-84a4-b3e8dfc839e2.png)
+ > ![](https://user-images.githubusercontent.com/978440/160957813-7b5a9a04-b9de-428f-9dc9-505c4130c3c8.png)
 
  > ![](https://user-images.githubusercontent.com/978440/160955351-bb6b7bce-f173-438a-a3f3-c7f081c72860.png)
 
