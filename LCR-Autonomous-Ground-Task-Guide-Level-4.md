@@ -64,28 +64,24 @@ The following general rules should be used as a starting point:
  * Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
  * Create additional plans, to cover different areas, or "blocks" of the rows
 
-## Bias mode
+## Parameter domains
 
-In certain applications we want the robot to be offset from the center of the row. For example if the row is really wide and two passes are required to mow, one close to the structure on each side of the row. The plan supports a per path settings to bias the robot to the right or left. Since "right" or "left" depends on the direction of travel, bias can be set based on which WP is the target when traversing the row.
+There are various parameters that apply to waypoints, paths and work areas. You can set parameters on each construct, or, draw a polygon that encompasses the primitives and enforces the same path planning and navigation parameters when the robot is active and within the domain area.
 
- > Bias is a normalized value, in percent (-1.0 to 1.0) indicating left (negative) or right (positive) bias towards detected structure.
+To create a domain:
 
- > A bias of 20% (0.2) means that instead of staying centered between obstacles to left and right, robot will move 20% closer to the obstacle to the right, while still maintaining enough open space to clear the obstacle.
+1. Edit plan
+1. Click in an empty area of the map (do not click on a work area or path)
+1. Select "Add parameter domain"
+1. A square shaped area will be positioned on the map. Click the area to select it then position it over the paths / work areas desired
+1. Adjust the area shape just like you would with work areas
+1. Click on the parameter domain area to modify parameters. Parameters are discussed in more detail in following sections
 
-To set bias:
+ > https://user-images.githubusercontent.com/978440/160955356-d5c1de64-8813-4421-84a4-b3e8dfc839e2.png
 
- * Touch / click "Edit Plan"
- * Touch / Click a waypoint to highlight it, on the row path you want to set the bias, when the robot is moving towards that WP
- * Touch / click the path (light gray, or green line)
- * The path settings dialog is displayed
- * Touch click the left/right bias slider to a percent value. Positive values are bias to right of row, negative to left.
- * Use a conservative percent, less than 20% (0.2) when starting. **Always test with close supervision** when trying bias the first time and be prepared to stop the robot
+ > https://user-images.githubusercontent.com/978440/160955351-bb6b7bce-f173-438a-a3f3-c7f081c72860.png
 
-![Bias set to the right, while heading west, solar rows](https://user-images.githubusercontent.com/978440/142875639-8117a521-a99f-44a9-80f1-7dc9c46e900b.png)
-
-![Bias displayed for selected destination](https://user-images.githubusercontent.com/978440/151728122-572ba6ed-efbd-4396-80a3-983535c8d32f.png)
-
-## Snap to row mode
+## Visual / compass localization mode
 
 When in a structured row the robot can use obstacle avoidance to center left to right (short axis of row) and only loosely rely on GPS to determine where it is along the row. To enable this mode, the **min spatial accuracy** setting must be set on the path. When the robot is navigating, the UI will show the robot arrow in blue, meaning GPS is not used for precise positioning. This ability to ignore GPS helps immensely in areas with poor GPS (heavy canopy, under solar panels) since the structure guides the robot path.
 
@@ -94,6 +90,8 @@ When in a structured row the robot can use obstacle avoidance to center left to 
  > GPS is still used to determine where we are along the axis. If GPS is not available at all, robot navigation will pause
 
  > On row exit / entry GPS accuracy of at least half the row width is required, for the robot to enter the correct row
+
+To enable visual localization mode, draw a **parameter domain** over the paths you want it to include, then set its **minSpatialAccuracyMM** parameter to a value less than 400mm (its a dilution of precision value unlikely to be achieved by GPS)
 
 ![Screenshot of active robot in autonomous mode, "snap-to-row" enabled](https://user-images.githubusercontent.com/978440/151719918-335be72d-dd33-4125-9655-ec567efedd66.png)
 
