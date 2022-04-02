@@ -65,6 +65,15 @@ The following general rules should be used as a starting point:
  * Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
  * Create additional plans, to cover different areas, or "blocks" of the rows
 
+## Setting the route
+
+It is recommended that the operator initially does unsupervised autonomy a single row at a time. To do so, follow these steps
+1. Select the entry WP of the row you want to operate in. This will become the destination
+1. Enable task and observe robot while it arrives at row entry
+1. Click on the row path, which will bring the route selection dialog for the row **exit** WP (its implicit, we assume you want to head to the end of the path you clicked). See video:  * On large installations where the rows do not fit on the screen at high zoom level, select the row entry WP as the destination, then click on the row path to easily set / add the rows destination WP to the route. See: https://photos.app.goo.gl/XtxWBR1EVDppikf78
+1. Start task if cameras indicate row is free of obstructions, people, animals.
+1. When the robot reaches the end of the row, it will self stop and send a notification
+
 ## Parameter domains
 
 There are various parameters that apply to waypoints, paths and work areas. You can set parameters on each construct, or, draw a polygon that encompasses the primitives and enforces the same path planning and navigation parameters when the robot is active and within the domain area.
