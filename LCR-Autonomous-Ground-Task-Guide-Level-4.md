@@ -126,10 +126,10 @@ To share a plan between multiple robots:
   1. Copy and paste the site ID into the input box of the dialog, then close the dialog
 1. Repeat with all the remaining robots for the site
 
- > ![](https://user-images.githubusercontent.com/978440/160957250-5d33d1fe-b72c-4d12-9f45-d6a9bfefda2e.png)
-
 After all robots have the same plan (**the name of the plan must be identical** on all robots), connect back to the original robot used, and start editing the plan.
-Connect to the remaining robots and "synchronize" the plan, which will bring all the changes to each robot. From this point on, any change made to a plan associated with a site ID on any robot, will update the plan in the cloud and will affect all robots that synchronize with it
+Connect to the remaining robots and "synchronize" the plan, which will bring all the changes to each robot. From this point on, any change made to a plan associated with a site ID on any robot, will update the plan in the cloud and will affect all robots that synchronize with it.
+
+ > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
 
 
 
