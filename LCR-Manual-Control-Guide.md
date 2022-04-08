@@ -55,7 +55,7 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
 
  * Right Thumbstick is used to control LCR direction (pushing up on joystick will move LCR forward)
  * START button (middle of pad, black) can initiate autonomy, if a plan is properly configured, destination / route is set
- * Any button **except** START will stop autonomy
+ * Any colored button will stop autonomy: X, Y, A, B
 
 ## Settings
 
