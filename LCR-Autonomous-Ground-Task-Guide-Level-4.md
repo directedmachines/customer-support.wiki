@@ -55,7 +55,7 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 # Best practices
 
 ## General guidance
-When operating in structured rows, waypoint navigation plans require waypoints at the entry and exit of each row, with advanced parameters set in the paths insides the rows. A different set of parameters is needed for paths connecting rows. It is **strongly** recommended to manually drive the LCR in each row, once, and analyze the reported telemetry and path in the fleet management UI.
+When operating in structured rows, waypoint navigation plans require waypoints at the entry and exit of each row, with advanced parameters set in the paths insides the rows. A different set of parameters is needed for paths connecting rows. It is **strongly** recommended to manually drive the LCR in at least a few rows, once, and analyze the reported telemetry and path in the fleet management UI.
 
 The following general rules should be used as a starting point:
 
@@ -64,6 +64,8 @@ The following general rules should be used as a starting point:
  * Connect WPs outside the rows to each other, creating a fully connected graph if there is a safe path to do so.
  * Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
  * Create additional plans, to cover different areas, or "blocks" of the rows
+ * Set the max distance Z MM to at least 3500mm (in the parameter domain covering the rows, see below)
+ * Set the max distance X MM to at least the safe opening width of the row (between plant branch tips on each side for example)
 
 ## Setting the route
 
