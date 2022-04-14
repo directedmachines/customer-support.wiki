@@ -66,6 +66,7 @@ The following general rules should be used as a starting point:
  * Create additional plans, to cover different areas, or "blocks" of the rows
  * Set the max distance Z MM to at least 3500mm (in the parameter domain covering the rows, see below)
  * Set the max distance X MM to at least the safe opening width of the row (between plant branch tips on each side for example)
+ * in narrow rows (less than 3 meters opening) set **filterAngleOfViewMillidegrees** to 2000, so we do not make obstacles larger than they are causing false positives on row exit / entry
 
 ## Setting the route
 
