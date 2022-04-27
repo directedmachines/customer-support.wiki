@@ -61,7 +61,8 @@ The robot **will** move when you accidentally touch the right thumb stick and ma
  * Right Thumbstick is used to control LCR direction (pushing up on joystick will move LCR forward)
  * START button (middle of pad, black) can initiate autonomy, if a plan is properly configured, destination / route is set
  * Any colored button will stop autonomy: X, Y, A, B
- * Squeezing the two bottom triggers past the midway point, while moving the robot with the right thumbstick, will enable the AUX power output, using the preset power from the Manual UI
+ * Pressing the A button will enable the AUX power output, using the preset power from the Manual UI
+ * Pressing any other button, will stop the AUX power output
 
 ## Settings
 
