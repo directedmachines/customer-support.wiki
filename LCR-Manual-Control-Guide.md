@@ -49,7 +49,9 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
 
  > Obstacle avoidance, if enabled, **will affect the behavior of the robot** while the controller is used, similar to the touch screen joystick.
 
- > The robot might move when you accidentally tough the right thumbstick: **Please stay away from the robot when gamepad is in your hands**
+### Safety
+The robot might move when you accidentally touch the right thumb stick
+ * **Please stay away from the robot when gamepad is in your hands**
 
 ### Button Mapping
 
