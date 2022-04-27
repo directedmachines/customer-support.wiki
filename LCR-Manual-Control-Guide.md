@@ -49,6 +49,8 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
 
  > Obstacle avoidance, if enabled, **will affect the behavior of the robot** while the controller is used, similar to the touch screen joystick.
 
+ > The robot might move when you accidentally tough the right thumbstick: **Please stay away from the robot when gamepad is in your hands**
+
 ### Button Mapping
 
  > To wake-up the gamepad controller, press A, B, X, Y, you will notice a green LED come on briefly.
@@ -56,6 +58,7 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
  * Right Thumbstick is used to control LCR direction (pushing up on joystick will move LCR forward)
  * START button (middle of pad, black) can initiate autonomy, if a plan is properly configured, destination / route is set
  * Any colored button will stop autonomy: X, Y, A, B
+ * Squeezing the two bottom triggers past the midway point, while moving the robot with the right thumbstick, will enable the AUX power output, using the preset power from the Manual UI
 
 ## Settings
 
