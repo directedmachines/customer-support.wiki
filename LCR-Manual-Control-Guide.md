@@ -3,9 +3,9 @@
   * [Prerequisites](#prerequisites)
   * [Loading the Navigation Page](#loading-the-navigation-page)
   * [User Interface Overview](#User-Interface-Overview)
+  * [Settings](#Settings)
   * [Screen Joystick (Touch motion control)](#joystick-touch-motion-control)
   * [GamePad Control](#GamePad-Control)
-  * [Settings](#Settings)
   * [Next Steps](#next-steps)
 
 
@@ -32,6 +32,21 @@ _Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages t
 
 # User Interface Overview
 ![](https://user-images.githubusercontent.com/978440/165596161-fcb16064-f0bc-4df3-bfda-fb1fdea69ff9.png)
+
+## UI Settings
+
+ > ![](https://user-images.githubusercontent.com/978440/165595973-f37666c5-df0e-4389-a5bf-edbab85ea65e.png)
+
+***
+
+Touch / click the **Configure** button to reveal the user motion control settings:
+
+* **Axle side / caster side** - The LCR is bi-directional and these buttons let you control which direction is "forward". You will notice the camera view change when selecting caster side vs axle side. The direction of motion is independently controlled by the autonomous task, these buttons are used for setting direction in manual control only
+* **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low
+* **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
+* **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
+* **AUX** - Controls the axle side AUX output, which is usually connected to a mower or ePTO. To enable AUX output, touch / click this button, then move the robot using the joystick or gamepad. After 60 seconds of inactivity the AUX toggles off automatically.
+
 
 ## Joystick (Touch motion control)
 
@@ -63,19 +78,6 @@ The robot **will** move when you accidentally touch the right thumb stick and ma
  * Any colored button will stop autonomy: X, Y, A, B
  * Pressing the A button will enable the AUX power output, using the preset power from the Manual UI
  * Pressing any other button, will stop the AUX power output
-
-## Settings
-
- > ![](https://user-images.githubusercontent.com/978440/165595973-f37666c5-df0e-4389-a5bf-edbab85ea65e.png)
-
-***
-
-Touch / click the **Configure** button to reveal the user motion control settings:
-
-* **Axle side / caster side** - The LCR is bi-directional and these buttons let you control which direction is "forward". You will notice the camera view change when selecting caster side vs axle side. The direction of motion is independently controlled by the autonomous task, these buttons are used for setting direction in manual control only
-* **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low
-* **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
-* **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 
 # Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
