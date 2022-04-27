@@ -31,7 +31,7 @@ _Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages t
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
 
 # User Interface Overview
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialNavUI.png)
+![](https://user-images.githubusercontent.com/978440/165596161-fcb16064-f0bc-4df3-bfda-fb1fdea69ff9.png)
 
 ## Joystick (Touch motion control)
 
@@ -66,7 +66,7 @@ The robot **will** move when you accidentally touch the right thumb stick and ma
 
 ## Settings
 
- > ![](https://user-images.githubusercontent.com/978440/93717557-6bdc8100-fb2b-11ea-82c1-1f4d87182026.png)
+ > ![](https://user-images.githubusercontent.com/978440/165595973-f37666c5-df0e-4389-a5bf-edbab85ea65e.png)
 
 ***
 
