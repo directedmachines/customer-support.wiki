@@ -32,7 +32,18 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 
 # Safety
 
- > Awareness of the LCR state (health, location) and environment (weather, distance from obstacles, presence of animals or humans) is the absolute most important aspect of remote operation
+**Awareness** of
+ * LCR state
+   * sensor health
+   * battery state
+   * actuator health
+   * LCR location and orientation
+ * Operational environment
+   * weather
+   * current distance from obstacles 360 degrees around LCR
+   * presence of animals or humans
+
+is the absolute most important aspect of remote operation
 
 
 
