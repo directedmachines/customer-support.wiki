@@ -15,6 +15,7 @@ Please contact support@directedmachines.com for any questions.
   * [Level 2 - Advanced Work Areas and Exclusion Areas](LCR-Autonomous-Ground-Task-Guide-Level-2)
   * [Level 3 - Waypoint paths and routes, manual motion to waypoints](LCR-Autonomous-Ground-Task-Guide-Level-3)
   * [Level 4 - Structured row navigation (orchards, solar installations)](LCR-Autonomous-Ground-Task-Guide-Level-4)
+  * [Level 5 - Remote Operation in structured rows (autonomy/manual in orchards, solar installations)(LCR-Remote-Operation-Guide-Level-5)
 
 # Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
