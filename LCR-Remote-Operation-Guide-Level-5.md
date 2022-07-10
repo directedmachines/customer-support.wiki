@@ -26,7 +26,7 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * [Autonomous Task Guide Level 4](LCR-Autonomous-Ground-Task-Guide-Level-4)
 * A high quality internet connection through a VPN, with low latency and stable connectivity (VPN does not reconnect often)
 * Chrome Web Browser with only the specified tabs open
-* No other operating applications are active except browser
+* Chrome Web Browser is the only active operating system application
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
 
