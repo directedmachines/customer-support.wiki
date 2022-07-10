@@ -32,7 +32,8 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 
 # Safety
 
-**Awareness** of
+**Awareness** of the following is the absolute most important aspect of remote operation, before, during and after autonomy:
+
  * LCR state
    * sensor health
    * battery state
@@ -43,7 +44,6 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
    * current distance from obstacles 360 degrees around LCR
    * presence of animals or humans
 
-is the absolute most important aspect of remote operation.
 
 The operator must use the user interface published by the robot to gain awareness of the LCR state and the environment, before enabling autonomy or doing remote manual control. As a first step, they need to create the proper window layout:
 
@@ -55,9 +55,14 @@ The operator must use the user interface published by the robot to gain awarenes
 
  > ![](https://user-images.githubusercontent.com/978440/178125481-602c557d-0109-444f-8c07-b95ef089c52a.png)
 
-
-
 ## Pre checklist
+
+Using the user interface windows, the operate first should determine LCR state:
+
+* Verify magnetic orientation by paying attention to orientation of green LCR icon and of the compass indicator in upper right corner
+  * ![](https://user-images.githubusercontent.com/978440/178157425-fe03e1a0-8ae3-4d8a-8e71-e2e1dab7a73c.png)
+  * ![](https://user-images.githubusercontent.com/978440/178125490-8460538a-597c-44a3-9d5d-bd5541d4bd71.png)
+* Verify position of LCR (green arrow) in relation to satellite map and plan entities (path, waypoints, work area). Its essential the LCR is on the part of the plan you expect it to be, before initiating autonomy
 
 
 
