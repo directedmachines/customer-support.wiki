@@ -74,6 +74,26 @@ Using the user interface windows, the operate first should determine LCR state:
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
   * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
   * ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
+* Using the Obstacle Avoidance Point Cloud visualization page, verify
+  * Point cloud updates at 1 Hz
+  * Expected physical structure is displayed as a collection of points on the expected side of the LCR
+  * If bias is enabled, expext the yellow "obstacle" pyramid to be overlapping the implement bounding box
+  * The obstacles should **never** intersect or be less than 0.5 meters from the LCR bounding box and/or implement box
+  * A nominal view of the point cloud, with a solar panel low edge on the left side is shown below
+  * ![](https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png)
+
+Before continuing, a destination must be selected, so additional information is displayed in the AGT UI.
+
+ 1. Select a destination by clicking the target work area (WA) or waypoint (WP).
+ 2. Verify the target is indicated in the text label, above the green "Start" button and is also displayed in red
+ 3. You **must** ensure the correct target is selected, otherwise the LCR might attempt an in place turn and damage objects close to it.
+ 4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x,z)
+ 5. If the turn speed is above |0.05| do not start autonomy, seek advice
+
+AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
+![](https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png)
+
+
 
 
 
