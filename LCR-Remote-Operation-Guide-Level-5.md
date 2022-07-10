@@ -2,7 +2,7 @@
   * [Overview](#overview)
   * [Prerequisites](#prerequisites)
   * [Safety](#safety)
-    * [Enable Checklist](#enable-checklist)
+    * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
   * [Examples](#examples)
     * [Solar rows](#solar-rows)
@@ -43,7 +43,23 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
    * current distance from obstacles 360 degrees around LCR
    * presence of animals or humans
 
-is the absolute most important aspect of remote operation
+is the absolute most important aspect of remote operation.
+
+The operator must use the user interface published by the robot to gain awareness of the LCR state and the environment, before enabling autonomy or doing remote manual control. As a first step, they need to create the proper window layout:
+
+1. Using a new tab on the web browser, navigate to the Autonomous Ground Task UI
+2. Center the browser tab in the middle of the screen used for this LCR
+3. Click / Touch the Obstacle Avoidance icon on the bottom of the screen, to bring up a new tab, and place in a new window, on the right of the AGT tab, so both are visible
+4. Bring up side camera view, for the side of the LCR closest to structure (if going caster's first, use left side camera view)
+5. Operator's dashboard should similar to the image below (location of Obstacle Avoidance point cloud needs to be on the other side of AGT UI from the side camera)
+
+ > ![](https://user-images.githubusercontent.com/978440/178125481-602c557d-0109-444f-8c07-b95ef089c52a.png)
+
+
+
+## Pre checklist
+
+
 
 
 
