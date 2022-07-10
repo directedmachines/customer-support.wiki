@@ -69,6 +69,7 @@ Using the user interface windows, the operate first should determine LCR state:
   * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
 * Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
 * Verify views refresh about once a second
+* Check the reverse direction camera, to ensure an object or animal/person is near the near of the LCR. You can use the Manual Control UI (touch / click gamepad Icon, set Axle or Caster FWD as direction) then return to the AGT UI.
 * Touch / Click on task settings and verify
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
@@ -91,7 +92,23 @@ Before continuing, a destination must be selected, so additional information is 
  5. If the turn speed is above |0.05| do not start autonomy, seek advice
 
 AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
-![](https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png)
+![](https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png).
+
+If no warnings are displayed in the AGT UI screen, the LCR appears the proper distance from obstacles, or next to no obstacles, it is now appropriate to start autonomy.
+
+ > Pay close attention once starting autonomy that LCR behaves as expected. Any sudden deviation from expected orientation, sensor refresh issues, warrants immediate stop.
+ > The LCR will self stop or pause faster than a remote human operator, for a large number of conditions
+ > The human operator must maintain a top level awareness of the LCR behavior and environment, and stop autonomy if the situation changes (for example, humans, or animals are seen in the distance
+ > **Critical points that demand extra attention are row exits and entries**
+
+## Post checklist
+
+# Media
+
+Screen capture of dashboard during remote autonomy in rows
+ > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
+
+
 
 
 
