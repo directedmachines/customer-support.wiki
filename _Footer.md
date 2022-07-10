@@ -1,1 +1,1 @@
-dCentralized Systems, Inc. © 2021 • All Rights Reserved.
+dCentralized Systems, Inc. © 2022 • All Rights Reserved.
