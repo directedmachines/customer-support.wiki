@@ -14,7 +14,7 @@
 This is the fifth tutorial on autonomous tasks focusing on remote operation of a LCR (anywhere in the world, not co-located with operator) through a secure internet connection. It covers:
 * Safety checklists before autonomy or manual control is enabled, and checklists before connection is terminated to ensure LCR is left in a safe and secure state
 * Autonomous remote operation in a structured environment (solar rows)
-* Manual control remote operation
+* Manual control remote operation (WIP)
 
 # Prerequisites
 
