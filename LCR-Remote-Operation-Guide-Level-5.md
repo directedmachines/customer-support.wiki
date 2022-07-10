@@ -101,11 +101,25 @@ If no warnings are displayed in the AGT UI screen, the LCR appears the proper di
  > The human operator must maintain a top level awareness of the LCR behavior and environment, and stop autonomy if the situation changes (for example, humans, or animals are seen in the distance
  > **Critical points that demand extra attention are row exits and entries**
 
+## During Operation
+
+If LCR autonomy is enabled make sure windows remain visible. If operator must pause operation to perform a different task or leave their computer, they must follow the Post checklist, and repeat the Pre checklist upon return.
+
+ > **Do not leave browser tabs with streaming camera images, it wastes cellular bandwidth and incurs costs**
+
 ## Post checklist
 
-# Media
+After remote operation is complete, the operator must:
 
-Screen capture of dashboard during remote autonomy in rows
+ * Verify LCR is stopped and AGT is in disabled state
+ * LCR is not blocking access or in a dangerous position (close to moving traffic)
+ * Using the fleet management UI, verify LCR is reporting telemetry and its position is where expected
+ * Close all browser tabs for the LCR - leaving windows open incurs cellular traffic and costs per minute
+ * Post on slack, in appropriate channel, any notes relating to operation and open Issues as necessary.
+
+# Examples
+
+## Fixed Solar Rows
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
 
 
