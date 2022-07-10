@@ -61,10 +61,10 @@ Using the user interface windows, the operate first should determine LCR state:
 
 * Verify magnetic orientation by paying attention to orientation of green LCR icon and of the compass indicator in upper right corner
   * ![](https://user-images.githubusercontent.com/978440/178157425-fe03e1a0-8ae3-4d8a-8e71-e2e1dab7a73c.png)
-  * ![](https://user-images.githubusercontent.com/978440/178125490-8460538a-597c-44a3-9d5d-bd5541d4bd71.png)
 * Verify position of LCR (green arrow) in relation to satellite map and plan entities (path, waypoints, work area). It is essential the LCR is on the part of the plan you expect it to be, before initiating autonomy. In the image below, notice:
   * The LCR direction is aligned with the row,
   * It is inside a parameter domain
+  * ![](https://user-images.githubusercontent.com/978440/178125490-8460538a-597c-44a3-9d5d-bd5541d4bd71.png)
   * Its location is on the path. If the LCR is not near a WP or path, you might need to carefully drive in manual mode, to get it close
   * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
 * Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
