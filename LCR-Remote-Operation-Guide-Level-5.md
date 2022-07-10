@@ -67,6 +67,13 @@ Using the user interface windows, the operate first should determine LCR state:
   * It is inside a parameter domain
   * Its location is on the path. If the LCR is not near a WP or path, you might need to carefully drive in manual mode, to get it close
   * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
+* Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
+* Verify views refresh about once a second
+* Touch / Click on task settings and verify
+  * Active direction selected (Casters vs Axle FWD)
+  * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
+  * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
+  * ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
 
 
 
