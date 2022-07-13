@@ -127,6 +127,10 @@ After remote operation is complete, the operator must:
  1. Use a WP on row entry and row exit, which will force the robot to stop, before exit. WP can be placed on last panel before row exit
  1. Verify Task Settings are correct, implement width is accurate. For example, 84" deck should use 2100 mm for width
 
+Examples of domain overlapping solar row plan, with WPs on row entries and exits
+![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
+![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
+
 ### Parameter Domain Settings 
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
  1. West bound (270) bias set between 0.01 and 0.2
@@ -135,6 +139,11 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 2500 mm
+
+Examples of domain settings
+
+![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
+![](https://user-images.githubusercontent.com/978440/178619322-a6f4f6b7-bf82-4857-92ad-c1903f19e163.png)
 
 # Media
 
