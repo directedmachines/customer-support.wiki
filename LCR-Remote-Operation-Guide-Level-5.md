@@ -48,10 +48,11 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 The operator must use the user interface published by the robot to gain awareness of the LCR state and the environment, before enabling autonomy or doing remote manual control. As a first step, they need to create the proper window layout:
 
 1. Using a new tab on the web browser, navigate to the Autonomous Ground Task UI
-2. Center the AGT browser tab in the middle of the screen
-3. Click / Touch the Obstacle Avoidance Visualization icon on the bottom of the screen, to bring up a new tab, and place in a new window, on the right of the AGT tab, so both are visible
-4. Bring up side camera view, for the side of the LCR closest to structure (if going caster's first, use left side camera view)
-5. Operator's dashboard should similar to the image below (location of Obstacle Avoidance tab needs to be on the other side of AGT UI from the side camera monitoring structure)
+1. Click / Touch Synchronize in the Task Settings Tab. You **must always** synchronize robot plans before remote autonomy
+1. Center the AGT browser tab in the middle of the screen
+1. Click / Touch the Obstacle Avoidance Visualization icon on the bottom of the screen, to bring up a new tab, and place in a new window, on the right of the AGT tab, so both are visible
+1. Bring up side camera view, for the side of the LCR closest to structure (if going caster's first, use left side camera view)
+1. Operator's dashboard should similar to the image below (location of Obstacle Avoidance tab needs to be on the other side of AGT UI from the side camera monitoring structure)
 
  > ![](https://user-images.githubusercontent.com/978440/178125481-602c557d-0109-444f-8c07-b95ef089c52a.png)
 
@@ -117,7 +118,24 @@ After remote operation is complete, the operator must:
  * Close all browser tabs for the LCR - leaving windows open incurs cellular traffic and costs per minute
  * Post on slack, in appropriate channel, any notes relating to operation and open Issues as necessary.
 
-# Examples
+# Plan Design
+
+## Fixed Solar Rows
+
+ 1. Parameter domains must cover all WPs and paths. All autonomy must happen within a domain
+ 1. Use a WP on row entry and row exit, which will force the robot to stop, before exit. WP can be placed on last panel before row exit
+ 1. Verify Task Settings are correct, implement width is accurate. For example, 84" deck should use 2100 mm for width
+
+### Parameter Domain Settings 
+Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
+ 1. West bound (270) bias set between 0.01 and 0.2
+ 1. East bound (90) bias set between -0.01 and -0.2
+ 1. Always start with the smallest bias, do some autonomy, adjust.
+ 1. Obstacle min height should be 300 mm and max height 1200 mm
+ 1. Obstacle detection distance Z should be 4500 mm
+ 1. Obstacle detection distance X should be at least 2500 mm
+
+# Media
 
 ## Fixed Solar Rows
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
