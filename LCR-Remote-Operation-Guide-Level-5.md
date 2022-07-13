@@ -140,6 +140,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 2500 mm
+ 1. Set heading error threshold, so AGT stops when orientation of LCR is wrong - ![](https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png)
 
 Examples of domain settings
 
