@@ -4,7 +4,8 @@
   * [Safety](#safety)
     * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
-  * [Examples](#examples)
+  * [Plan Design](#plan-design)
+  * [Media](#media)
     * [Solar rows](#solar-rows)
   
 
