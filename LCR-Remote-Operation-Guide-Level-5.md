@@ -163,14 +163,17 @@ Examples of domain settings
   * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
   * Polygon sides should be limited to 50m x 50m maximum, otherwise you lose too much progress when adjusting boundaries mid-mow.
   * Link the polygons like waypoints, in an order that does not send the LCR through an exclusion area while going from one to the next.
-* Bad and good example comparison: ADD PHOTO
+* Bad and good example comparison:  
+![open area polygons](https://user-images.githubusercontent.com/59752324/179086231-f6dcc530-ed4a-4e46-adfe-e8e88f3805e9.png)
 * Always closely monitor the first perimeter pass in a work area, to make sure boundaries are safe and where you want them in the real world.
 * When rough mowing open areas for the first time, the robot may stop on a false positive. If this occurs, it will say "Unsafe to move" or "IDLE". In this case, do the following:
-  * go to Manual UI
+  * Open Manual UI
   * Disable OA
-  * if color image loads, but, you see close obstacles, its a false positive.
+  * If color image loads, but you see close obstacles that you can mow down, its a false positive
   * with OA disabled in Manual, go to AGT, and resume autonomy, if you are doing Open Area mowing with obstacles disabled
-  * screenshot: ADD PHOTO
+  * Screenshot:
+![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG)
+
 
 # Media
 * At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
