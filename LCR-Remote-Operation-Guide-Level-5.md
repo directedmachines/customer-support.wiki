@@ -33,9 +33,12 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
 # Connectivity
-(vpn guide)
-(if robot user interface not loading, give 3 min, then refresh, else contact georgios)
-(alarm for vpn every 2 hrs)
+* First use [this guide](https://dcentralized.sharepoint.com/:x:/s/dCentralizedSystems/ETlO_p89xEdEpD3cU2AIeW0BZrLuKisrFK1qux5zf835hA?e=JzgEAy) to download and connect to the VPN.  
+* Set an alarm for yourself for every 1hr and 50 minutes (or less). The VPN will close every 2 hours, so you must disconnect and reconnect before the timer gets to 1:59:59.  
+* In two windows, open the point cloud, and the AGT. Their links look like the following:  
+  * IPADDRESSHERE/data-streams/navigation/obstacle-avoidance-controllers/default/ui/  
+  * IPADDRESSHERE/navigation/autonomous-ground-tasks/default/ui/  
+* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact Georgios.  
 
 # Safety
 
@@ -154,11 +157,23 @@ Examples of domain settings
 ![](https://user-images.githubusercontent.com/978440/178619322-a6f4f6b7-bf82-4857-92ad-c1903f19e163.png)
 
 # Open Areas
-(do small polygons linked. add pics of good and bad examples. no triangles.)
-(rough mowing open areas, mention idle or false OA stops)
+* Open work areas can be any polygonal shape and size, but best practices follow this approach for an work area:
+  * Draw your exclusion areas first.
+  * Then break the remaining work area down into 4-sided polygons, without any angles that are too acute.
+  * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
+  * Polygon sides should be limited to 50m x 50m maximum, otherwise you lose too much progress when adjusting boundaries mid-mow.
+  * Link the polygons like waypoints, in an order that does not send the LCR through an exclusion area while going from one to the next.
+* Bad and good example comparison: ADD PHOTO
+* Always closely monitor the first perimeter pass in a work area, to make sure boundaries are safe and where you want them in the real world.
+* When rough mowing open areas for the first time, the robot may stop on a false positive. If this occurs, it will say "Unsafe to move" or "IDLE". In this case, do the following:
+  * go to Manual UI
+  * Disable OA
+  * if color image loads, but, you see close obstacles, its a false positive.
+  * with OA disabled in Manual, go to AGT, and resume autonomy, if you are doing Open Area mowing with obstacles disabled
+  * screenshot: ADD PHOTO
 
 # Media
-(at the end of each day of agt, screenshot last 12 hours of telemetry and add to relevant album)
+* At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
 
 ## Fixed Solar Rows
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
