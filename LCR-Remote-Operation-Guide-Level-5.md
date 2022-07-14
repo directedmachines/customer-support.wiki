@@ -6,7 +6,8 @@
     * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
   * [Plan Design](#plan-design)
-  * [Open Areas](#open-areas)
+    * [Fixed solar rows](#fixed-solar-rows)
+    * [Open Areas](#open-areas)
   * [Media](#media)
     * [Solar rows](#solar-rows)
   
@@ -156,8 +157,9 @@ Examples of domain settings
 ![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
 ![](https://user-images.githubusercontent.com/978440/178619322-a6f4f6b7-bf82-4857-92ad-c1903f19e163.png)
 
-# Open Areas
-* Open work areas can be any polygonal shape and size, but best practices follow this approach for an work area:
+## Open Areas
+
+Open work areas can be any polygonal shape and size, but best practices follow this approach for an work area:
   * Draw your exclusion areas first.
   * Then break the remaining work area down into 4-sided polygons, without any angles that are too acute.
   * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
@@ -175,8 +177,8 @@ Examples of domain settings
 ![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG)
 
 
-# Media
-* At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
+# Telemetry
+At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
 
 ## Fixed Solar Rows
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
