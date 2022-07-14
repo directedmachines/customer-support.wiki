@@ -1,10 +1,12 @@
 # Table of Contents
   * [Overview](#overview)
   * [Prerequisites](#prerequisites)
+  * [Connectivity](#connectivity)
   * [Safety](#safety)
     * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
   * [Plan Design](#plan-design)
+  * [Open Areas](#open-areas)
   * [Media](#media)
     * [Solar rows](#solar-rows)
   
@@ -30,6 +32,10 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * Chrome Web Browser is the only active operating system application
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
+# Connectivity
+(vpn guide)
+(if robot user interface not loading, give 3 min, then refresh, else contact georgios)
+(alarm for vpn every 2 hrs)
 
 # Safety
 
@@ -147,7 +153,12 @@ Examples of domain settings
 ![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
 ![](https://user-images.githubusercontent.com/978440/178619322-a6f4f6b7-bf82-4857-92ad-c1903f19e163.png)
 
+# Open Areas
+(do small polygons linked. add pics of good and bad examples. no triangles.)
+(rough mowing open areas, mention idle or false OA stops)
+
 # Media
+(at the end of each day of agt, screenshot last 12 hours of telemetry and add to relevant album)
 
 ## Fixed Solar Rows
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
