@@ -174,7 +174,7 @@ Open work areas can be any polygonal shape and size, but best practices follow t
   * If color image loads, but you see close obstacles that you can mow down, its a false positive
   * with OA disabled in Manual, go to AGT, and resume autonomy, if you are doing Open Area mowing with obstacles disabled
   * Screenshot:
-![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG)
+![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG) Here you can see a scenario in which the obstacles in front of the camera can make it believe the camera image is corrupted/unreliable.
 
 
 # Telemetry
