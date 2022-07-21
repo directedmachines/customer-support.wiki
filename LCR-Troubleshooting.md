@@ -6,7 +6,7 @@ This page provides information on how to troubleshoot various issues with the ro
 
 Verify your concern - gather as much information as possible from the UI and the LCR
 
-Perform preliminary checks - conduct a thorough visual inspection of the batteries, machinery, cabling, hardware, PCBs
+Perform preliminary checks - conduct a thorough visual inspection of the UI services, batteries, machinery, cabling, hardware, PCBs
 
 Locate any related published service documentation - Located here -> https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot
 
