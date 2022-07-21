@@ -142,14 +142,14 @@ Examples of domain overlapping solar row plan, with WPs on row entries and exits
 ![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
 ![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
 
-### Parameter Domain Settings 
+### Parameter Domain Settings - Under panel low side
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
- 1. West bound (270) bias set between 0.01 and 0.2
- 1. East bound (90) bias set between -0.01 and -0.2
- 1. Always start with the smallest bias, do some autonomy, adjust.
+ 1. West bound (270) bias in MM, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
+ 1. East bound (90) bias in MM, negative 45% of mower width
+ 1. Always start with larger bias distance, do some autonomy, adjust.
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
- 1. Obstacle detection distance X should be at least 2500 mm
+ 1. Obstacle detection distance X should be at least 3000 mm
  1. Set heading error threshold, so AGT stops when orientation of LCR is wrong - ![](https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png)
 
 Examples of domain settings
