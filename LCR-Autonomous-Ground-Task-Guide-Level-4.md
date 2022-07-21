@@ -168,4 +168,4 @@ Connect to the remaining robots and "synchronize" the plan, which will bring all
 
 ## Solar rows
 
-See [AGT Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-5)
+See [Remote Operation Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5)
