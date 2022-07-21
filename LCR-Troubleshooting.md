@@ -52,14 +52,18 @@ Selecting the "Follow" icon will display the active (axle or casters) depth sens
 ### Low battery warning
 
 ## Motion / Electric Drive
-* Symptom - Robot stutters under manual motion control
+### Symptom - Robot stutters under manual motion control
   * Please check for obstacles near robot. See onboarding manual and manual control tutorial for more information
   * If obstacle avoidance is disabled and robot motion is still inconsistent, contact support
-* Symptom - Moving motion control joystick does not cause wheels to move
+### Symptom - Moving motion control joystick does not cause wheels to move
   * Check UI for warning messages (sensor faults, battery disconnected)
   * Put robot on a jack, wheels of ground then disable obstacle avoidance
     * If wheels do not rotate, contact support
     * If wheels rotate, with obstacle avoidance disabled, but not when enabled, check for obstacles, or occlusion to either camera
+
+## 3PT
+### 3PT won't move up and down using the UI controls
+### 3PT won't move up and down using the rocker switch 
 
 > [Detailed Instructions](LCR-Electric-Drive-Troubleshooting)
 
