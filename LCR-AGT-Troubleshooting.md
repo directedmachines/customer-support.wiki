@@ -6,7 +6,7 @@ This page describes various scenarios and warning messages that might occur duri
 
 ## Magnetic Calibration Required
 
-LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide].(https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
+LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
 
 # Self Disable Causes
 
