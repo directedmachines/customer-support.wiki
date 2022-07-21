@@ -10,13 +10,7 @@ Perform preliminary checks - conduct a thorough visual inspection of the batteri
 
 Locate any related published service documentation - Located here -> https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot
 
-Time to “get physical” - component examination, multi-meter usage, viewing the service stream text info, testing wires and cables for connectivity
-
 Isolate the root cause of your concern - specify what and how exactly the issue occurred
-
-Perform the repair - replace the part then reboot once completed.
-
-Verify functionality of entire LCR system before beginning work
 
 ## WiFi
 
