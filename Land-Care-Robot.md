@@ -31,6 +31,6 @@ Please contact support@directedmachines.com for any questions.
 * [ePTO and/or Mowing Deck Installation](LCR-ePTO-and-Mowing-Deck-Install)
 * [Maintenance Guide](LCR-Maintenance-Guide)
 
-## B3 Drive Reduction Tensioning
- > Only applies to B3 revision LCRs
- > [Tensioning Instructions](https://github.com/directedmachines/customer-support/blob/master/documentation/instructions/Reductions%20Chain%20Tensioning%20Instructions.PDF)
+# Troubleshooting
+
+* [General Triage](LCR-Troubleshooting)
