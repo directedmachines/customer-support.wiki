@@ -1,6 +1,15 @@
 # Overview
 
-This is an advanced guide for trained field technicians
+This is an advanced guide for trained field technicians.
 
-(WIP)
-[Detailed Instructions](LCR-Electric-Drive-Troubleshooting)
+# Safety
+
+ * Make sure robot e-stop is active
+ * Disable drive motors using side rotary switch
+ * if tray cover is opened, you might need to disconnect batteries from tray
+
+# Motor controllers
+
+# Solar
+
+# E-Stop Circuit
