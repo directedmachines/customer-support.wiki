@@ -33,6 +33,7 @@ Isolate the root cause of your concern - specify what and how exactly the issue 
 ## Autonomous Ground Task
 
 ### Magnetic Calibration Required
+[Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
 
 
 ### Obstacle Avoidance Faults
