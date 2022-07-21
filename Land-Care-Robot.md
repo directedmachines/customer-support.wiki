@@ -36,3 +36,6 @@ Please contact support@directedmachines.com for any questions.
 * [General](LCR-Troubleshooting)
 * [Autonomous Ground Task](LCR-AGT-Troubleshooting)
 * [Manual Control](LCR-Manual-Control-Troubleshooting)
+* [Sensors] (LCR-Sensor-Troubleshooting)
+* [Electronics / Wiring] (LCR-Electronics-Troubleshooting)
+* [High Current Electrical] (LCR-High-Current-Electronics-Troubleshooting)
