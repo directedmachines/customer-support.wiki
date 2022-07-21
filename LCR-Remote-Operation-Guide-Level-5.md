@@ -139,8 +139,9 @@ After remote operation is complete, the operator must:
  1. Verify Task Settings are correct, implement width is accurate. For example, 84" deck should use 2100 mm for width
 
 Examples of domain covering solar row plan, with WPs on row entries and exits
-![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
-![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
+
+ > ![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
+ > ![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
 
 ### Parameter Domain Settings
 
