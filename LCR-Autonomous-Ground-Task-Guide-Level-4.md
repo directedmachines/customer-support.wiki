@@ -168,28 +168,4 @@ Connect to the remaining robots and "synchronize" the plan, which will bring all
 
 ## Solar rows
 
- > ![](https://user-images.githubusercontent.com/978440/142877796-74067af9-a40e-4788-a57d-54b294b1d43f.png)
-
-### General design
- > Row width is 15ft from low side panel to high side vertical supports (north panels in this case)
-
- > Mowing row width is 9ft, about 12" under low side panel mowing (robot is biased to north so mower goes under panels)
-
- > Collector posts on south side create a pinch point of just 8ft wide. Bias must be used to clear them
-
- > A plan is created per inverter block, rows have varying length
-
- > A path per row terminates just path the physical row end, then a smaller path is created to a WP further out
-
- > To link rows without hitting panel edges while exiting and turning, the WPs further out from the row are at least a robot plus mower length away
-
- > Exclusion areas (red) are created to cover adjacent blocks, to act as virtual barriers.
-
- > Narrow exclusion areas are set at the entry/exit of each row to create a virtual barrier that extends past the physical row end, so robot does not attempt to turn too early
-
-### Detailed settings
- * The robot uses obstacle avoidance sensors to stay center in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the **min spatial accuracy (mm)** parameter, on the edge settings dialog, to less than 500mm
- * The obstacle near detection range is set to 3000 mm
- * The minimum required opening is set to 1400 mm which is less than mower width used (closer to 2100mm) since the mower is allowed to go under the low side panels
-
- > ![Autonomy active, plan view of obstacles to right](https://user-images.githubusercontent.com/978440/142742415-8fab1d39-3df8-4192-92f2-c4dafdbeddf5.png)
+See [AGT Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-5)
