@@ -42,8 +42,9 @@ Examples from the AGT UI, plus the depth camera sensor output when the depth cam
 Selecting the "Follow" icon will display the active (axle or casters) depth sensor and can help us determine the camera state
 
 ## Battery and Solar
-## LCR not charging from Solar
-## LCR not charging from AC
+### LCR not charging from Solar
+### LCR not charging from AC
+### Low battery warning
 
 ## Motion / Electric Drive
 * Symptom - Robot stutters under manual motion control
