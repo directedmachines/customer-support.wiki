@@ -2,6 +2,16 @@
 
 This page provides information on how to troubleshoot various issues with the robot and mitigation actions
 
+##How to diagnose your issue
+
+Verify your concern - gather as much information as possible from the UI and the LCR
+Perform preliminary checks - conduct a thorough visual inspection of the batteries, machinery, cabling, hardware, PCBs, 
+Locate any related published service documentation - Located here -> https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot
+Time to “get physical” - component examination, multimeter usage, viewing the service stream text info, testing wires and cables for connectivity
+Isolate the root cause of your concern - specify what and how exactly the issue occured
+Perform the repair - replace the part then reboot once completed.
+Verify functionality of entire LCR system before beginning work
+
 ## WiFi
 
 * Symptom - Phone / Tablet / PC can not connect
