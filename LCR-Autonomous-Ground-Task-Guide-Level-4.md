@@ -94,6 +94,24 @@ To create a domain:
 
  > ![](https://user-images.githubusercontent.com/978440/160955351-bb6b7bce-f173-438a-a3f3-c7f081c72860.png)
 
+### Obstacle Avoidance Bias
+
+Bias is an obstacle avoidance feature used during autonomy that instructs the robot to hold a distance from an obstacle on either side of it.
+
+ > If the distance is less than the minimum opening width, or width of the implement, then the implement **will collide** with the obstacle. If the intent is to go under an obstacle, then the overlap is OK and required (for example, to cut under the low side of branches or solar panels
+
+ > A positive bias means to look for an obstacle on the right side of the robot, negative is on the left side.
+
+The MM value is the distance, in X Axis (short axis, left, right) from the center of the robot, the GPS puck essentially, to the obstacle we detect The implement width is not used in bias behavior. But the operator must consider it when selecting a bias value ...
+ #### Examples
+ * north bias of +1000mm - if robot is heading north, sees an obstacle to right, and its 1200mm away, turn towards it, so it eventually becomes 1000mm away
+ * under panel mow, low side - assume a 2200mm deck, and we want to cut 100mm under low panel edge. Half the implement (mowing deck) width is 1100, but, we want to go under, overlap, with panel edge. So, we set bias to -1000mm, if panel edge is to our left.
+ * If you try to select a bias less between -500 and 500mm, we will ignore you, set bias to 0mm
+
+Example settings for bias towards the south, from an obstacle to the north, 2000mm, when going east or west
+![](https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png)
+
+
 ## Visual / compass localization mode
 
 When in a structured row the robot can use obstacle avoidance to center left to right (short axis of row) and only loosely rely on GPS to determine where it is along the row. To enable this mode, the **min spatial accuracy** setting must be set on the path. When the robot is navigating, the UI will show the robot arrow in blue, meaning GPS is not used for precise positioning. This ability to ignore GPS helps immensely in areas with poor GPS (heavy canopy, under solar panels) since the structure guides the robot path.
