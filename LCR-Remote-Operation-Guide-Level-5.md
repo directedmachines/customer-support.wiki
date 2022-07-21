@@ -138,24 +138,36 @@ After remote operation is complete, the operator must:
  1. Use a WP on row entry and row exit, which will force the robot to stop, before exit. WP can be placed on last panel before row exit
  1. Verify Task Settings are correct, implement width is accurate. For example, 84" deck should use 2100 mm for width
 
-Examples of domain overlapping solar row plan, with WPs on row entries and exits
+Examples of domain covering solar row plan, with WPs on row entries and exits
 ![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
 ![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
 
-### Parameter Domain Settings - Under panel low side
+### Parameter Domain Settings
+
+ > Set heading error threshold, so AGT stops when orientation of LCR is wrong
+ > Set Obstacle Avoidance active detection region parameters to detect structure (min and max height, X and Z distances)
+ > ![](https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png)
+ > ![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
+
+### Under panel low side Bias
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
- 1. West bound (270) bias in MM, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
+ 1. West bound (270) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
  1. East bound (90) bias in MM, negative 45% of mower width
  1. Always start with larger bias distance, do some autonomy, adjust.
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm
- 1. Set heading error threshold, so AGT stops when orientation of LCR is wrong - ![](https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png)
 
-Examples of domain settings
+ > https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png
 
-![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
-
+### Under panel high side
+Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
+ 1. West bound (270) bias in MM, negative, set to amount of offset from low side panel lip. For example, on a 16ft row, a 2000mm offset towards the high side is OK 
+ 1. East bound (90) bias in MM, negative, similar amount as west bound.
+ 1. Since you are offsetting away from low side panel edge, start with a number that is no more than 120% of half the mower width. This will offset the vehicle a little bit, then you can iterate
+ 1. Obstacle min height should be 300 mm and max height 1200 mm
+ 1. Obstacle detection distance Z should be 4500 mm
+ 1. Obstacle detection distance X should be at least 3000 mm
 
 ## Open Areas
 
