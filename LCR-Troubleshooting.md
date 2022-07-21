@@ -2,7 +2,7 @@
 
 This page provides information on how to troubleshoot various issues with the robot and mitigation actions
 
-##How to diagnose your issue
+## How to diagnose your issue
 
 Verify your concern - gather as much information as possible from the UI and the LCR
 Perform preliminary checks - conduct a thorough visual inspection of the batteries, machinery, cabling, hardware, PCBs, 
