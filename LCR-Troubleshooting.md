@@ -27,6 +27,9 @@ Isolate the root cause of your concern - specify what and how exactly the issue 
 
 ## Autonomous Ground Task
 
+### Magnetic Calibration Required
+
+
 ### Obstacle Avoidance Faults
 
 The autonomous task will stop and display a warning, when obstacles are detected or the depth sensors is not functioning properly. When this happens, contact support.
