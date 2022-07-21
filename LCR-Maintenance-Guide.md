@@ -1,6 +1,10 @@
 # Overview
 This guide is designed for the user/operator to perform maintenance tasks in an efficient manner to keep your LCR operating smoothly.
 
+Related slack posts with content:
+https://dcentralized.slack.com/archives/CDPDKBTSL/p1658433434978149
+https://dcentralized.slack.com/archives/CDPDKBTSL/p1658435049149759
+
 ## How to diagnose your issue
 
 Verify your concern - gather as much information as possible from the UI and the LCR
