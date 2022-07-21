@@ -155,7 +155,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
 Examples of domain settings
 
 ![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
-![](https://user-images.githubusercontent.com/978440/178619322-a6f4f6b7-bf82-4857-92ad-c1903f19e163.png)
+
 
 ## Open Areas
 
