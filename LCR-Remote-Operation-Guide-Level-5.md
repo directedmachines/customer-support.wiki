@@ -162,7 +162,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. Obstacle detection distance X should be at least 3000 mm
 
 #### Examples
- * https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png
+ * ![](https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png)
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
