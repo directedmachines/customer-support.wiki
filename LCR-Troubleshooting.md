@@ -26,6 +26,10 @@ Isolate the root cause of your concern - specify what and how exactly the issue 
   * Try connecting with a different phone to see if the issues persist
   * Could be related to modem configuration. Connect to the robot over a VPN and see if the maps load. If the maps are loading in over the VPN connection, you can SSH into the robot and reinstall the wifi using `dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh -SSID -PASSWORD`. 
 
+## Camera troubleshooting
+### Camera powering up
+### Depth camera malfunction
+
 ## Autonomous Ground Task
 
 ### Magnetic Calibration Required
