@@ -33,4 +33,6 @@ Please contact support@directedmachines.com for any questions.
 
 # Troubleshooting
 
-* [General Triage](LCR-Troubleshooting)
+* [General](LCR-Troubleshooting-Overview)
+* [Autonomous Ground Task](LCR-AGT-Troubleshooting)
+* [Manual Control](LCR-Manual-Control-Troubleshooting)
