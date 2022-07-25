@@ -14,8 +14,8 @@ On occasion the camera streams will stop and the Manual UI will report sensor ma
 
 ## Camera not enumerated
 Using a laptop,
-* SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI, or static VPN IP)
-* issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera
+* SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
+* issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera. Note: you may see additional devices if side USB cameras are installed. 
 
 > Properly enumerated cameras will be under the usb2 sub path. If they enumerate in reduced function mode (USB2.0 vs USB3.0) they will be under the usb1 subpath - /usb2/2-1/2-1:1.3/video4linux/
 
@@ -39,7 +39,7 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video9 -> ../../devices/platform/scb/fd50
 
 ```
 
- > Sometimes cable is not fully inserted into camera or Raspberry PI. Doscinnect cable from both ends, plug back in, then using same linux kernel log command, you might see camera enumeration logs
+ > Sometimes cable is not fully inserted into camera or Raspberry PI. Disconnect cable from both ends, plug back in, then using same linux kernel log command, you might see camera enumeration logs
 
 ```
 $ dmesg
@@ -61,7 +61,7 @@ $ dmesg
 
 ## Bad Cable
 Using a laptop,
-* SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI, or static VPN IP)
+* SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
 * issue the `dmesg` linux command
 * look for red USB related error messages
 
