@@ -71,7 +71,21 @@ $ dmesg
 
 ```
 
+## Damaged camera (corrode electronics)
 
+Another symptom of a faulty camera, manifests as UVC video kernel error messages
 
+```
+$ dmesg
+[ 2698.590869] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2698.591144] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2705.820078] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2705.820357] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2712.788413] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2712.788699] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2719.616349] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+[ 2719.616633] uvcvideo: Failed to set UVC probe control : -32 (exp. 48).
+```
 
+Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
