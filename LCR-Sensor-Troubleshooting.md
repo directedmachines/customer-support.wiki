@@ -39,6 +39,24 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video9 -> ../../devices/platform/scb/fd50
 
 ```
 
+ > Sometimes cable is not fully inserted into camera or Raspberry PI. Doscinnect cable from both ends, plug back in, then using same linux kernel log command, you might see camera enumeration logs
+
+```
+$ dmesg
+[19718.233791] usb 2-2: new SuperSpeed Gen 1 USB device number 9 using xhci_hcd
+[19718.264707] usb 2-2: New USB device found, idVendor=8086, idProduct=0b5c, bcdDevice=50.d0
+[19718.264731] usb 2-2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[19718.264750] usb 2-2: Product: Intel(R) RealSense(TM) Depth Camera 455 
+[19718.264767] usb 2-2: Manufacturer: Intel(R) RealSense(TM) Depth Camera 455 
+[19718.264785] usb 2-2: SerialNumber: 210523063619
+[19718.269271] uvcvideo: Unknown video format 00000050-0000-0010-8000-00aa00389b71
+[19718.269462] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
+[19718.277120] input: Intel(R) RealSense(TM) Depth Ca as /devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-2/2-2:1.0/input/input5
+[19718.278637] uvcvideo: Unknown video format 36315752-1a66-a242-9065-d01814a8ef8a
+[19718.278674] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
+[19718.290921] hid-generic 0003:8086:0B5C.0006: hiddev96,hidraw0: USB HID v1.10 Device [Intel(R) RealSense(TM) Depth Camera 455  Intel(R) RealSense(TM) Depth Camera 455 ] on usb-0000:01:00.0-2/input5
+
+```
 
 
 ## Bad Cable
