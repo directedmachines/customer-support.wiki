@@ -89,7 +89,7 @@ $ dmesg
 
 ```
 
-## Damaged camera (corrode electronics)
+## Damaged camera (corroded electronics)
 
 Another symptom of a faulty camera, manifests as UVC video kernel error messages
 
