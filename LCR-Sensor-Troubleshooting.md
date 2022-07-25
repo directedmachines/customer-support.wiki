@@ -89,3 +89,8 @@ $ dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
+
+# IMU Faults
+Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
+## Warning: Magnetic calibration needed
+
