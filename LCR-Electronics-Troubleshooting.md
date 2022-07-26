@@ -33,5 +33,16 @@ If you do not see a negative wattSecs number, robot is not charging from the sun
  * Check connections from SCC to battery bus bar
  * Check lights (should green or flashing green) on SCC unit itself (Genasun or DM SCC board)
 
+## AC (shore power) Troubleshooting
+
+The robot will charge from AC if the robot onboard charger unit is connected through an extension cord to an AC 110V circuit (or 240V).
+If the wattSecs is not indicating a number of 700W or more of charging:
+
+ * Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
+ * Verify charging unit inside robot has Green blinking LED, or Yellow LED on. If robot has new batteries, unplug extension cord, wait 1 minute, plug back in, check wattSecs (sometimes charger stops charging, the first time, on new batteries)
+ * Verify AC circuit provides current - use a AC current clamp meter to measure current flowing from AC plug. Sometimes circuit breaker trips
+
+
+
 
 
