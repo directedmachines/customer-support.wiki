@@ -1,0 +1,37 @@
+# Overview
+
+This page covers diagnosis of low current electrical and electronics components.
+
+# Charging State
+
+The telemetry details page on a robot provides metrics relating to solar and AC charging input.
+The **wattSecs** metric, reported by the self-monitoring-task-service, reports the current power draw on the robot.
+ * a negative watt-seconds number indicates power is going in the robot, it is charging
+ * a positive number means that energy is being used at a rate higher than input (charge) energy
+ * a number between -50 to -500 means we are solar charging
+ * a number between -700 to -5000 means we are AC charging (and potentially also solar charging
+
+You can find this number in two ways, on the robot itself.
+## Telemetry Details Dashboard UI
+ * Touch the "bars" icon on the lower left corner to bring up the telemetry dashboard - ![](https://user-images.githubusercontent.com/978440/181065433-f768440b-00b3-4acd-b05a-cf22df4169df.png)
+ * Type "wattSecs" in the "Inspect Telemetry" -> "Search stats" input box - ![](https://user-images.githubusercontent.com/978440/181065411-9659fa66-5b0c-4c89-8cc0-92d733d2f5d3.png)
+## Data Multiplexing Service Stream
+You can view the metrics directly from the data multiplexing service
+ * Touch / Click the "gear" icon on lower left corner of screen in Manual UI
+ * Type "multi" in the service input box
+ * Select the "stream/text" button for the service entry - ![](https://user-images.githubusercontent.com/978440/181065618-df18e4cc-dbba-4793-925e-572e32f6cbbc.png)
+ * Search for "wattSecs" text - ![](https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png)
+
+## Solar Troubleshooting
+
+If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
+ * Make sure panel is receiving solar radiation
+ * E-stop robot
+ * Open panel
+ * Verify panel + and - cables going to inside of high current electronics (HCE) tray are connected to the Solar Charge Controller (SCC)
+ * Use a Clamp current meter on the positive + cable from solar panel to determine if current is flowing
+ * Check connections from SCC to battery bus bar
+ * Check lights (should green or flashing green) on SCC unit itself (Genasun or DM SCC board)
+
+
+
