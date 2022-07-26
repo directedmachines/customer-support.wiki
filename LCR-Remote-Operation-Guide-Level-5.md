@@ -85,8 +85,8 @@ Using the user interface windows, the operate first should determine LCR state:
 * Touch / Click on task settings and verify
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
-  * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
-  * ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
+  * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops - ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
+  * Zero turn is disabled so we do not attempt in place rotation, mid row - ![](https://user-images.githubusercontent.com/978440/180908444-c3f4cec0-cc30-4471-b507-c6204bc942ce.png)
 * Using the Obstacle Avoidance Point Cloud visualization page, verify
   * Point cloud updates at 1 Hz
   * Expected physical structure is displayed as a collection of points on the expected side of the LCR
