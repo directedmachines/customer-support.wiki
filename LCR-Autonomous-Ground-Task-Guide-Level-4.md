@@ -67,6 +67,9 @@ The following general rules should be used as a starting point:
  * Set the max distance Z MM to at least 3500mm (in the parameter domain covering the rows, see below)
  * Set the max distance X MM to at least the safe opening width of the row (between plant branch tips on each side for example)
  * in narrow rows (less than 3 meters opening) set **filterAngleOfViewMillidegrees** to 2000, so we do not make obstacles larger than they are causing false positives on row exit / entry
+ * Disable Zero Turn, so robot never attempts a mid row rotation when it is mis configured or route is wrong (asking it to go to a WP behind it).
+
+ > Zero Turn Disabled in Task Settings ![](https://user-images.githubusercontent.com/978440/180908444-c3f4cec0-cc30-4471-b507-c6204bc942ce.png)
 
 ## Setting the route
 
