@@ -37,7 +37,9 @@ If you do not see a negative wattSecs number, robot is not charging from the sun
  * Verify panel + and - cables going to inside of high current electronics (HCE) tray are connected to the Solar Charge Controller (SCC)
  * Use a Clamp current meter on the positive + cable from solar panel to determine if current is flowing
  * Check connections from SCC to battery bus bar
- * Check lights (should green or flashing green) on SCC unit itself (Genasun or DM SCC board)
+ * Check lights on solar charge controllers
+   * Alt SCC Genasun: Should be green or flashing green
+   * DM SCC board: Should be flashing green. If the "solar fault" LED is flashing red, press the small black "reset" button just below the DB9 connector and restart the robot from the UI ([video here](https://photos.google.com/share/AF1QipNvZtEqpTsDjNCTseuqYyp-uBklF9qv8fD-S8Cn_Jb0doJumddsqUGJ85pzAy_Wsg?key=LURXLXNxMjVxeWx1c2I5U2prY3A4UTZOVGd4TkpR)).
 
 ## AC (shore power) Troubleshooting
 
