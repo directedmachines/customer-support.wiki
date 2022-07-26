@@ -22,6 +22,9 @@ You can view the metrics directly from the data multiplexing service
  * Select the "stream/text" button for the service entry - ![](https://user-images.githubusercontent.com/978440/181065618-df18e4cc-dbba-4793-925e-572e32f6cbbc.png)
  * Search for "wattSecs" text - ![](https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png)
 
+ > Please use the Fleet Management UI, data details page for the robot and follow the same instructions to search stats. You do not need access to a robot to check any of its metrics, you can do so through your web browser and our fleet management
+
+
 ## Solar Troubleshooting
 
 If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
