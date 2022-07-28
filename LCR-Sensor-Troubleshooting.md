@@ -107,6 +107,22 @@ $ dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
+## Camera FW Issue
+
+Sometimes the cameras stop responding to USB commands, but they are otherwise un damaged. This manifests as missing video stream and the following kernel messages
+
+```
+$ dmesg
+[432426.612732] usb 2-1: Device not responding to setup address.
+[432426.832470] usb 2-1: device not accepting address 19, error -71
+[432426.840712] usb usb2-port1: unable to enumerate USB device"
+```
+
+Reboot the OS to recover the camera, wait 2 minutes before attempting connection of VPN / SSH for OS to boot.
+```
+$ sudo reboot now
+```
+
 
 # IMU Faults
 Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
