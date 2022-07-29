@@ -36,6 +36,7 @@ Please contact support@directedmachines.com for any questions.
   * Email Fleet Alerts
 * [Autonomous Ground Task (AGT)](LCR-AGT-Troubleshooting)
 * [Manual Control](LCR-Manual-Control-Troubleshooting)
+* [Drive Train](Lcr-Drivetrain-Troubleshooting)
 * [Sensors](LCR-Sensor-Troubleshooting)
 * [Electronics / Wiring](LCR-Electronics-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
