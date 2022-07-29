@@ -31,7 +31,6 @@ This page describes various scenarios and warning messages that might occur duri
 ### "power draw too low on AUX motor"
 ### "possible stall, current draw high on AUX motor"
 ### "drive motors stalling, adjust implement/attachment"
-### "stall"
 
 ## Safety Feature
 ### "Large heading error, switching to %s"
