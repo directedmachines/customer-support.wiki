@@ -4,19 +4,49 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Warnings
 
-## Magnetic Calibration Required
-
-LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
-
 # Self Disable Causes
 
+## Obstacles
+### "Obstacle encountered, policy set to %s, switching to %s";
+- Obstacle Encountered (STOP on obstacles policy)
+### "missing forward depth profile";
+### "depth sensor is idle";
+### "obstacle very close or depth sensor fault";
+### "near obstacles in the rear (of current FWD direction)";
+### "path blocked, check depth sensors, obstacles in area";
 
+## GPS/IMU
+### "Low GPS accuracy (%d mm)"
+### "Magnetic calibration required"
+- LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
+- The IMU magnetometer needs to be calibrated. Can be caused by a new sensor or new Pi image that does not have calibration data, the current location is too far from where the last calibration was performed. The temperature has changed by more than 10 deg C since the last calibration was performed. 
+### "Inertial (IMU) Sensor Fault"
+### "Pose Estimation (GPS and/or IMU) Fault"
+ - Generic catch all for pose-estimator issues. Rarely seen. 
 
+## Electrical
+### "power draw too low on AUX motor";
+### "possible stall, current draw high on AUX motor";
+### "drive motors stalling, adjust implement/attachment";
+### "stall";
 
-## Heading Error Threshold Exceeded
-
+## Safety Feature
+### "Large heading error, switching to %s";
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
  * Magnetic calibration might be required if compass indicator is not agreeing with robot current orientation
  * LCR was not aligned with path when autonomy started
+### "Lack of progress in waypoint navigation";
+### "lack of progress in work area";
+### "low power";
+### "web client idle for too long";
 
-## Obstacle Encountered (STOP on obstacles policy)
+## Issue with Plan
+### "Invalid plan (at least one waypoint not connected)"
+### "Large plan, loading ..."
+### "destination not specified"
+### "plan ID does not match state: %s"
+
+
+### " completion threshold reached";
+### "gamepad button pressed";
+### "destination reached: W0"
