@@ -1,9 +1,9 @@
 # Overview
 This page describes the diagnostic process for the drive train (wheel motors) plus mitigation / correction guidance.
 
-Naming convention and location of major components of the differential drive on an LCR:
+Schematic and naming conventions for the differential drive on an LCR:
 
-![](https://user-images.githubusercontent.com/978440/181844512-c6e69156-55cc-489f-aa89-d53bd84577e7.jpg)
+![](https://user-images.githubusercontent.com/978440/181844520-1cf34f32-cb61-4134-8a16-a5c1012a1a81.png)
 
 # Symptoms
 
