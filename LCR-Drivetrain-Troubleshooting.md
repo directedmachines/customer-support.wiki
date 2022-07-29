@@ -29,7 +29,16 @@ If there is no motion in the drive motors please check:
 
 Please read the [first use guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide) if you have not done so: it is required reading before operating an LCR.
 
-## Software Diagnostics
+## Software
 
 Always use Manual UI to narrow drive train failure, since you have direct control.
+
+ * Load Manual UI. If Manual UI does not load, or, WiFi signal is not found, read (Electronics Troubleshooting)[LCR-Electronics-Troubleshooting)
+ * Check for warnings (yellow text) or errors (red text). If you see the "obstacles ignored" warning, that is ok (see below). If you see anything else, read [Manual UI Troubleshooting](LCR-Manual-Control-Troubleshooting)
+ * Disable Obstacle Avoidance in Manual UI Settings
+ * Using the joystick, carefully attempt to drive the robot forward. Check for any new warnings. If the robot does not move, proceed to next section
+
+## Electrical
+
+
 
