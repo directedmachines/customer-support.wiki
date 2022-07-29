@@ -29,8 +29,11 @@ Please contact support@directedmachines.com for any questions.
 * [ePTO and/or Mowing Deck Installation](LCR-ePTO-and-Mowing-Deck-Install)
 
 # Troubleshooting
-
 * [General](LCR-Troubleshooting)
+* Warnings and Alerts
+  * Manual UI Warnings 
+  * AGT UI Warnings
+  * Email Fleet Alerts
 * [Autonomous Ground Task](LCR-AGT-Troubleshooting)
 * [Manual Control](LCR-Manual-Control-Troubleshooting)
 * [Sensors](LCR-Sensor-Troubleshooting)
