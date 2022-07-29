@@ -14,12 +14,12 @@ Drive train failure will manifest in the following ways
 
 The drive train can fail due to one of three major components:
 
+ 1. Switch State (E-Stop, Motor Disconnect)
  1. Software
- 2. High Current Electronics (Motor Controllers, Battery and Cabling)
- 3. Electro-Mechanical (Motors, Reductions)
- 4. Switch State (E-Stop, Motor Disconnect)
-
-The first step is to determine which of the components is causing the failure
+ 1. High Current Electronics (Motor Controllers, Battery and Cabling)
+ 1. Electro-Mechanical (Motors, Reductions)
+ 
+The first step is to determine which of the components is causing the failure.
 
 ## Switch State
 
@@ -30,4 +30,6 @@ If there is no motion in the drive motors please check:
 Please read the [first use guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide) if you have not done so: it is required reading before operating an LCR.
 
 ## Software Diagnostics
+
+Always use Manual UI to narrow drive train failure, since you have direct control.
 
