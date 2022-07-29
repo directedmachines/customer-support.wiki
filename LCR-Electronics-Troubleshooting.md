@@ -2,6 +2,19 @@
 
 This page covers diagnosis of low current electrical and electronics components.
 
+# Wifi
+
+If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This be because it was intentionally shut down, or due to a wiring fault (loose wire, sort) the low power electronics are turned off.
+
+## Wiring faults
+
+Follow these steps to isolated wiring faults for low power electronics (CPU is off)
+(WIP)
+
+# User Interface Not Loading
+
+WIP
+
 # Charging State
 
 The telemetry details page on a robot provides metrics relating to solar and AC charging input.
