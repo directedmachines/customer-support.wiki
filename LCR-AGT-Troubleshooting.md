@@ -3,17 +3,20 @@
 This page describes various scenarios and warning messages that might occur during autonomous operation
 
 # Warnings
+## Obstacle avoidance disabled
+## Obstacles close
+
 
 # Self Disable Causes
 
 ## Obstacles
-### "Obstacle encountered, policy set to %s, switching to %s";
+### "Obstacle encountered, policy set to %s, switching to %s"
 - Obstacle Encountered (STOP on obstacles policy)
-### "missing forward depth profile";
-### "depth sensor is idle";
-### "obstacle very close or depth sensor fault";
-### "near obstacles in the rear (of current FWD direction)";
-### "path blocked, check depth sensors, obstacles in area";
+### "missing forward depth profile"
+### "depth sensor is idle"
+### "obstacle very close or depth sensor fault"
+### "near obstacles in the rear (of current FWD direction)"
+### "path blocked, check depth sensors, obstacles in area"
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
@@ -25,20 +28,20 @@ This page describes various scenarios and warning messages that might occur duri
  - Generic catch all for pose-estimator issues. Rarely seen. 
 
 ## Electrical
-### "power draw too low on AUX motor";
-### "possible stall, current draw high on AUX motor";
-### "drive motors stalling, adjust implement/attachment";
-### "stall";
+### "power draw too low on AUX motor"
+### "possible stall, current draw high on AUX motor"
+### "drive motors stalling, adjust implement/attachment"
+### "stall"
 
 ## Safety Feature
-### "Large heading error, switching to %s";
+### "Large heading error, switching to %s"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
  * Magnetic calibration might be required if compass indicator is not agreeing with robot current orientation
  * LCR was not aligned with path when autonomy started
-### "Lack of progress in waypoint navigation";
-### "lack of progress in work area";
-### "low power";
-### "web client idle for too long";
+### "Lack of progress in waypoint navigation"
+### "lack of progress in work area"
+### "low power"
+### "web client idle for too long"
 
 ## Issue with Plan
 ### "Invalid plan (at least one waypoint not connected)"
@@ -47,6 +50,6 @@ Magnetic heading (combined with GPS sensor) indicate that robot orientation is t
 ### "plan ID does not match state: %s"
 
 
-### " completion threshold reached";
-### "gamepad button pressed";
+### " completion threshold reached"
+### "gamepad button pressed"
 ### "destination reached: W0"
