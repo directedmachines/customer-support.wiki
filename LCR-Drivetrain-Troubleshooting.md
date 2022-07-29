@@ -1,6 +1,10 @@
 # Overview
 This page describes the diagnostic process for the drive train (wheel motors) plus mitigation / correction guidance.
 
+Naming convention and location of major components of the differential drive on an LCR:
+
+![](https://user-images.githubusercontent.com/978440/181844512-c6e69156-55cc-489f-aa89-d53bd84577e7.jpg)
+
 # Symptoms
 
 Drive train failure will manifest in the following ways
@@ -37,6 +41,33 @@ Always use Manual UI to narrow drive train failure, since you have direct contro
  * Check for warnings (yellow text) or errors (red text). If you see the "obstacles ignored" warning, that is ok (see below). If you see anything else, read [Manual UI Troubleshooting](LCR-Manual-Control-Troubleshooting)
  * Disable Obstacle Avoidance in Manual UI Settings
  * Using the joystick, carefully attempt to drive the robot forward. Check for any new warnings. If the robot does not move, proceed to next section
+
+## Electro-Mechanical
+
+The drive train uses chain reductions to connect the motor output shaft to the driven wheel shaft. A chain can occasionally break (master link comes off, or chain link is damaged) decoupling motor from wheels
+
+Before doing any drive train diagnostics:
+
+ * Turn OFF motor disconnect switch on side of robot
+ * Press E-Stop
+
+## Chain Reduction Diagnosis
+If robot turns only left or only right when attempting to drive straight forward, one of the chains is broken on the side that is not rotating.
+
+Any of the chains can break, usually it is just a master link that has fallen off and can be re-inserted.
+
+## Example
+Here are images of the primary 50-2 chain with a bent / broken link, causing it to fall off the Shaft 1 (wheel 1.25" shaft) to Shaft 2
+
+> Note exposed sprockets, indicating a chain has fallen off
+![](https://user-images.githubusercontent.com/978440/181844511-c347a6bc-1f84-472c-a2c4-62f39e1a528c.jpg)
+![](https://user-images.githubusercontent.com/978440/181844507-347f6a88-c37e-468f-8bf0-767c846c800b.jpg)
+![](https://user-images.githubusercontent.com/978440/181844504-7ecc9110-4977-4ef8-b1e5-ed6022eeab09.jpg)
+
+> Note the damaged chain link
+![](https://user-images.githubusercontent.com/978440/181844512-c6e69156-55cc-489f-aa89-d53bd84577e7.jpg)
+
+
 
 ## Electrical
 
