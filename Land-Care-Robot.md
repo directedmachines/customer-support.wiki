@@ -31,8 +31,8 @@ Please contact support@directedmachines.com for any questions.
 # Troubleshooting
 * [General](LCR-Troubleshooting)
 * Warnings and Alerts
-  * Manual UI Warnings 
-  * AGT UI Warnings
+  * [Manual UI Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
+  * [AGT UI Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
   * Email Fleet Alerts
 * [Autonomous Ground Task](LCR-AGT-Troubleshooting)
 * [Manual Control](LCR-Manual-Control-Troubleshooting)
