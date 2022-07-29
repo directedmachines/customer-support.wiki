@@ -3,9 +3,6 @@
 This page describes various scenarios and warning messages that might occur during autonomous operation
 
 # Warnings
-## Obstacle avoidance disabled
-## Obstacles close
-
 
 # Self Disable Causes
 
