@@ -19,6 +19,7 @@ This page describes various scenarios and warning messages that might occur duri
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
+- This is a warning that doesn't disable autonomy. Should start again on its own. 
 ### "Magnetic calibration required"
 - LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
 - The IMU magnetometer needs to be calibrated. Can be caused by a new sensor or new Pi image that does not have calibration data, the current location is too far from where the last calibration was performed. The temperature has changed by more than 10 deg C since the last calibration was performed. 
