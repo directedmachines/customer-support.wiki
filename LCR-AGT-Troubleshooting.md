@@ -14,12 +14,17 @@ This page describes various scenarios and warning messages that might occur duri
 ### "obstacle very close or depth sensor fault"
 ### "near obstacles in the rear (of current FWD direction)"
 ### "path blocked, check depth sensors, obstacles in area"
+### "Disabled due to path blocked for 5 seconds"
+* Are you aligned with the row? Exclusion areas may be too close causing 0 velocity 
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
 ### "Magnetic calibration required"
 - LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
 - The IMU magnetometer needs to be calibrated. Can be caused by a new sensor or new Pi image that does not have calibration data, the current location is too far from where the last calibration was performed. The temperature has changed by more than 10 deg C since the last calibration was performed. 
+http://172.21.70.22:8000/actuators/pico-controllers/brain-4216
+http://172.21.70.22:8000/data-streams/actuators/pico-controllers/brain-4216
+
 ### "Inertial (IMU) Sensor Fault"
 ### "Pose Estimation (GPS and/or IMU) Fault"
  - Generic catch all for pose-estimator issues. Rarely seen. 
