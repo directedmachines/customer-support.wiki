@@ -5,8 +5,8 @@ This page describes various scenarios and warning messages that might occur duri
 # Symptoms
 
 # Warnings
-## List of AGT plans is empty. 
-- Could be caused by lack of GPS fix. Ensure the LCR has a clear view of the sky and try reloading. 
+## "GPS Sensor Fault" 
+- The GPS sensor doe not have a fix. Ensure the LCR has a clear view of the sky, the GPS antenna is intact and connected to the GPS board, and that the GPS board USB cable is connected to the USB Hub. 
 
 # Self Disable Causes
 
