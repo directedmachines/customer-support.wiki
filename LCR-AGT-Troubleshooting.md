@@ -6,8 +6,13 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Warnings
 ## "GPS Sensor Fault" 
+<a href="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" target="_blank" rel="noopener noreferrer">
+<img src="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" width=300 align=right>
+</a>
+
 - The GPS sensor does not have a fix. Ensure the LCR has a clear view of the sky, the GPS antenna is intact and connected to the GPS board, and that the GPS board USB cable is connected to the USB Hub. 
-- Autonomy will be disabled until the fault is cleared. 
+- Autonomy will be disabled until the fault is cleared.
+- See the image to the right that shows the LCR indoors, the warning "GPS Sensor Fault" and the red "N/A" under the GPS accuracy in the top right-hand corner. 
 
 # Self Disable Causes
 
