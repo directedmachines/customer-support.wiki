@@ -27,7 +27,7 @@ This page describes various scenarios and warning messages that might occur duri
 - Potential fixes
   - Ensure the LCR has a clear view of the sky
   - Ensure the GPS antenna is intact and the SMA connector is tightly connected to the GPS board. Restart the robot from the UI. 
-  - Ensure the GPS board USB cable is connected to the USB Hub and the `usb-u-blox_AG_-_www.u-blox.com_u-blox_GNSS_receiver-if00` device shows up when running `ls -al /dev/serial/by-id` on the UI. 
+  - Ensure the GPS board USB cable is connected to the USB Hub and the `usb-u-blox_AG_-_www.u-blox.com_u-blox_GNSS_receiver-if00` device shows up when running `ls -al /dev/serial/by-id` when sshd into the robot. 
   - Power cycle the GPS board by unplugging and replugging the USB connector. Restart the robot from the UI. 
 
 # Self Disable Causes
