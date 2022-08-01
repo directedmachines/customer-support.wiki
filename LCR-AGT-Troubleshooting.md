@@ -2,7 +2,11 @@
 
 This page describes various scenarios and warning messages that might occur during autonomous operation
 
+# Symptoms
+
 # Warnings
+## List of AGT plans is empty. 
+- Could be caused by lack of GPS fix. Ensure the LCR has a clear view of the sky and try reloading. 
 
 # Self Disable Causes
 
