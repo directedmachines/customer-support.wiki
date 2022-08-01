@@ -6,7 +6,7 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Warnings
 ## "GPS Sensor Fault" 
-<a href="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" target="_blank" rel="noopener noreferrer">
+<a href="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png">
 <img src="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" width=300 align=right>
 </a>
 
