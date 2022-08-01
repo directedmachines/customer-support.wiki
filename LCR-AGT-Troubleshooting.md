@@ -4,12 +4,23 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Symptoms
 
+# Notifications
+## "Confirm direction (Axle / Casters)"
+## "select destination or route"
+
 # Warnings
+## "Communication error, refresh page"
+## "Danger:obstacle detection disabled in " + label
+## "Obstacles detected, path blocked"
+## "Obstacle avoidance fault, check Manual Control UI"
+## "Fault detected, check Manual Control UI"
+## "Motion disabled, enable in Manual Control UI"
+## "Unsafe to move, switch to Manual Control UI"
+## "Weak GPS signal, task paused"
 ## "GPS Sensor Fault" 
 <a href="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png">
 <img src="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" width=300 align=right>
 </a>
-
 - The GPS sensor does not have a fix. Ensure the LCR has a clear view of the sky, the GPS antenna is intact and connected to the GPS board, and that the GPS board USB cable is connected to the USB Hub. 
 - Autonomy will be disabled until the fault is cleared.
 - See the image to the right that shows the LCR indoors, the warning "GPS Sensor Fault" and the red "N/A" under the GPS accuracy in the top right-hand corner. 
@@ -61,7 +72,7 @@ Magnetic heading (combined with GPS sensor) indicate that robot orientation is t
 ### "destination not specified"
 ### "plan ID does not match state: %s"
 
-
-### " completion threshold reached"
+## Misc 
+### "completion threshold reached"
 ### "gamepad button pressed"
 ### "destination reached: W0"
