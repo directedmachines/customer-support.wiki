@@ -7,7 +7,7 @@ This page describes various scenarios and warning messages that might occur duri
 # Warnings
 ## "GPS Sensor Fault" 
 - The GPS sensor does not have a fix. Ensure the LCR has a clear view of the sky, the GPS antenna is intact and connected to the GPS board, and that the GPS board USB cable is connected to the USB Hub. 
-- Autonomy will be disabled until the Fault is cleared. 
+- Autonomy will be disabled until the fault is cleared. 
 
 # Self Disable Causes
 
