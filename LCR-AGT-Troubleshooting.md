@@ -17,6 +17,10 @@ This page describes various scenarios and warning messages that might occur duri
 ## "Motion disabled, enable in Manual Control UI"
 ## "Unsafe to move, switch to Manual Control UI"
 ## "Weak GPS signal, task paused"
+- Potential fixes
+  - Ensure the LCR has a clear view of the sky
+  - Check that the GPS antenna is in place on top of the panel. 
+  - Wait ~a minute for GPS quality to improve. 
 ## "GPS Sensor Fault" 
 <a href="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png">
 <img src="https://user-images.githubusercontent.com/8184416/182221860-d537859a-5313-4728-98c2-15a084f31d03.png" width=300 align=right>
