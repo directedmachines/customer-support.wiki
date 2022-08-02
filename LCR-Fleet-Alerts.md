@@ -1,6 +1,6 @@
 ## Overview
-Alerts are sent by email from: [fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)
-subject: message from LCR24ZS0-646486273f08d12fe
+Email alerts are sent from: "[fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)" with the subject
+"message from LCR24ZS0-646486273f08d12fe"
 
 ## General Alerts
 ### Active
@@ -21,14 +21,27 @@ This email is sent when the motor controllers experience a fault and includes th
 ### Motor controller disconnect: "AUX1 disconnected (check wiring, motor brushes): R: M:119 T:0 P:0 V:0 T1:032.10C T2:032.50C VB:48.68V M+:04.97V M-:00.00V IF:0000.16A IR:0000.16A W:1500 MF:0 FS:0(0) ES:0 I:0"
 This notification is sent when there is voltage across the motor controller leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor. Additional details here: https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#wiring
 
-### (1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection
+### "(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection"
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller. We automatically close and re-open the serial connection after this alert is sent so it should recover on its own. 
 
 ## Autonomous Ground Task (AGT)
-### Plan version change, now at version
-### Autonomous task disabled, cause: destination reached: W0
-### Autonomous task disabled, cause: user request
-### Autonomous task disabled, cause: completion threshold reached
-### Autonomous task disabled, cause: power draw too low on AUX motor
-### Autonomous task disabled, cause: lack of progress in work area
-### Autonomous task disabled, cause: Large heading error, switching to IDLE
+### "Plan version change, now at version <VERSION_NUMBER>"
+Each time an AGT plan is changed the updated plan in .json format is emailed along with a version number. This can be used to restore lost plans. 
+
+### "Autonomous task disabled, cause: destination reached: W0"
+This alert is sent when the destination waypoint is reached. 
+
+### "Autonomous task disabled, cause: user request"
+This alert is sent when the task is disabled by the user pressing "Stop Task" while it is running. 
+
+### "Autonomous task disabled, cause: completion threshold reached"
+This alert is sent when an autonomous task is completing a work area and it reaches the completion threshold. If the task stopped earlier than desired you can edit the work area setting "completion (%)" see: https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings
+
+### "Autonomous task disabled, cause: power draw too low on AUX motor"
+This alert is sent when the AUX is enabled but the power draw is too low. It can be caused by the mower height being too high so it is not cutting, if a mower belt breaks, or if a mower blade becomes loose. 
+
+### "Autonomous task disabled, cause: lack of progress in work area"
+This alert is sent when an autonomous task is completing a work area but the completion percentage is not increasing. This can be caused by skinny plans or if the LCR becomes stuck. 
+
+### "Autonomous task disabled, cause: Large heading error, switching to IDLE"
+This alert is sent during waypoint navigation when the angle between the compass and the path it is navigating on is too large. It can be caused by the LCR trying to avoid obstacles, compass errors due to bad calibration or magnetic interference, or can be falsely triggered when the robot is navigating along two nearby paths with a small (<90 degree) angle between them. 
