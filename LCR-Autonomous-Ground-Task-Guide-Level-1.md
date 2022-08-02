@@ -63,8 +63,6 @@ Note:
 
 ### Work Area Edit Step by Step
 
-[Work area edit video](https://photos.app.goo.gl/o6MEZ7RYfrPNEVZe9)
-
 In the video you can see how to adjust the key parameters for a work area. Assuming you are in the autonomous task UI screen, follow these steps:
 > Touch/Click the "Edit Plan" button to allow plan modifications
 
@@ -80,8 +78,6 @@ In the video you can see how to adjust the key parameters for a work area. Assum
 Close the dialog after you are done with the changes, "Freeze" the plan and if it is safe to do so, touch the work are to make it the destination and start the task.
 
 ### Work or Exclusion Area Copy and Paste
-
-[Copy and Paste Video](https://photos.app.goo.gl/ePtpHkQMtNXU66rw9)
 
 To duplicate an area, follow these steps:
 
