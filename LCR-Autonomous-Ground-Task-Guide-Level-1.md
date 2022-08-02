@@ -22,10 +22,6 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
  * Do not rely on the robot dynamic obstacle avoidance: The robot can not always see things, especially things close to ground or skinny posts.
  * Do not enable autonomy in areas where there are people and animals
 
-### Video Tutorial
-
-> [Placing a waypoint and a work area](https://photos.app.goo.gl/qZVwQYUpUNhDGn5U6)
-
 # Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
