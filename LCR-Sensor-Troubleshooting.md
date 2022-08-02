@@ -123,6 +123,8 @@ Reboot the OS to recover the camera, wait 2 minutes before attempting connection
 $ sudo reboot now
 ```
 
+## Unknown Cause
+In some cases we have seen the cameras enumerating on startup loading the color/depth for the axle/caster sides then not reporting anything afterwards. In this case please make sure the cables, USB Hubs, and ports are up to the most current versions and topology. Test the camera using the realsense-viewer to makes sure the firmware is up to date and that the cameras work. If the cause cannot be determined you may need to replace the camera. 
 
 # IMU Faults
 Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
