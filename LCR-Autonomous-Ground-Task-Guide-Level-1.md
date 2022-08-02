@@ -37,18 +37,18 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 The autonomous ground task has global settings, referred to as "task settings" plus work area and path specific settings.
 
 ## Task Settings
-![](https://user-images.githubusercontent.com/978440/128619455-1781149b-2e91-44c9-ba4d-20b3ab3bf5a3.png)
+<img src="https://user-images.githubusercontent.com/978440/128619455-1781149b-2e91-44c9-ba4d-20b3ab3bf5a3.png" width="300" align="right">
 
 The task settings are accessible by touching the **Edit** button, then touching the **Configure Task** button
  > Axle FWD vs Casters FWD - Determine if the robot will move axle forward (lead with the driven wheels or tracks) or casters forward (lead with the See Saw caster bar)  
  > **Implement Width** - Set the **implement width** slide to match the physical implement width, for example, 
-the mowing deck width
- > **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks, equivalent of 2 MPH
+the mowing deck width  
+ > **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks, equivalent of 2 MPH  
 
+<br clear="right"/>
 
 ## Work Area Settings
-
-![](https://user-images.githubusercontent.com/978440/128619527-e3024b6d-e46d-4cde-b074-3138a67517f0.png)
+<img src="https://user-images.githubusercontent.com/978440/128619527-e3024b6d-e46d-4cde-b074-3138a67517f0.png" width="500" align="right">
 
 The work area settings are accessible by touching the **Edit** button (inly required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it), then touching one more time to bring up the dialog.
 * **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
