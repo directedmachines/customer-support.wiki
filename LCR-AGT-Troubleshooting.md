@@ -6,7 +6,11 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Notifications
 ## "Confirm direction (Axle / Casters)"
+After switching Autonomous Ground Task (AGT) plans or following a period of being idle you must set the direction of the plan. 
+
 ## "select destination or route"
+This is shown when first loading a plan, or after selecting "Clear route" on an AGT plan. Click on a waypoint or work area to set the destination. 
+See Autonomous Task Guides for more information: https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot#operation
 
 # Warnings
 ## "Communication error, refresh page"
