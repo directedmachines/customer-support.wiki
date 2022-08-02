@@ -26,10 +26,10 @@ Pull tight, slide belt onto right-under-motor pulley, repeat on other side. The 
 Route the belt onto the rest of the pulleys, in a counter-clockwise motion. On the double pulleys, the belt will rest on the lower pulley. The route of the belt should look like the cardinal directions of a compass or a four-leaf clover.
 
 On the tensioning pulley, there should be a spring attached to an eye bolt with a locknut. Attach the eye bolt through the hole on the bracket that is attached to the motor, and secure using another locknut.
-
-
-
-
 Please review the following videos:
 
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
+
+## Blade Sharpening
+
+
