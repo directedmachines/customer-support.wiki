@@ -13,6 +13,7 @@ Drive train failure will manifest in the following ways
  * LCR does not move at all, no motion in reduction chains visible
  * LCR drive train makes loud noises
  * LCR drives erratically, has a strong bias for one side
+ * Manual UI **Drive Disabled** indicator turns RED, even after toggling it off
 
 # Root Cause Discovery
 
@@ -20,7 +21,7 @@ The drive train can fail due to one of three major components:
 
  1. Switch State (E-Stop, Motor Disconnect)
  1. Software
- 1. High Current Electronics (Motor Controllers, Battery and Cabling)
+ 1. High Current Electronics (Faulty E-Stop circuit, Motor Controllers, Battery and Cabling)
  1. Electro-Mechanical (Motors, Reductions)
  
 The first step is to determine which of the components is causing the failure.
@@ -32,6 +33,17 @@ If there is no motion in the drive motors please check:
  * Motor Disconnect Switch - Verify Rotary switch on left side of LCR is in ON position
 
 Please read the [first use guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide) if you have not done so: it is required reading before operating an LCR.
+
+### E-Stop Faults
+
+It is possible an E-Stop button or wiring is damaged or loose, causing the motor controllers to enter E-Stop state, even when buttons are released.
+
+#### Symptoms
+ * Drive staying in Disabled state, even if user attempts to enable, in Manual UI.
+ * Red LED lights on motor controllers (HCE Tray must be opened to observe), stay on, or flicker
+ * Clicking noises when you wiggle e-stop wire harness or terminator diodes, or, connectors into MCs
+
+If any of the above are observed, diagnose the e-stop circuit making sure all connectors are secure, tightly crimped, no signs of corrosion visible
 
 ## Software
 
