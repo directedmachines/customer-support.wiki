@@ -34,7 +34,7 @@ This page describes various scenarios and warning messages that might occur duri
   - Ensure the GPS board USB cable is connected to the USB Hub and the `usb-u-blox_AG_-_www.u-blox.com_u-blox_GNSS_receiver-if00` device shows up when running `ls -al /dev/serial/by-id` when sshd into the robot.
   - Check that the blue power LED is lit up, and the "GPS FIX" LED is flashing 1x/s. [Details here](https://www.ardusimple.com/simplertk2b-hookup-guide#leds). 
   - Power cycle the GPS board by unplugging and replugging the USB connector. Restart the robot from the UI.
-  - Download [UBLOX U-center](https://www.u-blox.com/en/product/u-center) on Windows, connect the USB to the computer, and confirm you can receive GPS nmea messages. 
+  - Download [UBLOX u-center 2](https://www.u-blox.com/en/product/u-center) on Windows, connect the USB to the computer, and confirm you can receive GPS nmea messages. 
 
 # Self Disable Causes
 
