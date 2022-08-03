@@ -25,6 +25,10 @@ Please review the following videos:
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ## Blade Sharpening
+<details>
+<summary>Instructions Dropdown</summary>
+<br>
+
 * #### Don’t Remove Blade
     * Blade should remain on mower through this process 
 * #### Use Protective Gear Found In Field Kit
@@ -51,3 +55,6 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 <img src="https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg" height="300" alt="Untangled Image">
 
 * #### Done
+</pre>
+</details>
+
