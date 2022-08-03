@@ -8,13 +8,14 @@ The LCR is connected to the internet through LTE using a modem (pepwave/peplink)
 Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
 
 ## Wifi
-
+### WIFI Symptoms
 If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This be because it was intentionally shut down, or due to a wiring fault (loose wire, sort) the low power electronics are turned off.
+### WIFI Fixes
 
 ## LTE
-### Symptoms
+### LTE Symptoms
 If a robot doesn't have an LTE connection the google maps images will not load in the telemetry/agt pages and the AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE).
-### Fixes
+### LTE Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi. Can SSH into the robot and test connectivity (ping github.com from command line). Can also directly connect laptop to modem and test connectivity (ping github.com from command line)  
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up. 
