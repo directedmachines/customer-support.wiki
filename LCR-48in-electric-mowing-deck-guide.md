@@ -33,6 +33,9 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
     * Gloves
 * #### Install Disk Guard On Angle Grinder
     * [(Disk Guard Image)](https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg)
+
+<img src="https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg" width="300" alt="Disk Guard Image">
+
 * #### Install ¼" Thick Disk
     *  [(Disk Image)](https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg)
 * #### Move to Power Source
