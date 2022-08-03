@@ -9,9 +9,25 @@ The LCR is connected to the internet through LTE using a modem (pepwave/peplink)
 Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
 
 ## Wifi
-### WIFI Symptoms
-If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This be because it was intentionally shut down, or due to a wiring fault (loose wire, sort) the low power electronics are turned off.
-### WIFI Fixes
+
+### No Wifi Signal
+#### No Wifi Signal: Symptoms
+If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This could also be caused by a bad antenna/weak signal, or by an improper hotspot configuration. 
+
+#### No Wifi Signal: Fixes
+- Ensure the Pi is powered on.
+  - If not powered on but lights are on the pi may have been intentionally shutdown. Unplug and replug the power cable to reboot. 
+  - If no lights are on check for a wiring fault (loose wiring, short, battery connector disconnected, busbar connector disconnected). 
+- Ensure the wifi antenna is properly connected to the Pi SMA connector and insulated with electrical tape, and that the small end is properly connected to the pi board (LINK IMAGE HERE). Put your device very close to the pi and see if there is a weak signal. 
+- SSH into the robot and run `~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh <HOTSPOT_NAME> <HOTSPOT_PASSWORD>` to reinstall the wifi hotspot. 
+
+### Wifi Visible, can't Connect
+#### Wifi Visible, can't Connect: Symptoms
+#### Wifi Visible, can't Connect: Fixes
+
+### Wifi Connected, can't load UI
+#### Wifi Connected, can't load UI: Symptoms
+#### Wifi Connected, can't load UI: Fixes
 
 ## LTE
 ### LTE Symptoms
