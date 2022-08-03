@@ -10,11 +10,11 @@ Operators can connect to the robot UI either through a VPN + the LTE connection 
 
 ## Wifi
 
-### No Wifi Signal
-#### Symptoms
+### No Wifi signal
+#### No Wifi signal: Symptoms
 If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This could also be caused by a bad antenna/weak signal, or by an improper hotspot configuration. 
 
-#### Fixes
+#### No Wifi signal: Fixes
 - Ensure the Pi is powered on.
   - If not powered on but lights are on the pi may have been intentionally shutdown. Unplug and replug the power cable to reboot. 
   - If no lights are on check for a wiring fault (loose wiring, short, battery connector disconnected, busbar connector disconnected). 
@@ -23,7 +23,10 @@ If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry 
 
 ### Wifi visible, can't connect
 #### Wifi visible, can't connect: Symptoms
+Wifi network is seen on phone, unable to connect when selecting the wifi network. 
+
 #### Wifi visible, can't connect: Fixes
+- Ensure the wifi signal strength is sufficient. Move device near the pi.
 
 ### Wifi connected, can't connect to UI
 #### Wifi connected, can't connect to UI: Symptoms
