@@ -4,10 +4,7 @@ This page describes various scenarios and warning messages that might occur duri
 
 # Symptoms
 ## AGT UI map will not load or will load in offline mode (blue waypoints and paths)
-- No connection to internet
-  - Check antennas (link here)
-  - Check connectivity to cell network (link (ssh and ping github.com))
-- Networking not set up correctly, (link (run ~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh)). 
+- No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
 
 # Notifications
 ## "Confirm direction (Axle / Casters)"
