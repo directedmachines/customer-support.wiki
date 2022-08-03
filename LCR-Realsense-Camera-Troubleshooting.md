@@ -264,7 +264,7 @@ $ dmesg
 ## Reboot
 
 A OS reboot can sometimes resolve kernel driver issues and camera FW.
-Execute the command bloe, then wait 2 minutes before attempting connection of VPN / SSH for OS to boot.
+Execute the command below, then wait 2 minutes before attempting connection of VPN / SSH for OS to boot.
 ```
 $ sudo reboot now
 ```
