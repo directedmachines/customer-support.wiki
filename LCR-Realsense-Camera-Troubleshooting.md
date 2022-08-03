@@ -19,11 +19,16 @@ Please see below for more detailed descriptions and mitigation
 
 **Note**: A USB level fault will cause other USB peripherals, such as motor controllers and GPS, to also malfunction. If GPS is not reporting, the cause is likely a bad camera.
 
+## SSH
+The operator is expected to have SSH access to the robot, so they can log in and use a terminal session to issues the commands listed in the following sections
+
+ * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
+ * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
+
 ## Image frozen or missing
 
 ## Camera not enumerated
-Using a laptop,
-* SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
+
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera. Note: you may see additional devices if side USB cameras are installed. 
 
 ### Missing Camera Device List
