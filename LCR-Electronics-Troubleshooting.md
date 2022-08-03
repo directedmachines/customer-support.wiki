@@ -3,6 +3,7 @@
 This page covers diagnosis of low current electrical and electronics components.
 
 # Connectivity
+## Connectivity Overview
 The LCR is connected to the internet through LTE using a modem (pepwave/peplink) and sim card. The LCR also broadcasts a local wifi connection that allows operators to connect locally but does not provide connected devices access to the internet/LTE signal.
 
 Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
