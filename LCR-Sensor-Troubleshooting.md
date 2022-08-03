@@ -6,11 +6,17 @@ This page helps with narrowing down sensor faults. It covers advanced topics tha
 
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
 
-# Inertial Measurement Unit (Pico Brain)
-Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
+# Inertial Measurement Unit
+## Pico Brain
+The Pico Brain (#004216) consists of a [Rasperry Pi Pico micro controller](https://www.adafruit.com/product/5056) + an [Adafruit TDK InvenSense ICM-20948 9-DoF IMU](https://www.adafruit.com/product/4554).
 
+The output of the Pico IMU can be found at the following link when connected to an LCR: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
+
+### Calibration
 View calibration info at: `http://<ROBOT-IP>:8000/actuators/pico-controllers/brain-4216`  
-View IMU output at: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
+
+###
+
 
 
 
