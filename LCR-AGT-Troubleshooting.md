@@ -3,6 +3,11 @@
 This page describes various scenarios and warning messages that might occur during autonomous operation
 
 # Symptoms
+## AGT UI map will not load or will load in offline mode (blue waypoints and paths)
+- No connection to internet
+  - Check antennas (link here)
+  - Check connectivity to cell network (link (ssh and ping github.com))
+- Networking not set up correctly, (link (run ~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh)). 
 
 # Notifications
 ## "Confirm direction (Axle / Casters)"
