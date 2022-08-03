@@ -25,8 +25,26 @@ Please review the following videos:
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ## Blade Sharpening
- * Do not remove blades
- * Flow Blade Sharpening Instructions [Linked Here](https://github.com/directedmachines/customer-support/blob/a1a9690f903066ef8ac08f7dc2cb70c4bca5a8fd/documentation/instructions/Mower.Blade.Sharpening.pdf)
+* Use Protective Gear Found In Field Kit
+    * Eye Protection​
+    * Ear Protection​
+    * Gloves
+* Don’t Remove Blade
+    * Blade should remain on mower through this process 
+* Install Disk Guard On Angle Grinder
+    * [IMG_4526](https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg)
+    * 
+    * 
+* 
+    * 
+    * 
+    * 
+* 
+    * 
+    * 
+    * 
   
+
+
 
 
