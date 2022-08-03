@@ -18,7 +18,7 @@ The IMU must be calibrated when:
 - Too far from previous calibration (Transported LCR, large worksite)
 - Temperature is significantly different than temperature during stored calibrations. 
 
-Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) to calibrate the pico. (ensure the instructions are up to date) 
+Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) to calibrate the IMU. (ensure the instructions are up to date) 
 
 View calibration info when connected to an LCR at: `http://<ROBOT-IP>:8000/actuators/pico-controllers/brain-4216`  
 
