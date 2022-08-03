@@ -8,7 +8,7 @@ On occasion the camera streams will stop and the Manual UI will report sensor ma
 
 * USB Cable to camera and to Raspberry PI is loose or damaged
 * Camera connector is corroded or damaged
-* Camera electronics are corroded or damaged
+* Camera internal electronics are corroded or damaged
 
  > A USB level fault will cause other USB peripherals, such as motor controllers and GPS, to also malfunction. If GPS is not reporting, the cause is likely a bad camera.
 
@@ -17,7 +17,29 @@ Using a laptop,
 * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera. Note: you may see additional devices if side USB cameras are installed. 
 
-> Properly enumerated cameras will be under the usb2 sub path. If they enumerate in reduced function mode (USB2.0 vs USB3.0) they will be under the usb1 subpath - /usb2/2-1/2-1:1.3/video4linux/
+### Missing Camera Device List
+
+We use two cameras, each produces 6 video devices, for a total of 12.
+In the device listing below, note that only one camera, in the USB device tree usb2/2-1/2-1, is present.
+
+```
+$ ls -la /sys/class/video4linux/
+total 0
+drwxr-xr-x  2 root root 0 Jul 25 09:07 .
+drwxr-xr-x 65 root root 0 Feb 14  2019 ..
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video0 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video0
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video1 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video1
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video2 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video2
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video3 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video3
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video4 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.3/video4linux/video4
+lrwxrwxrwx  1 root root 0 Jul 25 09:07 video5 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.3/video4linux/video5
+
+```
+
+### Camera Enumerated as USB2.0 mode (vs 3.0)
+
+The device listing below has all video devices, for both axle and caster camera, but, one camera is enumerated as USB2.0.
+Properly enumerated cameras will be under the usb2 sub path. If they enumerate in reduced function mode (USB2.0 vs USB3.0) they will be under the usb1 subpath - /usb2/2-1/2-1:1.3/video4linux/
 
 ```
 $ ls -la /sys/class/video4linux/
@@ -38,27 +60,6 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video8 -> ../../devices/platform/scb/fd50
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video9 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.0/video4linux/video9
 
 ```
-
- > Sometimes cable is not fully inserted into camera or Raspberry PI. Disconnect cable from both ends, plug back in, then using same linux kernel log command, you might see camera enumeration logs
-
-```
-$ dmesg
-[19718.233791] usb 2-2: new SuperSpeed Gen 1 USB device number 9 using xhci_hcd
-[19718.264707] usb 2-2: New USB device found, idVendor=8086, idProduct=0b5c, bcdDevice=50.d0
-[19718.264731] usb 2-2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-[19718.264750] usb 2-2: Product: Intel(R) RealSense(TM) Depth Camera 455 
-[19718.264767] usb 2-2: Manufacturer: Intel(R) RealSense(TM) Depth Camera 455 
-[19718.264785] usb 2-2: SerialNumber: 210523063619
-[19718.269271] uvcvideo: Unknown video format 00000050-0000-0010-8000-00aa00389b71
-[19718.269462] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
-[19718.277120] input: Intel(R) RealSense(TM) Depth Ca as /devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-2/2-2:1.0/input/input5
-[19718.278637] uvcvideo: Unknown video format 36315752-1a66-a242-9065-d01814a8ef8a
-[19718.278674] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
-[19718.290921] hid-generic 0003:8086:0B5C.0006: hiddev96,hidraw0: USB HID v1.10 Device [Intel(R) RealSense(TM) Depth Camera 455  Intel(R) RealSense(TM) Depth Camera 455 ] on usb-0000:01:00.0-2/input5
-
-```
-
-
 ## Bad Cable
 Using a laptop,
 * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
@@ -107,7 +108,7 @@ $ dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
-## Camera FW Issue
+## Camera FW Issues
 
 Sometimes the cameras stop responding to USB commands, but they are otherwise un damaged. This manifests as missing video stream and the following kernel messages
 
@@ -118,15 +119,45 @@ $ dmesg
 [432426.840712] usb usb2-port1: unable to enumerate USB device"
 ```
 
-Reboot the OS to recover the camera, wait 2 minutes before attempting connection of VPN / SSH for OS to boot.
+## Frozen Images
+In some cases we have seen the cameras enumerating on startup loading the color/depth for the axle/caster sides then not reporting anything afterwards. In this case please make sure the cables, USB Hubs, and ports are up to the most current versions and topology. Test the camera using the realsense-viewer to makes sure the firmware is up to date and that the cameras work. If the cause cannot be determined you may need to replace the camera. 
+
+# Camera Recovery
+
+The FW faults, badly seated cables, or sometimes kernel driver issues can be resolved in one of two ways:
+
+ 1. reboot
+ 2. unplug/plug camera
+
+## Cable unplug/plug
+Sometimes cable is not fully inserted into camera or Raspberry PI. Disconnect cable from both ends, plug back in, then using same linux kernel log command, you might see camera enumeration logs
+
+```
+$ dmesg
+[19718.233791] usb 2-2: new SuperSpeed Gen 1 USB device number 9 using xhci_hcd
+[19718.264707] usb 2-2: New USB device found, idVendor=8086, idProduct=0b5c, bcdDevice=50.d0
+[19718.264731] usb 2-2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[19718.264750] usb 2-2: Product: Intel(R) RealSense(TM) Depth Camera 455 
+[19718.264767] usb 2-2: Manufacturer: Intel(R) RealSense(TM) Depth Camera 455 
+[19718.264785] usb 2-2: SerialNumber: 210523063619
+[19718.269271] uvcvideo: Unknown video format 00000050-0000-0010-8000-00aa00389b71
+[19718.269462] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
+[19718.277120] input: Intel(R) RealSense(TM) Depth Ca as /devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-2/2-2:1.0/input/input5
+[19718.278637] uvcvideo: Unknown video format 36315752-1a66-a242-9065-d01814a8ef8a
+[19718.278674] uvcvideo: Found UVC 1.50 device Intel(R) RealSense(TM) Depth Camera 455  (8086:0b5c)
+[19718.290921] hid-generic 0003:8086:0B5C.0006: hiddev96,hidraw0: USB HID v1.10 Device [Intel(R) RealSense(TM) Depth Camera 455  Intel(R) RealSense(TM) Depth Camera 455 ] on usb-0000:01:00.0-2/input5
+
+```
+
+## Reboot
+
+A OS reboot can sometimes resolve kernel driver issues and camera FW.
+Execute the command bloe, then wait 2 minutes before attempting connection of VPN / SSH for OS to boot.
 ```
 $ sudo reboot now
 ```
 
-## Unknown Cause
-In some cases we have seen the cameras enumerating on startup loading the color/depth for the axle/caster sides then not reporting anything afterwards. In this case please make sure the cables, USB Hubs, and ports are up to the most current versions and topology. Test the camera using the realsense-viewer to makes sure the firmware is up to date and that the cameras work. If the cause cannot be determined you may need to replace the camera. 
-
 # IMU Faults
 Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
-## Warning: Magnetic calibration needed
+
 
