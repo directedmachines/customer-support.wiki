@@ -38,9 +38,16 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 If a robot doesn't have an LTE connection the google maps images will not load in the telemetry/agt pages and the AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE).
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
-* Unplug and replug the ethernet cable to the pi, SSH into the robot, and test connectivity (ping github.com from command line). Can also directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
-* Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up. 
+* Unplug and replug the ethernet cable to the pi, SSH into the robot
+  * Test connectivity (ping github.com from command line)
+  * Ensure eth0 IP is 192.168.1.100 when running `ifconfig`
+* Directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
+  * When connected by ethernet can log into the modem at 192.168.8.1 and check the settings are correct (follow instructions for _#003737 - DM (A) Advanced Cellular Connectivity Kit_)
+* Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up.
+* Reinstall the hotspot to ensure networking isset up correctly, 
+  * SSH into the robot and run `~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh <HOTSPOT_NAME> <HOTSPOT_PASSWORD>` to reinstall the hotspot.
 * Could be related to bad USB peripherals.
+
 
 # Wiring faults
 
