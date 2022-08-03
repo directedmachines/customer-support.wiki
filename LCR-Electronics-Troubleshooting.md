@@ -2,11 +2,25 @@
 
 This page covers diagnosis of low current electrical and electronics components.
 
-# Wifi
+# Connectivity
+The LCR is connected to the internet through LTE using a modem (pepwave/peplink) and sim card. The LCR also broadcasts a local wifi connection that allows operators to connect locally but does not provide connected devices access to the internet/LTE signal.
+
+Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
+
+## Wifi
 
 If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This be because it was intentionally shut down, or due to a wiring fault (loose wire, sort) the low power electronics are turned off.
 
-## Wiring faults
+## LTE
+### Symptoms
+If a robot doesn't have an LTE connection the google maps images will not load in the telemetry/agt pages and the AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE).
+### Fixes
+* Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
+* Unplug and replug the ethernet cable to the pi. Can SSH into the robot and test connectivity (ping github.com from command line). Can also directly connect laptop to modem and test connectivity (ping github.com from command line)  
+* Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up. 
+* Could be related to bad USB peripherals.
+
+# Wiring faults
 
 Follow these steps to isolated wiring faults for low power electronics (CPU is off)
 (WIP)
@@ -27,7 +41,7 @@ The **wattSecs** metric, reported by the self-monitoring-task-service, reports t
 You can find this number in two ways, on the robot itself.
 
 
-## Telemetry Details Dashboard UI
+# Telemetry Details Dashboard UI
 
  > Please use the Fleet Management UI, data details page for the robot and follow the same instructions as below to search stats. You do not need access to a robot to check any of its metrics, you can do so through your web browser and our fleet management
 
@@ -41,7 +55,7 @@ You can view the metrics directly from the data multiplexing service
  * Search for "wattSecs" text - ![](https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png)
 
 
-## Solar Troubleshooting
+# Solar Troubleshooting
 
 If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
  * Make sure panel is receiving solar radiation
@@ -54,7 +68,7 @@ If you do not see a negative wattSecs number, robot is not charging from the sun
    * Alt SCC Genasun: Should be green or flashing green
    * DM SCC board: Should be flashing green. If the "solar fault" LED is flashing red, press the small black "reset" button just below the DB9 connector and restart the robot from the UI ([video here](https://photos.google.com/share/AF1QipNvZtEqpTsDjNCTseuqYyp-uBklF9qv8fD-S8Cn_Jb0doJumddsqUGJ85pzAy_Wsg?key=LURXLXNxMjVxeWx1c2I5U2prY3A4UTZOVGd4TkpR)).
 
-## AC (shore power) Troubleshooting
+# AC (shore power) Troubleshooting
 
 The robot will charge from AC if the robot onboard charger unit is connected through an extension cord to an AC 110V circuit (or 240V).
 If the wattSecs is not indicating a number of 700W or more of charging:
