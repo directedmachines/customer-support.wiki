@@ -32,23 +32,22 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
     * Ear Protection​
     * Gloves
 * #### Install Disk Guard On Angle Grinder
-    * [(Disk Guard Image)](https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg)
-
-<img src="https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg" width="300" alt="Disk Guard Image">
+<img src="https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg" height="300" alt="Disk Guard Image">
 
 * #### Install ¼" Thick Disk
-    *  [(Disk Image)](https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg)
+<img src="https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg" height="300" alt="Disk Image">
+
 * #### Move to Power Source
     * Park LCR next to power source where you can plug angle grinder into outlet
+
 * #### Sharpen Blades
     * Disk face up, use angle grinder to sharpen top and bottom of blade
-    * [(Top Sharpening Image)](https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg)
-    * [(Bottom Sharpening Image)](https://user-images.githubusercontent.com/80867566/182720659-9b75a46c-8398-4e08-bb86-1ab09fe99d84.jpg)
+<img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
+<img src="https://user-images.githubusercontent.com/80867566/182720659-9b75a46c-8398-4e08-bb86-1ab09fe99d84.jpg" height="300" alt="Bottom Sharpening Image">
+
 * #### Clean Spindles
     * Pull off grass tangled around spindle base
-    * [(Tangled Image)](https://user-images.githubusercontent.com/80867566/182720839-971ca281-0e08-4495-94b1-aa92b4981d15.jpg)
-    * [(Untangled Image)](https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg)
+<img src="https://user-images.githubusercontent.com/80867566/182720839-971ca281-0e08-4495-94b1-aa92b4981d15.jpg" height="300" alt="Tangled Image">
+<img src="https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg" height="300" alt="Untangled Image">
+
 * #### Done
-
-
-
