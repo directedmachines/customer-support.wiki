@@ -25,28 +25,27 @@ Please review the following videos:
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ## Blade Sharpening
-* Use Protective Gear Found In Field Kit
-    * Eye Protection​
+* ### Use Protective Gear Found In Field Kit
+    * Eye Protection
     * Ear Protection​
     * Gloves
-* Don’t Remove Blade
+* ### Don’t Remove Blade
     * Blade should remain on mower through this process 
-* Install Disk Guard On Angle Grinder
-    * [Disk Guard Image](https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg)
-* Install ¼" Thick Disk
-    *  [Disk Image](https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg)
-* Move to Power Source
+* ### Install Disk Guard On Angle Grinder
+    * [(Disk Guard Image)](https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg)
+* ### Install ¼" Thick Disk
+    *  [(Disk Image)](https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg)
+* ### Move to Power Source
     * Park LCR next to power source where you can plug angle grinder into outlet
-* Sharpen Blades
+* ### Sharpen Blades
     * Disk face up, use angle grinder to sharpen top and bottom of blade
-    * [Top Sharpening Image](https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg)
-    * [Bottom Sharpening Image](https://user-images.githubusercontent.com/80867566/182720659-9b75a46c-8398-4e08-bb86-1ab09fe99d84.jpg)
-* Clean Spindles
+    * [(Top Sharpening Image)](https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg)
+    * [(Bottom Sharpening Image)](https://user-images.githubusercontent.com/80867566/182720659-9b75a46c-8398-4e08-bb86-1ab09fe99d84.jpg)
+* ### Clean Spindles
     * Pull off grass tangled around spindle base
-    * [Tangled Image](https://user-images.githubusercontent.com/80867566/182720839-971ca281-0e08-4495-94b1-aa92b4981d15.jpg)
-    * [Untangled Image](https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg)
-* Done
-    
+    * [(Tangled Image)](https://user-images.githubusercontent.com/80867566/182720839-971ca281-0e08-4495-94b1-aa92b4981d15.jpg)
+    * [(Untangled Image)](https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg)
+* ### Done
 
 
 
