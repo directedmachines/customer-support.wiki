@@ -66,10 +66,7 @@ https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Trouble
 ### "Low GPS accuracy (%d mm)"
 - This is a warning that doesn't disable autonomy. Should start again on its own. 
 ### "Magnetic calibration required"
-- LCR has moved to location without a prior magnetic calibration. Please refer to the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide) (ensure the instructions are up to date) 
-- The IMU magnetometer needs to be calibrated. Can be caused by a new sensor or new Pi image that does not have calibration data, the current location is too far from where the last calibration was performed. The temperature has changed by more than 10 deg C since the last calibration was performed. 
-http://172.21.70.22:8000/actuators/pico-controllers/brain-4216
-http://172.21.70.22:8000/data-streams/actuators/pico-controllers/brain-4216
+See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### "Inertial (IMU) Sensor Fault"
 ### "Pose Estimation (GPS and/or IMU) Fault"
@@ -83,8 +80,8 @@ http://172.21.70.22:8000/data-streams/actuators/pico-controllers/brain-4216
 ## Safety Feature
 ### "Large heading error, switching to %s"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
- * Magnetic calibration might be required if compass indicator is not agreeing with robot current orientation
  * LCR was not aligned with path when autonomy started
+ * Magnetic calibration might be required if compass indicator is not agreeing with robot current orientation (see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration)
 ### "Lack of progress in waypoint navigation"
 ### "lack of progress in work area"
 ### "low power"
