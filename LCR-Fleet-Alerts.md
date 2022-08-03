@@ -22,7 +22,8 @@ This email is sent when the motor controllers experience a fault and includes th
 This notification is sent when there is voltage across the motor controller leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor. Additional details here: https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#wiring
 
 ### "(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection"
-This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller. We automatically close and re-open the serial connection after this alert is sent so it should recover on its own. 
+This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller. We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
+**Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics
 
 ## Autonomous Ground Task (AGT)
 ### "Plan version change, now at version <VERSION_NUMBER>"
