@@ -11,28 +11,29 @@ Operators can connect to the robot UI either through a VPN + the LTE connection 
 ## Wifi
 
 ### No Wifi Signal
-#### No Wifi Signal: Symptoms
+#### Symptoms
 If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This could also be caused by a bad antenna/weak signal, or by an improper hotspot configuration. 
 
-#### No Wifi Signal: Fixes
+#### Fixes
 - Ensure the Pi is powered on.
   - If not powered on but lights are on the pi may have been intentionally shutdown. Unplug and replug the power cable to reboot. 
   - If no lights are on check for a wiring fault (loose wiring, short, battery connector disconnected, busbar connector disconnected). 
 - Ensure the wifi antenna is properly connected to the Pi SMA connector and insulated with electrical tape, and that the small end is properly connected to the pi board (LINK IMAGE HERE). Put your device very close to the pi and see if there is a weak signal. 
 - SSH into the robot and run `~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh <HOTSPOT_NAME> <HOTSPOT_PASSWORD>` to reinstall the wifi hotspot. 
 
-### Wifi Visible, can't Connect
-#### Wifi Visible, can't Connect: Symptoms
-#### Wifi Visible, can't Connect: Fixes
+### Wifi visible, can't connect
+#### Wifi visible, can't connect: Symptoms
+#### Wifi visible, can't connect: Fixes
 
-### Wifi Connected, can't load UI
-#### Wifi Connected, can't load UI: Symptoms
-#### Wifi Connected, can't load UI: Fixes
+### Wifi connected, can't connect to UI
+#### Wifi connected, can't connect to UI: Symptoms
+#### Wifi connected, can't connect to UI: Fixes
 
 ## LTE
-### LTE Symptoms
+### No LTE Connection
+#### No LTE Connection: Symptoms
 If a robot doesn't have an LTE connection the google maps images will not load in the telemetry/agt pages and the AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE).
-### LTE Fixes
+#### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi. Can SSH into the robot and test connectivity (ping github.com from command line). Can also directly connect laptop to modem and test connectivity (ping github.com from command line)  
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up. 
