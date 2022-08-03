@@ -81,7 +81,9 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 ### "Large heading error, switching to %s"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
  * LCR was not aligned with path when autonomy started
- * Magnetic calibration might be required if compass indicator is not agreeing with robot current orientation (see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration)
+ * Acute angle between two nearby edges causing a false positive
+ * Magnetic calibration might be required if compass indicator is not agreeing with robot orientation (see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration)
+
 ### "Lack of progress in waypoint navigation"
 ### "lack of progress in work area"
 ### "low power"
