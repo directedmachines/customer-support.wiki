@@ -9,4 +9,8 @@ This page helps with narrowing down sensor faults. It covers advanced topics tha
 # Inertial Measurement Unit (Pico Brain)
 Talk about triage when IMU sensor fault shows up, compass not changing (pico missing, etc)
 
+View calibration info at: `http://<ROBOT-IP>:8000/actuators/pico-controllers/brain-4216`  
+View IMU output at: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
+
+
 
