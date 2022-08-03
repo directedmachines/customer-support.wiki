@@ -26,9 +26,8 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ## Blade Sharpening
  * Do not remove blades
- * Flow PDF Instructions Linked below 
+ * Flow Instructions Linked below 
     * PDF: [Mower Blade Sharpening.pdf](https://github.com/directedmachines/customer-support/files/9254867/Mower.Blade.Sharpening.pdf)
-
     * PPT: [Mower Blade Sharpening PPT](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/ETgh5F7e9iBDtMRdvCp8IF4BPbr98AnnM0qa4MhYYWV8TA?e=fFQQUR)
 
 
