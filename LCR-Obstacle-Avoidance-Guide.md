@@ -23,11 +23,9 @@ Key configuration parameters are also defined in the AGT task settings and summa
  * Detection distances (X,Z) - Define the active region of detection (X is left/right, Z is forward). Set through parameter domains and visualized in through the point cloud visualization UI
  * Obstacle height min/max - Define the height of obstacles that will be considered during motion, set through parameter domains
 
-In environments of high grass / brush, O.A will prevent autonomy, unless the user overrides default behavior in work area settings, or parameter domain.
-
-The LCR uses depth vision to detect structure, allowing it to operate in GPS denied environments, or when magnetic anomalies are present. It can avoid both static and dynamic obstacles within the field of view of its depth sensors. It requires careful configuration however, for best results, in challenging environments
-
 ## Rows
+The LCR uses depth vision to detect structure, allowing it to operate in GPS denied environments, or when magnetic anomalies are present. It can avoid both static and dynamic obstacles within the field of view of its depth sensors. It requires careful configuration however, for best results, in challenging environments.
+
 For structured row navigation, please review [AGT Guide 4](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4) and [Remote Operation Guide 5 plan design](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5#plan-design).
 Orchards and solar installations need careful plan design and O.A parameter configuration. They usually require at least one day of tuning, before autonomy can run reliably in rows, assuming rows are homogeneous.
 
@@ -50,6 +48,15 @@ The following settings will need to be set, for autonomy to proceed in areas wit
  * Click "Close" to save the parameter settings
 
 Even with the settings above, the LCR might refuse to move in overgrown areas. For those cases, you can set the "Obstacle Type" parameter in "Configure Task" Settings, in AGT, to **user-defined*. The LCR will now only consider exclusion areas as obstacles and ignore physical obstacles.
+
+# Visualization
+
+The O.A Point Cloud Visualization UI, accessed through an icon on bottom/center of Manual and AGT UI, offers insights into O.A behavior.
+
+Icon at far right loads the Point Cloud UI:
+<img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
+
+
 
 
 
