@@ -27,15 +27,17 @@ The depth sensor is reporting obstacles in the path. Look at the obstacle avoida
 This may be caused by a corrupted depth image, see: https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image
 
 ## "Obstacle avoidance fault, check Manual Control UI"
+Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
+
 ## "Fault detected, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
 
+## "Unsafe to move, switch to Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
 
 ## "Motion disabled, enable in Manual Control UI"
 Robot motion is software-disabled. This automatically happens after a reboot or triggering the E-stop. Switch to the manual control UI and [enable motion](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings).
 
-## "Unsafe to move, switch to Manual Control UI"
 ## "Weak GPS signal, task paused"
 - Potential fixes
   - Ensure the LCR has a clear view of the sky
@@ -60,7 +62,7 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 # Self Disable Causes
 
 ## Obstacles
-### "Obstacle encountered, policy set to %s, switching to %s"
+### "Obstacle encountered, policy set to STOP, switching to idle"
 - Obstacle Encountered (STOP on obstacles policy)
 ### "missing forward depth profile"
 ### "depth sensor is idle"
