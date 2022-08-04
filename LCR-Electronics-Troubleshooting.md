@@ -75,14 +75,21 @@ You can find this number in two ways, on the robot itself.
 
  > Please use the Fleet Management UI, data details page for the robot and follow the same instructions as below to search stats. You do not need access to a robot to check any of its metrics, you can do so through your web browser and our fleet management
 
- * Touch the "bars" icon on the lower left corner to bring up the telemetry dashboard - ![](https://user-images.githubusercontent.com/978440/181065433-f768440b-00b3-4acd-b05a-cf22df4169df.png)
- * Type "wattSecs" in the "Inspect Telemetry" -> "Search stats" input box - ![](https://user-images.githubusercontent.com/978440/181065411-9659fa66-5b0c-4c89-8cc0-92d733d2f5d3.png)
+ * Touch the "bars" icon on the lower left corner to bring up the telemetry dashboard
+<img src="https://user-images.githubusercontent.com/978440/181065433-f768440b-00b3-4acd-b05a-cf22df4169df.png" width=400>
+
+ * Type "wattSecs" in the "Inspect Telemetry" -> "Search stats" input box
+<img src="https://user-images.githubusercontent.com/978440/181065411-9659fa66-5b0c-4c89-8cc0-92d733d2f5d3.png" width=500>
+
 ## Data Multiplexing Service Stream
 You can view the metrics directly from the data multiplexing service
  * Touch / Click the "gear" icon on lower left corner of screen in Manual UI
  * Type "multi" in the service input box
- * Select the "stream/text" button for the service entry - ![](https://user-images.githubusercontent.com/978440/181065618-df18e4cc-dbba-4793-925e-572e32f6cbbc.png)
- * Search for "wattSecs" text - ![](https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png)
+ * Select the "stream/text" button for the service entry
+<img src="https://user-images.githubusercontent.com/978440/181065618-df18e4cc-dbba-4793-925e-572e32f6cbbc.png" width=400>
+
+ * Search for "wattSecs" text
+<img src="https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png" width=400>
 
 
 # Solar Troubleshooting
