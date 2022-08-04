@@ -80,11 +80,20 @@ The light brown rectangles represent the LCR frame and implement.
 
 ### Examples
 
- * View of point cloud from the top, zoomed out. Note obstacle to right and front
+ > View of point cloud from the top, zoomed out. Note obstacle to right and front
 
 <img width="800" alt="Screen Shot 2022-08-03 at 8 32 07 PM" src="https://user-images.githubusercontent.com/978440/182757530-dc445772-7280-497e-9d44-4da1a65422a2.png">
 
- * Zoomed in view, rotated to right, with actual color + depth image showing obstacle (another LCR!)
+ > Zoomed in view, rotated to right, with actual color + depth image showing obstacle (another LCR!)
 
 <img width="800" alt="Screen Shot 2022-08-03 at 8 38 39 PM" src="https://user-images.githubusercontent.com/978440/182757951-84bcb926-222b-4bd5-b1aa-0af41262a8df.png">
+
+ > AGT view showing a exclusion area on left of robot, with physical obstacle to the right, with point cloud to the right
+
+<img width="1200" alt="Screen Shot 2022-08-03 at 8 44 21 PM" src="https://user-images.githubusercontent.com/978440/182758551-8299ea13-f77f-42af-b271-b4236e0eed16.png">
+
+Exclusion areas will be visualized as "walls" since they are projections of areas onto a depth profile, merged with physical obstacles. If the robot is inside an exclusion area, they will appears as a tight circle of obstacles right next to the robot
+
+
+
 
