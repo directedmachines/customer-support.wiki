@@ -54,6 +54,9 @@ https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Trouble
 ### "missing forward depth profile"
 ### "depth sensor is idle"
 ### "obstacle very close or depth sensor fault"
+
+Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+
 ### "near obstacles in the rear (of current FWD direction)"
 ### "path blocked, check depth sensors, obstacles in area"
 ### "Disabled due to path blocked for 5 seconds"
