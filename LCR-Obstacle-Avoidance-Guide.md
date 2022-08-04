@@ -78,7 +78,13 @@ The light brown rectangles represent the LCR frame and implement.
 
 > Please note the implement size: if it appears small, the Implement Width was not set properly in the AGT Settings, a critical parameter for safe navigation
 
-View of point cloud from the top, zoomed out. Note obstacle to right and front
+### Examples
 
-<img width="600" alt="Screen Shot 2022-08-03 at 8 32 07 PM" src="https://user-images.githubusercontent.com/978440/182757530-dc445772-7280-497e-9d44-4da1a65422a2.png">
+ * View of point cloud from the top, zoomed out. Note obstacle to right and front
+
+<img width="800" alt="Screen Shot 2022-08-03 at 8 32 07 PM" src="https://user-images.githubusercontent.com/978440/182757530-dc445772-7280-497e-9d44-4da1a65422a2.png">
+
+ * Zoomed in view, rotated to right, with actual color + depth image showing obstacle (another LCR!)
+
+<img width="800" alt="Screen Shot 2022-08-03 at 8 38 39 PM" src="https://user-images.githubusercontent.com/978440/182757951-84bcb926-222b-4bd5-b1aa-0af41262a8df.png">
 
