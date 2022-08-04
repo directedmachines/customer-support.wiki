@@ -87,6 +87,8 @@ The drive (and AUX) motors are connected to the DM Motor controllers inside the 
 
  * Battery is too low - In this case Manual UI would have indicated a Low Power warning and battery indicator would show a depleted state
  * A cable has come loose either inside the HCE tray or between the tray and the motor leads
+ * A 
+ * The motor controller firmware or the USB driver is in a bad state. 
  * The motor itself is damaged
 
 Before doing any electrical diagnostics:
@@ -94,9 +96,27 @@ Before doing any electrical diagnostics:
  * Turn OFF motor disconnect switch on side of robot
  * Press E-Stop
 
+### Software/Firmware
+If it is an issue with the motor controller you can add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service. 
+
+#### Potential Fixes
+1. Restarting the CAP runtime
+2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well
+3. Rebooting the robot
+4. Power cycling the logic side of the faulty motor controller
+  * This can be done for a motor controller by unplugging and replugging the USB cable, or running `/ground-utility-robot/scripts/cycleHubPower.sh`.
+5. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
+
+
+
 ### Wiring
 
-The Manual UI or Autonomous Ground Task (AGT) will indicate the following warning:
+#### Motor controller not plugged in to correct USB port
+If the motor controller is not found in CAP, it may be plugged into the incorrect port. SSH into the robot and list the ports using `ls -al /dev/serial/by-id` and compare with the "portName" or "altPortName" in the motor controller .json files. 
+* L/R Motors: `actuators-dcentralized-motor-controllers-default.json`
+* Aux Motors: `actuators-dcentralized-motor-controllers-aux.json`
+#### Disconnected Motor
+The Manual UI or Autonomous Ground Task (AGT) may indicate the following warning:
 
  > "LEFT|RIGHT|AUX Motor disconnected, check wiring or motor brushes"
 
