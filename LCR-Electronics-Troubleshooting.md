@@ -34,7 +34,7 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 #### Wifi connected, UI not Loading: Symptoms
 You can connect to the wifi network but the UI does no show up when you go to https://edge.directedmachines.com:8000 or  https://192.168.50.10:8000. 
 #### Wifi connected, UI not Loading: Fixes
-* Ensure the url is correct (192.168.50.10:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues (see https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
+* Ensure the url is correct (192.168.50.10:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues see: [LCR Electronics Troubleshooting - No LTE connection](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
 * Runtime may be syncing and rebuilding. You can wait ~2 minutes or SSH into the robot and tail the logs (`tail /var/log/syslog`) to see if it is rebuilding. 
 * The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
 * When connecting to the wifi network it may warn for you to "use this network as is" if you don't select this you won't have access to the UI. Forget the network and reconnect. 
