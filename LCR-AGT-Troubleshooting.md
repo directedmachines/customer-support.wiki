@@ -3,7 +3,7 @@
 This page describes various scenarios and warning messages that might occur during autonomous operation
 
 # Symptoms
-## AGT UI map will not load or will load in offline mode (blue waypoints and paths)
+## AGT UI map will not load or loads in offline mode (blue markers/lines)
 - No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
 
 # Notifications
