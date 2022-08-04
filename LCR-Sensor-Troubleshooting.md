@@ -10,8 +10,6 @@ This page helps with narrowing down sensor faults. It covers advanced topics tha
 ## Pico Brain
 The Pico Brain (#004216) consists of a [Rasperry Pi Pico micro controller](https://www.adafruit.com/product/5056) + an [Adafruit TDK InvenSense ICM-20948 9-DoF IMU](https://www.adafruit.com/product/4554).
 
-The output of the Pico IMU can be found at the following link when connected to an LCR: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
-
 ### Calibration
 The IMU must be calibrated when:
 - No Calibration data exists (new sensor, new Pi image)
@@ -22,7 +20,13 @@ Please refer to the [Calibration Guide](https://github.com/directedmachines/cust
 
 View calibration info when connected to an LCR at: `http://<ROBOT-IP>:8000/actuators/pico-controllers/brain-4216`  
 
-###
+### Troubleshooting
+The output of the Pico IMU can be found at the following link when connected to an LCR: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
+
+* If the device is not updating ensure it shows on the list of serial devices (ssh into robot and run `ls -al /dev/serial/by-id`). 
+  * If it is not showing up ensure the USB connections on both sides are secure and the end nearest the microcontroller is not plugged in upside down. 
+* If it shows up, restart the runtime and see if it connects. Look at the robot logs and see if the pico successfully connects on startup. 
+* Power cycle the pico and restart the runtime. 
 
 
 
