@@ -64,9 +64,10 @@ The following general rules should be used as a starting point:
  * Connect WPs outside the rows to each other, creating a fully connected graph if there is a safe path to do so.
  * Limit the number of WPs per plan to no more than 50, to limit computational load on the robot CPU.
  * Create additional plans, to cover different areas, or "blocks" of the rows
- * Set the max distance Z MM to at least 3500mm (in the parameter domain covering the rows, see below)
- * Set the max distance X MM to at least the safe opening width of the row (between plant branch tips on each side for example)
+ * Set the max distance Z MM to at least 4500mm (in the parameter domain covering the rows, see below)
+ * Set the max distance X MM to at least 3000mm or the safe opening width of the row (between plant branch tips on each side for example)
  * in narrow rows (less than 3 meters opening) set **filterAngleOfViewMillidegrees** to 2000, so we do not make obstacles larger than they are causing false positives on row exit / entry
+ * in "COnfigure Task" settings, set the implement width correctly. This is a **critical** parameter. Implement width should be at least 1200mm for 48" mower, or 2200mm for 84" mower with extensions
  * Disable Zero Turn, so robot never attempts a mid row rotation when it is mis configured or route is wrong (asking it to go to a WP behind it).
 
  > Zero Turn Disabled in Task Settings ![](https://user-images.githubusercontent.com/978440/180908444-c3f4cec0-cc30-4471-b507-c6204bc942ce.png)
@@ -180,11 +181,8 @@ Connect to the remaining robots and "synchronize" the plan, which will bring all
 
  > Exclusion areas (red) are created to cover adjacent blocks, to act as virtual barriers.
 
- > Narrow exclusion areas are set at the entry/exit of each row to create a virtual barrier that extends past the physical row end, so robot does not attempt to turn too early
-
 ### Detailed settings
  * The robot uses obstacle avoidance sensors to stay centered in rows and poor GPS accuracy can affect performance. To mostly remove GPS influence set the **min spatial accuracy (mm)** parameter, on the edge settings dialog, to less than 500mm
- * The obstacle near detection range distance varies per season. In spring it's set to about 8ft, in summer, when fruit has grown and there is closure of the row, it's set to 2000mm
  * The minimum required opening should match the robot implement if wider than robot. This parameter has to be relaxed in the summer so the robot can squeeze through perceived openings just 3ft wide, of compliant branches.
 
 ## Solar rows
