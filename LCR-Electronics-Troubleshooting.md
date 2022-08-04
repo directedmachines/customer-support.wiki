@@ -39,7 +39,7 @@ If a robot doesn't have an LTE connection the google maps images will not load i
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi, SSH into the robot
-  * Test connectivity (`ping github.com` from command line)
+  * Run `ping github.com` from command line to test connectivity
   * Ensure eth0 IP is 192.168.1.100 when running `ifconfig`
 * Directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
   * When connected by ethernet can log into the modem at 192.168.8.1 and check the settings are correct (follow instructions for _#003737 - DM (A) Advanced Cellular Connectivity Kit_)
