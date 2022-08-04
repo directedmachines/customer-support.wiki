@@ -96,7 +96,7 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 ### "drive motors stalling, adjust implement/attachment"
 
 ## Safety Feature
-### "Large heading error, switching to %s"
+### "Large heading error, switching to IDLE"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
  * LCR was not aligned with path when autonomy started
  * Acute angle between two nearby edges causing a false positive
