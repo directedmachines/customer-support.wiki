@@ -21,18 +21,17 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
 - Review [Guide 4](LCR-Autonomous-Ground-Task-Guide-Level-4) and [Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5#plan-design), section relating to structured row navigation
 - Tune the Obstacle Avoidance controller gains and / or the topological planner gains. This should be done by a software team member only
 
-## AGT UI map will not load or loads in offline mode (blue markers/lines)
-- No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
-
-### Examples
-
-#### Well tuned parameters, minimum oscillation (more than usual due to sky puppet)
+### Well tuned parameters, minimum oscillation (more than usual due to sky puppet)
 
 <img src="https://user-images.githubusercontent.com/978440/182914365-35ce5faf-bb01-4547-af50-c2e074bc5acc.png" width=300>
 
-#### Big Oscillation, Topological planner PID gains set too low, motion is under-damped
+### Big Oscillation, Topological planner PID gains set too low, motion is under-damped
 
 <img src="https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png" width=300>
+
+
+## AGT UI map will not load or loads in offline mode (blue markers/lines)
+- No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
 
 # Notifications
 ## "Confirm direction (Axle / Casters)"
