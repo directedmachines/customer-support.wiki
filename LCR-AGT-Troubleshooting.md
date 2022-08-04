@@ -14,10 +14,13 @@ To troubleshoot:
 - If no obvious obstacles are detected review the UI stream for the active depth sensor. Detected obstacles may be caused by a corrupted depth image, see: [LCR Realsense Camera Troubleshooting - Corrupted depth image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
 ## Path Oscillation in Rows
-![Screen Shot 2022-07-31 at 8 19 21 AM](https://user-images.githubusercontent.com/978440/182914365-35ce5faf-bb01-4547-af50-c2e074bc5acc.png)
 
-![Screen Shot 2022-07-31 at 8 18 59 AM](https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png)
-
+<p> Well tuned parameters, minimum oscillation (more than usual due to sky puppet) </p>
+<img src="https://user-images.githubusercontent.com/978440/182914365-35ce5faf-bb01-4547-af50-c2e074bc5acc.png" width=300 align=right>
+</a>
+<p> Topological planner PID gains set too low, motion is under-damped </p>
+<img src="https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png" width=300 align=right>
+</a>
 
 If the LCR is not behaving as expected while inside a row, it is very likely the plan is mis-configred. Other times, rarely, its due to [Drive Train Faults](Lcr-Drivetrain-Troubleshooting) or [Sensor Faults](LCR-Sensor-Troubleshooting)
 
