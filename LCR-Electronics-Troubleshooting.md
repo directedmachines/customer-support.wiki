@@ -39,10 +39,10 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 ## LTE
 ### No LTE Connection
 #### No LTE Connection: Symptoms
-* If a robot doesn't have an LTE connection 
-  * The google maps images will not load in the telemetry/agt pages
-  * The AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE)
-  * The edge.directedmachines.com:8000 url may not work either
+If a robot doesn't have an LTE connection 
+* The google maps images will not load in the telemetry/agt pages
+* The AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE)
+* The edge.directedmachines.com:8000 url may not work either
 
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
