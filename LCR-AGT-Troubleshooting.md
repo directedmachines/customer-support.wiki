@@ -94,7 +94,7 @@ Obstacles are present in the direction of motion, or depth sensor for that direc
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
-- This is a warning that pauses autonomy. Should start again on its own, otherwise debug the [GPS sensor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
+This is a warning that pauses autonomy. Should start again on its own, otherwise debug the [GPS sensor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
 
 ### "Magnetic calibration required"
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
@@ -103,15 +103,17 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### "Pose Estimation (GPS and/or IMU) Fault"
- - Generic catch all for pose-estimator issues. Rarely seen. 
+Generic catch all for pose-estimator issues. Rarely seen. 
 
 ## Electrical
 ### "power draw too low on AUX motor"
-
+This alert is sent when the AUX is enabled but the power draw is too low. It can be caused by the mower height being too high so it is not cutting, if a mower belt breaks, or if a mower blade becomes loose.
 
 ### "possible stall, current draw high on AUX motor"
+This alert is sent when the AUX is enabled and the current draw is too high. It is usually caused by the mower stalling when something is blocking the motion of the blades. For our mower see the [LCR 48in electric mowing deck guide - maintenance](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#maintenance). 
 
 ### "drive motors stalling, adjust implement/attachment"
+This alert is sent when there is large current draw on the drive motors when turning. It is usually caused by the implement being too low to the ground and getting stuck. Raise the implement and resume autonomy. 
 
 ## Safety Feature
 ### "Large heading error, switching to IDLE"
@@ -121,17 +123,34 @@ Magnetic heading (combined with GPS sensor) indicate that robot orientation is t
  * Magnetic calibration might be required if compass indicator is not agreeing with robot orientation (see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration)
 
 ### "Lack of progress in waypoint navigation"
+This is a general catchall for the LCR not progressing along a path. Check the path is not blocked and the robot can be driven in manual mode. 
+
 ### "lack of progress in work area"
+This is a general catchall for the LCR not progressing along a path. Check the path is not blocked and the robot can be driven in manual mode. 
+
 ### "low power"
+The LCR is below 20% power. When in low-power mode the robot can drive but it will be slower and AUX will be disabled.
+
 ### "web client idle for too long"
+This happens when the state variable 'clientIdleThresholdMicros' is set in the 'navigation-autonomous-ground-tasks-default.json' and the AGT UI page has been idle for too long. This is a useful safety feature to auto-disable supervised autonomy if there is a spotty LTE connection.  
 
 ## Issue with Plan
 ### "Invalid plan (at least one waypoint not connected)"
+All waypoints and work areas must be connected for a path to be valid see: [LCR Autonomous Ground Task Guide Level 3](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3)
+
 ### "Large plan, loading ..."
+A plan is loading. If this is seen often you can split the plan into multiple smaller plans. 
+
 ### "destination not specified"
+No destination selected, pick a waypoint or work area.
+
 ### "plan ID does not match state: %s"
+The plan ID does not match the most recent plan ID from the cloud. Go to the AGT UI, select View Auto Task -> synchronize to fix. 
 
 ## Misc 
 ### "completion threshold reached"
-### "gamepad button pressed"
+This alert is sent when an autonomous task is completing a work area and it reaches the completion threshold. If the task stopped earlier than desired you can edit the work area setting "completion (%)" see: [LCR Autonomous Ground Task Guide Level 1 - Work area settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings)
+
 ### "destination reached: W0"
+This alert is sent when the destination waypoint is reached as expected.
+
