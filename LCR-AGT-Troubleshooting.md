@@ -15,13 +15,6 @@ To troubleshoot:
 
 ## Path Oscillation in Rows
 
-<p> Well tuned parameters, minimum oscillation (more than usual due to sky puppet) </p>
-<img src="https://user-images.githubusercontent.com/978440/182914365-35ce5faf-bb01-4547-af50-c2e074bc5acc.png" width=300 align=right>
-</a>
-<p> Topological planner PID gains set too low, motion is under-damped </p>
-<img src="https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png" width=300 align=right>
-</a>
-
 If the LCR is not behaving as expected while inside a row, it is very likely the plan is mis-configred. Other times, rarely, its due to [Drive Train Faults](Lcr-Drivetrain-Troubleshooting) or [Sensor Faults](LCR-Sensor-Troubleshooting)
 
 - Carefully review task settings (implement width, set task speed lower) and parameter domain settings
@@ -30,6 +23,16 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
 
 ## AGT UI map will not load or loads in offline mode (blue markers/lines)
 - No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
+
+### Examples
+
+#### Well tuned parameters, minimum oscillation (more than usual due to sky puppet)
+
+<img src="https://user-images.githubusercontent.com/978440/182914365-35ce5faf-bb01-4547-af50-c2e074bc5acc.png" width=300>
+
+#### Big Oscillation, Topological planner PID gains set too low, motion is under-damped
+
+<img src="https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png" width=300>
 
 # Notifications
 ## "Confirm direction (Axle / Casters)"
