@@ -4,7 +4,7 @@ This page describes diagnosing issues during [manual control](LCR-Manual-Control
 
 # Warnings
 ### "Obstacles close"
-Obstacles within a given region or corrupted / frozen depth sensor images. See [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+Obstacles within a given region or corrupted / frozen depth sensor images. See [Camera Troubleshooting - Corrupted Depth Image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
 ### "Obstacles, Ignored, Caution!"
 Obstacle avoidance set to "ignore" instead of "avoid". **Note**: only disable obstacle avoidance in rare occasions
@@ -15,7 +15,7 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 If the fault won't clear follow the e-stop troubleshooting instructions here: [E-Stop Faults](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#e-stop-faults)
 
 ### "Another user is active: Linux armv8l:1659531773256"
-The warning displays when multiple users are active (the listed OS and ID following the ':' depends on the user's computer). Ensure that multiple browser tabs, phones, computers, or remote SSH connections are not active. If the issue persists it could be due to USB instability, see [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+The warning displays when multiple users are active (the listed OS and ID following the ':' depends on the user's computer). Ensure that multiple browser tabs, phones, computers, or remote SSH connections are not active. If the issue persists it could be due to USB instability, see [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
 
 # Obstacle Avoidance
 
