@@ -51,10 +51,9 @@ Even with the settings above, the LCR might refuse to move in overgrown areas. F
 
 # Visualization
 
-The O.A Point Cloud Visualization UI, accessed through an icon on bottom/center of Manual and AGT UI, offers insights into O.A behavior.
+The O.A Point Cloud Visualization UI, accessed through an icon on bottom right of Manual and AGT UI, offers insights into O.A behavior.
 
-Icon at far right loads the Point Cloud UI:
-<img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
+ > <img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
 
 
 
