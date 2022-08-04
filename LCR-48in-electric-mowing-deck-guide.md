@@ -26,7 +26,7 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ## Blade Sharpening
 <details>
-<summary>Instructions Dropdown</summary>
+<summary>Click here to expand instructions dropdown</summary>
 <br>
 
 * #### Don’t Remove Blade
