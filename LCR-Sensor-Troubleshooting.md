@@ -21,9 +21,9 @@ Please refer to the [Calibration Guide](https://github.com/directedmachines/cust
 View calibration info when connected to an LCR at: `http://<ROBOT-IP>:8000/actuators/pico-controllers/brain-4216`  
 
 ### IMU Related Warnings
-https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#autonomous-task-disabled-cause-large-heading-error-switching-to-idle
-https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gpsimu
-https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#large-heading-error-switching-to-s
+1. * https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#autonomous-task-disabled-cause-large-heading-error-switching-to-idle
+2. * https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gpsimu
+3. * https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#large-heading-error-switching-to-s
 
 ### Troubleshooting
 The output of the Pico IMU can be found at the following link when connected to an LCR: `http://<ROBOT-IP>:8000/data-streams/actuators/pico-controllers/brain-4216`
