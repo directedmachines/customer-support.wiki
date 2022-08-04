@@ -57,7 +57,10 @@ The O.A Point Cloud Visualization UI, accessed through an icon on bottom right o
 
 ## Coordinate system
 
-The robot uses a left hand coordinate system, where the left thumb pointing up is the Y axis +, index finger pointing forward and parallel to ground is towardsZ+, middle finger points right, to X+
+The robot uses a ** left handed coordinate system**, where:
+ * the left thumb pointing up is the Y axis + (towards the sky, away from ground)
+ * index finger pointing forward and parallel to ground is towards Z+, away from active camera, leading edge of robot
+ * middle finger points right, to X+, right side of robot, for active orientation
 
 If an obstacle appears to the right of center of the concentric circles, and towards the top of the image, then its to the front and right of the ** active direction of motion (Axle vs Casters FWD) **.
 
