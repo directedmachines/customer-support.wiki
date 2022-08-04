@@ -19,10 +19,37 @@ Obstacles that might seem as benign (robot can go through them) will often cause
 The O.A planner is configured through the use of [parameter domain areas](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4#parameter-domains) overlaid with the waypoint and work areas.
 Key configuration parameters are also defined in the AGT task settings and summarized below
 
- * Implement Width (found in AGT Settings) - Defines the width of the robot + implement and guides OA in finding openings and structure. If this settings is not accurate, the LCR will **not be safe to operate**
+ * **Implement Width** (found in AGT Settings) - Defines the width of the robot + implement and guides OA in finding openings and structure. If this setting is not accurate, the LCR will **not be safe to operate**
  * Detection distances (X,Z) - Define the active region of detection (X is left/right, Z is forward). Set through parameter domains and visualized in through the point cloud visualization UI
  * Obstacle height min/max - Define the height of obstacles that will be considered during motion, set through parameter domains
 
 In environments of high grass / brush, O.A will prevent autonomy, unless the user overrides default behavior in work area settings, or parameter domain.
+
+The LCR uses depth vision to detect structure, allowing it to operate in GPS denied environments, or when magnetic anomalies are present. It can avoid both static and dynamic obstacles within the field of view of its depth sensors. It requires careful configuration however, for best results, in challenging environments
+
+## Rows
+For structured row navigation, please review [AGT Guide 4](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4) and [Remote Operation Guide 5 plan design](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5#plan-design).
+Orchards and solar installations need careful plan design and O.A parameter configuration. They usually require at least one day of tuning, before autonomy can run reliably in rows, assuming rows are homogeneous.
+
+## Open areas
+
+Open area mowing requires different configuration of O.A parameters, compared to rows.
+
+### Tall grass / first mow
+If the area has not been mowed, tall grass is present, the LCR should be supervised during the first mow.
+ 
+> **Never** enable autonomy in high grass if animals or people are present.
+
+The following settings will need to be set, for autonomy to proceed in areas with high vegetation:
+
+ * Draw a parameter domain that covers the work area
+ * Edit the parameter domain by clicking on it 
+ * Set min obstacle height to the height of vegetation. Do not set above 900mm. If its higher than 900mm, you will need to use a different setting
+ * Set max obstacle height to 1300mm so we can see taller plants and structure.
+ * The LCR will collide with anything below 900mm, including grass and anything hiding inside it. Never use these settings unless you are taking responsibility for supervising the LCR closely and stopping it.
+ * Click "Close" to save the parameter settings
+
+Even with the settings above, the LCR might refuse to move in overgrown areas. For those cases, you can set the "Obstacle Type" parameter in "Configure Task" Settings, in AGT, to **user-defined*. The LCR will now only consider exclusion areas as obstacles and ignore physical obstacles.
+
 
 
