@@ -68,6 +68,10 @@ If an obstacle appears to the right of center of the concentric circles, and tow
 
 Use the mouse or touch screen to rotate the visualization or zoom in / out.
 
+## Grid
+
+The grid indicates 1 meter intervals
+
 ## Active Detection Region
 
 The green rectangle is the active region where obstacles will be considered:
@@ -81,7 +85,12 @@ The light brown rectangles represent the LCR frame and implement.
 
 > Please note the implement size: if it appears small, the Implement Width was not set properly in the AGT Settings, a critical parameter for safe navigation
 
-### Examples
+Image below shows LCR in Axle forward mode (implement mounted in 3PT), about 2.5m wide, with obstacle to the right
+
+![Screen Shot 2022-07-31 at 2 04 22 PM](https://user-images.githubusercontent.com/978440/182759157-cf96a677-9ba7-4d50-9b02-7c59fa933118.png)
+
+
+## Examples
 
  > View of point cloud from the top, zoomed out. Note obstacle to right and front
 
