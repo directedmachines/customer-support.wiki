@@ -28,10 +28,13 @@ This may be caused by a corrupted depth image, see: https://github.com/directedm
 
 ## "Obstacle avoidance fault, check Manual Control UI"
 ## "Fault detected, check Manual Control UI"
+Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
+
+Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
+
 ## "Motion disabled, enable in Manual Control UI"
-Robot motion is software-disabled. This automatically happens after a reboot or triggering the E-stop. Switch to the manual control UI and enable motion. 
-If the fault won't clear following the e-stop troubleshooting instructions here: 
-https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#e-stop-faults
+Robot motion is software-disabled. This automatically happens after a reboot or triggering the E-stop. Switch to the manual control UI and [enable motion](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings).
+
 ## "Unsafe to move, switch to Manual Control UI"
 ## "Weak GPS signal, task paused"
 - Potential fixes
