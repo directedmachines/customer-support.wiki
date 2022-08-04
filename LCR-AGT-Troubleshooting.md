@@ -16,8 +16,16 @@ See Autonomous Task Guides for more information: https://github.com/directedmach
 
 # Warnings
 ## "Communication error, refresh page"
+UI lost connection, if persists troubleshoot [connectivity](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity).
+
 ## "Danger:obstacle detection disabled in " + label
+This warning is displayed during an AGT work area where physical obstacles are ignored. This is dangerous and should only be done in areas with no known obstacles. To get rid of the warning modify "avoid obstacles" to all in the [Work Area Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings). 
+
 ## "Obstacles detected, path blocked"
+The depth sensor is reporting obstacles in the path. Look at the obstacle avoidance stream to see where the obstacles are detected. If no obvious obstacles are detected review the UI stream for the active depth sensor. 
+
+This may be caused by a corrupted depth image, see: https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image
+
 ## "Obstacle avoidance fault, check Manual Control UI"
 ## "Fault detected, check Manual Control UI"
 ## "Motion disabled, enable in Manual Control UI"
