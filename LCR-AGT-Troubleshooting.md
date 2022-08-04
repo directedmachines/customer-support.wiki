@@ -1,8 +1,13 @@
 # Overview
 
-This page describes various scenarios and warning messages that might occur during autonomous operation
+This page describes various scenarios and warning messages that might occur during autonomous operation, enabled through the Autonomous Ground Task (AGT) User Interface.
 
 # Symptoms
+
+## Motion disabled due to obstacles
+
+Obstacle avoidance (O.A) path planner is a critical component of both manual and autonomous motion. Please review the [Obstacle Avoidance Guide](LCR-Obstacle-Avoidance-Guide) to better understand its behavior. Various warnings due to O.A are explained below.
+
 ## AGT UI map will not load or loads in offline mode (blue markers/lines)
 - No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
 
