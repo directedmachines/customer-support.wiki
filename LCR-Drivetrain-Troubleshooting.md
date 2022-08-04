@@ -100,21 +100,19 @@ Before doing any electrical diagnostics:
 If it is an issue with the motor controller you can add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service. 
 
 #### Potential Fixes
-1. Restarting the CAP runtime
-2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well
-3. Rebooting the robot
-4. Power cycling the logic side of the faulty motor controller
-  * This can be done for a motor controller by unplugging and replugging the USB cable, or running `/ground-utility-robot/scripts/cycleHubPower.sh`.
+1. Restarting the CAP runtime 
+2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
+3. Rebooting the robot 
+4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/ground-utility-robot/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed. 
 5. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
-
-
 
 ### Wiring
 
 #### Motor controller not plugged in to correct USB port
 If the motor controller is not found in CAP, it may be plugged into the incorrect port. SSH into the robot and list the ports using `ls -al /dev/serial/by-id` and compare with the "portName" or "altPortName" in the motor controller .json files. 
 * L/R Motors: `actuators-dcentralized-motor-controllers-default.json`
-* Aux Motors: `actuators-dcentralized-motor-controllers-aux.json`
+* AUX Motor: `actuators-dcentralized-motor-controllers-aux1.json`
+
 #### Disconnected Motor
 The Manual UI or Autonomous Ground Task (AGT) may indicate the following warning:
 
