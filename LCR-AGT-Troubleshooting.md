@@ -15,7 +15,12 @@ To troubleshoot:
 
 ## Path Oscillation in Rows
 
-If the LCR is not behaving as expected while inside a row, it is very likely the plan is mis-configred. Other times, rarely, its due to [Drive Train Faults](Lcr-Drivetrain-Troubleshooting) or [Sensor Faults](LCR-Sensor-Troubleshooting)
+If the LCR is not behaving as expected while inside a row, it is very likely the plan is mis-configred. Other times, rarely, it might be due to
+ - [Drive Train Faults](Lcr-Drivetrain-Troubleshooting)
+ - [Sensor Faults](LCR-Sensor-Troubleshooting)
+ - GPS antenna is not placed on top of axle, center of solar panel (got knocked out of its magnetic base)
+
+For configuration related causes
 
 - Carefully review task settings (implement width, set task speed lower) and parameter domain settings
 - Review [Guide 4](LCR-Autonomous-Ground-Task-Guide-Level-4) and [Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5#plan-design), section relating to structured row navigation
