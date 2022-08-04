@@ -30,12 +30,20 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 
 ### Wifi connected, UI not Loading
 #### Wifi connected, UI not Loading: Symptoms
+
 #### Wifi connected, UI not Loading: Fixes
+- Runtime may be syncing and rebuilding. You can wait ~2 minutes or SSH into the robot and tail the logs (`tail /var/log/syslog`) to see if it is rebuilding. 
+- The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
+- When connecting to the wifi network it may warn for you to "use this network as is" 
 
 ## LTE
 ### No LTE Connection
 #### No LTE Connection: Symptoms
-If a robot doesn't have an LTE connection the google maps images will not load in the telemetry/agt pages and the AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE).
+* If a robot doesn't have an LTE connection 
+  * The google maps images will not load in the telemetry/agt pages
+  * The AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE)
+  * The edge.directedmachines.com:8000 url may not work either
+
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi, SSH into the robot
@@ -47,16 +55,6 @@ If a robot doesn't have an LTE connection the google maps images will not load i
 * Reinstall the hotspot to ensure networking isset up correctly, 
   * SSH into the robot and run `~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh <HOTSPOT_NAME> <HOTSPOT_PASSWORD>` to reinstall the hotspot.
 * Could be related to bad USB peripherals.
-
-
-# Wiring faults
-
-Follow these steps to isolated wiring faults for low power electronics (CPU is off)
-(WIP)
-
-# User Interface Not Loading
-
-WIP
 
 # Charging State
 
