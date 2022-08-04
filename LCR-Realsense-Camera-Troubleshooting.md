@@ -25,13 +25,23 @@ The operator is expected to have SSH access to the robot, so they can log in and
  * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
  * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
 
+## Persistent "Obstacles Close" Warning / Corrupted Depth Image
+
+On occasion the camera FW fails to properly calibrate, or, the camera electronics are damaged (see sections below).
+To determine if the depth image is corrupted, use the depth image display in AGT, on a laptop (requires wide screen to display images), or, use the service input search, and load the casters-depth or front-depth images.
+
+ > Example corrupted depth image
+![depth-bad-init-3](https://user-images.githubusercontent.com/978440/182739902-19b937cc-af20-4a99-be55-ac163818c68c.jpeg)
+
+You can recover the images with a runtime restart, reboot or camera unplug/plug, but not if camera itself is damaged. See sections below for more details on determined camera state and mitigation actions
+
 ## Image frozen or missing
 
-## Camera not enumerated
+### Camera not enumerated
 
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera. Note: you may see additional devices if side USB cameras are installed. 
 
-### Missing Camera Device List
+#### Missing Camera Device List
 
 We use two cameras, each produces 6 video devices, for a total of 12.
 In the device listing below, note that only one camera, in the USB device tree usb2/2-1/2-1, is present.
@@ -50,7 +60,7 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video5 -> ../../devices/platform/scb/fd50
 
 ```
 
-### Camera Enumerated as USB2.0 mode (vs 3.0)
+#### Camera Enumerated as USB2.0 mode (vs 3.0)
 
 The device listing below has all video devices, for both axle and caster camera, but, one camera is enumerated as USB2.0.
 Properly enumerated cameras will be under the usb2 sub path. If they enumerate in reduced function mode (USB2.0 vs USB3.0) they will be under the usb1 subpath - /usb2/2-1/2-1:1.3/video4linux/
@@ -121,7 +131,6 @@ $ dmesg
 ```
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
-
 
 ## "Another user is active" Stuck in Manual UI
 
@@ -218,10 +227,10 @@ $dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
-## Image corrupted / "Obstacles Close" stuck in Manual UI
 
-Sometimes the cameras stop responding to USB commands, but they are otherwise un damaged. This manifests as missing video stream and the following kernel messages. This also manifests as frozen images or corrupted depth images.
-a power cycle usually gets the camera FW working again.
+### Frozen Images (sub case)
+In some cases we have seen the cameras enumerating on startup loading the color/depth for the axle/caster sides then not reporting anything afterwards. In this case please make sure the cables, USB Hubs, and ports are up to the most current versions and topology. Test the camera using the realsense-viewer to makes sure the firmware is up to date and that the cameras work. If the cause cannot be determined you may need to replace the camera.
+
 Relevant kernel logs:
 
 ```
@@ -231,8 +240,7 @@ $ dmesg
 [432426.840712] usb usb2-port1: unable to enumerate USB device"
 ```
 
-### Frozen Images (sub case)
-In some cases we have seen the cameras enumerating on startup loading the color/depth for the axle/caster sides then not reporting anything afterwards. In this case please make sure the cables, USB Hubs, and ports are up to the most current versions and topology. Test the camera using the realsense-viewer to makes sure the firmware is up to date and that the cameras work. If the cause cannot be determined you may need to replace the camera. 
+A camera unplug/plug can recover the cameras, if they are not damaged.
 
 # Camera Recovery
 
