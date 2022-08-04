@@ -8,6 +8,11 @@ This page describes various scenarios and warning messages that might occur duri
 
 Obstacle avoidance (O.A) path planner is a critical component of both manual and autonomous motion. Please review the [Obstacle Avoidance Guide](LCR-Obstacle-Avoidance-Guide) to better understand its behavior. Various warnings due to O.A are explained below.
 
+To troubleshoot:
+- Look at the obstacle avoidance stream to see where the obstacles are detected
+- Ensure there are no exclusion areas defined in the AGT plan
+- If no obvious obstacles are detected review the UI stream for the active depth sensor. Detected obstacles may be caused by a corrupted depth image, see: [LCR Realsense Camera Troubleshooting - Corrupted depth image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+
 ## AGT UI map will not load or loads in offline mode (blue markers/lines)
 - No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
 
@@ -28,10 +33,6 @@ This warning is displayed during an AGT work area where physical obstacles are i
 
 ## "Obstacles detected, path blocked"
 The depth sensor is reporting obstacles in the path. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
-
-Look at the obstacle avoidance stream to see where the obstacles are detected. If no obvious obstacles are detected review the UI stream for the active depth sensor. 
-
-This may be caused by a corrupted depth image, see: https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image
 
 ## "Obstacle avoidance fault, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
@@ -70,31 +71,46 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 
 ## Obstacles
 ### "Obstacle encountered, policy set to STOP, switching to idle"
-- Obstacle Encountered (STOP on obstacles policy)
-### "missing forward depth profile"
-### "depth sensor is idle"
-### "obstacle very close or depth sensor fault"
+- Obstacle Encountered (STOP on obstacles policy), review [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles) to troubleshoot why it stopped. 
+- Can switch the obstacle policy to "AVOID" in the [Task Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#task-settings) if stops occur too frequently. 
 
-Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+### "missing forward depth profile"
+No depth reading in the direction of motion, troubleshoot the camera in the direction of motion: [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
+
+### "depth sensor is idle"
+Depth sensor is turned off when idle to save power. This fault should clear on its own, otherwise troubleshoot the camera in the direction of motion: [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
+
+### "obstacle very close or depth sensor fault"
+Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
+
+### "path blocked, check depth sensors, obstacles in area"
+Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
 ### "near obstacles in the rear (of current FWD direction)"
-### "path blocked, check depth sensors, obstacles in area"
+Obstacles are present **opposite** the direction of motion (casters or axle FWD), or depth sensor for that direction has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
+
 ### "Disabled due to path blocked for 5 seconds"
-* Are you aligned with the row? Exclusion areas may be too close causing 0 velocity 
+Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
-- This is a warning that doesn't disable autonomy. Should start again on its own. 
+- This is a warning that pauses autonomy. Should start again on its own, otherwise debug the [GPS sensor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
+
 ### "Magnetic calibration required"
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### "Inertial (IMU) Sensor Fault"
+See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
+
 ### "Pose Estimation (GPS and/or IMU) Fault"
  - Generic catch all for pose-estimator issues. Rarely seen. 
 
 ## Electrical
 ### "power draw too low on AUX motor"
+
+
 ### "possible stall, current draw high on AUX motor"
+
 ### "drive motors stalling, adjust implement/attachment"
 
 ## Safety Feature
