@@ -27,7 +27,7 @@ UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](htt
 This warning is displayed during an AGT work area where physical obstacles are ignored. This is dangerous and should only be done in areas with no known obstacles. To get rid of the warning modify "avoid obstacles" to all in the [Work Area Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings). 
 
 ## "Obstacles detected, path blocked"
-The depth sensor is reporting obstacles in the path. See [motion-disabled-due-to-obstacles]
+The depth sensor is reporting obstacles in the path. See [Motion disabled due to obstacles]
 https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#motion-disabled-due-to-obstacles
 
 
