@@ -55,7 +55,30 @@ The O.A Point Cloud Visualization UI, accessed through an icon on bottom right o
 
  > <img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
 
+## Coordinate system
 
+The robot uses a left hand coordinate system, where the left thumb pointing up is the Y axis +, index finger pointing forward and parallel to ground is towardsZ+, middle finger points right, to X+
 
+If an obstacle appears to the right of center of the concentric circles, and towards the top of the image, then its to the front and right of the ** active direction of motion (Axle vs Casters FWD) **.
 
+## UI Controls
+
+Use the mouse or touch screen to rotate the visualization or zoom in / out.
+
+## Active Detection Region
+
+The green rectangle is the active region where obstacles will be considered:
+ * obstacle height min and max defines the height of the active region and its distance from the ground plan
+ * detection distance Z defines the length of the rectangle and how far the LCR will consider obstacles before making decisions
+ * detection distance X defines the width of the rectangle and how far to the left or right the LCR will consider obstacles
+
+## LCR plus implement Convex Hull
+
+The light brown rectangles represent the LCR frame and implement.
+
+> Please note the implement size: if it appears small, the Implement Width was not set properly in the AGT Settings, a critical parameter for safe navigation
+
+View of point cloud from the top, zoomed out. Note obstacle to right and front
+
+<img width="600" alt="Screen Shot 2022-08-03 at 8 32 07 PM" src="https://user-images.githubusercontent.com/978440/182757530-dc445772-7280-497e-9d44-4da1a65422a2.png">
 
