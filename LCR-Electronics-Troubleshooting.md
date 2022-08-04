@@ -28,9 +28,9 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 #### Wifi visible, can't connect: Fixes
 - Ensure the wifi signal strength is sufficient. Move device near the pi.
 
-### Wifi connected, can't connect to UI
-#### Wifi connected, can't connect to UI: Symptoms
-#### Wifi connected, can't connect to UI: Fixes
+### Wifi connected, UI not Loading
+#### Wifi connected, UI not Loading: Symptoms
+#### Wifi connected, UI not Loading: Fixes
 
 ## LTE
 ### No LTE Connection
