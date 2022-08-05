@@ -18,8 +18,16 @@ Image files can be copied over the local Wifi networked or the LTE network. Over
 
 #### Using the UI
 
-#### Over using the terminal
-The files can be directly copied to a PC using the `scp` command on linux.
+#### Using the Terminal
+- The files can be directly copied to a PC using the `scp` command on linux.
+- Recordings are stored on the robot in the folder `/var/local/xenon/8000/captures/navigation-topological-path-planners-default/`
+- They are organized in subfolders as `/<PLAN_NAME>/<WAYPOINT_NAME>` e.g., `/puppet/W1` for the plan "puppet" and waypoint "W1"
+
+To copy files off of an LCR:
+  1. Connect to the robot Wifi (preferred) or the LTE VPN. 
+  2. SSH into the robot and confirm which plan and waypoint folder you want to copy
+  2. Make a folder on your own computer to store the images
+  3. On your PC copy the files: e.g., `sudo scp pi@<ROBOT_IP>:/var/local/xenon/8000/captures/navigation-topological-path-planners-default/puppet/W1 ./`
 
 
 ### Viewing Image Captures
