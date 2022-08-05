@@ -12,7 +12,25 @@ Image Captures must be enabled in the AGT UI under individual plans by selecting
 Image captures are large files so they are not synced to the cloud over LTE but are saved locally on the robots for 1 day.
 
 ### Copying recordings from an LCR to a PC
+Image files can be copied over the local Wifi networked or the LTE network. Over Wifi there are no data charges, over LTE the cost is ~$2/hr assuming:
+- 1Hz depth and color image captures (~200 MB/hr)
+- $10/Gb for LTE data
+
+#### Using the UI
+
+#### Over using the terminal
+The files can be directly copied to a PC using the `scp` command on linux.
+
 
 ### Viewing Image Captures
 #### Locally on an LCR
+**WARNING* If doing this over LTE large data costs can occur (~$2 per hour of recordings loaded)
+1. Go to https://<ROBOT-IP> :8000/navigation/graphs/<plan-name> and enable recordings
+2. Click on a waypoint and the recordings when the robot was heading to that waypoint will be displayed.
+3. You can right-click on the color/depth images and open in a new tab to see them in full size. 
+4. Clicking on an image will open the .JSON data capture associated with that image. 
+
 #### Using a recordings folder
+1. Log into the Fleet UI and load the telemetry page for the robot
+
+Click on a waypoint and the recordings when the robot was heading to that waypoint will be displayed.
