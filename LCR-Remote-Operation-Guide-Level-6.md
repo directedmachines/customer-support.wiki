@@ -24,13 +24,19 @@ The files can be directly copied to a PC using the `scp` command on linux.
 
 ### Viewing Image Captures
 #### Locally on an LCR
-**WARNING* If doing this over LTE large data costs can occur (~$2 per hour of recordings loaded)
-1. Go to https://<ROBOT-IP> :8000/navigation/graphs/<plan-name> and enable recordings
+**WARNING** If doing this over LTE large data costs can occur (~$2 per hour of recordings loaded)
+1. Go to `https://<ROBOT_IP> :8000/navigation/graphs/<PLAN_NAME>` and enable recordings
 2. Click on a waypoint and the recordings when the robot was heading to that waypoint will be displayed.
 3. You can right-click on the color/depth images and open in a new tab to see them in full size. 
 4. Clicking on an image will open the .JSON data capture associated with that image. 
 
 #### Using a recordings folder
 1. Log into the Fleet UI and load the telemetry page for the robot
+2. Choose the active plan from the dropdown menu
+3. Click anywhere on the map to bring up the options window
+4. Drag a folder of the given waypoint name into the options window (e.g. W1) 
+5. The images will appear at the bottom of the screen.
+6. You can right-click on the color/depth images and open in a new tab to see them in full size. 
+7. Clicking on an image will open the .JSON data capture associated with that image. 
 
-Click on a waypoint and the recordings when the robot was heading to that waypoint will be displayed.
+Video Example Here: https://photos.app.goo.gl/snpJczRDXqoHpcgJA
