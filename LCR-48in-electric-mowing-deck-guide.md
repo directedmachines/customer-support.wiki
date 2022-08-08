@@ -55,6 +55,10 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 #### Move to Power Source
  * Park LCR next to power source where you can plug angle grinder into outlet
 
+#### Expose Mower Blades
+ * Option 1: Raise 3PT hitch so allow for access below mower deck
+ * Option 2: disconnect mower from LCR and lay it on it's back
+
 #### Sharpen Blades
  * Disk side up, use angle grinder to sharpen top of blade
 <img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
