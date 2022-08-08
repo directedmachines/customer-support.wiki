@@ -57,7 +57,7 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 #### Expose Mower Blades
  * Option 1: Raise 3PT hitch so allow for access below mower deck
- * Option 2: disconnect mower from LCR and lay it on it's back
+ * Option 2: Disconnect mower from LCR and lay it on it's back
 
 #### Sharpen Blades
  * Disk side up, use angle grinder to sharpen top of blade
