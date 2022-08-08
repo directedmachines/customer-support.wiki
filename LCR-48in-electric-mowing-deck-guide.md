@@ -3,7 +3,7 @@
 The LCR comes with an optional electric mowing deck, mounted on the 3PT hitch. This guide describes best practices and maintenance.
 
 # Safety
-Before Beginning any Mower related procedure/maintenance Follow the Safety Checklist
+Before beginning any mower related procedure/maintenance follow the Safety Checklist
 
 ## Safety Checklist
  * Estop the LCR
@@ -36,12 +36,15 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 <summary>Click here to expand instructions dropdown</summary>
 <br>
 
+#### Follow Safety Checklist Found Above!
 #### Don’t Remove Blade
  * Blade should remain on mower through this process 
 #### Use Protective Gear Found In Field Kit
  * Eye Protection
  * Ear Protection​
  * Gloves
+#### Clean Blade
+ * Clean Blade and area near it of grass dirt and other debris
 #### Install Disk Guard On Angle Grinder
 <img src="https://user-images.githubusercontent.com/80867566/182719854-679c8770-a742-4fa8-9f83-027801fec64e.jpg" height="300" alt="Disk Guard Image">
 
