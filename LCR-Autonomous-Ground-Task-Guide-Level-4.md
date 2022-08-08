@@ -93,6 +93,7 @@ To create a domain:
 1. A square shaped area will be positioned on the map. Click the area to select it then position it over the paths / work areas desired
 1. Adjust the area shape just like you would with work areas
 1. Click on the parameter domain area to modify parameters. Parameters are discussed in more detail in following sections
+1. Click on **"Commit Changes"** to save changes to domain and close the dialog
 
  > ![](https://user-images.githubusercontent.com/978440/160957813-7b5a9a04-b9de-428f-9dc9-505c4130c3c8.png)
 
