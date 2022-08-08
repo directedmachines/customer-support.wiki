@@ -58,7 +58,6 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 #### Sharpen Blades
  * Disk side up, use angle grinder to sharpen top of blade
 <img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
-<img src="https://user-images.githubusercontent.com/80867566/182720659-9b75a46c-8398-4e08-bb86-1ab09fe99d84.jpg" height="300" alt="Bottom Sharpening Image">
 
 #### Clean Spindles
  * Pull off grass tangled around spindle base
