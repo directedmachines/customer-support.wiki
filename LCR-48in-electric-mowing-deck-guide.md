@@ -2,6 +2,13 @@
 
 The LCR comes with an optional electric mowing deck, mounted on the 3PT hitch. This guide describes best practices and maintenance.
 
+# Safety
+Before Beginning any Mower related procedure/maintenance Follow the Safety Checklist
+
+## Safety Checklist
+ * Estop the LCR
+ * Unplug Aux1 Power (The Anderson connector that leads to the mower motor)
+
 # Maintenance
 
 The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, providing power to the three blades underneath. A tension pulley, with a spring and eye bolt, provides enough lateral force on the belt to prevent slipping.  Pay attention for wear on flat side such as scratches, fraying on the edges, as well as cracking between teeth or missing teeth on the pulley. Keep pulleys and belt, especially the drive pulley attached to the motor, clear of debris; clean off grass, sticks, dirt, and moisture using a brush, blower, or by hand.
@@ -29,9 +36,6 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 <summary>Click here to expand instructions dropdown</summary>
 <br>
 
-### Power Safety
- * Estop the LCR
- * Unplug Aux1 Power (The Anderson connector that leads to the mower motor)
 #### Don’t Remove Blade
  * Blade should remain on mower through this process 
 #### Use Protective Gear Found In Field Kit
