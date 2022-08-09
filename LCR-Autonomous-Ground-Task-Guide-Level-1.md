@@ -2,6 +2,7 @@
   * [Overview](#overview)
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
+  * [Best Practices](best-practices)
   * [Task and Work Area Settings](#Task-and-Work-Area-Specific-Settings)
   * [Task Settings](#task-settings)
   * [Work Area Settings](#work-area-settings)
