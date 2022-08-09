@@ -8,6 +8,7 @@
   * [Plan Design](#plan-design)
     * [Fixed solar rows](#fixed-solar-rows)
     * [Open Areas](#open-areas)
+  * [Remote Manual](#remote-manual)
   * [Media](#media)
     * [Solar rows](#solar-rows)
   
@@ -194,6 +195,10 @@ Open work areas can be any polygonal shape and size, but best practices follow t
   * Screenshot:
 ![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG) Here you can see a scenario in which the obstacles in front of the camera can make it believe the camera image is corrupted/unreliable.
 
+# Remote Manual
+  * There is a delay in movement, so operate it like NASA operating a remote craft. Do one second of thrust input, then see what the result is, then do another thrust input, then see what the result is.
+  * ALWAYS leave OA on when doing remote manual
+  * If connectivity is bad, and image not updating, use the point cloud visualization, assuming it is updating at 1Hz, to very slowly rotate / move robot, observing the cloud points
 
 # Telemetry
 At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
