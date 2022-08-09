@@ -199,6 +199,7 @@ Open work areas can be any polygonal shape and size, but best practices follow t
   * There is a delay in movement, so operate it like NASA operating a remote craft. Do one second of thrust input, then see what the result is, then do another thrust input, then see what the result is.
   * ALWAYS leave OA on when doing remote manual
   * If connectivity is bad, and image not updating, use the point cloud visualization, assuming it is updating at 1Hz, to very slowly rotate / move robot, observing the cloud points
+![Screenshot from 2022-08-09 10-46-56](https://user-images.githubusercontent.com/59752324/183734240-9567d392-df8c-48fa-ba5a-f65f41dd4951.png)
 
 # Telemetry
 At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
