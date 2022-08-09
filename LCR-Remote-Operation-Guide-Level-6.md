@@ -1,8 +1,6 @@
 # Reviewing Autonomous Task Recordings Using Telemetry Data and Image Captures
 ## Telemetry Data
-### On the LCR
-
-### From the cloud
+See the [LCR Telemetry Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Telemetry-Guide) for instructions on how to access time-series stats from the robots. Stats are published at 1Hz when the robot is active, or a 5 minute intervals otherwise. 
 
 ## Image Captures
 Image Captures must be enabled in the AGT UI under individual plans by selecting "Configure Auto Task" and setting the recording policy to "color thumbnails", "depth thumbnails", or "color and depth".  
