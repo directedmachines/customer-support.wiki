@@ -32,6 +32,12 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
 
+# Best Practices
+
+ * Keep work areas **simple**. Do not draw elaborate polygons, use simple shapes.
+ * Create small areas, connected together with paths. Every time you change a work area, you loose progress, so its best to have small, simple areas that can be modified independently
+ * Do not overlap areas with exclusion areas. Design work areas around obstacles and exclusion areas
+
 # Task and Work Area Specific Settings
 
 The autonomous ground task has global settings, referred to as "task settings" plus work area and path specific settings.
