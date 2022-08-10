@@ -1,6 +1,6 @@
 # Overview
 
-This is an advanced guide for trained field technicians.
+**WARNING:** This is an advanced guide for trained field technicians, do not attempt unless you have training or specific guidance from the Directed Machines support team (support@directedmachines.com).
 
 # Safety
  * Make sure robot e-stop is active
