@@ -16,10 +16,13 @@ Product Page: https://www.cytron.io/p-25amp-7v-58v-high-voltage-dc-motor-driver
 Manual: [MD25HV Datasheet.pdf](https://github.com/directedmachines/customer-support/files/9295140/MD25HV.Datasheet.pdf)
 
 ### If the issue is with rocker-switch control of the actuator
-* When you press the rocker switch do the red LEDs labeled "ma" and "mb" turn on?
-* Look for the red flashing "error lights" (flashing patterns outlined in [MD25HV Datasheet.pdf](https://github.com/directedmachines/customer-support/files/9295140/MD25HV.Datasheet.pdf)). If flashing, power cycle the motor controller (using the connector on newer models or by following the high current reset on older models.
-* If you have a multimeter you can set it in DC Voltage mode and check the voltage across the ma and mb terminals. 
-* Are the linear actuators on the 3pt hitch connected to the molex connectors on the motor controller?
+* Is the green/yellow PWR LED in the top right corner of the board on? (this is means the board is receiving power)
+* When you press the rocker switch do the red LEDs labeled MA" and "MB" turn on?
+* Check if "ERR" LED is flashing. If flashing, note which error state using the figure below. To recover from an error state the board must be power cycled. This can be done using the busbar connector on newer models or by following the [high current power cycle](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-HighCurrentPowerCycle.pdf) on older models.
+* Check the voltage across the MA and MB terminals using a multimeter, being careful not to short the leads. 
+* Are the linear actuator(s) on the 3PT hitch connected to the [Molex](https://user-images.githubusercontent.com/8184416/183977950-fbc3b0a4-3688-4933-93cc-8b46e9ba8b50.jpg) connector(s) on the motor controller?
+
+![Screenshot from 2022-08-10 10-19-46](https://user-images.githubusercontent.com/8184416/183976334-38f8e9d8-4157-47e9-b170-11f56f892533.png)
 
 ### If the issue is with software control of the actuator only
 * Check if the pico tray light is flashing
