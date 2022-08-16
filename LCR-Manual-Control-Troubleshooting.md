@@ -3,6 +3,9 @@
 This page describes diagnosing issues during [manual control](LCR-Manual-Control-Guide).
 
 # Warnings
+### "Obstacle Sensors powered down (IDLE)"
+Obstacle avoidance and the realsense camera sensors are in an idle state, not streaming images. When manual UI or AGT is active, the cameras and obstacle avoidance will normally be in an ACTIVE state. This false positive IDLE, can happen if the self monitoring task service has not started or is in stuck state. Contact a software developer (or send a support email).
+
 ### "Obstacles close"
 Obstacles within a given region or corrupted / frozen depth sensor images. See [Camera Troubleshooting - Corrupted Depth Image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
