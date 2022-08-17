@@ -56,6 +56,9 @@ This warning is displayed during an AGT work area where physical obstacles are i
 ## "Obstacles detected, path blocked"
 The depth sensor is reporting obstacles in the path. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
+## "failure applying bias"
+The LCR is inside a parameter domain that has been configured to apply a bias. Obstacle avoidance requires an object to be detected on the side of the bias, otherwise it disables motion. Move robot closer to structure meant for bias based autonomy.
+
 ## "Obstacle avoidance fault, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
 
