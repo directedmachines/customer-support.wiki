@@ -14,7 +14,8 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, providing power to the three blades underneath. A tension pulley, with a spring and eye bolt, provides enough lateral force on the belt to prevent slipping.  Pay attention for wear on flat side such as scratches, fraying on the edges, as well as cracking between teeth or missing teeth on the pulley. Keep pulleys and belt, especially the drive pulley attached to the motor, clear of debris; clean off grass, sticks, dirt, and moisture using a brush, blower, or by hand.
 
 ## Belt change
-
+### Belt Specs
+ * BX94 V Belt, Rubber, 5/8" x 97" OC
 ### Removal
  * take a photo or create a diagram to record the route of the belt. Note the direction of the teeth on the belt, and which pulleys the belts rests upon.
  * remove locknut on eyebolt attached to the motor bracket.
