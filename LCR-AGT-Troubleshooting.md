@@ -47,8 +47,11 @@ This is shown when first loading a plan, or after selecting "Clear route" on an 
 See Autonomous Task Guides for more information: https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot#operation
 
 # Warnings
-## "Communication error, refresh page"
+## "Communication error, reload page"
 UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity).
+
+## "Plan mismatch, reload page"
+UI has a plan loaded that does not match what the software runtime is using. This can happen when multiple users are using AGT, changing plans on the same robot. Only one user should be actively using AGT to edit or change plans, other users should observe only.
 
 ## "Danger:obstacle detection disabled in " + label
 This warning is displayed during an AGT work area where physical obstacles are ignored. This is dangerous and should only be done in areas with no known obstacles. To get rid of the warning modify "avoid obstacles" to all in the [Work Area Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings). 
@@ -95,9 +98,10 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 # Self Disable Causes
 
 ## Obstacles
-### "Obstacle encountered, policy set to STOP, switching to idle"
+### "Obstacle encountered, policy set to STOP/AVOID, switching to idle"
 - Obstacle Encountered (STOP on obstacles policy), review [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles) to troubleshoot why it stopped. 
-- Can switch the obstacle policy to "AVOID" in the [Task Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#task-settings) if stops occur too frequently. 
+- If the obstacle is in the direction of motion, you can switch the obstacle policy to "AVOID" in the [Task Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#task-settings) if stops occur too frequently. Only do so if its safe and the obstacle is not a person or animal.
+- If the obstacle was encountered during a zero turn and it is closer than half the implement width distance from the active "forward" end of the LCR, it will cause autonomy to stop. This behavior can not be overridden but you can change the implement width in task settings.
 
 ### "missing forward depth profile"
 No depth reading in the direction of motion, troubleshoot the camera in the direction of motion: [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
@@ -176,6 +180,6 @@ The plan ID does not match the most recent plan ID from the cloud. Go to the AGT
 ### "completion threshold reached"
 This alert is sent when an autonomous task is completing a work area and it reaches the completion threshold. If the task stopped earlier than desired you can edit the work area setting "completion (%)" see: [LCR Autonomous Ground Task Guide Level 1 - Work area settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings)
 
-### "destination reached: W0"
+### "destination reached: W[0|1| ...]"
 This alert is sent when the destination waypoint is reached as expected.
 
