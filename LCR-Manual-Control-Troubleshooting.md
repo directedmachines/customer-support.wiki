@@ -9,6 +9,9 @@ Obstacle avoidance and the realsense camera sensors are in an idle state, not st
 ### "Obstacles close"
 Obstacles within a given region or corrupted / frozen depth sensor images. See [Camera Troubleshooting - Corrupted Depth Image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
+### "Obstacle Avoidance Bias enabled"
+See [failure to apply bias warning in AGT](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#failure-applying-bias)
+
 ### "Obstacles, Ignored, Caution!"
 Obstacle avoidance set to "ignore" instead of "avoid". **Note**: only disable obstacle avoidance in rare occasions
 
