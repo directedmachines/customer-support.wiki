@@ -11,7 +11,7 @@ Drive train failure will manifest in the following ways
 
  * LCR turns in place, even if instructed to translate forward
  * LCR does not move at all, no motion in reduction chains visible
- * LCR drive train makes loud noises
+ * LCR drive train makes loud noises (generally popping noises)
  * LCR drives erratically, has a strong bias for one side
  * Manual UI **Drive Disabled** indicator turns RED, even after toggling it off
 
