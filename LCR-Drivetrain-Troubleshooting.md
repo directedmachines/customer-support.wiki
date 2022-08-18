@@ -77,12 +77,12 @@ This can indicate misalignment. Another Potential sign of misalignment is loud p
 
 Here are images of the primary 50-2 chain with a bent / broken link, causing it to fall off the Shaft 1 (wheel 1.25" shaft) to Shaft 2
 
-> Note exposed sprockets, indicating a chain has fallen off
+ * Note exposed sprockets, indicating a chain has fallen off
 ![](https://user-images.githubusercontent.com/978440/181844511-c347a6bc-1f84-472c-a2c4-62f39e1a528c.jpg)
 ![](https://user-images.githubusercontent.com/978440/181844507-347f6a88-c37e-468f-8bf0-767c846c800b.jpg)
 ![](https://user-images.githubusercontent.com/978440/181844504-7ecc9110-4977-4ef8-b1e5-ed6022eeab09.jpg)
 
-> Note the damaged chain link
+ * Note the damaged chain link
 ![](https://user-images.githubusercontent.com/978440/181844512-c6e69156-55cc-489f-aa89-d53bd84577e7.jpg)
 
 </pre>
