@@ -98,9 +98,11 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 # Self Disable Causes
 
 ## Obstacles
-### "Obstacle encountered, policy set to STOP/AVOID, switching to idle"
-- Obstacle Encountered (STOP on obstacles policy), review [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles) to troubleshoot why it stopped. 
+### "Obstacle encountered, policy set to STOP, switching to idle"
+- review [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles) to troubleshoot why it stopped. 
 - If the obstacle is in the direction of motion, you can switch the obstacle policy to "AVOID" in the [Task Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#task-settings) if stops occur too frequently. Only do so if its safe and the obstacle is not a person or animal.
+
+### "Obstacle encountered during rotation"
 - If the obstacle was encountered during a zero turn and it is closer than half the implement width distance from the active "forward" end of the LCR, it will cause autonomy to stop. This behavior can not be overridden but you can change the implement width in task settings.
 
 ### "missing forward depth profile"
