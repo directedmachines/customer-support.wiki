@@ -70,7 +70,11 @@ Any of the chains can break, usually it is just a master link that has fallen of
 
 This can indicate misalignment. Another Potential sign of misalignment is loud popping noises. [Technical Bulletin 9 (TB9)](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins#overview) shows instructions to upgrade Shaft Two for better alignment  
 
-## Example
+## Example: Popped Chain Photos
+<details>
+<summary>Click here for photos</summary>
+<br>
+
 Here are images of the primary 50-2 chain with a bent / broken link, causing it to fall off the Shaft 1 (wheel 1.25" shaft) to Shaft 2
 
 > Note exposed sprockets, indicating a chain has fallen off
@@ -81,7 +85,8 @@ Here are images of the primary 50-2 chain with a bent / broken link, causing it 
 > Note the damaged chain link
 ![](https://user-images.githubusercontent.com/978440/181844512-c6e69156-55cc-489f-aa89-d53bd84577e7.jpg)
 
-
+</pre>
+</details>
 
 ## Electrical
 
