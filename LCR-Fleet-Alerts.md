@@ -1,6 +1,6 @@
 ## Overview
 Email alerts are sent from: "[fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)" with the subject
-"message from LCR24ZS0-646486273f08d12fe"
+"message from LCR24ZS0-xxxxxxxxxxxxxx"
 
 ## General Alerts
 ### Active
@@ -16,6 +16,12 @@ The following charge-level alerts are sent when different thresholds are reached
 When the code branch is mismatched the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
 
 If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost. 
+
+### Large delta (1800 s) since last sample, self monitoring possibly stuck
+
+Some false positives are possible with this alert, its general purpose is to prompt some careful examination of the robot software runtime state. Some possible causes:
+ * The robot might have been disconnected from the internet / cell network and just synchronized time. Alert can be ignored after operator verifies robot state
+ * The CAP runtime is no longer updating state in critical services such as the self monitoring task service. Software team member should check the statistics (/stats) JSON of the self-mon service and see if maintenance stat version is incrementing. If not, they need to check the maint. stat counter at other key services, such as pose-estimators/default, navigators/default and determine if periodic updates happened around the same time. The runtime logs should be captured along with syslog and kernel logs and added to an issue tracking "stuck" runtime occurances
 
 ## Hardware Issues
 
