@@ -55,8 +55,6 @@ If a robot doesn't have an LTE connection
 * Directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
   * When connected by ethernet can log into the modem at 192.168.8.1 and check the settings are correct (follow instructions for _#003737 - DM (A) Advanced Cellular Connectivity Kit_)
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up.
-* Reinstall the hotspot to ensure networking isset up correctly, 
-  * SSH into the robot and run `~/dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh <HOTSPOT_NAME> <HOTSPOT_PASSWORD>` to reinstall the hotspot.
 * Could be related to bad USB peripherals.
 
 # Charging State
