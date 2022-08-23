@@ -51,9 +51,13 @@ If a robot doesn't have an LTE connection
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi, SSH into the robot
   * Run `ping github.com` from command line to test connectivity
+    * If you can ping github.com, it means connectivity has been restored and you should **restart** the CAP runtime and reload the AGT UI.
   * Ensure eth0 IP is 192.168.1.100 when running `ifconfig`
 * Directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
   * When connected by ethernet can log into the modem at 192.168.8.1 and check the settings are correct (follow instructions for _#003737 - DM (A) Advanced Cellular Connectivity Kit_)
+
+Before taking any further actions contact a software team member on slack and ask for advice.
+
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up.
 * Could be related to bad USB peripherals.
 
