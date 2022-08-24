@@ -50,8 +50,11 @@ See Autonomous Task Guides for more information: https://github.com/directedmach
 ## "Communication error, reload page"
 UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity).
 
-## "Plan mismatch, reload page"
+## "Plan mismatch, reload page" or "Invalid version"
 UI has a plan loaded that does not match what the software runtime is using. This can happen when multiple users are using AGT, changing plans on the same robot. Only one user should be actively using AGT to edit or change plans, other users should observe only.
+
+## "invalid initial position: move closer to a work area corner"
+When creating or modifying a work area, the LCR must be close to one of the corners (vertices) of the polygon, for work area autonomy to start.
 
 ## "Danger:obstacle detection disabled in " + label
 This warning is displayed during an AGT work area where physical obstacles are ignored. This is dangerous and should only be done in areas with no known obstacles. To get rid of the warning modify "avoid obstacles" to all in the [Work Area Settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings). 
