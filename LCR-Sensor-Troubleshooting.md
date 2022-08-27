@@ -2,6 +2,19 @@
 
 This page helps with narrowing down sensor faults. It covers advanced topics that require knowledge of basic linux commands.
 
+## SSH Access
+
+Troubleshooting may require a connection to the robot operating system through SSH (secure shell). Steps to establish an SSH connection
+
+ 1. Connect a PC to the robot WiFi
+ 1. Open a terminal on the PC side (Linux or Mac OSX, windows requires a PuTTY terminal)
+ 1. In the terminal window
+  1. `ping edge.directedmachines.com`
+  1. if the ping is not successful, try ping with either 192.168.8.100 or 192.168.50.10 as the IP address
+  1. select the IP address that worked
+  1. `ssh pi@<ipaddress>`
+ 1. you will be prompted for a password. The password will either be given to you by the software team, or, your PC will have a private key file that enables it to connect without password
+
 # Realsense Cameras
 
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
