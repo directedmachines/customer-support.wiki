@@ -101,6 +101,8 @@ Specifically, do the following steps **before** remote operation
 
 With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
+<img width="720" alt="Screen Shot 2022-08-28 at 3 59 26 PM" src="https://user-images.githubusercontent.com/978440/187098066-f2c1eb76-0623-4d05-a1da-19f6876fc9a3.png">
+
 ### Turning with A + D keys
 When you press one of the turn suggestions keys, a green rectangle will appear in the UI, indicating which way the robot is going to turn.
  * To turn the robot **left**, by 10 degrees, press **once** the "A" key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
@@ -117,13 +119,17 @@ To translate, for a short fixed interval or while key is pressed
 
 you can have an active heading (have previously pressed the W/D keys) while also translating. The robot will attempt to maintain the active heading while it translates.
 
+## Cancelling active heading
+
+Press the SPACEBAR key at anytime to cancel heading selection. The green rectangle will no longer be displayed
+
 ### Translation with mouse joystick + keyboard
 
 If you use the mouse + joystick to move the robot while the green indicator is active, the robot will attempt to stay centered on the desired orientation, allowing you to drive towards a goal in the horizon without relying on the mouse for turning.
 
 ## Media
 
-Please see the following [video](https://photos.app.goo.gl/dLSA9eM8hQwMRVkY9) for an example of in place turning and translation while a heading has been selected
+Please see the following [video](https://photos.app.goo.gl/Tt1HcWs7oTaueXw76) for an example of in place turning and translation while a heading has been selected
 
 # Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
