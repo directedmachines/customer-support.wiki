@@ -53,6 +53,10 @@ UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](htt
 ## "Plan mismatch, reload page" or "Invalid version"
 UI has a plan loaded that does not match what the software runtime is using. This can happen when multiple users are using AGT, changing plans on the same robot. Only one user should be actively using AGT to edit or change plans, other users should observe only.
 
+## "Too far from nearest path or waypoint (xx m)"
+
+The LCR is too far from a known path or WP and the user must either expand the plan, adding a WP and path to the LCR's current location, then attempt autonomy, or the user must drive the LCR closer using manual control.
+
 ## "invalid initial position: move closer to a work area corner"
 When creating or modifying a work area, the LCR must be close to one of the corners (vertices) of the polygon, for work area autonomy to start.
 
