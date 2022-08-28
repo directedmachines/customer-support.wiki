@@ -44,13 +44,19 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 The autonomous ground task has global settings, referred to as "task settings" plus work area and path specific settings.
 
 ## Task Settings
-<img src="https://user-images.githubusercontent.com/978440/128619455-1781149b-2e91-44c9-ba4d-20b3ab3bf5a3.png" width="300" align="right">
 
 The task settings are accessible by touching the **Edit** button, then touching the **Configure Task** button
- > Axle FWD vs Casters FWD - Determine if the robot will move axle forward (lead with the driven wheels or tracks) or casters forward (lead with the See Saw caster bar)  
- > **Implement Width** - Set the **implement width** slide to match the physical implement width, for example, 
+ * Axle FWD vs Casters FWD (robot UI only, not in cloud) - Determines if the robot will move axle forward (lead with the driven wheels or tracks) or casters forward (lead with the See Saw caster bar)  
+ * **Implement Width** - Set the **implement width** slide to match the physical implement width, for example, 
 the mowing deck width  
- > **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks, equivalent of 2 MPH  
+ * **Task Speed** - The LCR has a max speed of 4 meters / second or about 10 miles / hours. We strongly recommend you use a task speed of 0.2 (20%) or less for almost all tasks, equivalent of 2 MPH  
+
+### Disabled parameters
+
+If a slider appears gray, you need to touch the slider drag circle (towards the top) to enable the slider:
+
+<img width="306" alt="Screen Shot 2022-08-27 at 7 46 24 PM" src="https://user-images.githubusercontent.com/978440/187055327-49630069-7fd5-4c76-9f48-f405b120203f.png">
+
 
 <br clear="right"/>
 
