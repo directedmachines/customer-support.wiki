@@ -94,20 +94,36 @@ Specifically, do the following steps **before** remote operation
  * Keyboard control uses the magnetic orientation sensor so verify heading indicator (compass icon in upper right) is stable and pointing in the expected orientation (see check list in Guide 5, mentioned above)
  * If internet connection is unreliable, do not operate the robot
 
+
+ > It is **strongly** recommended obstacle avoidance is always enabled when translating or rotating 
+
 ## Keyboard control
 
-With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete turn suggestions to the robot.
+With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
+### Turning with A + D keys
 When you press one of the turn suggestions keys, a green rectangle will appear in the UI, indicating which way the robot is going to turn.
  * To turn the robot **left**, by 10 degrees, press **once** the "A" key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
  * To turn the robot **right**, by 10 degrees, press **once** the "D" key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
 
-The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn key again, to attempt more rotation.
+The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn key again to attempt more rotation.
+
+### Translating with W + S keys
+
+To translate, for a short fixed interval or while key is pressed
+ * press the W key for forward motion
+ * press the S key for reverse motion
+ * let go of a key to stop translation within one second of pressing
+
+you can have an active heading (have previously pressed the W/D keys) while also translating. The robot will attempt to maintain the active heading while it translates.
+
+### Translation with mouse joystick + keyboard
 
 If you use the mouse + joystick to move the robot while the green indicator is active, the robot will attempt to stay centered on the desired orientation, allowing you to drive towards a goal in the horizon without relying on the mouse for turning.
 
-Please see the following [video](https://photos.app.goo.gl/dLSA9eM8hQwMRVkY9) for an example of in place turning and translation while a heading has been selected
+## Media
 
+Please see the following [video](https://photos.app.goo.gl/dLSA9eM8hQwMRVkY9) for an example of in place turning and translation while a heading has been selected
 
 # Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
