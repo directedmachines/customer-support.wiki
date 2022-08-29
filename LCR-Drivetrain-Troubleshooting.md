@@ -52,7 +52,7 @@ Always use Manual UI to narrow drive train failure, since you have direct contro
  * Load Manual UI. If Manual UI does not load, or, WiFi signal is not found, read (Electronics Troubleshooting)[LCR-Electronics-Troubleshooting)
  * Check for warnings (yellow text) or errors (red text). If you see the "obstacles ignored" warning, that is ok (see below). If you see anything else, read [Manual UI Troubleshooting](LCR-Manual-Control-Troubleshooting)
  * Disable Obstacle Avoidance in Manual UI Settings
- * Using the joystick, carefully attempt to drive the robot forward. Check for any new warnings. If the robot does not move, proceed to next section
+ * Using the UI joystick, carefully attempt to drive the robot forward. Check for any new warnings. If the robot does not move, proceed to next section
 
 ## Electro-Mechanical
 
@@ -94,7 +94,7 @@ The drive (and AUX) motors are connected to the DM Motor controllers inside the 
 
  * Battery is too low - In this case Manual UI would have indicated a Low Power warning and battery indicator would show a depleted state
  * A cable has come loose either inside the HCE tray or between the tray and the motor leads
- * A 
+ * Motor controller is overheating or reaching fault state due to over current - check email alerts for the robot.
  * The motor controller firmware or the USB driver is in a bad state. 
  * The motor itself is damaged
 
@@ -102,6 +102,19 @@ Before doing any electrical diagnostics:
 
  * Turn OFF motor disconnect switch on side of robot
  * Press E-Stop
+
+### Motor controller faults
+
+The motor controller service will send alerts when the MC reports faults through FW and serial connection.
+Details on MC protocol and faults found in the [firmware wiki](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports).
+The major faults reported through email alerts are
+* Over-current (mask 1544 decimal) - Controller is using maximum current. Can happen on AUX (mower) when the blades stall, or on drive wheel controllers when robot stalls (wheels have traction but robot can not move). Autonomy will stop on its own on stall.
+* Temperature - Pay attention to the alert and look for temperatures close to 80C. If temperatures are close to 80C, stop using the robot, give it 10 minutes to cool off
+
+Example report email:
+![Screenshot from 2022-08-29 16-31-24](https://user-images.githubusercontent.com/978440/187316473-5751dcbf-bbd9-4508-8706-9797a627bf62.png)
+
+
 
 ### Software/Firmware
 If it is an issue with the motor controller you can add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service. 
