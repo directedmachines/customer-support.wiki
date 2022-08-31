@@ -7,6 +7,7 @@
     * [Post Checklist](#post-checklist)
   * [Plan Design](#plan-design)
     * [Fixed solar rows](#fixed-solar-rows)
+    * [Tracked solar rows](#tracked-solar-rows)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
   * [Media](#media)
@@ -175,6 +176,24 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm
+
+## Tracked solar rows
+
+Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sesnor settings do not detect any obstacles, when robot is centered and in between one set of posts.
+
+The solution is to have the depth sensor active region contain more of the sky so we see the panels **above** the robot.
+
+### Depth camera settings
+
+Navigate to the realsense-camera-casters-depth (and front-depth) UI
+* Set the top of the active region to 30% (so we see more of the sky)
+
+### Parameter domain settings
+
+* set X detection distance to 4000mm
+* set Z detection distance to 6000mm
+* set max obstacle height mm to 1500mm
+* set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
 
 ## Open Areas
 
