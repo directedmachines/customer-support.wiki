@@ -1,3 +1,6 @@
+# Safety
+Whenever working on reductions, always start by **Engaging the Estop**, and **Turn Off Motor the Power Switch** (Large Yellow Switch on side of LCR frame)
+
 # Overview
 This page describes the diagnostic process for the drive train (wheel motors) plus mitigation / correction guidance.
 
