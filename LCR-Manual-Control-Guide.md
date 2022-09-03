@@ -26,7 +26,19 @@ The manual control user interface allows you to directly control your LCR using 
 
 # Loading the Navigation Page
 
-_Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
+## Web browser
+If you are using your own phone or a PC,
+
+ * Connect to robot WiFi
+ * Launch a Web Browser (Chrome or Safari)
+ * type this URL in the address bar and press ENTER: http://edge.directedmachines.com:8000
+ * Login, then touch /click the Gamepad icon on Bottom left of the screen
+
+## Provisioned Phone associated with LCR
+Touch the Icon for Manual UI in the center of home screen. This will launch a web browser with the Manual UI.
+
+## Gamepad Icon
+From any other UI page _Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
 ***
 ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
