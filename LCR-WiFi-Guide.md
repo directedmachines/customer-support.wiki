@@ -26,24 +26,18 @@ Alternatively, you can _manually_ connect your phone to the LCR's WiFi. _Go to_ 
 
 ## User Interface / Web Browser
 
-There are two ways to launch the LCR user interface:
-#### 1. **QR Code Scan** <br>
-   * _Scan_ this image into your your phone's photo app (Apple phones) or a QR Scanner app (Android): <br>
-    ![QR image](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/QR-NavigationUI.png) <br>
-   * _Accept_ the prompt to to open a web browser (Safari on Apple devices, Chrome on Android). <br><br>
-    ![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBrowserQR.PNG) <br><br>
-   <!-- @Dan this is an iPhone picture that should be replaced b/c we are giving Android devices  -->
-#### 2. **Type It In**
-  Alternatively, _open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
+_open_ your phone's web browser and _type_ **edge.directedmachines.com:8000** in the address bar.
 
 # Troubleshooting
 
 # No Internet Connectivity
 If the robot is not connected to the internet, please use the following address to your web browser, to get to the robot dashboard:
 
- > http://192.168.50.10:8000
+ > http://192.168.8.100:8000
 
 You will see black page but the Gamepad (Manual Control) icon will be at the bottom of your screen. Touch that to go to manual control.
+
+Please refer to the [connectivity troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity) section for more detailed instructions
 
 ## Android phones
 
