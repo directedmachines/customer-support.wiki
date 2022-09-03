@@ -93,6 +93,9 @@ Here are images of the primary 50-2 chain with a bent / broken link, causing it 
 </pre>
 </details>
 
+## Motor Replacement
+ME1602 Motor Replacement [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/ERwCszvMQ7tAnL_-ECXFw4wBMxAjvJ2rYTzbACkzU6f6mQ?e=RSrG0H)
+
 ## Electrical
 
 The drive (and AUX) motors are connected to the DM Motor controllers inside the high current electronics tray (HCE tray). The following will cause drive train problems or complete lack of motion:
