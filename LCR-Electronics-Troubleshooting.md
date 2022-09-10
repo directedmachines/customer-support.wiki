@@ -64,6 +64,19 @@ Before taking any further actions contact a software team member on slack and as
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up.
 * Could be related to bad USB peripherals.
 
+# Speakers
+
+The speakers emit a tone when autonomy is about to start. If no sound is heard,
+
+ * check that both the USB tail is connected to the 7 port hub (its the power supply for the speakers) and the 3.5mm audio male connector is inserted all the way into the PI audio port
+ * the sound properties Java runtime file has proper permissions
+
+The sound properties file is normally configured during auto provisioning but it can be made writable using these steps
+
+ 1. SSH into the robot
+ 1. change permissions using this command: `sudo chmod 777 /etc/java-8-openjdk/sound.properties`
+ 1. restart CAP runtime
+
 # Charging State
 
 The telemetry details page on a robot provides metrics relating to solar and AC charging input.
