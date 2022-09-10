@@ -2,6 +2,32 @@
 
 This page describes diagnosing issues during [manual control](LCR-Manual-Control-Guide).
 
+# Erratic behavior (stop / start)
+
+If control of the robot through Manual UI is erratic, the most common cause is poor WiFi connection between robot and controlling device (Phone).
+
+ * Turn off phone WiFi. Wait a few seconds, turn back on and connect to robot SSID
+ * Determine if erratic behavior stops if you are controlling from caster side vs axle side. WiFi antenna is mounted on the axle side, by the 3PT hitch
+
+To confirm it is WiFi related, SSH into robot and display logs
+
+ > tail -f /var/log/syslog
+
+You might see the following logs:
+
+`
+Sep 10 07:54:09 LCR24ZS0-703442644098d7215 runLoop.sh[10990]: [1405][S][2022-09-10T14:54:09.673Z][11][8000][exceptionCaught][Listener channel exception: Connection reset by peer]
+Sep 10 07:54:09 LCR24ZS0-703442644098d7215 runLoop.sh[10990]: [1407][S][2022-09-10T14:54:09.677Z][102][8000][exceptionCaught][Listener channel exception: Connection reset by peer]
+`
+
+Connection resets indicate an unstable connection.
+
+Further diagnosis requires the robot to be e-stopped.
+
+ * Press e-stop
+ * Open solar panel and tray cover
+ * Very carefully, check SMA connections between Modem (black box by right corner, axle side, inside tray) and extension cable to wifi antenna inside cable gland
+
 # Warnings
 ### "Obstacle Sensors powered down (IDLE)"
 Obstacle avoidance and the realsense camera sensors are in an idle state, not streaming images. When manual UI or AGT is active, the cameras and obstacle avoidance will normally be in an ACTIVE state. This false positive IDLE, can happen if the self monitoring task service has not started or is in stuck state. Contact a software developer (or send a support email).
