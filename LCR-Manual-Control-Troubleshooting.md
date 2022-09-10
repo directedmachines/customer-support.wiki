@@ -49,4 +49,10 @@ If the fault won't clear follow the e-stop troubleshooting instructions here: [E
 ### "Another user is active: Linux armv8l:1659531773256"
 The warning displays when multiple users are active (the listed OS and ID following the ':' depends on the user's computer). Ensure that multiple browser tabs, phones, computers, or remote SSH connections are not active. If the issue persists it could be due to USB instability, see [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
 
+### "LEFT|RIGHT|AUX1 Disconnected"
+
+The motor controllers communicate with USB to the CPU and USB enumeration failed. Possible causes:
+ * USB cable from MC to HUB not plugged in or damaged
+ * USB hub is damaged due to ground loop. No USB peripherals are enumerating. See [Drive Train Electronics Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Lcr-Drivetrain-Troubleshooting#motor-controller-faults
+
 # AUX Operation
