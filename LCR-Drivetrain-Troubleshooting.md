@@ -25,6 +25,7 @@ The drive train can fail due to one of three major components:
  1. Switch State (E-Stop, Motor Disconnect)
  1. Software
  1. High Current Electronics (Faulty E-Stop circuit, Motor Controllers, Battery and Cabling)
+ 1. Data connections / USB
  1. Electro-Mechanical (Motors, Reductions)
  
 The first step is to determine which of the components is causing the failure.
@@ -125,22 +126,28 @@ Example report email:
 
 
 
-### Software/Firmware
+## Software/Firmware
 If it is an issue with the motor controller you can add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service. 
 
-#### Potential Fixes
+### Potential Fixes
 1. Restarting the CAP runtime 
 2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
 3. Rebooting the robot 
 4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/ground-utility-robot/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed. 
 5. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
 
-### Wiring
+## Wiring
 
-#### Motor controller not plugged in to correct USB port
+### Motor controller not plugged in to correct USB port
 If the motor controller is not found in CAP, it may be plugged into the incorrect port. SSH into the robot and list the ports using `ls -al /dev/serial/by-id` and compare with the "portName" or "altPortName" in the motor controller .json files. 
 * L/R Motors: `actuators-dcentralized-motor-controllers-default.json`
 * AUX Motor: `actuators-dcentralized-motor-controllers-aux1.json`
+
+### USB faults
+
+If Manual UI is indicating that the LEFT or RIGHT or AUX1 or all of them are disconnected, the USB hub us likely damaged.
+SSH into the robot, display kernel messages and look for USB errors activate or enumerating ports. Please review sensor troubleshooting and SSH pages for more details on kernel message diagnosis
+
 
 #### Disconnected Motor
 The Manual UI or Autonomous Ground Task (AGT) may indicate the following warning:
