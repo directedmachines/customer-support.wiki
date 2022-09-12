@@ -203,7 +203,7 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 ### Parameter domain settings
 
 * Axle AUX power to 64% in this case, but adjust based on the growth being mowed
-* set minSpatialAccuracyMM to 100mm (to enable GPS 2D localization while in rows)
+* set minSpatialAccuracyMM to 1000mm (to enable GPS 2D localization while in rows)
 * set heading error threshold degrees to 52
 * set obstacle detection limit (Z) to 9500mm
 * set obstacle detection limit (X) to 4200mm
