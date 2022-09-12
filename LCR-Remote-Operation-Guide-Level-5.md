@@ -7,6 +7,7 @@
     * [Post Checklist](#post-checklist)
   * [Plan Design](#plan-design)
     * [Fixed solar rows](#fixed-solar-rows)
+    * [Wide rows (nursery)](#wide-rows-(nursery))
     * [Tracked solar rows](#tracked-solar-rows)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
@@ -194,6 +195,21 @@ Navigate to the realsense-camera-casters-depth (and front-depth) UI
 * set Z detection distance to 6000mm
 * set max obstacle height mm to 1500mm
 * set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
+
+## Wide rows (nursery)
+
+Wide nursery rows are placed as such to give the trees room to grow. These sites will ideally be using a wide mower with trimmer extensions to do a single pass per row.
+
+### Parameter domain settings
+
+* Axle AUX power to 64% in this case, but adjust based on the growth being mowed
+* set minSpatialAccuracyMM to 100mm (to enable GPS 2D localization while in rows)
+* set heading error threshold degrees to 52
+* set obstacle detection limit (Z) to 9500mm
+* set obstacle detection limit (X) to 4200mm
+* set min obstacle height to 820mm
+* set max obstacle height to 1500mm
+* ensure 4 bias settings are off or set to 0
 
 ## Open Areas
 
