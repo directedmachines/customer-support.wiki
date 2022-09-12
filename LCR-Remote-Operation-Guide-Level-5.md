@@ -7,7 +7,7 @@
     * [Post Checklist](#post-checklist)
   * [Plan Design](#plan-design)
     * [Fixed solar rows](#fixed-solar-rows)
-    * [Wide rows (nursery)](#wide-rows-(nursery))
+    * [Wide rows (nursery)](#wide-rows-nursery)
     * [Tracked solar rows](#tracked-solar-rows)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
@@ -196,7 +196,7 @@ Navigate to the realsense-camera-casters-depth (and front-depth) UI
 * set max obstacle height mm to 1500mm
 * set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
 
-## Wide rows (nursery)
+## Wide rows nursery
 
 Wide nursery rows are placed as such to give the trees room to grow. These sites will ideally be using a wide mower with trimmer extensions to do a single pass per row.
 
