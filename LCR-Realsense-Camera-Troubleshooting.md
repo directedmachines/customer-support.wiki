@@ -13,6 +13,7 @@ Please see below for more detailed descriptions and mitigation
 # Root Causes
 
  * USB Cable to camera and to Raspberry PI is loose or damaged
+ * USB Hub or port is damaged or not compatible with camera
  * Camera connector is corroded or damaged
  * Camera internal electronics are corroded or damaged
  * Camera frame touches the aluminum mount. Camera must be electrically isolated from frame
@@ -83,6 +84,27 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video8 -> ../../devices/platform/scb/fd50
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video9 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.0/video4linux/video9
 
 ```
+Contact a software team member if the cameras in the list above have the 1-1/1-1.xx prefix and are **not** streaming images
+
+### Video Completion handler error
+
+It appears the kernel USBVideo stack gets in a bad state and while the cameras are enumerated, frames can not be acquired. The kernel (dmesg) would have lots of these messages
+
+```
+[249806.659207] uvcvideo: Non-zero status (-75) in video completion handler.
+[249806.659511] uvcvideo: Non-zero status (-75) in video completion handler.
+[249806.659824] uvcvideo: Non-zero status (-75) in video completion handler.
+[249806.660131] uvcvideo: Non-zero status (-75) in video completion handler.
+[249813.776957] uvcvideo: Non-zero status (-75) in video completion handler.
+[249813.777418] uvcvideo: Non-zero status (-75) in video completion handler.
+[249813.777791] uvcvideo: Non-zero status (-75) in video completion handler.
+[249813.778165] uvcvideo: Non-zero status (-75) in video completion handler.
+[249813.778540] uvcvideo: Non-zero status (-75) in video completion handler.
+
+```
+
+Please contact member of software team, then reboot, to recover the camera streams
+
 ### Bad Cable
 Using a laptop,
 * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
