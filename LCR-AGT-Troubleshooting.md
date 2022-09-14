@@ -47,6 +47,8 @@ This is shown when first loading a plan, or after selecting "Clear route" on an 
 See Autonomous Task Guides for more information: https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot#operation
 
 # Warnings
+Please search this page for the text seen on the AGT screen, to find the correct sub section
+
 ## "Communication error, reload page"
 UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity).
 
@@ -71,6 +73,24 @@ The LCR is inside a parameter domain that has been configured to apply a bias. O
 
 ## "Obstacle avoidance fault, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
+
+## "camera sensor not detecting a ground surface"
+
+Possible causes:
+ * The robot camera is pitched up, looking mostly at sky. As a safety feature, autonomy will stop
+ * Image is corrupted, likely camera failed to calibrate due to being blinded by direct sunlight
+
+### Mitigation
+
+#### camera looking at sky
+In Manual UI, check if robot is indeed pitched up, simply drive forward until we see ground again.
+Below are examples of robot looking mostly at sky
+![front-depth-pitch-up](https://user-images.githubusercontent.com/978440/190197388-e8d6a047-96b5-40d8-a727-77d9aa11ad83.jpeg)
+![front-color-pitch-up](https://user-images.githubusercontent.com/978440/190197410-86e9b7fe-9398-4f00-ac6b-2fa45328214c.jpeg)
+
+### camera depth image corrupted
+Navigate to point cloud UI and check the depth image. If it appears corrupted, and robot was facing the sun, move robot so its orientation faces away from sun, restart runtime. After restart, verify depth image.
+If the navigation path is aligned with sun and sun is low in horizon, the depth camera sensor might continue having this issue and it will need to be delayed until illumination conditions change.
 
 ## "Fault detected, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
@@ -153,7 +173,7 @@ This alert is sent when the AUX is enabled and the current draw is too high. It 
 ### "drive motors stalling, adjust implement/attachment"
 This alert is sent when there is large current draw on the drive motors when turning. It is usually caused by the implement being too low to the ground and getting stuck. Raise the implement and resume autonomy. 
 
-## Safety Feature
+## Safety Features
 ### "Large heading error, switching to IDLE"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
  * LCR was not aligned with path when autonomy started
@@ -172,7 +192,7 @@ The LCR is below 20% power. When in low-power mode the robot can drive but it wi
 ### "web client idle for too long"
 This happens when the state variable 'clientIdleThresholdMicros' is set in the 'navigation-autonomous-ground-tasks-default.json' and the AGT UI page has been idle for too long. This is a useful safety feature to auto-disable supervised autonomy if there is a spotty LTE connection.  
 
-## Issue with Plan
+## Issues with Plan
 ### "Invalid plan (at least one waypoint not connected)"
 All waypoints and work areas must be connected for a path to be valid see: [LCR Autonomous Ground Task Guide Level 3](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3)
 
