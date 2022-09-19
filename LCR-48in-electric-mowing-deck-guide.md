@@ -74,4 +74,8 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 </details>
 
 # Troubleshooting
+## Mower auto disables when clicked in the manual ui
+* Ensure the LCR is enabled in the manual ui
+* SSH into the LCR and check for stale host-specific override files for actuators-navigators-default
+
 
