@@ -22,6 +22,9 @@ If this happened suddenly without explanation it could be caused by data corrupt
 Some false positives are possible with this alert, its general purpose is to prompt some careful examination of the robot software runtime state. Some possible causes:
  * The robot might have been disconnected from the internet / cell network and just synchronized time. Alert can be ignored after operator verifies robot state
  * The CAP runtime is no longer updating state in critical services such as the self monitoring task service. Software team member should check the statistics (/stats) JSON of the self-mon service and see if maintenance stat version is incrementing. If not, they need to check the maint. stat counter at other key services, such as pose-estimators/default, navigators/default and determine if periodic updates happened around the same time. The runtime logs should be captured along with syslog and kernel logs and added to an issue tracking "stuck" runtime occurances
+ * The host specific (override) JSON file is corrupt. SSH into robot
+  * delete file: dCentralizedSystems/ground-utility-robot/config/mgmt-self-monitoring-task-default.<ROBOT-ID>.json
+  * restart CAP runtime
 
 ## Hardware Issues
 
