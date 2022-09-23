@@ -69,9 +69,13 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 #### Sharpen Blades
  * Disk side up, use angle grinder to sharpen top of blade
-<img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image"> 
+ * Note: Ideally we are trying to achieve a 30-35 degree angle from the plane of the spindle/mower deck.
+ * You want to use a consistent angle and never round the sharpened cutting part of the blade.
+ * Ideally, control your grinder so that sparks are flying in the direction the sharp edge is pointing (note that this changes as you use different quadrants of the angle grinder, so try to be consistent)
+<img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEV_h9DcTgRZfXN9abaQ4XTn80n1IKv2Fpn6VnEpB75YXTMnjsZUcaN9LLMHiRXddy6wdXqQyOOB4sYj7BHgA-6xdsnIuPHpGp3UVaOZKGDoOq68tHVRuvCqd6Ws9qhGpJBln2Rjw4-z1TOGcYAScSh0AA)
+
 
 #### Clean Spindles
  * Pull off grass tangled around spindle base
@@ -85,7 +89,7 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 # Troubleshooting
 ## SAFETY
 - keep clear of mower while troubleshooting
-- If you need to get close or inspect parts of mower you MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide/_edit#safety) at top of page to deactivate mower
+- If you need to get close or inspect parts of mower you MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
 - Turn motor disconnect switch to OFF so you can test aux without robot moving
 - Once safe protocol and conditions are established, you may proceed
 
@@ -99,7 +103,7 @@ Check the following from the Drive Train Troubleshooting Page:
 ## Mower Mechanics
 - check if motor is spinning but spindle is not
 - tension on all belts good
-- jammed spindles or dull blades [see above](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide/_edit#blade-sharpening-and-spindle-clearing)
+- jammed spindles or dull blades [see above](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#blade-sharpening-and-spindle-clearing)
 
 ## Mower auto disables when clicked in the manual ui
 * Ensure the LCR is enabled in the manual ui
