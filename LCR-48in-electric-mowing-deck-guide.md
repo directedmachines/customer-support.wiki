@@ -7,10 +7,10 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 
 ## Safety Checklist
 - LCR in position, deck at desired height (no deck removal for procedures on this page)
-- E-Stop the LCR
-- Switch motor disconnect switch to off
-- Unplug mower motor from external tray Anderson connector "Aux1"
-- Unplug 2x actuator molex
+- E-Stop the LCR (to disallow manual activation of drive or mower)
+- Switch motor disconnect switch to off (to ensure LCR cannot drive)
+- Unplug mower motor from external tray Anderson connector "Aux1" (to ensure mower cannot spin)
+- Unplug 2x actuator molex (to ensure hitch cannot raise or lower)
 
 # Maintenance
 
@@ -83,6 +83,24 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 </details>
 
 # Troubleshooting
+## SAFETY
+- keep clear of mower while troubleshooting
+- If you need to get close or inspect parts of mower you MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide/_edit#safety) at top of page to deactivate mower
+- Turn motor disconnect switch to OFF so you can test aux without robot moving
+- Once safe protocol and conditions are established, you may proceed
+
+## Drive Train
+Check the following from the Drive Train Troubleshooting Page:
+- [switch state](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#switch-state)
+- [software](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#software)
+- [electrical](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#electrical)
+- [wiring](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#wiring)
+
+## Mower Mechanics
+- check if motor is spinning but spindle is not
+- tension on all belts good
+- jammed spindles or dull blades [see above](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide/_edit#blade-sharpening-and-spindle-clearing)
+
 ## Mower auto disables when clicked in the manual ui
 * Ensure the LCR is enabled in the manual ui
 * SSH into the LCR and check for stale host-specific override files for actuators-navigators-default
