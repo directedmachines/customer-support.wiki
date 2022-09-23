@@ -39,3 +39,4 @@ Please contact support@directedmachines.com for any questions.
 * [Sensors](LCR-Sensor-Troubleshooting)
 * [Electronics / Wiring](LCR-Electronics-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
+* [Mower Deck](LCR-48in-electric-mowing-deck-guide)
