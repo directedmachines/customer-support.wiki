@@ -109,4 +109,22 @@ Check the following from the Drive Train Troubleshooting Page:
 * Ensure the LCR is enabled in the manual ui
 * SSH into the LCR and check for stale host-specific override files for actuators-navigators-default
 
+## Excessive Faults/Alerts from AUX
+Test:
+1. Using Manual UI with deck raised so it is touching NO GRASS or foliage
+1. set AUX power to 50%
+1. enable AUX
+1. Very very slowly (we just want aux coming on, but not moving) move robot, so AUX is on.
+1. While doing that, with second phone or laptop (or remote coworker) connected to LCR, Navigate to [IP]/data-streams/actuators/motor-controllers/aux1
+1. check "amps": { "AUX1":
+1. With no load on the mower, the mowing deck should not be drawing a current above 80-90A
 
+If the amps are higher than 90, we must search for a mechanical hinderance:
+1. You MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
+1. check belt tension: too much tension? across core mower and extension
+1. Visually inspect under deck, all spindles (clog, jam?)
+1. disconnect belts from all spindles
+1. inspect every spindle and try, using your hands, rotating the blade.
+1. One or more than one of the spindles, may feel "stuck"
+1. take images, then report findings in repair Issue for the LCR in question
+1. In the issue mention the mowing deck as the part we are inspecting / repairing (different SAP # depending on width)
