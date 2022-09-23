@@ -6,8 +6,11 @@ The LCR comes with an optional electric mowing deck, mounted on the 3PT hitch. T
 Before beginning any mower related procedure/maintenance follow the Safety Checklist
 
 ## Safety Checklist
- * Estop the LCR
- * Unplug Aux1 Power (The Anderson connector that leads to the mower motor)
+- LCR in position, deck at desired height (no deck removal for procedures on this page)
+- E-Stop the LCR
+- Switch motor disconnect switch to off
+- Unplug mower motor from external tray Anderson connector "Aux1"
+- Unplug 2x actuator molex
 
 # Maintenance
 
@@ -32,7 +35,7 @@ Please review the following videos:
 
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
-## Blade Sharpening
+## Blade Sharpening and Spindle Clearing
 <details>
 <summary>Click here to expand instructions dropdown</summary>
 <br>
@@ -54,15 +57,21 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 <img src="https://user-images.githubusercontent.com/80867566/182720174-6d7635be-3c97-4f10-9a88-3a1bf68e7fc7.jpg" height="300" alt="Disk Image">
 
 #### Move to Power Source
- * Park LCR next to power source where you can plug angle grinder into outlet
+ * Park LCR next to power source where you can plug angle grinder into outlet, follow safety list at top of page (e-stop, unplugging, etc)
 
 #### Expose Mower Blades
- * Option 1: Raise 3PT hitch so allow for access below mower deck
- * Option 2: Disconnect mower from LCR and lay it on it's back
+- WIRING CHECK! do not jam or stress posts on motor or add tension to mower cable for entirety of procedure
+- remove nose turnbuckle
+- prop mower up with 2x 26" strut channel
+- use wood blocks to halt blades 
+
+![](https://lh3.googleusercontent.com/pw/AL9nZEV1YqkEXmz9mCsuYtXqMhUX2RVYQYORwq6yZdSikWb9Iw-tdWCnyjZhk4W2x035PizNJkJW8-WEI9lQmJjBrtB4yytZV4JEmpaOyI0Fsfbnx3Usy52JWdSvjd8X4Al7cwbg9UB3SJt83bniIXeZXeCOmQ)
 
 #### Sharpen Blades
  * Disk side up, use angle grinder to sharpen top of blade
-<img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
+<img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image"> 
+
+![](https://lh3.googleusercontent.com/pw/AL9nZEV_h9DcTgRZfXN9abaQ4XTn80n1IKv2Fpn6VnEpB75YXTMnjsZUcaN9LLMHiRXddy6wdXqQyOOB4sYj7BHgA-6xdsnIuPHpGp3UVaOZKGDoOq68tHVRuvCqd6Ws9qhGpJBln2Rjw4-z1TOGcYAScSh0AA)
 
 #### Clean Spindles
  * Pull off grass tangled around spindle base
