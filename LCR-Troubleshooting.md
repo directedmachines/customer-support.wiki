@@ -1,6 +1,8 @@
 # Overview
 
 This page provides information on how to troubleshoot various issues with the robot and mitigation actions
+Please go to the specific pages, based on the class of the problem you are diagnosing
+[Table Of Contents](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot#troubleshooting)
 
 ## How to diagnose your issue
 
@@ -12,7 +14,29 @@ Read the [Guides](https://github.com/directedmachines/customer-support/wiki/Land
 
 Isolate the root cause of your concern - specify what and how exactly the issue occurred
 
+## Using the Web browser for diagnostics
+
+The robot software runtime, called CAP (or Demeter Control Plane publicly), has a collection of web services (nano services) that can be configured, inspected through a web browser.
+
+If you want to inspect the realtime data from a sensor or a motor controller from example:
+* Load Manual UI (assuming you can connect to the robot through WiFi or remotely)
+* touch Gear Icon
+* In the list of services, there will be an input box, where you can type the name of a service or scroll
+* Every service has state / configuration URI and a Data Stream URI.
+* Touch / Click the "stream (JSON)" button to see raw data for the current data sample for a given service.
+Example below of real time data from the AUX motor controller
+
+![Screenshot from 2022-09-23 11-27-42](https://user-images.githubusercontent.com/978440/192033655-2ae65eef-605e-4491-88fd-ddfa9ae34355.png)
+
+![Screenshot from 2022-09-23 11-28-32](https://user-images.githubusercontent.com/978440/192033710-a01699bc-80ca-4d2a-bd74-c5ac2d5e8dda.png)
+
+The link for the data stream can be seen in the "documentSelfLink" field in the JSON text data
+` "documentSelfLink": "/data-streams/actuators/motor-controllers/aux1"`
+
 ## Accessing Logs
+
+[SSH Instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#ssh-access)
+
 Establish and SSH connection to the robot and run the following the 
 * System Log: `cat /var/log/syslog or tail -n 200 -f /var/log/syslog`
 * CAP Runtime Log: `cat /var/local/xenon/8000/MobileRobotRaspberryPiHost.8000.0.log`. Pay attention to exit codes on the MobileRobotXXXX log
