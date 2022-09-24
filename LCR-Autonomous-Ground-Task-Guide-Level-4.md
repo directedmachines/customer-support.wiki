@@ -10,6 +10,7 @@
   * [Examples](#examples)
     * [Blueberry rows](#blueberry-rows)
     * [Solar rows](#solar-rows)
+  * [Next Steps](#next-steps)
   
 
 
@@ -30,16 +31,6 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
  * Always observe the robot the first time you design a work area/path and be ready to stop it and adjust the work area/path if it's getting too close to obstacles
  * Do not rely on the robot dynamic obstacle avoidance: The robot cannot always see things, especially things close to ground or skinny posts.
  * Do not enable autonomy in areas where there are people and animals
-
-# Media
-
- > [Autonomous mowing in apple orchard](https://www.linkedin.com/feed/update/urn:li:activity:6838999849267003392)
-
- > [Autonomous mowing in filbert orchard, early spring](https://www.linkedin.com/feed/update/urn:li:activity:6775877191378055168)
-
- > [Autonomous mowing in blueberry rows, dusk, remote activation](https://www.linkedin.com/posts/georgios-chrysanthakopoulos_autonomous-weeding-computervision-activity-6724930389829324800-1Wc8)
-
- > [Autonomous navigation in solar row, at night, remote operation](https://www.linkedin.com/feed/update/urn:li:activity:6868221784022482945)
 
 # Prerequisites
 
@@ -166,6 +157,16 @@ Connect to the remaining robots and "synchronize" the plan, which will bring all
 
 # Examples
 
+## Media
+
+ > [Autonomous mowing in apple orchard](https://www.linkedin.com/feed/update/urn:li:activity:6838999849267003392)
+
+ > [Autonomous mowing in filbert orchard, early spring](https://www.linkedin.com/feed/update/urn:li:activity:6775877191378055168)
+
+ > [Autonomous mowing in blueberry rows, dusk, remote activation](https://www.linkedin.com/posts/georgios-chrysanthakopoulos_autonomous-weeding-computervision-activity-6724930389829324800-1Wc8)
+
+ > [Autonomous navigation in solar row, at night, remote operation](https://www.linkedin.com/feed/update/urn:li:activity:6868221784022482945)
+
 ## Blueberry rows
 
  > [Video of autonomous navigation in blueberry row, at dusk, remote operation](https://www.linkedin.com/feed/update/urn:li:activity:6868221784022482945)
@@ -193,4 +194,7 @@ Connect to the remaining robots and "synchronize" the plan, which will bring all
 
 ## Solar rows
 
-See [Remote Operation Guide 5](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5)
+Detailed description of both fixed and tracking solar row plan design can be found in the [remote operation guide](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5)
+
+# Next Steps
+[Remote Operation Guide](LCR-Remote-Operation-Guide-Level-5)
