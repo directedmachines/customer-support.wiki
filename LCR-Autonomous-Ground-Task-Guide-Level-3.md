@@ -168,6 +168,7 @@ In addition, if the user wants to create a waypoint path that parallels some fea
 > You now have a new path between two waypoints, with many waypoints in between that match exactly the motion trace. If the robot has good GPS reception it will now attempt a faithful reproduction of the trace
 > ![](https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png)
 
-
 > [Video of a portion of a LCR manual motion trace to waypoint path](https://photos.app.goo.gl/Kh1Se3ANDEWsoHfj9)
 
+# Next Steps
+[Autonomous Task Guide, Level 2](LCR-Autonomous-Ground-Task-Guide-Level-4)
