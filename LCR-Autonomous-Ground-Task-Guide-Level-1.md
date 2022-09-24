@@ -115,6 +115,5 @@ To duplicate an area, follow these steps:
 
 > New area has the same shape as source area but in the new location. Click on the center icon of the area to connect it to another area or waypoint
 
-
 # Next Steps
 [Autonomous Task Guide, Level 2](LCR-Autonomous-Ground-Task-Guide-Level-2)
