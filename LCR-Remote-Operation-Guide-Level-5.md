@@ -2,6 +2,7 @@
   * [Overview](#overview)
   * [Prerequisites](#prerequisites)
   * [Connectivity](#connectivity)
+  * [Troubleshooting](#troubleshooting)
   * [Safety](#safety)
     * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
@@ -40,9 +41,13 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * First use [this guide](https://dcentralized.sharepoint.com/:x:/s/dCentralizedSystems/ETlO_p89xEdEpD3cU2AIeW0BZrLuKisrFK1qux5zf835hA?e=JzgEAy) to download and connect to the VPN.  
 * Set an alarm for yourself for every 1hr and 50 minutes (or less). The VPN will close every 2 hours, so you must disconnect and reconnect before the timer gets to 1:59:59.  
 * In two windows, open the point cloud, and the AGT. Their links look like the following:  
-  * IPADDRESSHERE/data-streams/navigation/obstacle-avoidance-controllers/default/ui/  
-  * IPADDRESSHERE/navigation/autonomous-ground-tasks/default/ui/  
-* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact Georgios.  
+  * IPADDRESS/data-streams/navigation/obstacle-avoidance-controllers/default/ui/  
+  * IPADDRESS/navigation/autonomous-ground-tasks/default/ui/  
+* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact software team member. 
+
+# Troubleshooting
+
+The AGT User Interface will display various warnings to aid the operator in resolving potentially unsafe plans, diagnosing issues with obstacles and robot health. Please review the [AGT Troubleshooting Guide](LCR-AGT-Troubleshooting) and search that page for any warnings you encounter, before contacting a software team member.
 
 # Safety
 
