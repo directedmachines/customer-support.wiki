@@ -20,9 +20,9 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
 ### Belt Specs
  * BX94 V Belt, Rubber, 5/8" x 97" OC
 ### Removal
- * take a photo or create a diagram to record the route of the belt. Note the direction of the teeth on the belt, and which pulleys the belts rests upon.
- * remove locknut on eyebolt attached to the motor bracket.
- * remove belt carefully, one pulley at a time.
+ * Take a photo or create a diagram to record the route of the belt. Note the direction of the teeth on the belt, and which pulleys the belts rests upon.
+ * Remove locknut on eyebolt attached to the motor bracket.
+ * Remove belt carefully, one pulley at a time.
 
 
 ### Installation
@@ -60,10 +60,15 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
  * Park LCR next to power source where you can plug angle grinder into outlet, follow safety list at top of page (e-stop, unplugging, etc)
 
 #### Expose Mower Blades
-- WIRING CHECK! do not jam or stress posts on motor or add tension to mower cable for entirety of procedure
-- remove nose turnbuckle
-- prop mower up with 2x 26" strut channel
-- use wood blocks to halt blades 
+- WIRING CHECK! Do not jam or stress posts on motor or add tension to mower cable for entirety of procedure.
+- Disconnect the mower deck's Aux1 Anderson connector from tray.
+- Lower the deck to disconnect the nose turnbuckle's carabiner from the mower deck.
+- Lift one side of the deck enough to place a piece of stackable material (i.e. wood block ) under the left/right edge of the deck and the ground.
+- Repeat the above step to the opposing side of the deck. Continue, switching sides each time, until the deck is 1-2 feet off the ground.
+- Raise the lift actuators enough to give slack to the chain connection that attach the 3PT hitch to the lift arms.
+- With safety gloves, squat in front of the supported deck to lift the front of the deck until it is tilted nearly 90° up and standing on its back anti-scalping wheels. 
+- Support the standing mower deck by propping it up with 2x 26" strut channel.
+- Place wood blocks between the ground and blades to prevent their rotation while sharpening.
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEV1YqkEXmz9mCsuYtXqMhUX2RVYQYORwq6yZdSikWb9Iw-tdWCnyjZhk4W2x035PizNJkJW8-WEI9lQmJjBrtB4yytZV4JEmpaOyI0Fsfbnx3Usy52JWdSvjd8X4Al7cwbg9UB3SJt83bniIXeZXeCOmQ)
 
