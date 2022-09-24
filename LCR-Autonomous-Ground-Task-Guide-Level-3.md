@@ -171,4 +171,4 @@ In addition, if the user wants to create a waypoint path that parallels some fea
 > [Video of a portion of a LCR manual motion trace to waypoint path](https://photos.app.goo.gl/Kh1Se3ANDEWsoHfj9)
 
 # Next Steps
-[Autonomous Task Guide, Level 2](LCR-Autonomous-Ground-Task-Guide-Level-4)
+[Autonomous Task Guide, Level 4](LCR-Autonomous-Ground-Task-Guide-Level-4)
