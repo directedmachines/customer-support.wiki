@@ -2,6 +2,7 @@
   * [Overview](#overview)
   * [Safety](#safety)
   * [Prerequisites](#prerequisites)
+  * [Troubleshooting](#troubleshooting)
   * [Waypoint Paths](#Waypoint-paths)
   * [Best Practices](#best-practices)
   * [Bad Practices](#bad-practices)
@@ -41,6 +42,10 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 * Web Browser is open and robot dashboard page is loaded
 * Phone orientation is locked in portrait mode (to avoid page refresh on tilt)
 * Safe environment to operate robot away from objects, people and animals
+
+# Troubleshooting
+
+The AGT User Interface will display various warnings to aid the operator in resolving potentially unsafe plans, diagnosing issues with obstacles and robot health. Please review the [AGT Troubleshooting Guide](LCR-AGT-Troubleshooting) and search that page for any warnings you encounter, before contacting support.
 
 # Waypoint paths
 
