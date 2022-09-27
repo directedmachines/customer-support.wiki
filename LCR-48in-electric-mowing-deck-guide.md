@@ -62,22 +62,25 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 #### Expose Mower Blades
 - WIRING CHECK! Do not jam or stress posts on motor or add tension to mower cable for entirety of procedure.
 - Disconnect the mower deck's Aux1 Anderson connector from tray.
-- Lower the deck to disconnect the nose turnbuckle's carabiner from the mower deck.
+- Lower the deck to disconnect the turnbuckles' carabiners from the mower deck.
 - Lift one side of the deck enough to place a piece of stackable material (i.e. wood block ) under the left/right edge of the deck and the ground.
 - Repeat the above step to the opposing side of the deck. Continue, switching sides each time, until the deck is 1-2 feet off the ground.
 - Raise the lift actuators enough to give slack to the chain connection that attach the 3PT hitch to the lift arms.
 - With safety gloves, squat in front of the supported deck to lift the front of the deck until it is tilted nearly 90° up and standing on its back anti-scalping wheels. 
-- Support the standing mower deck by propping it up with 2x 26" strut channel.
+- Support the standing mower deck by propping it up with 2x 26-30" strut channel.
 - Place wood blocks between the ground and blades to prevent their rotation while sharpening.
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEV1YqkEXmz9mCsuYtXqMhUX2RVYQYORwq6yZdSikWb9Iw-tdWCnyjZhk4W2x035PizNJkJW8-WEI9lQmJjBrtB4yytZV4JEmpaOyI0Fsfbnx3Usy52JWdSvjd8X4Al7cwbg9UB3SJt83bniIXeZXeCOmQ)
 
 #### Sharpen Blades
+ * [Video Example Here](https://photos.app.goo.gl/5xX1ZnZ4ddQDTBib8)
  * Disk side up, use angle grinder to sharpen top of blade
  * Note: Ideally we are trying to achieve a 30-35 degree angle from the plane of the spindle/mower deck.
  * You want to use a consistent angle and never round the sharpened cutting part of the blade.
  * Ideally, control your grinder so that sparks are flying in the direction the sharp edge is pointing (note that this changes as you use different quadrants of the angle grinder, so try to be consistent)
 <img src="https://user-images.githubusercontent.com/80867566/182720535-e1cd2072-659e-4bf6-9ae4-7ace2efaf60c.jpg" height="300" alt="Top Sharpening Image">
+
+![](https://lh3.googleusercontent.com/pw/AL9nZEVQ_xBePpjLbD7W4ETDKPaoGcBtZ9FiwDUWrlpZjMWPQdSo0TdCu9a09HZwjQqoUltfvOUeOB0K44OaSpSxMMd9QQzXnaaHf946NIYpJKvQ38Taey_YZIispodk8Ncekydxico581gIfB-fBfPaZCy4PQ)
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEV_h9DcTgRZfXN9abaQ4XTn80n1IKv2Fpn6VnEpB75YXTMnjsZUcaN9LLMHiRXddy6wdXqQyOOB4sYj7BHgA-6xdsnIuPHpGp3UVaOZKGDoOq68tHVRuvCqd6Ws9qhGpJBln2Rjw4-z1TOGcYAScSh0AA)
 
