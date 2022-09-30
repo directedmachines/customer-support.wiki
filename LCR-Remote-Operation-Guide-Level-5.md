@@ -42,7 +42,11 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * Set an alarm for yourself for every 1hr and 50 minutes (or less). The VPN will close every 2 hours, so you must disconnect and reconnect before the timer gets to 1:59:59.  
 * In one browser tab, load the AGT UI
   * IPADDRESS/navigation/autonomous-ground-tasks/default/ui/
-* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact software team member. 
+* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact software team member.
+
+A healthy VPN connection will have the following display, in the statistics tab of the AnyConnect client window
+
+![Screenshot from 2022-09-30 12-39-54](https://user-images.githubusercontent.com/978440/193345368-675dc754-0f8f-459d-8944-88ecd536c34c.png)
 
 # Troubleshooting
 
