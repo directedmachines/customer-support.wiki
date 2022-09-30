@@ -73,10 +73,10 @@ The operator must use the user interface published by the robot to gain awarenes
 1. Click / Touch Synchronize in the Task Settings Tab. You **must always** synchronize robot plans before remote autonomy
 1. Center the AGT browser tab in the middle of the screen
 1. Click / Touch the Obstacle Avoidance Visualization icon on the bottom of the screen, to bring up a new tab, and place in a new window, on the right of the AGT tab, so both are visible
-1. Bring up side camera view, for the side of the LCR closest to structure (if going caster's first, use left side camera view)
-1. Operator's dashboard should similar to the image below (location of Obstacle Avoidance tab needs to be on the other side of AGT UI from the side camera monitoring structure)
+1. Operator's dashboard should similar to the image below
 
- > ![](https://user-images.githubusercontent.com/978440/178125481-602c557d-0109-444f-8c07-b95ef089c52a.png)
+![Screenshot from 2022-09-26 13-09-52](https://user-images.githubusercontent.com/978440/193359128-dc4d1ede-d9b5-4553-8549-6f9f4b409c39.png)
+
 
 ## Pre checklist
 
