@@ -39,12 +39,12 @@ You can sometimes recover the camera with a runtime restart, reboot or camera un
 
 ### Camera not enumerated
 
-* issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 10 devices, 5 per camera. Note: you may see additional devices if side USB cameras are installed. 
+* issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 12 devices, 6 per realsense camera. Note: you may see additional devices if side USB cameras are installed (usually 2x per camera). 
 
 #### Missing Camera Device List
 
-We use two cameras, each produces 6 video devices, for a total of 12.
-In the device listing below, note that only one camera, in the USB device tree usb2/2-1/2-1, is present.
+We use two realsense cameras, each produces 6 video devices, for a total of 12.
+In the device listing below, note that only one camera, in the USB device tree `usb2/2-1/2-1`, is present.
 
 ```
 $ ls -la /sys/class/video4linux/
@@ -63,7 +63,7 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video5 -> ../../devices/platform/scb/fd50
 #### Camera Enumerated as USB2.0 mode (vs 3.0)
 
 The device listing below has all video devices, for both axle and caster camera, but, one camera is enumerated as USB2.0.
-Properly enumerated cameras will be under the usb2 sub path. If they enumerate in reduced function mode (USB2.0 vs USB3.0) they will be under the usb1 subpath - /usb2/2-1/2-1:1.3/video4linux/
+Properly enumerated cameras will be USB3.0 devices which appear under the 'usb2' sub path. If they enumerate in reduced function mode they enumerate as USB2.0 under the 'usb1' subpath - e.g., `/usb1/1-1/1-1.2/1-1.2:1.3/video4linux`
 
 ```
 $ ls -la /sys/class/video4linux/
@@ -84,7 +84,7 @@ lrwxrwxrwx  1 root root 0 Jul 25 09:07 video8 -> ../../devices/platform/scb/fd50
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video9 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.0/video4linux/video9
 
 ```
-Contact a software team member if the cameras in the list above have the 1-1/1-1.xx prefix and are **not** streaming images
+Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
 
 ### Video Completion handler error
 
