@@ -81,7 +81,11 @@ It is recommended that the operator initially does unsupervised autonomy a singl
 
 There are various parameters that apply to waypoints, paths and work areas. You can set parameters on each construct, or, draw a polygon that encompasses the primitives and enforces the same path planning and navigation parameters when the robot is active and within the domain area.
 
-To create a domain:
+### Enabling parameters
+
+Most parameters in a domain are disabled (not set). To enable them, please [read this section in AGT Guide 1](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#disabled-parameters)
+
+### Creating a domain
 
 1. Edit plan
 1. Click in an empty area of the map (do not click on a work area or path)
