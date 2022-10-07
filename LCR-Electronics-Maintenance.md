@@ -16,3 +16,8 @@ Before working on low current, 12V electronics subsystems, please follow [the po
  1. Plug in USB cables, in same USB ports (See Main Electronics Instructions)
  1. Plug in PI USB C power cable
  1. follow Power on procedure from technical bulletin 7, linked in earlier, power down, section
+
+# USB 7 port Hub replacement
+
+Please power down, then follow [#003291 IP65 HCE Tray Instructions](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EVyslOSbaoNOtgIfjFyProcBb1zF8tjqHQFQVpeVmuZUxw?e=FEw0N5)
+
