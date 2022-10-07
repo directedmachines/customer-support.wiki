@@ -6,7 +6,7 @@
   * [Settings](#Settings)
   * [Screen Joystick (Touch motion control)](#joystick-touch-motion-control)
   * [GamePad Control](#GamePad-Control)
-  * [Remote Operation With Keyboard](#Remote-Operation)
+  * [Remote Operation With Keyboard](#Remote-Operation-with-keyboard)
   * [Next Steps](#next-steps)
 
 
