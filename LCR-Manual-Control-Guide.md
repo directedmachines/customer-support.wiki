@@ -6,7 +6,7 @@
   * [Settings](#Settings)
   * [Screen Joystick (Touch motion control)](#joystick-touch-motion-control)
   * [GamePad Control](#GamePad-Control)
-  * [Remote Operation](#Remote-Operation)
+  * [Remote Operation With Keyboard](#Remote-Operation)
   * [Next Steps](#next-steps)
 
 
@@ -92,7 +92,7 @@ The robot **will** move when you accidentally touch the right thumb stick and ma
  * Pressing the A button will enable the AUX power output, using the preset power from the Manual UI
  * Pressing any other button, will stop the AUX power output
 
-# Remote Operation
+# Remote Operation With Keybord
 
 The Manual UI can be used to control a robot remotely, with a web browser and personal computer. Due to latency, remote operation poses extra risks and care should be taken before using the robot, in manual mode.
 
@@ -103,9 +103,8 @@ Please review and perform part of the checklist mentioned in the [remote operati
 Specifically, do the following steps **before** remote operation
  * Check Axle and Caster cameras, make sure they are updating and view is clear of obstacles
  * If warning about obstacles or faults are displayed in the UI, do not operate the robot
- * Keyboard control uses the magnetic orientation sensor so verify heading indicator (compass icon in upper right) is stable and pointing in the expected orientation (see check list in Guide 5, mentioned above)
+ * Keyboard control when active heading control is enabled, uses the magnetic orientation sensor so verify heading indicator (compass icon in upper right) is stable and pointing in the expected orientation (see check list in Guide 5, mentioned above)
  * If internet connection is unreliable, do not operate the robot
-
 
  > It is **strongly** recommended obstacle avoidance is always enabled when translating or rotating 
 
@@ -113,7 +112,18 @@ Specifically, do the following steps **before** remote operation
 
 With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
-<img width="720" alt="Screen Shot 2022-08-28 at 3 59 26 PM" src="https://user-images.githubusercontent.com/978440/187098066-f2c1eb76-0623-4d05-a1da-19f6876fc9a3.png">
+![Screenshot from 2022-10-07 13-09-38](https://user-images.githubusercontent.com/978440/194646591-1972482c-bbae-43a5-ae94-48a0d9d7608e.png)
+
+
+## Active Heading control
+
+By pressing the *H* keyboard key, the active heading controller is engaged. Pressing it again, disables active heading control.
+
+1. a Green rectangle will be display in the middle of the camera image
+1. turning with keyboard keys or mouse joystick is **disabled**
+1. the rectangle will shift as orientation changes (it will move even when stationary due to magnetic sensor noise)
+1. The navigation software will attempt to maintain the compass heading when the H key was pressed, while the user uses the W/S keys to translate the robot forward/back. This means that latency is no longer an issue: the robot makes local decisions at 10Hz, to keep the robot orientation in the same direction
+1. Switching camera (Casters->Axle for example) heading control is disabled
 
 ### Turning with A + D keys
 When you press one of the turn suggestions keys, a green rectangle will appear in the UI, indicating which way the robot is going to turn.
