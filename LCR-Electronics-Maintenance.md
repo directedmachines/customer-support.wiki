@@ -8,4 +8,11 @@ Before working on low current, 12V electronics subsystems, please follow [the po
 
 # Pi replacement
 
-WIP
+ 1. After power down procedure has been followed, disconnect PI USB C power cable from PI and cover in tape
+ 1. Remove SD card from PI, put in safe spot
+ 1. remove USB cables plugged into PI, put aside somewhere *away* from motor controllers and active 48V cables
+ 1. Replace PI by removing it from stand offs (unscrew them) and putting in new PI, same orientation
+ 1. Place SD card in new PI
+ 1. Plug in USB cables, in same USB ports (See Main Electronics Instructions)
+ 1. Plug in PI USB C power cable
+ 1. follow Power on procedure from technical bulletin 7, linked in earlier, power down, section
