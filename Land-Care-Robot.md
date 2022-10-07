@@ -25,6 +25,7 @@ Please contact support@directedmachines.com for any questions.
 # Maintenance
 
 * [Technical Bulletins](LCR-Technical-Bulletins)
+* [Electronics Maintenance](LCR-Electronics-Maintenance)
 * [Mowing deck 48in Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 
 # Troubleshooting
