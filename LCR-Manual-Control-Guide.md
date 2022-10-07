@@ -92,7 +92,7 @@ The robot **will** move when you accidentally touch the right thumb stick and ma
  * Pressing the A button will enable the AUX power output, using the preset power from the Manual UI
  * Pressing any other button, will stop the AUX power output
 
-# Remote Operation With Keybord
+# Remote Operation With a Keyboard
 
 The Manual UI can be used to control a robot remotely, with a web browser and personal computer. Due to latency, remote operation poses extra risks and care should be taken before using the robot, in manual mode.
 
