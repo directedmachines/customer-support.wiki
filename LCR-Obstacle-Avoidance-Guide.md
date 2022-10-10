@@ -71,7 +71,7 @@ The yellow text at the bottom of the point cloud visualization indicates 3 key p
 * The velocity O.A is suggesting to the planners, based on the obstacles detected:
   * X scalar is the turn magnitude, with negative being a left turn, normalized in the [-1,1] region
   * Z scalar is the translation magnitude, always a positive number in [0,1]. Its value is proportional to opening between obstacles, closest obstacle and other parameters. The value can be multipled by robot top speed to get a meters/second number
-* The left "goalpost" or obstacle - the X and Z values indicate what average position fromt he point cloud, on left of robot, we will use to make decisions. If a far obstacle is ob the left of robot center and in the way of the robot + implement, then its left X value will be less than the implement width / 2. For example, an obstacle at -1000mm is 1000mm to the left of the robot, and if the implement of the robot is 2200mm, then, robot + implement will likely *run into the obstacle*
+* The left "goalpost" or obstacle - the X and Z values indicate what average position from the point cloud, on left of robot, we will use to make decisions. If a far obstacle is of the left of robot center and in the way of the robot + implement, then its left X value will be less than the implement width / 2. For example, an obstacle at -1000mm is 1000mm to the left of the robot, and if the implement of the robot is 2200mm, then, robot + implement will likely *run into the obstacle*
 * The **right** "goalpost", same applies in terms of X and Z values, but this time, the value for X will be positive to indicate obstacle is to the right of robot 
 
 See example of a far obstacle, intersecting robot "width", but far and to the left
