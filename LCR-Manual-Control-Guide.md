@@ -59,6 +59,7 @@ Touch / click the **Configure** button to reveal the user motion control setting
   * Keyboard control - set high when attempting to turn robot remotely, with keyboard
   * Mouse / touch screen control - set low (0.1) when using mouse or touchscreen to turn robot, in person, especially with wheeled robots
 * **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
+* **Gamepad Turn Sensitivity** - The slider affects how quickly we turn, only when using a gamepad controller. Same applies to Gamepad translation slider
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
 * **AUX** - Controls the axle side AUX output, which is usually connected to a mower or ePTO. To enable AUX output, touch / click this button, then move the robot using the joystick or gamepad. After 60 seconds of inactivity the AUX toggles off automatically.
 
