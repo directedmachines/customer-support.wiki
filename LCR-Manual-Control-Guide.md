@@ -132,6 +132,16 @@ When you press one of the turn suggestions keys, a green rectangle will appear i
 
 The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn key again to attempt more rotation.
 
+### Adjust turn sensitivity
+
+When controlling a robot remotely with the keyboard, you will likely need to adjust the **turn sensitivity** slider higher, possibly to 0.25, so robot can turn with the brief turn signals from the keyboard.
+In the image below, its set to 0.1, which is too low for keyboard control.
+
+ > Remember to restore turn sensitivity to a low number, so direct human control has a safe experience.
+
+<img width="399" alt="Screen Shot 2022-10-10 at 10 14 51 AM" src="https://user-images.githubusercontent.com/978440/194920745-fc85b12d-fdb1-4cb2-8013-56594bb3c0ab.png">
+
+
 ### Translating with W + S keys
 
 To translate, for a short fixed interval or while key is pressed
