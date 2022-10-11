@@ -204,8 +204,9 @@ Navigate to the realsense-camera-casters-depth (and front-depth) UI
 
 * set X detection distance to 4000mm
 * set Z detection distance to 6000mm
-* set bias to match distance to panel surface, or panel lip, if panels are horizontal/parallel to ground. That calue will change through the day, use different plans for different times of dau
-* set max obstacle height mm to 1500mm
+* set bias to match distance to panel surface, or panel lip, if panels are horizontal/parallel to ground. That value will change through the day, use different plans for different times of day
+* set max obstacle height mm to 2000mm
+* set minObstacleHeightMM to 900mm
 * set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
 
 ## Wide rows nursery
