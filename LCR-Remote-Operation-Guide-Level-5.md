@@ -197,10 +197,14 @@ The solution is to have the depth sensor active region contain more of the sky s
 Navigate to the realsense-camera-casters-depth (and front-depth) UI
 * Set the top of the active region to 30% (so we see more of the sky)
 
+![Screenshot from 2022-10-11 14-31-05](https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png)
+
+
 ### Parameter domain settings
 
 * set X detection distance to 4000mm
 * set Z detection distance to 6000mm
+* set bias to match distance to panel surface, or panel lip, if panels are horizontal/parallel to ground. That calue will change through the day, use different plans for different times of dau
 * set max obstacle height mm to 1500mm
 * set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
 
