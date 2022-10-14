@@ -77,7 +77,15 @@ Use the point cloud visualization and depth camera UI to see if the depth image 
 
 
 ## "failure applying bias"
-The LCR is inside a parameter domain that has been configured to apply a bias. Obstacle avoidance requires an object to be detected on the side of the bias, otherwise it disables motion. Move robot closer to structure meant for bias based autonomy.
+The LCR is inside a parameter domain that has been configured to apply a bias. Obstacle avoidance requires an object to be detected on the side of the bias, otherwise it disables motion. To further diagnose
+ * Examine point cloud view (remember to zoom out, so you can see far obstacles). See if obstacles seen on biased side
+ * Use color and depth image to determine if robot is offset, or not oriented properly. For example in image below, we have a right side bias, but robot is facing to the left, is not seeing any obstacles to the right
+ * use manual control, carefully, to re-center and re-orient robot, so it sees structure on the biased side
+ * if AGT keeps loosing orientation, further parameter tuning might be required, for example, reducing obstacle avoidance gains
+
+<img width="960" alt="Screen Shot 2022-10-14 at 2 03 11 PM" src="https://user-images.githubusercontent.com/978440/195944172-c1f0face-8cd3-4e49-8ed2-bf4ebe7f2c4b.png">
+
+
 
 ## "Obstacle avoidance fault, check Manual Control UI"
 Go to manual UI and follow [LCR-Manual-Control-Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
