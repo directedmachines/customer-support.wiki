@@ -31,9 +31,17 @@ The operator is expected to have SSH access to the robot, so they can log in and
 On occasion the camera FW fails to properly calibrate, or, the camera electronics are damaged (see sections below).
 To determine if the depth image is corrupted, use the depth image display in AGT, on a laptop (requires wide screen to display images), or, use the service input search, and load the casters-depth or front-depth images.
 
- > ![Corrupted depth image due to bad initialization](https://user-images.githubusercontent.com/978440/182739902-19b937cc-af20-4a99-be55-ac163818c68c.jpeg)
+ > Corrupted depth image due to bad initialization
+<img width="621" src="https://user-images.githubusercontent.com/978440/182739902-19b937cc-af20-4a99-be55-ac163818c68c.jpeg">
 
-You can sometimes recover the camera with a runtime restart, reboot or camera unplug/plug, but not if camera itself is damaged. See sections below for more details on determined camera state and mitigation actions
+ > Shadow artifact on left, due to reflection of solar panels
+<img width="621" src="https://user-images.githubusercontent.com/978440/195889181-edce6379-44ca-4bc3-bdcb-30737e764d5d.png">
+
+You can sometimes recover the camera using one of the following steps
+
+* Stand 1m in front of the camera, shielding it from direct sunlight
+* Using the UI, select "restart" to restart the runtime, which will re-initialize the sensor streams
+* verify depth camera view by going to the front/casters depth image UI
 
 ## Image frozen or missing
 
