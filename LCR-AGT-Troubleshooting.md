@@ -68,6 +68,14 @@ This warning is displayed during an AGT work area where physical obstacles are i
 ## "Obstacles detected, path blocked"
 The depth sensor is reporting obstacles in the path. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
+## "left / right obstacle very close"
+
+An obstacle is within the minimum safe distance on the left or right. Sometimes, this can be a false positive, due to the depth sensor image being corrupted (due to lighting conditions, failed calibration).
+Use the point cloud visualization and depth camera UI to see if the depth image is corrupted. Also, review [depth sensor troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
+
+<img width="621" alt="Screen Shot 2022-10-14 at 8 46 40 AM" src="https://user-images.githubusercontent.com/978440/195888764-fab37147-2198-401d-81ec-d34bbf95781d.png">
+
+
 ## "failure applying bias"
 The LCR is inside a parameter domain that has been configured to apply a bias. Obstacle avoidance requires an object to be detected on the side of the bias, otherwise it disables motion. Move robot closer to structure meant for bias based autonomy.
 
