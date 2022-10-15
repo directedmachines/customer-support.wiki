@@ -125,15 +125,17 @@ By pressing the *H* keyboard key, the active heading controller is engaged. Pres
 1. a Green rectangle will be display in the middle of the camera image
 1. turning with keyboard keys or mouse joystick is **disabled**
 1. the rectangle will shift as orientation changes (it will move even when stationary due to magnetic sensor noise)
-1. The navigation software will attempt to maintain the compass heading when the H key was pressed, while the user uses the W/S keys to translate the robot forward/back. This means that latency is no longer an issue: the robot makes local decisions at 10Hz, to keep the robot orientation in the same direction
-1. Switching camera (Casters->Axle for example) heading control is disabled
+1. The navigation software will attempt to maintain the compass heading when the H key was pressed, while the user uses the Up/Down arrow keys to translate the robot forward/back. This means that latency is no longer an issue: the robot makes local decisions at 10Hz, to keep the robot orientation in the same direction
+1. Switching camera (Casters->Axle for example) disables heading control
 
-### Turning with A + D keys
-When you press one of the turn suggestions keys, a green rectangle will appear in the UI, indicating which way the robot is going to turn.
- * To turn the robot **left**, by 10 degrees, press **once** the "A" key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
- * To turn the robot **right**, by 10 degrees, press **once** the "D" key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+### Turning with Left / Right Arrow keys
 
-The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn key again to attempt more rotation.
+ > Due to to limited field of view from active camera be extra cautious when turning.
+
+ * To turn the robot **left**, by 10 degrees, press **once** the Left Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+ * To turn the robot **right**, by 10 degrees, press **once** the Right Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+
+The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn arrow key again to attempt more rotation.
 
 ### Adjust turn sensitivity
 
@@ -145,14 +147,14 @@ In the image below, its set to 0.1, which is too low for keyboard control.
 <img width="399" alt="Screen Shot 2022-10-10 at 10 14 51 AM" src="https://user-images.githubusercontent.com/978440/194920745-fc85b12d-fdb1-4cb2-8013-56594bb3c0ab.png">
 
 
-### Translating with W + S keys
+### Translating with Up / Down Arrow keys
 
 To translate, for a short fixed interval or while key is pressed
- * press the W key for forward motion
- * press the S key for reverse motion
+ * press the Up Arrow key for forward motion
+ * press the Down Arrow key for reverse motion
  * let go of a key to stop translation within one second of pressing
 
-you can have an active heading (have previously pressed the W/D keys) while also translating. The robot will attempt to maintain the active heading while it translates.
+you can have an active heading (have previously pressed the arrow keys) while also translating: the heading controller will attempt to maintain the active heading while it translates.
 
 ## Cancelling active heading
 
