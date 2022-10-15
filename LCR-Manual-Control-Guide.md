@@ -158,7 +158,7 @@ you can have an active heading (have previously pressed the arrow keys) while al
 
 ## Cancelling active heading
 
-Press the SPACEBAR key at anytime to cancel heading selection. The green rectangle will no longer be displayed
+Press the **H** key at anytime to cancel heading selection. The green rectangle will no longer be displayed
 
 ### Translation with mouse joystick + keyboard
 
