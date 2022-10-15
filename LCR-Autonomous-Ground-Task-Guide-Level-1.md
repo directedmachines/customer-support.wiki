@@ -41,7 +41,7 @@ The AGT User Interface will display various warnings to aid the operator in reso
 # Best Practices
 
  * Keep work areas **simple**. Do not draw elaborate polygons, use simple shapes.
- * Create small areas, connected together with paths. Every time you change a work area, you loose progress, so its best to have small, simple areas that can be modified independently
+ * Create small areas, connected together with paths. Every time you change a work area, you lose progress, so its best to have small, simple areas that can be modified independently
  * Do not overlap areas with exclusion areas. Design work areas around obstacles and exclusion areas
 
 # Task and Work Area Specific Settings
