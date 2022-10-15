@@ -11,7 +11,7 @@
 
 # Overview
 
-Calibration records the magnetometer readings from the IMU while rotating to determine the direction of magnetic north. The calibration is tied to a GPS coordinate and temperature, and multiple calibrations can be saved on an LCR to account for different locations and temperature conditions. 
+Calibration records the magnetometer readings from the inertial measurement unit (IMU) while rotating to determine the direction of magnetic north. The calibration is tied to a GPS coordinate and temperature, and multiple calibrations can be saved on an LCR to account for different locations and temperature conditions. 
 
 # Prerequisites
 * [First Use Guide](LCR-First-Use-Guide)
