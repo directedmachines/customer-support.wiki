@@ -115,8 +115,7 @@ Specifically, do the following steps **before** remote operation
 
 With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
-![Screenshot from 2022-10-07 13-09-38](https://user-images.githubusercontent.com/978440/194646591-1972482c-bbae-43a5-ae94-48a0d9d7608e.png)
-
+ > To enable keyboard control **you must click on the camera image, anywhere but the joystick**. Keyboard control will be disabled if the Manual UI tab/window looses focus
 
 ## Active Heading control
 
@@ -127,6 +126,8 @@ By pressing the *H* keyboard key, the active heading controller is engaged. Pres
 1. the rectangle will shift as orientation changes (it will move even when stationary due to magnetic sensor noise)
 1. The navigation software will attempt to maintain the compass heading when the H key was pressed, while the user uses the Up/Down arrow keys to translate the robot forward/back. This means that latency is no longer an issue: the robot makes local decisions at 10Hz, to keep the robot orientation in the same direction
 1. Switching camera (Casters->Axle for example) disables heading control
+
+<img width="400" src="https://user-images.githubusercontent.com/978440/194646591-1972482c-bbae-43a5-ae94-48a0d9d7608e.png">
 
 ### Turning with Left / Right Arrow keys
 
@@ -144,7 +145,7 @@ In the image below, its set to 0.1, which is too low for keyboard control.
 
  > Remember to restore turn sensitivity to a low number, so direct human control has a safe experience.
 
-<img width="399" alt="Screen Shot 2022-10-10 at 10 14 51 AM" src="https://user-images.githubusercontent.com/978440/194920745-fc85b12d-fdb1-4cb2-8013-56594bb3c0ab.png">
+<img width="399" src="https://user-images.githubusercontent.com/978440/194920745-fc85b12d-fdb1-4cb2-8013-56594bb3c0ab.png">
 
 
 ### Translating with Up / Down Arrow keys
