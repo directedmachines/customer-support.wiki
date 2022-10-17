@@ -21,12 +21,11 @@ The LCR comes with an optional electric mowing deck which trimmers can be mounte
     Instructions Linked Here
 - The trimmer Is Specked to work with the particular line Listed. It can be found at home depot and on amazon.
     - Trimmer Line: **Universal Fit .155 in. x 100 ft. Pro Marked Replacement Line for High Wheel/Field Trimmer**
-    - Reference Picture
 <details>
-<summary>Reference Picture>
+    - <summary>Reference Picture
 <br>
 
-<img src="https://user-images.githubusercontent.com/80867566/196290436-c10a41cf-f4d6-42ad-9729-3d9ecbda9911.png)" height="300" alt="Tangled Image">
+<img src="https://user-images.githubusercontent.com/80867566/196290728-3ea8a480-fb5b-4126-879b-da1658b695b8.png)" height="300" alt="Tangled Image">
 
 </pre>
 </details>
