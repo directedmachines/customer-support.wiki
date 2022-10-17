@@ -12,7 +12,7 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 
 The LCR comes with an optional electric mowing deck which trimmers can be mounted to. This guide describes best practices and maintenance.
 
-<img src="https://user-images.githubusercontent.com/80867566/196292670-85996660-cb5e-4f6a-a599-3734eda93d5f.jpg" height="300" alt="Tangled Image">
+<img src="https://user-images.githubusercontent.com/80867566/196292670-85996660-cb5e-4f6a-a599-3734eda93d5f.jpg" height="500" alt="Tangled Image">
 
 # Best Practices in Manual Control
 - The trimmer is intended to allow the cut of the mower to go right up to stationary objects, without destroying the object or the mower. This can leave scuff marks, or chip wood. 
@@ -28,7 +28,7 @@ The LCR comes with an optional electric mowing deck which trimmers can be mounte
 <summary>Trimmer Line Reference Picture</summary>
 <br>
 
-<img src="https://user-images.githubusercontent.com/80867566/196291622-781d8c3a-fc7d-4edb-862a-1f3eaeee6524.jpg" height="300" alt="Tangled Image">
+<img src="https://user-images.githubusercontent.com/80867566/196291622-781d8c3a-fc7d-4edb-862a-1f3eaeee6524.jpg" height="500" alt="Tangled Image">
 
 </pre>
 </details>
