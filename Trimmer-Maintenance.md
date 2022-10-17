@@ -13,9 +13,12 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 The LCR comes with an optional electric mowing deck which trimmers can be mounted to. This guide describes best practices and maintenance.
 
 # Best Practices in Manual Control
-- The trimmer is intended to allow a the cut of the mower to go right up to stationary objects, without destroying the object or the mower. This can leave scuff marks, or chip wood. 
-- Minimizing trimmer line contact with objects while manually controlling the LCR will help decrease wear on the line. Doing this will require to change the trimmer line less often
+- The trimmer is intended to allow the cut of the mower to go right up to stationary objects, without destroying the object or the mower. This can leave scuff marks, or chip wood. 
+- Minimizing trimmer line contact with objects while manually controlling the LCR will help decrease wear on the line, as well as the object. Minimizing this contact will lengthen the life time if the trimmer line so that it can be changed out less often.
 
 # Maintenance
 - When the trimmer line wears to the point that the cut length is noticeably shorter, you will need to install new line
     Instructions Linked Here
+- The trimmer Is Specked to work with the particular line given. Links to find it from different sources listed below
+    - Amazon: [Link Here](https://www.amazon.com/Rino-Tuff-Universal-0-155-Heavy-Duty-Trimmer/dp/B01GZA8IJ8)
+    - Home Depot: [Link Here](https://www.homedepot.com/p/Rino-Tuff-Universal-Fit-155-in-x-100-ft-Pro-Marked-Replacement-Line-for-High-Wheel-Field-Trimmer-16981/205636373)
