@@ -25,7 +25,7 @@ The LCR comes with an optional electric mowing deck which trimmers can be mounte
     - <summary>Reference Picture
 <br>
 
-<img src="https://user-images.githubusercontent.com/80867566/196290728-3ea8a480-fb5b-4126-879b-da1658b695b8.png)" height="300" alt="Tangled Image">
+<img src="https://user-images.githubusercontent.com/80867566/196290728-3ea8a480-fb5b-4126-879b-da1658b695b8.jpg)" height="300" alt="Tangled Image">
 
 </pre>
 </details>
