@@ -1,7 +1,3 @@
-# Overview
-
-The LCR comes with an optional electric mowing deck which trimmers can be mounted to. This guide describes best practices and maintenance.
-
 # Safety
 Before beginning any mower related procedure/maintenance follow the Safety Checklist
 
@@ -11,6 +7,10 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 - Switch motor disconnect switch to off (to ensure LCR cannot drive)
 - Unplug mower motor from external tray Anderson connector "Aux1" (to ensure mower cannot spin)
 - Unplug 2x actuator molex (to ensure hitch cannot raise or lower)
+
+# Overview
+
+The LCR comes with an optional electric mowing deck which trimmers can be mounted to. This guide describes best practices and maintenance.
 
 # Best Practices in Manual Control
 - The trimmer is intended to allow a the cut of the mower to go right up to stationary objects, without destroying the object or the mower. This can leave scuff marks, or chip wood. 
