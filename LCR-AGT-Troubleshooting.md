@@ -34,6 +34,16 @@ For configuration related causes
 
 <img src="https://user-images.githubusercontent.com/978440/182914376-cf2879a6-d0a0-44d3-b297-ad4e97748090.png" width=300>
 
+## Slow motion in rows
+
+When AGT is active the robots translation speed is dictated by the following:
+ * Task Speed percent, set in Task Settings. A value of 20% is a good option for rows, for wheeled robots
+ * Obstacle avoidance - proximity to obstacles will override the task speed and cause autonomy to slow down the robot
+
+Obstacle avoidance uses a combination of parameters to determine translation speed but its important to balance how far the robot can "see" vs translation speed. If the robot appears too slow, maybe bias is set so it gets very close to obstacles, or maxDetectionDistanceZMM is set too high: a value of 5000mm is good value, for most cases, seeing longer, in tight spaces, will result in throttling down
+
+Please use the Point Cloud visualization to determine the obstacle avoidance impact to autonomy, explained in [this guide](https://github.com/directedmachines/customer-support/wiki/LCR-Obstacle-Avoidance-Guide)
+
 
 ## AGT UI map will not load or loads in offline mode (blue markers/lines)
 - No connection to internet or networking not set up correctly: https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection
