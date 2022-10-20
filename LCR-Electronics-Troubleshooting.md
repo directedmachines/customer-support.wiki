@@ -132,7 +132,10 @@ If the wattSecs is not indicating a number of 700W or more of charging:
  * Verify charging unit inside robot has Green blinking LED, or Yellow LED on. If robot has new batteries, unplug extension cord, wait 1 minute, plug back in, check wattSecs (sometimes charger stops charging, the first time, on new batteries)
  * Verify AC circuit provides current - use a AC current clamp meter to measure current flowing from AC plug. Sometimes circuit breaker trips
 
-
+# AC (Renogy 48V inverter) Troubleshooting
+* Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
+* Make sure Renogy is powered on once it is plugged in (using remote switch) 
+* If circuit trips need to check the max current setting (Setting #28). It depends what the circuit breaker is rated for, (MaxBreakerCurrent*120V)/58V = Current Setting. 20A is good if we're limiting it to 10A from the outlet. 30A is better if the outlet can handle 15A.
 
 
 
