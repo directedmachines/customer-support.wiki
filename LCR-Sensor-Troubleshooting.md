@@ -2,6 +2,13 @@
 
 This page helps with narrowing down sensor faults. It covers advanced topics that require knowledge of basic linux commands.
 
+We want to avoid physically touching the robot during the sensor debugging except as a last resort so we know if the problem is something that we could recover remotely using software commands or if it requires physical intervention. These are the types of questions we're trying to answer in the debugging process:
+1. What caused the issue to happen how how can it be avoided in the future?
+2. Can it be recovered with a CAP restart?
+3. Can it be recovered with a command line script? (In the future we could run this script automatically from CAP)
+4. Can it be recovered with a Pi reboot?
+5. Can it be recovered with a physical power cycle (unplug/replug, last resort)
+
 ## SSH Access
 
 Troubleshooting may require a connection to the robot operating system through SSH (secure shell). Steps to establish an SSH connection
