@@ -226,22 +226,7 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 
 ## Open Areas
 
-Open work areas can be any polygonal shape and size, but best practices follow this approach for an work area:
-  * Draw your exclusion areas first.
-  * Then break the remaining work area down into 4-sided polygons, without any angles that are too acute.
-  * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
-  * Polygon sides should be limited to 50m x 50m maximum, otherwise you lose too much progress when adjusting boundaries mid-mow.
-  * Link the polygons like waypoints, in an order that does not send the LCR through an exclusion area while going from one to the next.
-* Bad and good example comparison:  
-![open area polygons](https://user-images.githubusercontent.com/59752324/179086231-f6dcc530-ed4a-4e46-adfe-e8e88f3805e9.png)
-* Always closely monitor the first perimeter pass in a work area, to make sure boundaries are safe and where you want them in the real world.
-* When rough mowing open areas for the first time, the robot may stop on a false positive. If this occurs, it will say "Unsafe to move" or "IDLE". In this case, do the following:
-  * Open Manual UI
-  * Disable OA
-  * If color image loads, but you see close obstacles that you can mow down, its a false positive
-  * with OA disabled in Manual, go to AGT, and resume autonomy, if you are doing Open Area mowing with obstacles disabled
-  * Screenshot:
-![WY false obstacles on first open pass](https://user-images.githubusercontent.com/59752324/179086295-e4f1fa0d-1db8-4ce9-98f8-322c4e7073ba.PNG) Here you can see a scenario in which the obstacles in front of the camera can make it believe the camera image is corrupted/unreliable.
+Please review [AGT Guide 2](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2#Multiple-work-areas)
 
 # Remote Manual
 
