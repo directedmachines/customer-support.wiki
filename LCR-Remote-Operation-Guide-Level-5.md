@@ -6,6 +6,7 @@
   * [Safety](#safety)
     * [Pre Checklist](#pre-checklist)
     * [Post Checklist](#post-checklist)
+  * [Example](#example)
   * [Plan Design](#plan-design)
     * [Fixed solar rows](#fixed-solar-rows)
     * [Wide rows (nursery)](#wide-rows-nursery)
@@ -140,6 +141,19 @@ After remote operation is complete, the operator must:
  * Using the fleet management UI, verify LCR is reporting telemetry and its position is where expected
  * Close all browser tabs for the LCR - leaving windows open incurs cellular traffic and costs per minute
  * Post on slack, in appropriate channel, any notes relating to operation and open Issues as necessary.
+
+# Example
+
+The screen capture video below showcases autonomy in a fixed solar row, with several scenarios in play:
+ 1. autonomy with bias on low panel side (0:00 to 2:08)
+ 1. pause and manual intervention on approach access road, with autonomy resuming, getting robot across (2:08)
+ 1. autonomy while ignoring high grass
+ 1. pause due to wall of weeds, manual intervention using manual and keyboard control (Up arrow, left/right arrows) (2:45)
+
+<img width="960" alt="Screen Shot 2022-10-22 at 5 29 22 PM" src="https://user-images.githubusercontent.com/978440/197367417-9b1a3b12-fde8-4b08-a6d3-00b659d52683.png">
+
+ > [video](https://photos.app.goo.gl/Pc3Uh9VTa3N4Ys6N8)
+
 
 # Plan Design
 
