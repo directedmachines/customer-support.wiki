@@ -11,7 +11,7 @@
 ## 300 Amp Motor Controllers
 The 300 Amp Motor Controllers are used to power the Left/Right drive motors and any AUX motors (e.g, mower, PTO). For troubleshooting see [LCR Drivetrain Troubleshooting - Electrical](https://github.com/directedmachines/customer-support/wiki/Lcr-Drivetrain-Troubleshooting#electrical)
 
-## 50A Cytron Motor controller
+## 25A Cytron Motor controller
 Product Page: https://www.cytron.io/p-25amp-7v-58v-high-voltage-dc-motor-driver  
 Manual: [MD25HV Datasheet.pdf](https://github.com/directedmachines/customer-support/files/9295140/MD25HV.Datasheet.pdf)
 
