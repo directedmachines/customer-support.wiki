@@ -15,6 +15,8 @@ The 300 Amp Motor Controllers are used to power the Left/Right drive motors and 
 Product Page: https://www.cytron.io/p-25amp-7v-58v-high-voltage-dc-motor-driver  
 Manual: [MD25HV Datasheet.pdf](https://github.com/directedmachines/customer-support/files/9295140/MD25HV.Datasheet.pdf)
 
+![Screenshot from 2022-10-26 10-34-19](https://user-images.githubusercontent.com/8184416/198096631-9d58904e-f39a-4de4-a0fd-3cd97f9cd96e.png)
+
 ### If the issue is with rocker-switch control of the actuator
 * Is the green/yellow PWR LED in the top right corner of the board on? (this is means the board is receiving power)
 * When you press the rocker switch do the red LEDs labeled MA" and "MB" turn on?
