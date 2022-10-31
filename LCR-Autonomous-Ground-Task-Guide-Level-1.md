@@ -38,6 +38,16 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
 
 The AGT User Interface will display various warnings to aid the operator in resolving potentially unsafe plans, diagnosing issues with obstacles and robot health. Please review the [AGT Troubleshooting Guide](LCR-AGT-Troubleshooting) and search that page for any warnings you encounter, before contacting support.
 
+# AGT UI Load
+
+To invoke the AGT UI, start from the Manual UI screen
+
+ * Press the color polygon icon, bottom of screen
+ * AGT UI will load, with currently selected plan shown on upper left
+
+![Screenshot from 2022-10-31 12-06-57](https://user-images.githubusercontent.com/978440/199090343-3a0887fd-fcf5-41c4-9a01-e4da84acc65f.png)
+
+
 # Best Practices
 
  * Keep work areas **simple**. Do not draw elaborate polygons, use simple shapes.
