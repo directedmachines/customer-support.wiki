@@ -34,9 +34,9 @@ From manual UI
 
 Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color/ui/`
 
-![Screenshot from 2022-11-01 10-23-17](https://user-images.githubusercontent.com/978440/199298144-e6894634-91e2-44ff-a467-f45c888eb49a.png)
+<img src="https://user-images.githubusercontent.com/978440/199298144-e6894634-91e2-44ff-a467-f45c888eb49a.png" width=300>
 
-![Screenshot from 2022-11-01 10-23-49](https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png)
+<img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
 
 ### Camera not enumerated
 
