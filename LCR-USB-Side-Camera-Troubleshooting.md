@@ -32,6 +32,12 @@ From manual UI
  * click in the main link for the usb left or right camera
  * expect to see streaming video. If camera disabled, enabled
 
+Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color/ui/`
+
+![Screenshot from 2022-11-01 10-23-17](https://user-images.githubusercontent.com/978440/199298144-e6894634-91e2-44ff-a467-f45c888eb49a.png)
+
+![Screenshot from 2022-11-01 10-23-49](https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png)
+
 ### Camera not enumerated
 
 Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
