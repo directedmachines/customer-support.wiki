@@ -244,18 +244,12 @@ Please review [AGT Guide 2](https://github.com/directedmachines/customer-support
 
 # Remote Manual
 
-It is strongly recommend you use the keyboard to control the robot when operating it remotely. See the [remote operation](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide#Remote-Operation) section of the Manual Control Guide.
-
-In general:
-  * There is a delay in movement, so operate it like NASA operating a remote craft. Do one second of thrust input, then see what the result is, then do another thrust input, then see what the result is.
-  * you can use the keyboard A,D keys for small turns, and W,S for small forward, backward translation
+It is strongly recommend you use the keyboard to control the robot when operating it remotely. See the [remote operation with a keyboard] (https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide#Remote-Operation-with-a-keyboard) section of the Manual Control Guide. There is a delay in movement, so operate it like NASA operating a remote craft. Do one second of thrust input, then see what the result is, then do another thrust input, then see what the result is.
   * In the Settings for manual, pay attention to **turn sensitivity**: you might need to increase it to 25% (0.25) so robot responds
   * ALWAYS leave OA on when doing remote manual
   * If connectivity is bad, and image not updating, use the point cloud visualization, assuming it is updating at 1Hz, to very slowly rotate / move robot, observing the cloud points
 
-
 ![Screenshot from 2022-09-30 15-06-22](https://user-images.githubusercontent.com/978440/193363245-22c99e67-06c4-4f85-b750-9ff251552a14.png)
-
 
 ![Screenshot from 2022-08-09 10-46-56](https://user-images.githubusercontent.com/59752324/183734240-9567d392-df8c-48fa-ba5a-f65f41dd4951.png)
 
