@@ -33,6 +33,16 @@ Example below of real time data from the AUX motor controller
 The link for the data stream can be seen in the "documentSelfLink" field in the JSON text data
 ` "documentSelfLink": "/data-streams/actuators/motor-controllers/aux1"`
 
+## Failure to login to robot, through browser
+
+Very rarely, local SD card corruption can cause failure to authenticate a user. Follow these steps to restore the runtime:
+
+1. SSH into robot
+1. execute the following commands, to delete the local runtime index and restart:
+  1. `sudo systemctl stop dcentralizedcaphost.service`
+  1. `rm -rf /var/local/xenon/8000`
+  1. `sudo systemctl restart dcentralizedcaphost.service`
+
 ## Accessing Logs
 
 [SSH Instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#ssh-access)
@@ -54,6 +64,8 @@ Establish and SSH connection to the robot and run the following the
 
 ## WiFi
 
+Please review [connectivity troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity)
+
 * Symptom - Phone / Tablet / PC cannot connect
   * "Forget" the WiFi SSID, turn of WiFi on the device (phone), re-enable WiFi, select robot WiFi and enter your password
   * If http://edge.directedmachines.com:8000/ is not responding, try [http://192/168.50.10:8000](http://0.0.0.192/168.50.10:8000). We need a one time DNS resolution and LTE is not ever connected, it will not work using the friendly name
@@ -62,7 +74,7 @@ Establish and SSH connection to the robot and run the following the
   * Robot might have powered down. Our telemetry would have notified us our support will walk you through powering up the robot CPU. Robot can power down under certain conditions (faulty sensors or electrical issues)
 
 ## Internet Access
-* Symptom - Google Map Images are not loading in Autonomous Task UI and/or the telemtry page
+* Symptom - Google Map Images are not loading in Autonomous Task UI and/or the telemetry page
   * Check reception in your area for [Verizon](https://www.cellmapper.net/map?MCC=310&MNC=410&type=LTE&latitude=47.58442388124752&longitude=-122.33570478764216&zoom=16.59037095914072&showTowers=true&showTowerLabels=true&clusterEnabled=false&tilesEnabled=true&showOrphans=false&showNoFrequencyOnly=false&showFrequencyOnly=false&showBandwidthOnly=false&DateFilterType=None&showHex=false&showVerifiedOnly=false&showUnverifiedOnly=false&showLTECAOnly=false&showENDCOnly=false&showBand=0&showSectorColours=true&mapType=roadmap)
   * Try connecting with a different phone to see if the issues persist
   * Could be related to modem configuration. Connect to the robot over a VPN and see if the maps load. If the maps are loading in over the VPN connection, you can SSH into the robot and reinstall the wifi using `dCentralizedSystems/ground-utility-robot/scripts/install-hotspot.sh -SSID -PASSWORD`. 
