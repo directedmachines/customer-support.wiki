@@ -87,6 +87,10 @@ The **wattSecs** metric, reported by the self-monitoring-task-service, reports t
  * a number between -700 to -5000 means we are AC charging (and potentially also solar charging
 
 You can find this number in two ways, on the robot itself.
+You can also find charge rate and time to full, by clicking the battery icon, in the [telemetry details page](https://github.com/directedmachines/customer-support/wiki/LCR-Telemetry-Guide#charge-state)
+
+![Screenshot from 2022-11-18 11-58-13](https://user-images.githubusercontent.com/978440/202792768-a85d2d4f-a570-4597-a2c9-0d1c7cfdbc8d.png)
+![Screenshot from 2022-11-18 11-58-25](https://user-images.githubusercontent.com/978440/202792769-dab5f9ce-f1e0-4755-88ab-95089af50679.png)
 
 
 # Telemetry Details Dashboard UI
