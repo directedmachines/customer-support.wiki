@@ -80,6 +80,9 @@ The LCR is a large, powerful, heavy machine that must be given a large open area
 ### Motor Disconnect
  > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
 
+### Battery Disconnect (into electronics tray)
+
+> Please do handle, disconnect or otherwise manipulate the main connector from batteries into the electronics tray. Always communicate with support before doing anything related to the high current electronics. If the robot will be kept indoors for a long time and AC charging is not available, contact support for long term storage procedures.
 
 ## Sensor Field of View
 The following images illustrate the field of view of the LCR camera sensors and the respective blinds spots on the sides of the LCR
