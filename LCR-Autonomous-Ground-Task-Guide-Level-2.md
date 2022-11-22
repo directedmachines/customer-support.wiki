@@ -12,9 +12,7 @@
 
 # Overview
 
-This is the second tutorial on autonomous tasks. It covers selecting and dragging the position of a work area plus the use of user defined obstacles (exclusion areas) and more settings relating to work areas 
-
-Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
+This is the second tutorial on autonomous tasks. It covers selecting and dragging the position of a work area plus the use of user defined obstacles (exclusion areas) and more settings relating to work areas.
 
 # Safety
 
@@ -52,6 +50,7 @@ An exclusion area is a polygon with any number of sides that describes an area t
  > Place exclusion zones outside work areas. Create multiple work areas, or a complex polygon, if you need to wrap around an exclusion area on the interior of a work area
  > Always monitor the LCR the first time you do autonomous navigation in a new area.
  > Drive the LCR manually around obstacles or zones you want to exclude, if the satellite imagery is out of date, then use the LCR motion trace to create the exclusion area.
+ > Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
 
 [Video of drawing an exclusion area plus work areas](https://youtu.be/UUaYQUL5zbo)
 
