@@ -6,6 +6,7 @@
   * [EULA](#end-user-agreement)
   * [Unpacking](#unpacking)
   * [Connectivity](#connectivity)
+  * [Protection](#protection)
   * [Next Steps](#next-steps)
 
 <!-- toc -->
@@ -120,6 +121,13 @@ If your Land Care Robot arrived in a crate, please follow these steps:
 # Connectivity
 
 Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LCR's WiFi and accessing the user interface through your web browser.
+
+# Protection
+* When charging the LCR or using inverter outlets on the LCR, renogy must be ON.
+* The renogy must be OFF unless AC charging or using inverter. It must always be off if not in one of those conditions.
+* For charging the LCR from 120V mains power with no direct sunlight on the panel, the outlet must be able to provide a continuous 60 watts.
+* Protect the LCR from weather and pests, especially over the stormy season or winter. It needs to be put away during winter whenever not in use. This is for weather protection and critter protection. Wherever you park it, you need to cover the mower from the elements when not in use.
+
 
 # Next Steps
 * [Manual Control Guide](LCR-Manual-Control-Guide)
