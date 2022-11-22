@@ -10,7 +10,7 @@
   * [Routes](#Routes)
   * [Single Destination](#single-destination)
   * [Complex Routes](#complex-routes)
-  * [Converting LCR Motion Trace To Waypoints](#work-or-exclusion-area-copy-and-paste)
+  * [Heatmap To Waypoints](#heatmap-to-waypoints)
   * [Next Steps](#next-steps)
 
 
@@ -150,25 +150,10 @@ The second step is to select the waypoints and destination to visit. The order y
 
 [Video with route clear and creation](https://photos.app.goo.gl/tmpNaRM9fm24pfvp9)
 
-# Converting LCR Motion Trace To Waypoints
+# Heatmap to Waypoints
+Using the heatmap trace of where the LCR has been, you can trace an area or obstacle in real life, and then in the UI use the heatmap to place your waypoints, exclusion area, or work area. In CLOUD plan edit, the heatmap shows back 24 hours.
 
-Using satellite images of a property to define work areas and waypoint paths can be challenging for areas under canopy, obscured in some other way or because the images are out of date. The user can drive the LCR to the exact location they want to mark, then use the user interface to place a waypoint in the current location of the LCR.
-In addition, if the user wants to create a waypoint path that parallels some feature (a fence, wall, berm, plant row) they can drive the LCR in manual mode, then convert the entire motion trace to a high resolution waypoint path.
-
-> Touch / click on the **Edit** button to "unfreeze" the plan
-
-> Touch / click anywhere on the faint yellow motion trace, at the start point of the segment you want to convert
-> ![](https://user-images.githubusercontent.com/978440/106942637-449cdf80-66d9-11eb-9b06-371499439a8b.png)
-
-> Dialog comes up with options, select "Convert to waypoints and path"
-> Touch / click on the end point of the segment
-> ![](https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png)
-> Touch / click end point again to bring final dialog, select "Convert to Waypoints and Path".
-
-> You now have a new path between two waypoints, with many waypoints in between that match exactly the motion trace. If the robot has good GPS reception it will now attempt a faithful reproduction of the trace
-> ![](https://user-images.githubusercontent.com/978440/106942633-436bb280-66d9-11eb-8ee9-9f92be888e80.png)
-
-> [Video of a portion of a LCR manual motion trace to waypoint path](https://photos.app.goo.gl/Kh1Se3ANDEWsoHfj9)
+PHOTOS NEEDED HERE
 
 # Next Steps
 [Autonomous Task Guide, Level 4](LCR-Autonomous-Ground-Task-Guide-Level-4)
