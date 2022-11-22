@@ -202,6 +202,15 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm
 
+### Open area traverse, away from panels
+
+The parameter domains with bias enabled can not include open areas, away from panels: bias will not work. The parameter domain shape needs to be adjusted to excluded them, and the paths modified to have AUX (mower) enabled.
+Give ample space from a WP to a panel edge, so robot can turn in place, during the open area traverse.
+
+![Screenshot from 2022-11-22 11-40-14](https://user-images.githubusercontent.com/978440/203406733-2cf8d47b-00ae-44a3-b435-432316d091a0.png)
+
+
+
 ## Tracked solar rows
 
 Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sesnor settings do not detect any obstacles, when robot is centered and in between one set of posts.
