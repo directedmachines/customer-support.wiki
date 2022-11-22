@@ -3,6 +3,7 @@
   * [Reviewing Autonomous Tasks Using Telemetry Data and Image Captures](#reviewing-autonomous-tasks-using-telemetry-data-and-image-captures)
 
 # Overview
+This guide goes over retrieving data on autonomous tasks.
 
 # Reviewing Autonomous Tasks Using Telemetry Data and Image Captures
 ## Telemetry Data
