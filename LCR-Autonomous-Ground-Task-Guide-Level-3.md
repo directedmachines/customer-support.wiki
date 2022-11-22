@@ -153,7 +153,7 @@ The second step is to select the waypoints and destination to visit. The order y
 # Heatmap to Waypoints
 Using the heatmap trace of where the LCR has been, you can trace an area or obstacle in real life, and then in the UI use the heatmap to place your waypoints, exclusion area, or work area. In CLOUD plan edit, the heatmap shows back 24 hours.
 
-PHOTOS NEEDED HERE
+PHOTOS AND BRIEF TUTORIAL NEEDED HERE
 
 # Next Steps
 [Autonomous Task Guide, Level 4](LCR-Autonomous-Ground-Task-Guide-Level-4)
