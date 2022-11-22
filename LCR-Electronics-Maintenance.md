@@ -1,6 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
-  * [Shutdown Procedure](#telemetry-details-view)
+  * [Shutdown Procedure](#shutdown-procedure)
   * [Pi replacement](#pi-replacement)
   * [USB 7 port Hub replacement](#usb-7-port-hub-replacement)
 
