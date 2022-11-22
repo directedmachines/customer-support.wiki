@@ -13,6 +13,8 @@
 # Overview
 
 The manual control user interface allows you to directly control your LCR using your device's touch screen or mouse. Use it to manually "drive" the LCR whenever appropriate. Various controls allow you to tune the sensitivity of motion commands, enable/disable advanced functions and the LCR's robot state.
+Manual control is the best way to take down tall brush in an area for the first time, especially if the brush is taller than the LCR. Any new and highly-grown areas that you want to have automated later, usually need to be cleared with one manual pass first. This has the added benefit of giving you a heatmap in the cloud for you to base your AGT plan on later.
+
 ### Video Tutorial
 
 > A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
