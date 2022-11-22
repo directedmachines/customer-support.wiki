@@ -12,7 +12,9 @@
 
 # Overview
 
-This is the second tutorial on autonomous tasks. It covers selecting and dragging the position of a work area plus the use of user defined obstacles (exclusion areas) and more settings relating to work areas
+This is the second tutorial on autonomous tasks. It covers selecting and dragging the position of a work area plus the use of user defined obstacles (exclusion areas) and more settings relating to work areas 
+
+Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
 
 # Safety
 
