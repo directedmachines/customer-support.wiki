@@ -157,6 +157,8 @@ The screen capture video below showcases autonomy in a fixed solar row, with sev
 
 # Plan Design
 
+Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
+
 ## Fixed Solar Rows
 
  1. Parameter domains must cover all WPs and paths. All autonomy must happen within a domain
