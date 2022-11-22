@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Safety](#safety)
+  * [Overview](#overview)
+  * [Best Practices in Manual Control](#best-practices-in-manual-control)
+  * [Maintenance](#maintenance)
+
 # Safety
 Before beginning any mower related procedure/maintenance follow the Safety Checklist
 
