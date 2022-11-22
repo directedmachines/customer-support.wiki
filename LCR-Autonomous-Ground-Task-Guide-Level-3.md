@@ -82,6 +82,10 @@ To create a waypoint path:
 
 > Do not overlap paths. If you want to specify an order of visitation, use our "route" feature
 
+> You can zoom in two additional times when using the cloud to make plans, if you set the map mode to "map" instead of "satellite". Keep in mind though, that plans need to be designed so that at the highest _SATELLITE_ zoom level there are small gaps in between Work Areas and Exclusion Areas. These gaps will appear different at different zoom levels so always keep that in mind. And still always assume 6ft of slop.
+
+ADD SCREENSHOT HERE
+
 ## Bad Practices
 
 > Complex overlapping paths
