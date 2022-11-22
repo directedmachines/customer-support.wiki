@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Safety](#safety)
+  * [Maintenance](#maintenance)
+  * [Troubleshooting](#troubleshooting)
+
 # Overview
 
 The LCR comes with an optional electric mowing deck, mounted on the 3PT hitch. This guide describes best practices and maintenance.
