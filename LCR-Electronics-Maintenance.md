@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Shutdown Procedure](#telemetry-details-view)
+  * [Pi replacement](#pi-replacement)
+  * [USB 7 port Hub replacement](#usb-7-port-hub-replacement)
+
 # Overview
 
 This describes procedures for working on the low current electronics of the LCR.
