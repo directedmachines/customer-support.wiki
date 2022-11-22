@@ -15,6 +15,10 @@
 
 The LCR supports multiple modes of autonomous work, coordinated at the top level by the Autonomous Ground Task. This is the first in a series of tutorials that describe the various features, user experience for autonomous work. The goal of this tutorial is to have the user setup a simple path and work area, on their mobile device connected to the robot, and within a minute or so have the LCR do useful work.
 
+The best way to familiarize yourself with how the AGT works, is to pick a small, flat rectangle with clear sky access, 25' x 25' at the most, and set up a work area there. Get this small area to 100% confidence first, and then making larger areas will be easier.
+
+Note that the tip of the green arrow that represents the LCR in the UI is the GPS puck antenna on top of the LCR. But do also note that GPS can vary by 6'-10', so always design and steer with that discrepancy in mind.
+
 # Safety
 
 Please follow the recommendations below, it is **critical** you do so to reduce the chance of harm to living things and structures
