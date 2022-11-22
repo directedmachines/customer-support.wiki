@@ -27,6 +27,7 @@ Please follow the recommendations below, it is **critical** you do so to reduce 
  * Always observe the robot the first time you design a work area and be ready to stop it and adjust the work area and path if its getting too close to obstacles
  * Do not rely on the robot dynamic obstacle avoidance: The robot can not always see things, especially things close to ground or skinny posts.
  * Do not enable autonomy in areas where there are people and animals
+ * The LCR will stop AGT if it perceives no progress for 60 seconds, or if it sees high amps for over 30 seconds (all tunable), but these should not be relied on to protect you from any of the above cases.
 
 # Prerequisites
 
