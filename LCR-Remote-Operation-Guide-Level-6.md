@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Reviewing Autonomous Tasks Using Telemetry Data and Image Captures](#reviewing-autonomous-tasks-using-telemetry-data-and-image-captures)
+
+# Overview
+
 # Reviewing Autonomous Tasks Using Telemetry Data and Image Captures
 ## Telemetry Data
 See the [LCR Telemetry Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Telemetry-Guide) for instructions on how to access time-series stats from the robots. Stats are published at 1Hz when the robot is active, or a 5 minute intervals otherwise. 
