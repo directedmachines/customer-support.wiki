@@ -39,15 +39,15 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
 # Connectivity
-* First use [this guide](https://dcentralized.sharepoint.com/:x:/s/dCentralizedSystems/ETlO_p89xEdEpD3cU2AIeW0BZrLuKisrFK1qux5zf835hA?e=JzgEAy) to download and connect to the VPN.  
-* Set an alarm for yourself for every 1hr and 50 minutes (or less). The VPN will close every 2 hours, so you must disconnect and reconnect before the timer gets to 1:59:59.  
-* In one browser tab, load the AGT UI
-  * IPADDRESS/navigation/autonomous-ground-tasks/default/ui/
-* If robot user interface is not loading, give it 3 minutes, then refresh. If still not loading, contact software team member.
 
-A healthy VPN connection will have the following display, in the statistics tab of the AnyConnect client window
+## Logging In
+1.  Open any web browser.
+2.  Navigate to https://directedmachines.com/dashboard/ui/.
+3.  Enter the login credentials provided in your onboarding email.
 
-![Screenshot from 2022-09-30 12-39-54](https://user-images.githubusercontent.com/978440/193345368-675dc754-0f8f-459d-8944-88ecd536c34c.png)
+![screenshot](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
+
+Full cloud tutorial at https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics
 
 # Troubleshooting
 
