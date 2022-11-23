@@ -1,3 +1,6 @@
+# Table of Contents
+  * [Overview](#overview)
+
 # Overview
 
 This page provides information on how to troubleshoot various issues with the robot and mitigation actions
