@@ -1,3 +1,10 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Symptoms](#symptoms)
+  * [Notifications](#notifications)
+  * [Warnings](#warning)
+  * [Self Disable Causes](#self-disable-causes)
+
 # Overview
 
 This page describes various scenarios and warning messages that might occur during autonomous operation, enabled through the Autonomous Ground Task (AGT) User Interface.
