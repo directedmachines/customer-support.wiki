@@ -1,3 +1,13 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Connectivity](#connectivity)
+  * [Speakers](#speakers)
+  * [Charging State](#charging-state)
+  * [Telemetry Details Dashboard UI](#telemetry-details-dashboard-ui)
+  * [Solar Troubleshooting](#solar-troubleshooting)
+  * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
+  * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
+
 # Overview
 
 This page covers diagnosis of low current electrical and electronics components.
