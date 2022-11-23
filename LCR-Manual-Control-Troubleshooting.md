@@ -1,10 +1,16 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Erratic Behavior](#erratic-behavior)
+  * [Warnings](#warnings)
+  * [AUX Operation](#aux-operation)
+
 # Overview
 
 This page describes diagnosing issues during [manual control](LCR-Manual-Control-Guide).
 
-# Erratic behavior (stop / start)
+# Erratic Behavior
 
-If control of the robot through Manual UI is erratic, the most common cause is poor WiFi connection between robot and controlling device (Phone).
+If control of the robot through Manual UI is erratic, stops and starts, the most common cause is poor WiFi connection between robot and controlling device (Phone).
 
  * Turn off phone WiFi. Wait a few seconds, turn back on and connect to robot SSID
  * Determine if erratic behavior stops if you are controlling from caster side vs axle side. WiFi antenna is mounted on the axle side, by the 3PT hitch
