@@ -1,5 +1,10 @@
 # Table of Contents
   * [Overview](#overview)
+  * [How to diagnose your issue](#how-to-diagnose-your-issue)
+  * [Accessing Logs](#accessing-logs
+  * [Wifi](#wifi)
+  * [Internet Access](#internet-access)
+  * [Autonomous Ground Task](#autonomous-ground-task)
 
 # Overview
 
