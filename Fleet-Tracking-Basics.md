@@ -1,3 +1,10 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Logging In](#logging-in)
+  * [Fleet Management](#fleet-management)
+  * [Device Management](#device-management)
+
+# Overview
 Our software [management service](https://directedmachines.com/dashboard/ui/), gives you 24/7 access to your devices. This tutorial focuses on how to generate a summary report of the activity and stats for your fleet of devices, as well as how to track an individual device in your fleet.
 
 ### [Click here to watch the instructional video.](https://www.youtube.com/watch?v=n_8PuLvX8ho)
