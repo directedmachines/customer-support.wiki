@@ -5,6 +5,7 @@
   * [Wifi](#wifi)
   * [Internet Access](#internet-access)
   * [Autonomous Ground Task](#autonomous-ground-task)
+  * [Manual Control](#manual-control)
 
 # Overview
 
