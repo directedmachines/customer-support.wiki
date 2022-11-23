@@ -1,3 +1,10 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Safety](#safety)
+  * [Motor controllers](#motor-controllers)
+  * [Solar](#solar)
+  * [E-Stop Circuit](#e-stop-circuit)
+
 # Overview
 
 **WARNING:** This is an advanced guide for trained field technicians, do not attempt unless you have training or specific guidance from the Directed Machines support team (support@directedmachines.com).
