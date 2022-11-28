@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [SSH Access](#ssh-access)
+  * [Realsense Cameras](#realsense-cameras)
+  * [Inertial Measurement Unit](#inertial-measurement-unit)
+
 # Overview
 
 This page helps with narrowing down sensor faults. It covers advanced topics that require knowledge of basic linux commands.
