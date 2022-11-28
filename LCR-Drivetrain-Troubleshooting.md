@@ -9,7 +9,7 @@
   * [Chain Reduction Diagnosis](#chain-reduction-diagnosis)
   * [Motor Replacement](#motor-replacement)
   * [Electrical](#electrical)
-  * [Software/Firmware](#software/firmware)
+  * [Software/Firmware](#softwarefirmware)
   * [Wiring](#wiring)
 
 # Safety
