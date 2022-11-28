@@ -1,3 +1,11 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Symptoms](#symptoms)
+  * [Root Causes](#root-causes)
+  * [SSH](#ssh)
+  * [Inspect Camera UI](#inspect-camera-ui)
+  * [Reboot](#reboot)
+
 # Overview
 The LCR uses optional USB Color cameras, mounted on the side, to aid with remote autonomy
 
