@@ -1,3 +1,9 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [General Alerts](#general-alerts)
+  * [Hardware Issues](#hardware-issues)
+  * [Autonomous Ground Task (AGT)](#autonomous-ground-task-agt)
+
 ## Overview
 Email alerts are sent from: "[fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)" with the subject
 "message from LCR24ZS0-xxxxxxxxxxxxxx"
