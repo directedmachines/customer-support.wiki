@@ -1,3 +1,15 @@
+# Table of Contents
+  * [Overview](#overview)
+  * [Symptoms](#symptoms)
+  * [Root Causes](#root-causes)
+  * [SSH](#ssh)
+  * [Persistent "Obstacles Close" Warning / Corrupted Depth Image](#persistent-obstacles-close-warning--corrupted-depth-image)
+  * [Image frozen or missing](#image-frozen-or-missing)
+  * ["Another user is active" Stuck in Manual UI](#another-user-is-active-stuck-in-manual-ui)
+  * [Camera Recovery](#camera-recovery)
+  * [Cable unplug/plug](#cable-unplugplug)
+  * [Reboot](#reboot)
+
 # Overview
 The LCR uses 2x Realsense D435 / D455 cameras for visual navigation. The cameras are sensitive to environmental and electrical conditions and are often the cause of many faults.
 
