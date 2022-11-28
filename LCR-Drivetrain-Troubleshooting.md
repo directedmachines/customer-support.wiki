@@ -1,3 +1,17 @@
+# Table of Contents
+  * [Safety](#safety)
+  * [Overview](#overview)
+  * [Symptoms](#symptoms)
+  * [Root Cause Discovery](#root-cause-discovery)
+  * [Switch State](#switch-state)
+  * [Software](#software)
+  * [Electro-Mechanical](#electro-mechanical)
+  * [Chain Reduction Diagnosis](#chain-reduction-diagnosis)
+  * [Motor Replacement](#motor-replacement)
+  * [Electrical](#electrical)
+  * [Software/Firmware](#software/firmware)
+  * [Wiring](#wiring)
+
 # Safety
 Whenever working on the Reductions, always start by **Engaging the Estop**, and **Turn Off the Motor Power Switch** (Large Yellow Switch on side of LCR frame)
 
