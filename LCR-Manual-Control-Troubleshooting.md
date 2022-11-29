@@ -35,6 +35,10 @@ Further diagnosis requires the robot to be e-stopped.
  * Very carefully, check SMA connections between Modem (black box by right corner, axle side, inside tray) and extension cable to wifi antenna inside cable gland
 
 # Warnings
+### 'AXLE_3PT_LIFT fault'
+Cause: the pico tray 004260 stopped responding over USB
+An email alert should be sent as well. If you restart CAP it sends a second alert and then restarts and runs a script to reset the USB driver and autorecover the connection.
+
 ### "Obstacle Sensors powered down (IDLE)"
 Obstacle avoidance and the realsense camera sensors are in an idle state, not streaming images. When manual UI or AGT is active, the cameras and obstacle avoidance will normally be in an ACTIVE state. This false positive IDLE, can happen if the self monitoring task service has not started or is in stuck state. Contact a software developer (or send a support email).
 
