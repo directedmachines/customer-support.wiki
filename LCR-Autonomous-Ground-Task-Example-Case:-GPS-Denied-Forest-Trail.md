@@ -22,6 +22,6 @@ As shown above, the following parameters were used in the Parameter Domain
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEXKjzvh1dgowQUDiQRT8Y9-cKVgj9mvo_9fUdRfibNP5hggO5rS95E37yiIBWKloU2LbPXjgIBsFugBD_MTtNsv-QZgAQGCMIrtiPOp1d6X3JzqqjtTzIabh-jgTf5yvwue-AE0rQQ8E7okk0wk_kK3SA=w1600-h679-no)
 
-GPS disabled, POMDP esitmation mode with Obstacle Avoidance on.
+GPS is disabled, so we use POMDP esitmation mode with Obstacle Avoidance on. For more on POMDP (Partially Observable Markov Decision Process), see the "Topological Probabilistic Navigation" section at https://directedmachines.com/technology.html
 
 (ADD VIDEO)
