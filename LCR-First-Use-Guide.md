@@ -28,9 +28,6 @@ Join us!
 > ![](https://user-images.githubusercontent.com/978440/152605036-2194374e-705d-4659-b98a-be38e144f833.jpg)
 > A Land Care Robot with a 3PT powered hitch and Directed Machines electric 48" mowing deck in tall grass / brush configuration
 
-### Video Tutorial                       
-> A video tutorial of this guide is available [here](https://photos.app.goo.gl/KrwPgHAM4bJEnDE59).
-
 # Product Features
 
 ## Video Review
