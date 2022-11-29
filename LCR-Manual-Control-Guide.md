@@ -16,10 +16,6 @@ The manual control user interface allows you to directly control your LCR using 
 
 Manual control is the best way to take down tall brush in an area for the first time, especially if the brush is taller than the LCR. Any new and highly-grown areas that you want to have automated later, usually need to be cleared with one manual pass first. This has the added benefit of giving you a heatmap in the cloud for you to base your AGT plan on later.
 
-### Video Tutorial
-
-> A video tutorial for this guide is available [here](https://photos.app.goo.gl/Et8KGjLY9FBQ9T9x8)
-
 # Prerequisites
 
 * [First Use Guide](LCR-First-Use-Guide)
