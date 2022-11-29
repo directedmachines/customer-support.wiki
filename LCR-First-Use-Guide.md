@@ -109,8 +109,7 @@ If your Land Care Robot arrived in a crate, please follow these steps:
 1. Remove straps that hold chassis to crate / base
 1. Remove straps and protective material around solar panel. Be careful of nails.
 1. Remove any packing material surrounding the robot
-1. Remove the RTK Base Station from under the panel. See image below.
-1. Remove the bubble wrapped Pixel XL phone, tucked in the side of batteries, inside the frame. See image below.
+1. Remove the bubble wrapped Pixel XL phone, tucked in the side of batteries, inside the frame.
 1. Power on your Pixel phone.
 1. Your LCR will be in E-Stop mode and will require you to release one or more E-Stop buttons, then enable manual control.
 1. Please review the Connectivity section, then Manual Control Tutorial
@@ -122,7 +121,7 @@ Click [here](LCR-WiFi-Guide) for a guide on connecting your smartphone to the LC
 # Protection
 * When charging the LCR or using inverter outlets on the LCR, renogy must be ON.
 * The renogy must be OFF unless AC charging or using inverter. It must always be off if not in one of those conditions.
-* For charging the LCR from 120V mains power with no direct sunlight on the panel, the outlet must be able to provide a continuous 60 watts.
+* The outlet must be able to provide a continuous 15 Amps.
 * Protect the LCR from weather and pests, especially over the stormy season or winter. It needs to be put away during winter whenever not in use. This is for weather protection and critter protection. Wherever you park it, you need to cover the mower from the elements when not in use.
 
 
