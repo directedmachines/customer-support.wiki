@@ -76,7 +76,7 @@ The LCR is a large, powerful, heavy machine that must be given a large open area
 ### (E-Stop) Buttons
  > Small, red, mushroom shaped buttons mounted by the solar panel, one per side. Pressing the button stops motion
 ### Motor Disconnect
- > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting motors from batteries
+ > Black handle, side of robot between casters and front wheels / tracks, electrically disconnecting drive motors from batteries. **WARNING:** This does not disconnect the mower motor, you must disconnect the mower before servicing. 
 
 ### Battery Disconnect (into electronics tray)
 
