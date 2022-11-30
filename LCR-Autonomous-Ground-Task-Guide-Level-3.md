@@ -131,6 +131,8 @@ With zero turn off the robot will take wider paths and will very likely miss par
 
 A route specifies a sequence of waypoints (including work areas). The robot will visit the waypoints / work areas in the order they were added to the route.
 
+For an example of a route plan heavily relying on OA when GPS was poor, [click here](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Example-Case:-GPS-Denied-Forest-Trail).
+
 ## Single Destination
 The simplest route is a single destination which is done by simply clicking on a waypoint or the center of a work area.
 
