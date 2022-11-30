@@ -17,6 +17,7 @@ Please contact support@directedmachines.com for any questions.
   * [Level 5 - Remote Operation in structured rows (autonomy/manual in orchards, solar installations)](LCR-Remote-Operation-Guide-Level-5)
   * [Level 6 - Reviewing Autonomous Tasks Using Telemetry Data and Image Captures](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-6)
 * [Obstacle Avoidance Overview and Guide](LCR-Obstacle-Avoidance-Guide)
+* [LCR Autonomous Ground Task Example Case: GPS Denied Forest Trail](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Example-Case:-GPS-Denied-Forest-Trail)
 
 # Fleet Management
 * [Fleet Management Guide](https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics)
