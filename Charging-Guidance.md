@@ -5,7 +5,9 @@
 ## Battery-specific guidance
 ### Lithiuim-Ion:
 
-- **WARNING:** Lithium-ion batteries can be damaged if charged below 0 degrees C. In sub-freezing weather please move to a heated space and allow the batteries to warm up before AC charging.  
+- **WARNING: Lithium-ion batteries can be damaged if charged below 3 degrees C AT ANY POINT DURING AC CHARGING**. In cold weather please move to a heated space and allow the batteries to warm up before AC charging. We are not responsible for damage to lithium ion batteries if charged below this temperature threshold. 
+
+> Example: It is 5 degrees C at 4 PM when the LCR is plugged-in and the temperature drops to 1 degree C (below the 3-degree C threshold). Irreversible damage can result. 
 
 ### Lead Acid:
 - **WARNING:** Lead acid battery capacity can be damaged if discharged lower than 25% of full charge. Ensure batteries do not fully discharge. 
