@@ -1,16 +1,9 @@
 # Overview
 - The LCR has a low power draw when idle, but it still must receive some charge either from solar or an AC charger.
 - AC charging may be required in winter months due to shorter days and cold temperatures
+- **WARNING: Batteries can be damaged if charged below 3°C (37.4°F) AT ANY POINT DURING AC CHARGING**. In cold weather please move to a heated space and allow the batteries to warm up before AC charging. We are not responsible for damage to batteries if charged below this temperature threshold. 
 
-## Battery-specific guidance
-### Lithiuim-Ion:
-
-- **WARNING: Lithium-ion batteries can be damaged if charged below 3°C AT ANY POINT DURING AC CHARGING**. In cold weather please move to a heated space and allow the batteries to warm up before AC charging. We are not responsible for damage to lithium ion batteries if charged below this temperature threshold. 
-
-> Example: It is 5°C at 4 PM when the LCR is plugged-in and the temperature drops to 1°C (below the 3°C threshold). Irreversible damage can result. 
-
-### Lead Acid:
-- **WARNING:** Lead acid battery capacity can be damaged if discharged lower than 25% of full charge. Ensure batteries do not fully discharge. 
+> Example: It is 5°C (41°F) at 4 PM when the LCR is plugged-in and the temperature drops to 1°C (33.8°F) (below the 3°C (37.4°F) threshold). Irreversible damage can result. 
 
 # Solar Charging
 For proper solar charging please follow the guidance below:
