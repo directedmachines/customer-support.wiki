@@ -14,11 +14,11 @@ Then set up a parameter domain over the path to tune the obstacle avoidance para
 
 As shown above, the following parameters were used in the Parameter Domain
 * min spatial accuracy ~400 mm
-* obstacle detection limit (Z) ~6000 mm
-* obstacle detection limit (X) ~3400 mm
-* min obstacle height ~440 mm
-* max obstacle height ~1600 mm
-* min obstacle width ~45 mm
+* obstacle detection limit (Z) ~6000 mm _- (LCR looks 20 feet ahead to try to maintain its awareness of the path edges)_
+* obstacle detection limit (X) ~3400 mm _- (LCR looks 11 feet left and right to try to maintain its awareness of the path edges)_
+* min obstacle height ~440 mm _- (LCR ignores obstacles below 1.5 ft)_
+* max obstacle height ~1600 mm _- (LCR ignores obstacles above 5.25 ft)_
+* min obstacle width ~45 mm _- (LCR ignores obstacles narrower than 4.5 cm)_
 
 ![](https://lh3.googleusercontent.com/pw/AL9nZEXKjzvh1dgowQUDiQRT8Y9-cKVgj9mvo_9fUdRfibNP5hggO5rS95E37yiIBWKloU2LbPXjgIBsFugBD_MTtNsv-QZgAQGCMIrtiPOp1d6X3JzqqjtTzIabh-jgTf5yvwue-AE0rQQ8E7okk0wk_kK3SA=w1600-h679-no)
 
