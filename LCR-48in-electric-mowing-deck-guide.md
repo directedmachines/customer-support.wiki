@@ -22,6 +22,63 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 
 The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, providing power to the three blades underneath. A tension pulley, with a spring and eye bolt, provides enough lateral force on the belt to prevent slipping.  Pay attention for wear on flat side such as scratches, fraying on the edges, as well as cracking between teeth or missing teeth on the pulley. Keep pulleys and belt, especially the drive pulley attached to the motor, clear of debris; clean off grass, sticks, dirt, and moisture using a brush, blower, or by hand.
 
+
+
+
+
+
+
+
+
+## Disconnecting Mower From LCR
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
+
+#### Follow Safety Checklist Found Above!
+
+#### 1 eStop LCR
+
+#### 2 See 6 Main Points of Contact
+<img src="" height="300" alt="Disk Guard Image">
+
+#### 3 Disconnect Mower Power Cable From LCR 
+ * Pull out plastic connector
+<img src="" height="300" alt="Disk Guard Image">
+
+#### 4 Disconnect All Zipties Retaining Mower Power Cable to Hitch
+<img src="" height="300" alt="Disk Guard Image">
+
+#### 5 Place Mower on Crate/Elevated Surface
+ * Raise mower deck using 3PT Hitch
+ * Lower Mower onto crate until there is slop in the chains holding the Mower
+
+#### 6 Disconnect 4x Carabiners
+ * Keep connected to one side for safe keeping
+<img src="" height="300" alt="Disk Guard Image">
+
+#### 7 Disconnect Lift Arms from LCR
+ * Remove 2x Pins From Hitch 
+ * Slide Lift Arms off Hitch
+ * Reconnect Pins in Place for Safe Keeping
+<img src="" height="300" alt="Disk Guard Image">
+
+#### Done
+</pre>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Belt change
 ### Belt Specs
  * BX94 V Belt, Rubber, 5/8" x 97" OC
