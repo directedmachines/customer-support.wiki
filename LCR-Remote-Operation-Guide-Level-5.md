@@ -209,6 +209,29 @@ Give ample space from a WP to a panel edge, so robot can turn in place, during t
 
 ![Screenshot from 2022-11-22 11-40-14](https://user-images.githubusercontent.com/978440/203406733-2cf8d47b-00ae-44a3-b435-432316d091a0.png)
 
+### Access roads with close proximity to structures
+
+Parameter domains for access roads are configured based on site layout, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Where there is NO structure, you can not use bias. On north south access roads with no structure, insert EXCLUSION areas, to act as structure.
+
+Parameter domain settings (for fixed solar site):
+
+* GPS enabled (minSpatialAccuracyMM NOT set, or, above 1000mm)
+* maxDetectionZ at 8500 mm (we want to see far)
+* maxDetectionX at 4500 mm
+* min Obstacle Height at 375 mm
+* max Obstacle Height at 2000 mm
+* Bias at 2500 mm 
+* In Task Settings:
+* Set implementWidthMM at 2200mm
+* Speed never more than 20% for wheeled robots, or 30% for tracked
+
+Use BIAS, on either the right, or left, depending on access roads and where panels are located. Bias must be set based on center-line position in the roads, the value listed above is an example, you must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
+
+#### Examples
+![accessroad-northsouth](https://user-images.githubusercontent.com/98975278/205388907-e49e3fc5-190d-4537-9bb6-65ccd30f4046.png)
+![accessroads-eastwest](https://user-images.githubusercontent.com/98975278/205390073-925ccb85-21d4-439a-bf00-adffdacce339.png)
+![accesroads-nobias](https://user-images.githubusercontent.com/98975278/205391335-6edf390c-9076-429b-ab96-36fd12ce3764.png)
+![twoparamdomains](https://user-images.githubusercontent.com/98975278/205390600-98f34fac-a94d-49eb-a512-b00eb422139d.png)
 
 
 ## Tracked solar rows
