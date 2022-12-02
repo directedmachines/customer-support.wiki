@@ -231,7 +231,7 @@ Use BIAS, on either the right, or left, depending on access roads and where pane
 ![accessroad-northsouth](https://user-images.githubusercontent.com/98975278/205388907-e49e3fc5-190d-4537-9bb6-65ccd30f4046.png)
 ![accessroads-eastwest](https://user-images.githubusercontent.com/98975278/205390073-925ccb85-21d4-439a-bf00-adffdacce339.png)
 ![accesroads-nobias](https://user-images.githubusercontent.com/98975278/205391335-6edf390c-9076-429b-ab96-36fd12ce3764.png)
-![twoparamdomains](https://user-images.githubusercontent.com/98975278/205390600-98f34fac-a94d-49eb-a512-b00eb422139d.png)
+bias switch from left side to right side of panels![twoparamdomains](https://user-images.githubusercontent.com/98975278/205390600-98f34fac-a94d-49eb-a512-b00eb422139d.png)
 
 
 ## Tracked solar rows
