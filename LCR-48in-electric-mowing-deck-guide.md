@@ -44,10 +44,10 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
 
 #### 3 Disconnect Mower Power Cable From LCR 
  * Pull out plastic connector
-<img src="" height="300" alt="">
+<img src="https://user-images.githubusercontent.com/80867566/205385930-6e0f925e-b310-41dd-a877-f9f8588ea767.jpg" height="300" alt="">
 
 #### 4 Disconnect All Zipties Retaining Mower Power Cable to Hitch
-<img src="" height="300" alt="">
+<img src="https://user-images.githubusercontent.com/80867566/205385998-7b0fe282-9982-455b-8605-81d55721ae86.jpg" height="300" alt="">
 
 #### 5 Place Mower on Crate/Elevated Surface
  * Raise mower deck using 3PT Hitch
@@ -55,15 +55,15 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
 
 #### 6 Disconnect 4x Carabiners
  * Keep connected to one side for safe keeping
-<img src="" height="300" alt="">
+<img src="https://user-images.githubusercontent.com/80867566/205386082-eeac87bc-e4e7-4d92-9679-5e95ade34187.jpg" height="300" alt="">
 
 #### 7 Disconnect Lift Arms from LCR
  * Remove 2x Pins From Hitch 
  * Slide Lift Arms off Hitch
  * Reconnect Pins in Place for Safe Keeping
-<img src="" height="300" alt="">
+<img src="https://user-images.githubusercontent.com/80867566/205386163-077ce0b9-5ffd-4586-aa43-21e9c9e928dd.jpg" height="300" alt="">
 
-#### Done
+#### 8 Done
 </pre>
 </details>
 
