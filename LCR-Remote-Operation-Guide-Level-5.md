@@ -211,7 +211,7 @@ Give ample space from a WP to a panel edge, so robot can turn in place, during t
 
 ### Access roads with close proximity to structures
 
-Parameter domains for access roads are configured based on site layout, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Where there is NO structure, you can not use bias. On north south access roads with no structure, insert EXCLUSION areas, to act as structure.
+Parameter domains for access roads are configured based on site layout, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Where there is no structure, bias is not appropriate, so we rely on GPS and IMU. On access roads with gaps in between structure, insert exclusion areas, since obstacle avoidance can activate bias using them as virtual structure
 
 Parameter domain settings (for fixed solar site):
 
@@ -221,11 +221,12 @@ Parameter domain settings (for fixed solar site):
 * min Obstacle Height at 375 mm
 * max Obstacle Height at 2000 mm
 * Bias at 2500 mm 
-* In Task Settings:
-* Set implementWidthMM at 2200mm
-* Speed never more than 20% for wheeled robots, or 30% for tracked
 
-Use BIAS, on either the right, or left, depending on access roads and where panels are located. Bias must be set based on center-line position in the roads, the value listed above is an example, you must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
+In Task Settings:
+* Set implementWidthMM to match to mowing deck width (2200 for core deck with 2x 18" extensions for example)
+* Speed never more than 20% for wheeled robots, or 25% for tracked
+
+Use bias, on either the right, or left, depending on access roads and where panels are located. Bias must be set based on center-line position in the roads, the value listed above is an example, you must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
 
 #### Examples
 ![accessroad-northsouth](https://user-images.githubusercontent.com/98975278/205388907-e49e3fc5-190d-4537-9bb6-65ccd30f4046.png)
