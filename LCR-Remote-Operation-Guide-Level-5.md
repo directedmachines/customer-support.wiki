@@ -209,6 +209,49 @@ Give ample space from a WP to a panel edge, so robot can turn in place, during t
 
 ![Screenshot from 2022-11-22 11-40-14](https://user-images.githubusercontent.com/978440/203406733-2cf8d47b-00ae-44a3-b435-432316d091a0.png)
 
+### Automatic Turn Linking for Solar Rows
+
+Proper automatic turn linking requires specific planning of the exit in-row WP, outside-row WP, in-row domain, and outside-row domain. When exiting a row, bias is applied by utilizing the rear camera. However, as an LCR gets further from the exit point, bias becomes increasingly hard to apply. Therefore, we create another parameter domain with specific settings and positioning to allow for automatic turn linking. The outside-row parameter domain uses GPS and a large active OA region to navigate to the next row's outer WP while avoiding structures. The inner and outer parameter domains overlap between the inner and outer row-exit waypoints, which indicates to the LCR that turn linking is allowed, and creates a safe environment to do so.
+
+#### Where automatic turn linking is used:
+At the end of long rows, typically at the east/west edge of a solar site, specific waypoints (WPs) and proper parameter domain planning allows for automatic turn linking between rows.
+
+#### Rules and Conditions for automatic turn linking:
+
+##### WP placement
+Inside-row WP must be centered within the row and should align with the last panel.
+
+![image](https://user-images.githubusercontent.com/69372771/205750875-9148e170-7f49-4692-8204-263a2887fd62.png)
+
+(Note: Measuring the space on either side of the WP to the nearest panel edge can help ensure centering) 
+
+Outside-row WP must be at least 5 meters from the row’s last solar panel. This gives an LCR room to rotate safely.
+
+![image](https://user-images.githubusercontent.com/69372771/205750943-840c4ec2-2f6f-46f1-966f-59502f52b7e3.png)
+
+##### Domain Placement and Settings
+The in-row parameter domain keeps the same settings, but **must extend at least 2 meters** from the panel edge as seen here:
+
+![image](https://user-images.githubusercontent.com/69372771/205750990-cb5a476f-e602-4457-9670-4527560832ab.png)
+
+This allows the LCR to continue to use bias as it exits the row.
+
+The outside-row parameter domain must overlap with the in-row domain, but no more than a few meters.  A good domain overlap should look like:
+![image](https://user-images.githubusercontent.com/69372771/205751050-48f5dcdb-5409-4b61-9dcc-cdf4c9458fe0.png)
+
+Note that the domain which an LCR is heading **into** takes priority. For example, in the images below, you can see when the LCR turns and its target position (solid red circle) moves into a new domain, the new domain parameters take over and the bias label appears.
+
+![image](https://user-images.githubusercontent.com/69372771/205751093-ad88c9b7-1317-4b15-adea-c065280b93bb.png)![image](https://user-images.githubusercontent.com/69372771/205751107-a072b856-62c1-4dc5-8c32-446b5c755302.png)
+
+The outside-row parameter domain settings are:
+
+![image](https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png)![image](https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png)
+
+All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered WPs:
+
+![image](https://user-images.githubusercontent.com/69372771/205754976-fe4f9f8e-ee04-40be-af54-07562a35e5b6.png)
+
+
 ### Access roads with close proximity to structures
 
 Parameter domains for access roads are configured based on site layout, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Where there is no structure, bias is not appropriate, so we rely on GPS and IMU. On access roads with gaps in between structure, insert exclusion areas, since obstacle avoidance can activate bias using them as virtual structure
