@@ -252,9 +252,10 @@ All together, a plan with automatic turn linking should resemble this example of
 ![image](https://user-images.githubusercontent.com/69372771/205754976-fe4f9f8e-ee04-40be-af54-07562a35e5b6.png)
 
 
-### Access roads with close proximity to structures
+### Access roads with close proximity to structures 
 
-Parameter domains for access roads are configured based on site layout, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Where there is no structure, bias is not appropriate, so we rely on GPS and IMU. On access roads with gaps in between structure, insert exclusion areas, since obstacle avoidance can activate bias using them as virtual structure
+AGT plans for access road navigation next to walls, rows, and large inverters require parameter domains that are designed with a larger bias and long-distance obstacle detection enabled. These plans are configured based on site layout and direction of travel, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Unlike where there is no structure like open area navigation, here bias is 
+ appropriate, so we rely on obstacle avoidance when using AGT in access roads. When transitioning from a road or path to an open area where there is no in person obstacle, OA and bias cannot be applied, like a gap in between rows for the inverters, so we insert an [exclusion area.](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2#exclusion-areas) The point cloud will simulate the object to avoid, so obstacle avoidance can keep moving downa path with a bias activated, using the exclusion area as a virtual structure.
 
 Parameter domain settings (for fixed solar site):
 
@@ -269,7 +270,7 @@ In Task Settings:
 * Set implementWidthMM to match to mowing deck width (2200 for core deck with 2x 18" extensions for example)
 * Speed never more than 20% for wheeled robots, or 25% for tracked
 
-Use bias, on either the right, or left, depending on access roads and where panels are located. Bias must be set based on center-line position in the roads, the value listed above is an example, you must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
+When designing a parameter domain, this plan would use long distance obstacle avoidance on either the right, or left, depending on direction of access roads and where the patterned structure is located relative to translation. Bias must be set based on center-line position in the roads, the value listed above is an example, the operator must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
 
 #### Examples
 ![accessroad-northsouth](https://user-images.githubusercontent.com/98975278/205388907-e49e3fc5-190d-4537-9bb6-65ccd30f4046.png)
