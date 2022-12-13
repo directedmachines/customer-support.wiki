@@ -275,12 +275,15 @@ When designing a parameter domain, this plan would use long distance obstacle av
 #### Examples
 Waypoints when placed and outside of the row must be positioned in the center of the road, this is crucial for safe navigation and zero point turns. Bias must be configured, however a larger gap farther away from the panels is acceptable. Use the point cloud to see the lateral distance away from both sides of the road while navigating
 ![accessroad](https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png)
+![Screenshot from 2022-12-13 00-08-56](https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png)![Screenshot from 2022-12-13 00-10-27](https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png)
+
 
 Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
 ![exclusion1](https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png)
 
-Parameter Domain for west fence line differs from the rest of the site, this is not considered an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
+Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
 ![exc 2bias](https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png)
+![Screenshot from 2022-12-13 00-12-35](https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png)
 
 
 ## Tracked solar rows
