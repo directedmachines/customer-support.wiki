@@ -261,22 +261,26 @@ Parameter domain settings (for fixed solar site):
 
 * GPS enabled (minSpatialAccuracyMM NOT set, or, above 1000mm)
 * maxDetectionZ at 8500 mm (we want to see far)
-* maxDetectionX at 4500 mm
-* min Obstacle Height at 375 mm
-* max Obstacle Height at 2000 mm
-* Bias at 2500 mm 
+* maxDetectionX at 4000 mm
+* min Obstacle Height at <700 mm
+* max Obstacle Height at <1400 mm
+* Bias set according to width of road 
 
 In Task Settings:
 * Set implementWidthMM to match to mowing deck width (2200 for core deck with 2x 18" extensions for example)
 * Speed never more than 20% for wheeled robots, or 25% for tracked
 
-When designing a parameter domain, this plan would use long distance obstacle avoidance on either the right, or left, depending on direction of access roads and where the patterned structure is located relative to translation. Bias must be set based on center-line position in the roads, the value listed above is an example, the operator must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
+When designing a parameter domain, this plan would use long distance obstacle avoidance on either the right, or left, depending on direction of access roads and where the patterned structure is located relative to translation. Bias must be set based on center-line position in the roads, and the operator must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
 
 #### Examples
-![accessroad-northsouth](https://user-images.githubusercontent.com/98975278/205388907-e49e3fc5-190d-4537-9bb6-65ccd30f4046.png)
-![accessroads-eastwest](https://user-images.githubusercontent.com/98975278/205390073-925ccb85-21d4-439a-bf00-adffdacce339.png)
-![accesroads-nobias](https://user-images.githubusercontent.com/98975278/205391335-6edf390c-9076-429b-ab96-36fd12ce3764.png)
-bias switch from left side to right side of panels![twoparamdomains](https://user-images.githubusercontent.com/98975278/205390600-98f34fac-a94d-49eb-a512-b00eb422139d.png)
+Waypoints when placed and outside of the row must be positioned in the center of the road, this is crucial for safe navigation and zero point turns. Bias must be configured, however a larger gap farther away from the panels is acceptable. Use the point cloud to see the lateral distance away from both sides of the road while navigating
+![accessroad](https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png)
+
+Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
+![exclusion1](https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png)
+
+Parameter Domain for west fence line differs from the rest of the site, this is not considered an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
+![exc 2bias](https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png)
 
 
 ## Tracked solar rows
