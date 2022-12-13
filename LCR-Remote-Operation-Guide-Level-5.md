@@ -1,6 +1,7 @@
 # Table of Contents
   * [Overview](#overview)
   * [Prerequisites](#prerequisites)
+  * [Best Practices](#best-practices)
   * [Connectivity](#connectivity)
   * [Troubleshooting](#troubleshooting)
   * [Safety](#safety)
@@ -37,6 +38,14 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * Chrome Web Browser with only the specified tabs open
 * Chrome Web Browser is the only active operating system application
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
+
+# Best Practices
+* Always follow the concepts outlined in the Safety section, and below in the Pre checklist
+* When doing remote AGT, "look back" using the reverse camera on occasion to ensure your cut is good.
+  * You can use the static caster image and refresh intermittently: IP:PORT/data-streams/files/casters-color
+  * Or click "stream (JSON)" under files/caster-color in the settings menu (see image below)
+
+![image](https://user-images.githubusercontent.com/59752324/207436596-625b4d43-74e1-45a6-9aa0-b98571c1b11b.png)
 
 # Connectivity
 
