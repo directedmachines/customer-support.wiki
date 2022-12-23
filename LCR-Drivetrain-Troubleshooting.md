@@ -147,8 +147,9 @@ If it is an issue with the motor controller you can add `"options":["CONSOLE_LOG
 1. Restarting the CAP runtime 
 2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
 3. Rebooting the robot 
-4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/ground-utility-robot/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed. 
-5. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
+4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/ground-utility-robot/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed.
+5. Power cycling the USB hub by unplugging and replugging the barrel connector (ensure it is not powering the Pi before doing this)
+6. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
 
 ## Wiring
 
@@ -159,8 +160,8 @@ If the motor controller is not found in CAP, it may be plugged into the incorrec
 
 ### USB faults
 
-If Manual UI is indicating that the LEFT or RIGHT or AUX1 or all of them are disconnected, the USB hub us likely damaged.
-SSH into the robot, display kernel messages and look for USB errors activate or enumerating ports. Please review sensor troubleshooting and SSH pages for more details on kernel message diagnosis
+If Manual UI is indicating that the LEFT or RIGHT or AUX1 or all of them are disconnected, the USB hub is likely damaged or in a bad state (may be fixed by hub power cycle).
+SSH into the robot, display kernel messages and look for USB errors activate or enumerating ports. Please review sensor troubleshooting and SSH pages for more details on kernel message diagnosis. 
 
 
 #### Disconnected Motor
