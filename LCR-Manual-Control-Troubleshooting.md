@@ -35,6 +35,10 @@ Further diagnosis requires the robot to be e-stopped.
  * Very carefully, check SMA connections between Modem (black box by right corner, axle side, inside tray) and extension cable to wifi antenna inside cable gland
 
 # Warnings
+### 'High Log Count Detected'
+
+A component of the software runtime is producing warning messages at a high rate. Please contact the software team (send email to support)
+
 ### 'AXLE_3PT_LIFT fault'
 Cause: the pico tray 004260 stopped responding over USB
 An email alert should be sent as well. If you restart CAP it sends a second alert and then restarts and runs a script to reset the USB driver and autorecover the connection.
