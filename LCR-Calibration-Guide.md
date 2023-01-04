@@ -50,6 +50,8 @@ Calibration records the magnetometer readings from the inertial measurement unit
 
 > Wait until the LCR stops rotating. It will do a clockwise rotation for a minimum of 30 seconds and will stop when calibration is complete.
 
+> after calibration, robot must move forward, in straight line, at least at 15% speed, for GPS correction to be learned.
+
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
 # Troubleshooting
