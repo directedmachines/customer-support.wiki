@@ -5,6 +5,20 @@
 # Overview
 This guide goes over establishing a plan in tough, GPS denied, brush/forest roads, using Demeter in North Carolina as our example.
 
+When in a structured row the robot can use obstacle avoidance to center left to right (short axis of row) and only loosely rely on GPS to determine where it is along the row. To enable this mode, the **min spatial accuracy** setting must be set on the path. When the robot is navigating, the UI will show the robot arrow in blue, meaning GPS is not used for precise positioning. This ability to ignore GPS helps immensely in areas with poor GPS (heavy canopy, under solar panels) since the structure guides the robot path.
+
+ > GPS can be wrong as much as a row width on the orthogonal to row axis.
+
+ > GPS is still used to determine where we are along the axis. If GPS is not available at all, robot navigation will pause
+
+ > On row exit / entry GPS accuracy of at least half the row width is required, for the robot to enter the correct row
+
+To enable visual localization mode, draw a **parameter domain** over the paths you want it to include, then set its **minSpatialAccuracyMM** parameter to a value less than 400mm (its a dilution of precision value unlikely to be achieved by GPS).
+
+When the visual + compass localization is used, the robot arrow icon will change color to blue with a "fuzzy" green border.
+
+![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png)
+
 # Approach
 The area in question that needed to be traversed was a 300+m forest trail surrounded by tall trees that had poor GPS signal.
 We drove the LCR down the trail to get a heatmap to place waypoints on.
