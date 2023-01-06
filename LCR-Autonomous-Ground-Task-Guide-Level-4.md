@@ -139,6 +139,8 @@ When the visual + compass localization is used, the robot arrow icon will change
 
 ![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png)
 
+Another example [here](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Example-Case:-GPS-Denied-Forest-Trail).
+
 # Sites
 
 A site is a first level construct that enables sharing of plans and a convenient way to visualize telemetry across multiple robots all working in the same area.
