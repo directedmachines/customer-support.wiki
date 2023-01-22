@@ -107,11 +107,11 @@ Using the user interface windows, the operate first should determine LCR state:
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
   * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops - ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
-  * Zero turn is disabled so we do not attempt in place rotation, mid row - ![](https://user-images.githubusercontent.com/978440/180908444-c3f4cec0-cc30-4471-b507-c6204bc942ce.png)
+  * Zero turn should be enabled, so we can link sharp turns, outside rows
 * Using the Obstacle Avoidance Point Cloud visualization page, verify
   * Point cloud updates at 1 Hz
   * Expected physical structure is displayed as a collection of points on the expected side of the LCR
-  * If bias is enabled, expext the yellow "obstacle" pyramid to be overlapping the implement bounding box
+  * If bias is enabled, expect the yellow "obstacle" pyramid to be overlapping the implement bounding box
   * The obstacles should **never** intersect or be less than 0.5 meters from the LCR bounding box and/or implement box
   * A nominal view of the point cloud, with a solar panel low edge on the left side is shown below
   * ![](https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png)
@@ -122,7 +122,7 @@ Before continuing, a destination must be selected, so additional information is 
  1. Select a destination by clicking the target work area (WA) or waypoint (WP).
  2. Verify the target is indicated in the text label, above the green "Start" button and is also displayed in red
  3. You **must** ensure the correct target is selected, otherwise the LCR might attempt an in place turn and damage objects close to it.
- 4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x,z)
+ 4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x, z)
  5. If the turn speed is above |0.05| do not start autonomy, seek advice
 
 AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
@@ -256,7 +256,7 @@ The outside-row parameter domain settings are:
 
 ![image](https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png)![image](https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png)
 
-All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered WPs:
+All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered waypoints:
 
 ![image](https://user-images.githubusercontent.com/69372771/205754976-fe4f9f8e-ee04-40be-af54-07562a35e5b6.png)
 
@@ -264,7 +264,7 @@ All together, a plan with automatic turn linking should resemble this example of
 ### Access roads with close proximity to structures 
 
 AGT plans for access road navigation next to walls, rows, and large inverters require parameter domains that are designed with a larger bias and long-distance obstacle detection enabled. These plans are configured based on site layout and direction of travel, and bias **must** be enabled while navigating on access and service roads that are adjacent to site structure. Unlike where there is no structure like open area navigation, here bias is 
- appropriate, so we rely on obstacle avoidance when using AGT in access roads. When transitioning from a road or path to an open area where there is no in person obstacle, OA and bias cannot be applied, like a gap in between rows for the inverters, so we insert an [exclusion area.](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2#exclusion-areas) The point cloud will simulate the object to avoid, so obstacle avoidance can keep moving downa path with a bias activated, using the exclusion area as a virtual structure.
+ appropriate, so we rely on obstacle avoidance when using AGT in access roads. When transitioning from a road or path to an open area where there is no in person obstacle, OA and bias cannot be applied, like a gap in between rows for the inverters, so we insert an [exclusion area.](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2#exclusion-areas) The point cloud will simulate the object to avoid, so obstacle avoidance can keep moving down a path with a bias activated, using the exclusion area as a virtual structure.
 
 Parameter domain settings (for fixed solar site):
 
@@ -291,13 +291,13 @@ Exclusion zones placed around inverters. Note that the path is centered in all c
 ![exclusion1](https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png)
 
 Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
-![exc 2bias](https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png)
-![Screenshot from 2022-12-13 00-12-35](https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png)
+![](https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png)
+![](https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png)
 
 
 ## Tracked solar rows
 
-Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sesnor settings do not detect any obstacles, when robot is centered and in between one set of posts.
+Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sensor settings do not detect any obstacles, when robot is centered and in between one set of posts.
 
 The solution is to have the depth sensor active region contain more of the sky so we see the panels **above** the robot.
 
