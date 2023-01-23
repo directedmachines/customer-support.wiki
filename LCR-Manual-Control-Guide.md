@@ -116,14 +116,28 @@ With the web browser tab for Manual UI loaded and in focus, you can use the keyb
 
  > To enable keyboard control **you must click on the camera image, anywhere but the joystick**. Keyboard control will be disabled if the Manual UI tab/window looses focus
 
+### Selecting camera image
+
+The camera image displayed depends on the active direction (axle vs caster).
+
+ * Using the mouse click anywhere in the current camera image
+ * Color - Press the **C** key
+ * Depth - Press the **D** key
+ * Wide angle color, axle side only - Press the **W**. Note this view is not available on all robots.
+
+<img width="399" alt="Screen Shot 2023-01-22 at 5 26 16 PM" src="https://user-images.githubusercontent.com/978440/213952361-cb7605aa-82b9-4215-9af8-618fe6cbe276.png">
+<img width="399" alt="Screen Shot 2023-01-22 at 5 25 58 PM" src="https://user-images.githubusercontent.com/978440/213952364-8831a814-3f4b-457d-a5cc-272fe4993344.png">
+
 ### Turning with Left / Right Arrow keys
 
  > You must hold down the SHIFT key, in addition to the arrow keys
 
  > Due to to limited field of view from active camera be extra cautious when turning.
 
- * To turn the robot **left**, by 10 degrees, press and hold SHIFT and **once** the Left Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
- * To turn the robot **right**, by 10 degrees, press and hold SHIFT and **once** the Right Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+ > Turn sensitivity should be at least at 25% (see next section)
+
+ * left turn - press and hold SHIFT and press **once** the Left Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+ * right turn - press and hold SHIFT and press **once** the Right Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
 
 The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn arrow key again to attempt more rotation.
 
