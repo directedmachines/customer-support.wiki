@@ -125,8 +125,8 @@ The camera image displayed depends on the active direction (axle vs caster).
  * Depth - Press the **D** key
  * Wide angle color, axle side only - Press the **W**. Note this view is not available on all robots.
 
-<img width="399" alt="Screen Shot 2023-01-22 at 5 26 16 PM" src="https://user-images.githubusercontent.com/978440/213952361-cb7605aa-82b9-4215-9af8-618fe6cbe276.png">
-<img width="399" alt="Screen Shot 2023-01-22 at 5 25 58 PM" src="https://user-images.githubusercontent.com/978440/213952364-8831a814-3f4b-457d-a5cc-272fe4993344.png">
+<img width="199" alt="Screen Shot 2023-01-22 at 5 26 16 PM" src="https://user-images.githubusercontent.com/978440/213952361-cb7605aa-82b9-4215-9af8-618fe6cbe276.png">
+<img width="199" alt="Screen Shot 2023-01-22 at 5 25 58 PM" src="https://user-images.githubusercontent.com/978440/213952364-8831a814-3f4b-457d-a5cc-272fe4993344.png">
 
 ### Turning with Left / Right Arrow keys
 
