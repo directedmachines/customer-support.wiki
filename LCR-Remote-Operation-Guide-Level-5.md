@@ -102,7 +102,7 @@ Using the user interface windows, the operate first should determine LCR state:
   * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
 * Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
 * Verify views refresh about once a second
-* Check the reverse direction camera, to ensure an object or animal/person is near the near of the LCR. You can use the Manual Control UI (touch / click gamepad Icon, set Axle or Caster FWD as direction) then return to the AGT UI.
+* Check the reverse direction camera, to ensure an object or animal/person is not close to the LCR. You can use the Manual Control UI (touch / click gamepad Icon, set Axle or Caster FWD as direction) then return to the AGT UI.
 * Touch / Click on task settings and verify
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
