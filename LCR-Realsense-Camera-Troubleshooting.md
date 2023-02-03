@@ -35,7 +35,7 @@ Please see below for more detailed descriptions and mitigation
 ## SSH
 The operator is expected to have SSH access to the robot, so they can log in and use a terminal session to issues the commands listed in the following sections
 
- * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
+ * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.8.100), or static VPN IP)
  * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
 
 ## Persistent "Obstacles Close" Warning / Corrupted Depth Image
