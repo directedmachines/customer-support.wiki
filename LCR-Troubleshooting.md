@@ -31,9 +31,14 @@ If you want to inspect the realtime data from a sensor or a motor controller fro
 * Load Manual UI (assuming you can connect to the robot through WiFi or remotely)
 * touch Gear Icon
 * In the list of services, there will be an input box, where you can type the name of a service or scroll
+* type "log" to see links to all logs, and associate log data with an issue you report (kernel, system, process)
+* type "devices" to see links to video and serial device lists
 * Every service has state / configuration URI and a Data Stream URI.
 * Touch / Click the "stream (JSON)" button to see raw data for the current data sample for a given service.
 Example below of real time data from the AUX motor controller
+![Screenshot 2023-02-26 at 4 06 59 PM](https://user-images.githubusercontent.com/978440/221446129-cb2f9c42-f705-4bac-92a8-e89eab81dea7.png)
+![Screenshot 2023-02-26 at 3 57 14 PM](https://user-images.githubusercontent.com/978440/221446130-60f7f033-ec45-4bae-aa1b-28c61470cb18.png)
+![Screenshot 2023-02-26 at 3 51 58 PM](https://user-images.githubusercontent.com/978440/221446131-c12ee1fc-e1f5-4280-b230-2a147fb9cd5b.png)
 
 ![Screenshot from 2022-09-23 11-27-42](https://user-images.githubusercontent.com/978440/192033655-2ae65eef-605e-4491-88fd-ddfa9ae34355.png)
 
@@ -53,6 +58,14 @@ Very rarely, local SD card corruption can cause failure to authenticate a user. 
   1. `sudo systemctl restart dcentralizedcaphost.service`
 
 ## Accessing Logs
+
+Always use the web UI to access logs and device lists. SSH is reserved for the software team.
+
+### Web Access
+
+See above: use the service list and type "logs" in the input box
+
+### Secure Shell (SSH)
 
 [SSH Instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#ssh-access)
 
