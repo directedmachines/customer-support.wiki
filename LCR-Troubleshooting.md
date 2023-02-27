@@ -70,9 +70,11 @@ Always use the web UI to access logs and device lists. SSH is reserved for the s
 
 ### Web Access
 
-See above: use the service list and type "logs" in the input box
+Use the service list and type "logs" in the input box
 
 ### Secure Shell (SSH)
+
+ > If UI is not available (CAP runtime is not running), please contact the software team. Instructions below are for software / supervisor team members.
 
 [SSH Instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#ssh-access)
 
