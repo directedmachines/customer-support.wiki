@@ -15,13 +15,15 @@ Please go to the specific pages, based on the class of the problem you are diagn
 
 ## How to diagnose your issue
 
-Verify your concern - gather as much information as possible from the UI and the LCR
+ * Verify your concern - gather as much information as possible from the UI and the LCR
 
-Perform preliminary checks - conduct a thorough visual inspection of the UI services, batteries, machinery, cabling, hardware, PCBs
+ * Perform preliminary checks - conduct a thorough visual inspection of the UI services, batteries, machinery, cabling, hardware, PCBs
 
-Read the [Guides](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot)
+ * Read the [Guides](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot)
 
-Isolate the root cause of your concern - specify what and how exactly the issue occurred
+ * Isolate the root cause of your concern - specify what and how exactly the issue occurred
+
+ * Use the instructions below to capture the logs and all data samples (cache/samples state JSON) and include in github Issue
 
 ## Using the Web browser for diagnostics
 
@@ -36,13 +38,16 @@ If you want to inspect the realtime data from a sensor or a motor controller fro
 * Every service has state / configuration URI and a Data Stream URI.
 * Touch / Click the "stream (JSON)" button to see raw data for the current data sample for a given service.
 Example below of real time data from the AUX motor controller
-![Screenshot 2023-02-26 at 4 06 59 PM](https://user-images.githubusercontent.com/978440/221446129-cb2f9c42-f705-4bac-92a8-e89eab81dea7.png)
-![Screenshot 2023-02-26 at 3 57 14 PM](https://user-images.githubusercontent.com/978440/221446130-60f7f033-ec45-4bae-aa1b-28c61470cb18.png)
-![Screenshot 2023-02-26 at 3 51 58 PM](https://user-images.githubusercontent.com/978440/221446131-c12ee1fc-e1f5-4280-b230-2a147fb9cd5b.png)
 
-![Screenshot from 2022-09-23 11-27-42](https://user-images.githubusercontent.com/978440/192033655-2ae65eef-605e-4491-88fd-ddfa9ae34355.png)
-
-![Screenshot from 2022-09-23 11-28-32](https://user-images.githubusercontent.com/978440/192033710-a01699bc-80ca-4d2a-bd74-c5ac2d5e8dda.png)
+* logs
+   * <img src="https://user-images.githubusercontent.com/978440/221446129-cb2f9c42-f705-4bac-92a8-e89eab81dea7.png" width=300>
+* poses and all samples
+   * <img src="https://user-images.githubusercontent.com/978440/221446130-60f7f033-ec45-4bae-aa1b-28c61470cb18.png" width=300>
+* devices
+   * <img src="https://user-images.githubusercontent.com/978440/221446131-c12ee1fc-e1f5-4280-b230-2a147fb9cd5b.png" width=300>
+* example of a per service stream and link
+    * <img src="https://user-images.githubusercontent.com/978440/192033655-2ae65eef-605e-4491-88fd-ddfa9ae34355.png" width=300>
+    * <img src="https://user-images.githubusercontent.com/978440/192033710-a01699bc-80ca-4d2a-bd74-c5ac2d5e8dda.png" width=300>
 
 The link for the data stream can be seen in the "documentSelfLink" field in the JSON text data
 ` "documentSelfLink": "/data-streams/actuators/motor-controllers/aux1"`
@@ -60,6 +65,8 @@ Very rarely, local SD card corruption can cause failure to authenticate a user. 
 ## Accessing Logs
 
 Always use the web UI to access logs and device lists. SSH is reserved for the software team.
+
+<img src="https://user-images.githubusercontent.com/978440/221446129-cb2f9c42-f705-4bac-92a8-e89eab81dea7.png" width=300>
 
 ### Web Access
 
