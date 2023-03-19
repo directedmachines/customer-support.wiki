@@ -90,7 +90,7 @@ The depth sensor is reporting obstacles in the path. See [LCR AGT Troubleshootin
 An obstacle is within the minimum safe distance on the left or right. Sometimes, this can be a false positive, due to the depth sensor image being corrupted (due to lighting conditions, failed calibration).
 Use the point cloud visualization and depth camera UI to see if the depth image is corrupted. Also, review [depth sensor troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
-<img width="621" alt="Screen Shot 2022-10-14 at 8 46 40 AM" src="https://user-images.githubusercontent.com/978440/195888764-fab37147-2198-401d-81ec-d34bbf95781d.png">
+<img width="600" alt="Screen Shot 2022-10-14 at 8 46 40 AM" src="https://user-images.githubusercontent.com/978440/195888764-fab37147-2198-401d-81ec-d34bbf95781d.png">
 
 
 ## "failure applying bias"
@@ -100,7 +100,7 @@ The LCR is inside a parameter domain that has been configured to apply a bias. O
  * use manual control, carefully, to re-center and re-orient robot, so it sees structure on the biased side
  * if AGT keeps loosing orientation, further parameter tuning might be required, for example, reducing obstacle avoidance gains
 
-<img width="960" alt="Screen Shot 2022-10-14 at 2 03 11 PM" src="https://user-images.githubusercontent.com/978440/195944172-c1f0face-8cd3-4e49-8ed2-bf4ebe7f2c4b.png">
+<img width="600" alt="Screen Shot 2022-10-14 at 2 03 11 PM" src="https://user-images.githubusercontent.com/978440/195944172-c1f0face-8cd3-4e49-8ed2-bf4ebe7f2c4b.png">
 
 
 
@@ -118,8 +118,9 @@ Possible causes:
 #### camera looking at sky
 In Manual UI, check if robot is indeed pitched up, simply drive forward until we see ground again.
 Below are examples of robot looking mostly at sky
-![front-depth-pitch-up](https://user-images.githubusercontent.com/978440/190197388-e8d6a047-96b5-40d8-a727-77d9aa11ad83.jpeg)
-![front-color-pitch-up](https://user-images.githubusercontent.com/978440/190197410-86e9b7fe-9398-4f00-ac6b-2fa45328214c.jpeg)
+
+ * <img src="https://user-images.githubusercontent.com/978440/190197388-e8d6a047-96b5-40d8-a727-77d9aa11ad83.jpeg" width=600>
+ * <img src="https://user-images.githubusercontent.com/978440/190197410-86e9b7fe-9398-4f00-ac6b-2fa45328214c.jpeg" width=600>
 
 ### camera depth image corrupted
 Navigate to point cloud UI and check the depth image. If it appears corrupted, and robot was facing the sun, move robot so its orientation faces away from sun, restart runtime. After restart, verify depth image.
