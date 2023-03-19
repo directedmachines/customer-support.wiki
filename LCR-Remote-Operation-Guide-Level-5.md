@@ -166,7 +166,6 @@ The screen capture video below showcases autonomy in a fixed solar row, with sev
 
  > [Remote dashboard capture during autonomy](https://www.linkedin.com/feed/update/urn:li:activity:7030934775213264896)
 
-
 # Plan Design
 
 Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
@@ -189,8 +188,8 @@ Examples of domain covering solar row plan, with WPs on row entries and exits
  * Click / Touch **Commit Changes** to save changes for the domain
 
 #### Examples
- * <img width="600" src="https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png">
- * <img width="600" src="https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png">
 
 ### Under panel low side Bias
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
@@ -201,9 +200,6 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm
  1. Click / Touch **Commit Changes** to save changes for the domain
-
-#### Examples
- * <img width="600" src="https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png">
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
@@ -233,28 +229,28 @@ At the end of long rows, typically at the east/west edge of a solar site, specif
 ##### WP placement
 
  * Inside-row WP must be centered within the row and should align with the last panel.
-  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750875-9148e170-7f49-4692-8204-263a2887fd62.png">
+  * <img width="300" src="https://user-images.githubusercontent.com/69372771/205750875-9148e170-7f49-4692-8204-263a2887fd62.png">
  * Note: Measuring the space on either side of the WP to the nearest panel edge can help ensure centering
  * Outside-row WP must be at least 5 meters from the row’s last solar panel. This gives an LCR room to rotate safely
-  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750943-840c4ec2-2f6f-46f1-966f-59502f52b7e3.png">
+  * <img width="300" src="https://user-images.githubusercontent.com/69372771/205750943-840c4ec2-2f6f-46f1-966f-59502f52b7e3.png">
 
 ##### Domain Placement and Settings
 
  * The in-row parameter domain keeps the same settings, but **must extend at least 2 meters** from the panel edge
-   * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750990-cb5a476f-e602-4457-9670-4527560832ab.png">
+   * <img width="300" src="https://user-images.githubusercontent.com/69372771/205750990-cb5a476f-e602-4457-9670-4527560832ab.png">
    * This allows the LCR to continue to use bias as it exits the row.
  * The outside-row parameter domain must overlap with the in-row domain, but no more than a few meters
-  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751050-48f5dcdb-5409-4b61-9dcc-cdf4c9458fe0.png">
+  * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751050-48f5dcdb-5409-4b61-9dcc-cdf4c9458fe0.png">
 
 Note that the domain which an LCR is heading **into** takes priority. For example, in the images below, you can see when the LCR turns and its target position (solid red circle) moves into a new domain, the new domain parameters take over and the bias label appears.
 
- * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751093-ad88c9b7-1317-4b15-adea-c065280b93bb.png">
- * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751107-a072b856-62c1-4dc5-8c32-446b5c755302.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751093-ad88c9b7-1317-4b15-adea-c065280b93bb.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751107-a072b856-62c1-4dc5-8c32-446b5c755302.png">
 
 The outside-row parameter domain settings are:
 
- * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png">
- * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png">
 
 All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered waypoints:
 
@@ -285,17 +281,17 @@ When designing a parameter domain, this plan would use long distance obstacle av
 
 Waypoints when placed and outside of the row must be positioned in the center of the road, this is crucial for safe navigation and zero point turns. Bias must be configured, however a larger gap farther away from the panels is acceptable. Use the point cloud to see the lateral distance away from both sides of the road while navigating
 
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png">
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png">
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png">
 
  > Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png">
 
  > Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
 
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png">
- * <img width="600" src="https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png">
 
 ## Tracked solar rows
 
