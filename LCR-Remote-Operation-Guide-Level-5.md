@@ -39,22 +39,13 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * Chrome Web Browser is the only active operating system application
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
-# Best Practices
-* Always follow the concepts outlined in the Safety section, and below in the Pre checklist
-* When doing remote AGT, "look back" using the reverse camera on occasion to ensure your cut is good.
-  * You can use the static caster image and refresh intermittently: IP:PORT/data-streams/files/casters-color
-  * Or click "stream (JSON)" under files/caster-color in the settings menu (see image below)
-
-![image](https://user-images.githubusercontent.com/59752324/207436596-625b4d43-74e1-45a6-9aa0-b98571c1b11b.png)
-
 # Connectivity
 
 ## Logging In
 1.  Open any web browser.
 2.  Navigate to https://directedmachines.com/dashboard/ui/.
 3.  Enter the login credentials provided in your onboarding email.
-
-![screenshot](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
+ > <img src="https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png" width=300>
 
 Full cloud tutorial at https://github.com/directedmachines/customer-support/wiki/Fleet-Tracking-Basics
 
@@ -76,7 +67,6 @@ The AGT User Interface will display various warnings to aid the operator in reso
    * current distance from obstacles 360 degrees around LCR
    * presence of animals or humans
 
-
 The operator must use the user interface published by the robot to gain awareness of the LCR state and the environment, before enabling autonomy or doing remote manual control. As a first step, they need to create the proper window layout:
 
 1. Using a new tab on the web browser, navigate to the Autonomous Ground Task UI
@@ -85,20 +75,30 @@ The operator must use the user interface published by the robot to gain awarenes
 1. Click / Touch the Obstacle Avoidance Visualization icon on the bottom of the screen, to bring up a new tab, and place in a new window, on the right of the AGT tab, so both are visible
 1. Operator's dashboard should similar to the image below
 
-![Screenshot from 2022-09-26 13-09-52](https://user-images.githubusercontent.com/978440/193359128-dc4d1ede-d9b5-4553-8549-6f9f4b409c39.png)
+ > <img src="https://user-images.githubusercontent.com/978440/193359128-dc4d1ede-d9b5-4553-8549-6f9f4b409c39.png" width=600>
+
+## Best practices
+
+1. Use the camera views (front color / depth, reverse color, wide view, sides) to gain awareness
+1. use reverse view on occasion to verify mowing performance
+1. go slow (task speed 15%) in plans that are not familiar or when conditions are poor (light, weather, latency)
+1. ask others for help if you sense poor behavior from autonomy or any aspect of software interface
+1. minimize risk
 
 ## Pre checklist
 
 Using the user interface windows, the operate first should determine LCR state:
 
 * Verify magnetic orientation
-  * Orientation of green LCR icon is aligned with row - ![](https://user-images.githubusercontent.com/978440/178157425-fe03e1a0-8ae3-4d8a-8e71-e2e1dab7a73c.png)
-  * Compass indicator matches orientation - ![](https://user-images.githubusercontent.com/978440/178125490-8460538a-597c-44a3-9d5d-bd5541d4bd71.png)
+  * Orientation of green LCR icon is aligned with row
+    * <img src="https://user-images.githubusercontent.com/978440/178157425-fe03e1a0-8ae3-4d8a-8e71-e2e1dab7a73c.png" width=200>
+  * Compass indicator matches orientation
+    * <img src="https://user-images.githubusercontent.com/978440/178125490-8460538a-597c-44a3-9d5d-bd5541d4bd71.png" width=200>
 * Verify position of LCR (green arrow) in relation to satellite map and plan entities (path, waypoints, work area). It is essential the LCR is on the part of the plan you expect it to be, before initiating autonomy. In the image below, notice:
   * The LCR direction is aligned with the row,
   * It is inside a parameter domain
   * Its location is on the path or inside the work area. If the LCR is not near a WA, WP or path, you might need to carefully drive in manual mode, to get it close
-  * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
+  * <img src="https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png" width=600>
 * Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
   * You can cycle through the color, depth, wide-view and reverse color, depth using the keyboard (see [remote manual guide](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide#selecting-camera-image)
 * Verify views refresh about once a second
@@ -106,7 +106,8 @@ Using the user interface windows, the operate first should determine LCR state:
 * Touch / Click on task settings and verify
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
-  * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops - ![](https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png)
+  * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
+    * <img src="https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png" width=200>
   * Zero turn should be enabled, so we can link sharp turns, outside rows
 * Using the Obstacle Avoidance Point Cloud visualization page, verify
   * Point cloud updates at 1 Hz
@@ -114,8 +115,10 @@ Using the user interface windows, the operate first should determine LCR state:
   * If bias is enabled, expect the yellow "obstacle" pyramid to be overlapping the implement bounding box
   * The obstacles should **never** intersect or be less than 0.5 meters from the LCR bounding box and/or implement box
   * A nominal view of the point cloud, with a solar panel low edge on the left side is shown below
-  * ![](https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png)
-* **Have a Buddy (peer operator) verify the robot and environment look good!**
+    * <img src ="https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png" width=600>
+
+
+> If uncertain, **have a Buddy (peer operator) verify the robot and environment look good!**
 
 Before continuing, a destination must be selected, so additional information is displayed in the AGT UI.
 
@@ -125,8 +128,8 @@ Before continuing, a destination must be selected, so additional information is 
  4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x, z)
  5. If the turn speed is above |0.05| do not start autonomy, seek advice
 
-AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
-![](https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png).
+ > AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
+ > <img src="https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png" width=600>
 
 If no warnings are displayed in the AGT UI screen, the LCR appears the proper distance from obstacles, or next to no obstacles, it is now appropriate to start autonomy.
 
@@ -159,9 +162,9 @@ The screen capture video below showcases autonomy in a fixed solar row, with sev
  1. autonomy while ignoring high grass
  1. pause due to wall of weeds, manual intervention using manual and keyboard control (Up arrow, left/right arrows) (2:45)
 
-<img width="960" alt="Screen Shot 2022-10-22 at 5 29 22 PM" src="https://user-images.githubusercontent.com/978440/197367417-9b1a3b12-fde8-4b08-a6d3-00b659d52683.png">
+ > <img width="600" src="https://user-images.githubusercontent.com/978440/197367417-9b1a3b12-fde8-4b08-a6d3-00b659d52683.png">
 
- > [video](https://photos.app.goo.gl/Pc3Uh9VTa3N4Ys6N8)
+ > [Remote dashboard capture during autonomy](https://www.linkedin.com/feed/update/urn:li:activity:7030934775213264896)
 
 
 # Plan Design
@@ -176,18 +179,18 @@ Note that when using https://directedtmachines.com/dashboard/ui to edit your pla
 
 Examples of domain covering solar row plan, with WPs on row entries and exits
 
- > ![](https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png)
- > ![](https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/178618519-021dbe25-6aaa-44b8-aa8c-132a90675497.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/178618513-90fa6428-0bd5-443e-9a0d-63ee19f3a11e.png">
 
 ### Parameter Domain Settings
 
- > Set heading error threshold, so AGT stops when orientation of LCR is wrong
- > Set Obstacle Avoidance active detection region parameters to detect structure (min and max height, X and Z distances)
- > Click / Touch **Commit Changes** to save changes for the domain
+ * Set heading error threshold, so AGT stops when orientation of LCR is wrong
+ * Set Obstacle Avoidance active detection region parameters to detect structure (min and max height, X and Z distances)
+ * Click / Touch **Commit Changes** to save changes for the domain
 
 #### Examples
- * ![](https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png)
- * ![](https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png">
 
 ### Under panel low side Bias
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
@@ -200,7 +203,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. Click / Touch **Commit Changes** to save changes for the domain
 
 #### Examples
- * ![](https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png">
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
@@ -216,7 +219,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 The parameter domains with bias enabled can not include open areas, away from panels: bias will not work. The parameter domain shape needs to be adjusted to excluded them, and the paths modified to have AUX (mower) enabled.
 Give ample space from a WP to a panel edge, so robot can turn in place, during the open area traverse.
 
-![Screenshot from 2022-11-22 11-40-14](https://user-images.githubusercontent.com/978440/203406733-2cf8d47b-00ae-44a3-b435-432316d091a0.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/203406733-2cf8d47b-00ae-44a3-b435-432316d091a0.png">
 
 ### Automatic Turn Linking for Solar Rows
 
@@ -228,37 +231,34 @@ At the end of long rows, typically at the east/west edge of a solar site, specif
 #### Rules and Conditions for automatic turn linking:
 
 ##### WP placement
-Inside-row WP must be centered within the row and should align with the last panel.
 
-![image](https://user-images.githubusercontent.com/69372771/205750875-9148e170-7f49-4692-8204-263a2887fd62.png)
-
-(Note: Measuring the space on either side of the WP to the nearest panel edge can help ensure centering) 
-
-Outside-row WP must be at least 5 meters from the row’s last solar panel. This gives an LCR room to rotate safely.
-
-![image](https://user-images.githubusercontent.com/69372771/205750943-840c4ec2-2f6f-46f1-966f-59502f52b7e3.png)
+ * Inside-row WP must be centered within the row and should align with the last panel.
+  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750875-9148e170-7f49-4692-8204-263a2887fd62.png">
+ * Note: Measuring the space on either side of the WP to the nearest panel edge can help ensure centering
+ * Outside-row WP must be at least 5 meters from the row’s last solar panel. This gives an LCR room to rotate safely
+  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750943-840c4ec2-2f6f-46f1-966f-59502f52b7e3.png">
 
 ##### Domain Placement and Settings
-The in-row parameter domain keeps the same settings, but **must extend at least 2 meters** from the panel edge as seen here:
 
-![image](https://user-images.githubusercontent.com/69372771/205750990-cb5a476f-e602-4457-9670-4527560832ab.png)
-
-This allows the LCR to continue to use bias as it exits the row.
-
-The outside-row parameter domain must overlap with the in-row domain, but no more than a few meters.  A good domain overlap should look like:
-![image](https://user-images.githubusercontent.com/69372771/205751050-48f5dcdb-5409-4b61-9dcc-cdf4c9458fe0.png)
+ * The in-row parameter domain keeps the same settings, but **must extend at least 2 meters** from the panel edge
+   * <img width="600" src="https://user-images.githubusercontent.com/69372771/205750990-cb5a476f-e602-4457-9670-4527560832ab.png">
+   * This allows the LCR to continue to use bias as it exits the row.
+ * The outside-row parameter domain must overlap with the in-row domain, but no more than a few meters
+  * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751050-48f5dcdb-5409-4b61-9dcc-cdf4c9458fe0.png">
 
 Note that the domain which an LCR is heading **into** takes priority. For example, in the images below, you can see when the LCR turns and its target position (solid red circle) moves into a new domain, the new domain parameters take over and the bias label appears.
 
-![image](https://user-images.githubusercontent.com/69372771/205751093-ad88c9b7-1317-4b15-adea-c065280b93bb.png)![image](https://user-images.githubusercontent.com/69372771/205751107-a072b856-62c1-4dc5-8c32-446b5c755302.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751093-ad88c9b7-1317-4b15-adea-c065280b93bb.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751107-a072b856-62c1-4dc5-8c32-446b5c755302.png">
 
 The outside-row parameter domain settings are:
 
-![image](https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png)![image](https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png">
 
 All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered waypoints:
 
-![image](https://user-images.githubusercontent.com/69372771/205754976-fe4f9f8e-ee04-40be-af54-07562a35e5b6.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/69372771/205754976-fe4f9f8e-ee04-40be-af54-07562a35e5b6.png">
 
 
 ### Access roads with close proximity to structures 
@@ -282,18 +282,20 @@ In Task Settings:
 When designing a parameter domain, this plan would use long distance obstacle avoidance on either the right, or left, depending on direction of access roads and where the patterned structure is located relative to translation. Bias must be set based on center-line position in the roads, and the operator must find what is the proper safe distance from objects and structures. Depending on location, multiple parameter domains may be required instead of one large plan, due to changes in site layout along the roads.
 
 #### Examples
+
 Waypoints when placed and outside of the row must be positioned in the center of the road, this is crucial for safe navigation and zero point turns. Bias must be configured, however a larger gap farther away from the panels is acceptable. Use the point cloud to see the lateral distance away from both sides of the road while navigating
-![accessroad](https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png)
-![Screenshot from 2022-12-13 00-08-56](https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png)![Screenshot from 2022-12-13 00-10-27](https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png)
 
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png">
 
-Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
-![exclusion1](https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png)
+ > Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png">
 
-Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
-![](https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png)
-![](https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png)
+ > Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
 
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png">
 
 ## Tracked solar rows
 
@@ -304,9 +306,9 @@ The solution is to have the depth sensor active region contain more of the sky s
 ### Depth camera settings
 
 Navigate to the realsense-camera-casters-depth (and front-depth) UI
-* Set the top of the active region to 30% (so we see more of the sky)
 
-![Screenshot from 2022-10-11 14-31-05](https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png)
+* Set the top of the active region to 30% (so we see more of the sky)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png">
 
 
 ### Parameter domain settings
@@ -344,9 +346,8 @@ It is strongly recommend you use the keyboard to control the robot when operatin
   * ALWAYS leave OA on when doing remote manual
   * If connectivity is bad, and image not updating, use the point cloud visualization, assuming it is updating at 1Hz, to very slowly rotate / move robot, observing the cloud points
 
-![Screenshot from 2022-09-30 15-06-22](https://user-images.githubusercontent.com/978440/193363245-22c99e67-06c4-4f85-b750-9ff251552a14.png)
-
-![Screenshot from 2022-08-09 10-46-56](https://user-images.githubusercontent.com/59752324/183734240-9567d392-df8c-48fa-ba5a-f65f41dd4951.png)
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/193363245-22c99e67-06c4-4f85-b750-9ff251552a14.png">
+ * <img width="600" src="https://user-images.githubusercontent.com/59752324/183734240-9567d392-df8c-48fa-ba5a-f65f41dd4951.png">
 
 # Telemetry
 At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
