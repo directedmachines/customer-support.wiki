@@ -87,7 +87,6 @@ The operator must use the user interface published by the robot to gain awarenes
 
 ![Screenshot from 2022-09-26 13-09-52](https://user-images.githubusercontent.com/978440/193359128-dc4d1ede-d9b5-4553-8549-6f9f4b409c39.png)
 
-
 ## Pre checklist
 
 Using the user interface windows, the operate first should determine LCR state:
@@ -101,6 +100,7 @@ Using the user interface windows, the operate first should determine LCR state:
   * Its location is on the path or inside the work area. If the LCR is not near a WA, WP or path, you might need to carefully drive in manual mode, to get it close
   * ![](https://user-images.githubusercontent.com/978440/178157427-99145152-0e5a-4bec-8632-514aee5171c2.png)
 * Verify color and camera views, displayed on the upper right (or center) of the AGT UI.
+  * You can cycle through the color, depth, wide-view and reverse color, depth using the keyboard (see [remote manual guide](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide#selecting-camera-image)
 * Verify views refresh about once a second
 * Check the reverse direction camera, to ensure an object or animal/person is not close to the LCR. You can use the Manual Control UI (touch / click gamepad Icon, set Axle or Caster FWD as direction) then return to the AGT UI.
 * Touch / Click on task settings and verify
