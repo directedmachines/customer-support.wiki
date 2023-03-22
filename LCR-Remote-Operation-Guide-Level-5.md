@@ -126,7 +126,7 @@ Before continuing, a destination must be selected, so additional information is 
  2. Verify the target is indicated in the text label, above the green "Start" button and is also displayed in red
  3. You **must** ensure the correct target is selected, otherwise the LCR might attempt an in place turn and damage objects close to it.
  4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x, z)
- 5. If the turn speed is above |0.05| do not start autonomy, seek advice
+ 5. If the turn speed is above |0.03| do not start autonomy, seek advice
 
  > AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
  > <img src="https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png" width=600>
