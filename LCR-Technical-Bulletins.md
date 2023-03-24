@@ -6,7 +6,4 @@ List of field upgrades that can be performed by a customer using instructions pl
 
  > TB 7 - [Power Cycle](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-HighCurrentPowerCycle.pdf)
 
- > TB 8 - [NoCo GX4820 Charger Installation](https://github.com/directedmachines/customer-support/wiki/TB-8:-NoCo-GX4820-Charger-installation)
-
- > TB 9 - [Shaft Two Alignment Upgrade](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ea-DkCG875BBmojcawk1ZekBN7Wo7ZMuGb8J33HGpTSoUw?e=s9TNLc)
 
