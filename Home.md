@@ -1,6 +1,6 @@
 Valued Directed Machines Customer,
 
-This support wiki was designed to help you get started using your Directed Machines Land Care Robot or other device quickly. If you encounter a problem not addressed in our support materials, please [open a customer support issue](https://github.com/directedmachines/customer-support/issues/new).
+This support wiki was designed to help you get started using your Directed Machines Land Care Robot or other device quickly. If you encounter a problem not addressed in our support materials, please [email customer support](support@directedmachines.com).
 
 ## Begin Learning
  * [Land Care Robot](https://github.com/directedmachines/customer-support/wiki/Land-Care-Robot)
