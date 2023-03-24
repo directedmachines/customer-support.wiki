@@ -80,7 +80,7 @@ If a slider appears gray, you need to touch the slider drag circle (towards the 
 <br clear="right"/>
 
 ## Work Area Settings
-<img src="https://user-images.githubusercontent.com/978440/128619527-e3024b6d-e46d-4cde-b074-3138a67517f0.png" width="500" align="right">
+<img src="https://user-images.githubusercontent.com/978440/227613734-05200011-ed07-4b7b-b069-f77bcd60af3e.png" width="500" align="right">
 
 The work area settings are accessible by touching the **Edit** button (only required if plan is not in edit mode), then touching the **gray/transparent section** of a work area (which selects it), then touching one more time to bring up the dialog.
 * **Grid spacing** - this tells the LCR how dense the coverage path should be and it relates to the implement (mower for example) that is attached. You want the grid spacing to be **less** than the implement width so there is overlap
