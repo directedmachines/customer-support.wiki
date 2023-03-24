@@ -6,4 +6,6 @@ List of field upgrades that can be performed by a customer using instructions pl
 
  > TB 7 - [Power Cycle](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-HighCurrentPowerCycle.pdf)
 
+ > TB 8 - [USB Hub Replacement](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-UsbHubSwap.pdf)
+
 
