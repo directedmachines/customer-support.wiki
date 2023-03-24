@@ -7,6 +7,7 @@
   * [Task and Work Area Settings](#Task-and-Work-Area-Specific-Settings)
   * [Task Settings](#task-settings)
   * [Work Area Settings](#work-area-settings)
+    * [Progress and Reset](#progress-and-reset)
   * [Work Area Edit Step by Step](#work-area-edit-step-by-step)
   * [Work or Exclusion Area Copy and Paste](#work-or-exclusion-area-copy-and-paste)
   * [Next Steps](#next-steps)
@@ -91,6 +92,14 @@ Note:
  > Every work area is independent of all other areas. Configuring one will **not** configure other areas.
 
  > Manual Control settings have zero effect on autonomous tasks.
+
+### Progress and Reset
+
+The work area is associated with a grid that tracks visited locations, allowing the robot planner to calculate progress. The UI will display progress in percent, for the active work area.
+
+Progress will be lost through any of these actions:
+ * Editing the plan and changing a work area parameter that affects the shape and grid (grid spacing)
+ * In edit mode, selecting the work area and in the edit dialog clicking on the **Reset progress** button 
 
 ### Work Area Edit Step by Step
 
