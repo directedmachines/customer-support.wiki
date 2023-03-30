@@ -135,7 +135,7 @@ The camera image displayed depends on the active direction (axle vs caster).
 
  > Due to to limited field of view from active camera be extra cautious when turning.
 
- > Turn sensitivity should be at least at 25% (see next section)
+ > Turn sensitivity should be at least at 20% for wheeled and 25% for tracked robots (see next section)
 
  * left turn - press and hold SHIFT and press **once** the Left Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
  * right turn - press and hold SHIFT and press **once** the Right Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
@@ -151,7 +151,6 @@ In the image below, its set to 0.1, which is too low for keyboard control.
 
 <img width="399" src="https://user-images.githubusercontent.com/978440/194920745-fc85b12d-fdb1-4cb2-8013-56594bb3c0ab.png">
 
-
 ### Translating with Up / Down Arrow keys
 
 To translate, for a short fixed interval
@@ -160,30 +159,9 @@ To translate, for a short fixed interval
  * press the Down Arrow key for reverse motion
  * let go of a key to stop translation within one second of pressing
 
-## Active Heading control
-
-By pressing the *H* keyboard key, the active heading controller is engaged. Pressing it again, disables active heading control.
-
-1. a Green rectangle will be display in the middle of the camera image
-1. turning with keyboard keys or mouse joystick is **disabled**
-1. Press and hold the SHIFT key and either the the UP or DOWN arrows, to translate forward or backwards
-1. the rectangle will shift as orientation changes (it will move even when stationary due to magnetic sensor noise)
-1. The navigation software will attempt to maintain the compass heading when the H key was pressed, while the user uses the Up/Down arrow keys to translate the robot forward/back. This means that latency is no longer an issue: the robot makes local decisions at 10Hz, to keep the robot orientation in the same direction
-1. Switching camera (Casters->Axle for example) disables heading control
-
-<img width="400" src="https://user-images.githubusercontent.com/978440/194646591-1972482c-bbae-43a5-ae94-48a0d9d7608e.png">
-
-## Cancelling active heading
-
-Press the **H** key at anytime to cancel heading selection. The green rectangle will no longer be displayed
-
 ### Translation with mouse joystick + keyboard
 
 If you use the mouse + joystick to move the robot while the green indicator is active, the robot will attempt to stay centered on the desired orientation, allowing you to drive towards a goal in the horizon without relying on the mouse for turning.
-
-## Media
-
-Please see the following [video](https://photos.app.goo.gl/Tt1HcWs7oTaueXw76) for an example of in place turning and translation while a heading has been selected
 
 # Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
