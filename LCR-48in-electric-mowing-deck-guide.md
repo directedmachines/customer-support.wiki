@@ -137,7 +137,7 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 #### Sharpen Blades
  * [Video Example Here](https://photos.app.goo.gl/5xX1ZnZ4ddQDTBib8)
- * Disk side up, use angle grinder to sharpen top of blade
+ * Disk side up, use angle grinder to sharpen **top** of blade. ONLY THE TOP of the blade should be worn down to sharpen the edge.
  * Note: Ideally we are trying to achieve a 30-35 degree angle from the plane of the spindle/mower deck.
  * You want to use a consistent angle and never round the sharpened cutting part of the blade.
  * Ideally, control your grinder so that sparks are flying in the direction the sharp edge is pointing (note that this changes as you use different quadrants of the angle grinder, so try to be consistent)
