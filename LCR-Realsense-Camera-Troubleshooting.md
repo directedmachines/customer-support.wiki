@@ -38,6 +38,19 @@ The operator is expected to have SSH access to the robot, so they can log in and
  * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.8.100), or static VPN IP)
  * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
 
+### Useful commands when sshing
+1. See all image files being created: `ls -al /var/tmp/images`
+1. List all running dm-capture processes: `ps aux | grep dm-capture | grep -v grep`
+1. Print all image capture log files. dm-capture processes must be off (UI must be idle or CAP must be stopped): `cat /var/tmp/images/*.txt`
+1. list all cameras
+   1. Legacy method: `ls -al /sys/class/video4linux`
+   1. Updated dev method:
+      1. By ID (warning not all devices shown): `ls -al /dev/v4l/by-id` 
+      1. By path: `ls -al /dev/v4l/by-path` 
+      1. By path, proper video streams only: `ls -al /dev/v4l/by-path | grep index0 | grep usb`
+1. List device info about a video device (e.g., video0): `udevadm info /dev/video0`
+1. Get info about a specific stream (`-d4` is short for `--device=/dev/video4`) : `v4l2-ctl -d4 --list-formats-ext`
+
 ## Persistent "Obstacles Close" Warning / Corrupted Depth Image
 
 On occasion the camera FW fails to properly calibrate, or, the camera electronics are damaged (see sections below).
