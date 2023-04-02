@@ -7,14 +7,14 @@ This guide goes over retrieving data on autonomous tasks.
 
 # Reviewing Autonomous Tasks Using Telemetry Data and Image Captures
 ## Telemetry Data
-See the [LCR Telemetry Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Telemetry-Guide) for instructions on how to access time-series stats from the robots. Stats are published at 1Hz when the robot is active, or a 5 minute intervals otherwise. 
+See the [LCR Telemetry Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Telemetry-Guide) for instructions on how to access time-series stats from the robots. Stats are always captures at 1Hz, with more metrics included when the robot is active. Publish happens every 15 seconds when active or every 5 minutes when idle.
 
 ## Image Captures
-Image Captures must be enabled in the AGT UI under individual plans by selecting "Configure Auto Task" and setting the recording policy to "color thumbnails", "depth thumbnails", or "color and depth".  
+The robot runtime always captures the active color camera image along with telemetry, when there is motion. For additional sensor capture, the recording policy in AGT UI (under Task Settings) must be modified to "color and depth".
 
 ![Recording Policy - color and depth](https://user-images.githubusercontent.com/8184416/183147928-2f2f01c2-d255-4371-91e3-2fb94df392e8.png)
 
-Image captures are large files so they are not synced to the cloud over LTE but are saved locally on the robots for 1 day.
+Captured data stays locally on the robot unless action is taken by a user to download, using the robot UI.
 
 ### Copying recordings from an LCR to a PC
 Image files can be copied over the local Wifi networked or the LTE network. Over Wifi there are no data charges, over LTE the cost is ~$2/hr assuming:
@@ -22,6 +22,19 @@ Image files can be copied over the local Wifi networked or the LTE network. Over
 - $10/Gb for LTE data
 
 #### Using the UI
+
+ 1. Navigate to the telemetry dashboard (touch/click on the bars on lower left)
+ 1. Touch/click the "Inspect Telemetry" button and specify the time range
+ 1. Touch/click the "Inspect Telemetry" button to close the dialog
+ 1. Touch/click on the "Download Captures" button. Download might take a few minutes if the robot has been active multiple hours per day and the time range is across multiple days
+
+See image sequence:
+
+ > ![Screenshot 2023-04-02 at 3 20 49 PM](https://user-images.githubusercontent.com/978440/229382260-87b6f950-8a0d-4044-8ba8-7b8c65dbd3ec.png)
+
+ > ![Screenshot 2023-04-01 at 11 44 52 PM](https://user-images.githubusercontent.com/978440/229382216-2539f969-b3bd-48ce-9044-57515e961300.png)
+
+ > ![Screenshot 2023-04-01 at 11 44 09 PM](https://user-images.githubusercontent.com/978440/229382227-058823fe-4f83-4f1d-8f16-ccfe8924e74f.png)
 
 #### Using the Terminal
 - The files can be directly copied to a PC using the `scp` command on linux.
