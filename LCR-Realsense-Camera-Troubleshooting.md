@@ -41,7 +41,9 @@ The operator is expected to have SSH access to the robot, so they can log in and
 ### Useful commands when sshing
 1. See all image files being created: `ls -al /var/tmp/images`
 1. List all running dm-capture processes: `ps aux | grep dm-capture | grep -v grep`
-1. Print all image capture log files. dm-capture processes must be off (UI must be idle or CAP must be stopped): `cat /var/tmp/images/*.txt`
+1. View image capture log files. Logs are automatically deleted on CAP restart
+   1. Print all logs `cat /var/tmp/images/*.log`
+   1. Tail all logs `tail -f /var/tmp/images/*.log`
 1. list all cameras
    1. Legacy method: `ls -al /sys/class/video4linux`
    1. Updated dev method:
