@@ -145,9 +145,9 @@ If it is an issue with the motor controller you can add `"options":["CONSOLE_LOG
 
 ### Potential Fixes
 1. Restarting the CAP runtime 
-2. Resetting the USB serial driver using `/ground-utility-robot/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
+2. Resetting the USB serial driver using `/cap-provisioning/pi/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
 3. Rebooting the robot 
-4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/ground-utility-robot/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed.
+4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/cap-provisioning/pi/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed.
 5. Power cycling the USB hub by unplugging and replugging the barrel connector (ensure it is not powering the Pi before doing this)
 6. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
 
