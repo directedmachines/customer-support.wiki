@@ -53,9 +53,9 @@ The operator is expected to have SSH access to the robot, so they can log in and
 1. List device info about a video device (e.g., video0): `udevadm info /dev/video0`
 1. Get info about a specific stream (`-d4` is short for `--device=/dev/video4`) : `v4l2-ctl -d4 --list-formats-ext`
 1. RealSense SDK-Based Scripts
-   1. Enumerate rs devices: `~/dCentralizedSystems/ground-utility-robot/scripts/firmware/REALSENSE/rs-enumerate-devices`
-   1. Reset rs devices: `~/dCentralizedSystems/ground-utility-robot/scripts/firmware/REALSENSE/dm-rs-reset`
-   1. Upgrade rs firmware:  `~/dCentralizedSystems/ground-utility-robot/scripts/firmware/REALSENSE/updateFirmwareRealsense.sh`
+   1. Enumerate rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/rs-enumerate-devices`
+   1. Reset rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/dm-rs-reset`
+   1. Upgrade rs firmware:  `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/updateFirmwareRealsense.sh`
 
 ## Persistent "Obstacles Close" Warning / Corrupted Depth Image
 
