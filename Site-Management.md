@@ -23,11 +23,10 @@ The image can be stored locally on robots, or on public URLs.
 2. Open the PDF with an image editing program (the following instructions assume you are using [GNU Image Manipulation Program (GIMP)](https://www.gimp.org/)
 3. An "Import from PDF" screen should pop up, leave the Width/Height as default, set the Resolution to 300 dpi
 4. Use the crop tool (`shift + c`) to crop the image to show only the overlay you want. Ensure the edges of the cropped image have distinct features that can be lined up with the satellite image or a survey point (we can use our robots in RTK mode to get gps coordinates if necessary)
-5. 
-6. Save the image  
-7. Go to Google Maps and right click on the map features that are correlated with the overlay image and copy the coordinates. Continue until you have properly defined the south-west and north-east corners of the image with lat/lon values. 
-
-
+5. If you want a transparent image, navigate to Select -> By Color (`Shift+O`), select the background color you wish to remove, and press delete.
+6. Go to File -> Export As... (`Shift+Ctrl+E') and save the image as a png (to preserve transparency)
+7. Upload the image to the AWS image folder `s3://retail-ui-media/images/`
+8. Go to Google Maps and right click on the map features that are correlated with the overlay image and copy the coordinates. Continue until you have properly defined the south-west and north-east corners of the image with lat/lon values. 
 
 ### Generating image from satellite source
 Different satellite image providers can provide a large image with the 2x pairs of lat/long values that define the boundaries or tiled images with individual lat/long boundaries to allow visualization of the images.
