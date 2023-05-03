@@ -19,6 +19,16 @@ Image overlays are positioned on a map using a boundary defined by four numbers:
 The image can be stored locally on robots, or on public URLs. 
 
 ### Generating image from PDF
+1. Ensure the PDF image is to scale 
+2. Open the PDF with an image editing program (the following instructions assume you are using [GNU Image Manipulation Program (GIMP)](https://www.gimp.org/)
+3. An "Import from PDF" screen should pop up, leave the Width/Height as default, set the Resolution to 300 dpi
+4. Use the crop tool (`shift + c`) to crop the image to show only the overlay you want. Ensure the edges of the cropped image have distinct features that can be lined up with the satellite image or a survey point (we can use our robots in RTK mode to get gps coordinates if necessary)
+5. 
+6. Save the image  
+7. Go to Google Maps and right click on the map features that are correlated with the overlay image and copy the coordinates. Continue until you have properly defined the south-west and north-east corners of the image with lat/lon values. 
+
+
+
 ### Generating image from satellite source
 Different satellite image providers can provide a large image with the 2x pairs of lat/long values that define the boundaries or tiled images with individual lat/long boundaries to allow visualization of the images.
 Ensure the image is compatible with the projection used by Google so it aligns with GPS
