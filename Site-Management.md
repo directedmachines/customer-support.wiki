@@ -24,7 +24,7 @@ The image can be stored locally on robots, or on public URLs.
 3. An "Import from PDF" screen should pop up, leave the Width/Height as default, set the Resolution to 300 dpi
 4. Use the crop tool (`shift + c`) to crop the image to show only the overlay you want. Ensure the edges of the cropped image have distinct features that can be lined up with the satellite image or a survey point (we can use our robots in RTK mode to get gps coordinates if necessary)
 5. If you want a transparent image, navigate to Select -> By Color (`Shift+O`), select the background color you wish to remove, and press delete.
-6. Go to File -> Export As... (`Shift+Ctrl+E') and save the image as a png (to preserve transparency)
+6. Go to File -> Export As... (`Shift+Ctrl+E`) and save the image as a png (to preserve transparency) with a random name (on linux computers can use uuidgen to generate something like `abb9498f-2b67-4fbc-bba8-4f88be6d8b8f.png`)
 7. Upload the image to the AWS image folder `s3://retail-ui-media/images/`
 8. Go to Google Maps and right click on the map features that are correlated with the overlay image and copy the coordinates. Continue until you have properly defined the south-west and north-east corners of the image with lat/lon values. 
 
