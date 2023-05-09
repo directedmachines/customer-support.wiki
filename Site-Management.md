@@ -1,14 +1,49 @@
-# Site generation
+# Overview
+
+Commercial deployments of multiple LCRs are often associated with a geographic location, a work site. Fleet management uses the Site construct to group robots, their navigation plans and their telemetry, simplifying operations.
+
+# Site creation
 1. Log into fleet management dashboard
-2. Copy existing site and rename. Note the unique siteId. 
-3. Drag the site to the proper GPS location of the new site
-4. Update the `siteId` field on all robots to be associated with the site
+2. Find an existing site from the same organization (if possible) and click **Clone**.
+3. Edit the name (alias) and commit changes
+4. Refresh Fleet page, search for new site by alias and click on its marker.
+5. Drag the marker to the proper site location on the map.
+4. In fleet view, search for a robot meant for this site, click **Inspect** and enter the site ID in the robot siteId field. Click **Commit Changes**.
+5. Repeat siteId update for all robots, remembering to **Commit Changes** each time.
+
+# Plan aggregation
+
+Robot plans should also be associated with a siteId. A site level plan is then shared across all robots and changes to it are propagated to the edge, by clicking **Synchronize** on the robot AGT UI.
+Associating the siteId with plan can be done by editing the plan in fleet management UI, or by following the [Guide 4 instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4#sites)
+
+# Work Reports
+
+The plan view in fleet management should be used to generate activity reports. First, a special "overview" plan needs to be associated with the site
+
+## Overview plan
+
+ 1. Create a plan (or clone an existing site plan) using this naming scheme: <org>-<site>-overview
+ 1. Associate plan with siteId if it was not cloned
+ 1. Create a parameter domain for each section of the site that needs to be tracked, or one large domain covering the entire site
+ 1. Enter a name for each domain and **Commit Changes**
+ 1. Set the **Work Unit** to a distance or area unit, for each domain (towing vs mowing tasks)
+ 1. In Plan Settings set the implement width (for mowing applications)
+
+ > Example overview plan with domains
+![Screen Shot 2023-05-09 at 4 14 28 PM](https://github.com/directedmachines/customer-support/assets/978440/64eb6849-c558-4348-8af5-ee6f9b3deb39)
+![Screen Shot 2023-05-09 at 4 14 13 PM](https://github.com/directedmachines/customer-support/assets/978440/aaabda07-7060-4c1d-86f3-198f63e1f7ec)
+
+## Report generation
+
+With the overview plan loaded,
+ 1. click on the **Telemetry** button and specify a time range
+ 1. click **Refresh** and wait until the telemetry processing status stops updating. A time span of over a week can take several minutes depending on activity
+ 1. click on **Generate Report**. A JSON human readable document will be downloaded with per robot, per work area aggregations and a site level summary. The heat map visualized on the map should also be included using a screenshot. 
 
 # Creating a site overlay 
 Overlays provide additional context to remote operators and can replace outdated or low-resolution satellite images. Below are instructions on how to create these overlays. 
 
 **Be cautious with overlays, especially with sites that do not have GPS data. Small distortions can lead to large differences between what is shown on the overlay and the actual GPS location.**
-
 
 ## Image overlay
 See examples of google maps image overlays here: [Custom Overlays](https://developers.google.com/maps/documentation/javascript/customoverlays)
