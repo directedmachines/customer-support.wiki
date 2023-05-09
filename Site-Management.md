@@ -29,9 +29,9 @@ The plan view in fleet management should be used to generate activity reports. F
  1. Set the **Work Unit** to a distance or area unit, for each domain (towing vs mowing tasks)
  1. In Plan Settings set the implement width (for mowing applications)
 
- > Example overview plan with domains
-![Screen Shot 2023-05-09 at 4 14 28 PM](https://github.com/directedmachines/customer-support/assets/978440/64eb6849-c558-4348-8af5-ee6f9b3deb39)
-![Screen Shot 2023-05-09 at 4 14 13 PM](https://github.com/directedmachines/customer-support/assets/978440/aaabda07-7060-4c1d-86f3-198f63e1f7ec)
+ > Overview plan with named domains
+<img src="https://github.com/directedmachines/customer-support/assets/978440/64eb6849-c558-4348-8af5-ee6f9b3deb39" width=600>
+<img src="https://github.com/directedmachines/customer-support/assets/978440/aaabda07-7060-4c1d-86f3-198f63e1f7ec" width=600>
 
 ## Report generation
 
