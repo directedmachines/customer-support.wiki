@@ -15,8 +15,8 @@ Commercial deployments of multiple LCRs are often associated with a geographic l
 
 The operator should create media albums in Google Photos for both the site activity (using site ID and alias) and for each robot.
 The album name template is
- * <Site ID> <Alias> Activity
- * <Robot ID> <Alias> Activity
+ * (Site ID) (Alias) Activity
+ * (Robot ID) (Alias) Activity
 
 # Plan aggregation
 
