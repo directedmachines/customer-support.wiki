@@ -11,6 +11,13 @@ Commercial deployments of multiple LCRs are often associated with a geographic l
 4. In fleet view, search for a robot meant for this site, click **Inspect** and enter the site ID in the robot siteId field. Click **Commit Changes**.
 5. Repeat siteId update for all robots, remembering to **Commit Changes** each time.
 
+# Media
+
+The operator should create media albums in Google Photos for both the site activity (using site ID and alias) and for each robot.
+The album name template is
+ * <Site ID> <Alias> Activity
+ * <Robot ID> <Alias> Activity
+
 # Plan aggregation
 
 Robot plans should also be associated with a siteId. A site level plan is then shared across all robots and changes to it are propagated to the edge, by clicking **Synchronize** on the robot AGT UI.
