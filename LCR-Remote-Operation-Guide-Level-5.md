@@ -12,7 +12,7 @@
     * [Fixed solar rows](#fixed-solar-rows)
     * [Wide rows (nursery)](#wide-rows-nursery)
     * [Tracked solar rows](#tracked-solar-rows)
-    * [Tracked solar rows with CAB](#tracked-solar-rows-cab)
+    * [Tracked solar rows with CAB](#tracked-solar-rows-with-cab)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
   * [Media](#media)
