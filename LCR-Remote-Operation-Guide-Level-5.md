@@ -12,13 +12,12 @@
     * [Fixed solar rows](#fixed-solar-rows)
     * [Wide rows (nursery)](#wide-rows-nursery)
     * [Tracked solar rows](#tracked-solar-rows)
+    * [Tracked solar rows with CAB](#tracked-solar-rows-cab)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
   * [Media](#media)
     * [Solar rows](#solar-rows)
   
-
-
 # Overview
 
 This is the fifth tutorial on autonomous tasks focusing on remote operation of a LCR (anywhere in the world, not co-located with operator) through a secure internet connection. It covers:
@@ -330,6 +329,56 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 * set min obstacle height to 820mm
 * set max obstacle height to 1500mm
 * ensure 4 bias settings are off or set to 0
+
+## Tracked solar rows with CAB
+
+### Plan Design
+
+- Split plans into pairs of inverter blocks, and further split into sub plans for north/south or east/west segments, to keep plans small,  30 400m rows max
+- The CAB end of rows, being a dead end, has WPs that terminate there and do not connect east<-> west to their neighbors.
+- At the CAB end always place a exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
+- At the open end of the rows put the WPs about 3m past the end of the panels and place them all in a parameter domain that does not have bias, sets max Z to 5m, max X to 3m and the minOpening to the size of the mowing deck (no less than 1400mm, ever). For 10ft deck with trimmers on end, set to 3000mm
+
+ > Example settings for main in-row domain
+![Screenshot 2023-05-22 at 12 12 51 PM](https://github.com/directedmachines/customer-support/assets/978440/04e69218-970c-4d1c-8fd2-c1b402f1f4fe)
+
+ > Settings for domain on open row end
+![Screenshot 2023-05-22 at 12 12 06 PM](https://github.com/directedmachines/customer-support/assets/978440/26e3d4c4-26b9-453d-921d-88fce488e1e2)
+
+### Operational Instructions
+
+- enter a CAB row AXLE FWD always, allows us to mow close to under CAB once we arrive to dead end
+- one large domain with bias towards the backside of panels, **both** ways, with the sign of bias depending on the time of day
+
+#### Heading towards CAB (dead end of row)
+ > [video of CAB approach and AGT stop with keyboard manual control](https://photos.app.goo.gl/Ktvcdof25RThimer9)
+- Robot should be AXLE FWD heading into row, aligned
+- Select WP at CAB end of row
+- Start AGT
+- if AGT stops short of CAB (CAB should always be visible at bottom of screen)
+      -  Switch to Manual UI
+      - Make sure AXLE FWD is selected, and you are seeing the CAB at all times
+      - enable AUX
+      - using keyboard control and arrow keys, inch closer to CAB until its at bottom of front color view
+      - select CASTERS FWD in Manual UI and verify clearance from panels on all sides
+      - switch back to AGT UI
+#### Heading towards open end of row (return pass)
+
+ > [video of open row exit approach and AGT stop](https://photos.app.goo.gl/Rc86RCjFTvPBrcHLA)
+  - In AGT UI, select CASTERS FWD (reverse direction when arriving at CAB)
+  - select WP at open end of row, opposite CAB
+  - verify rear camera that we are clear of CAB
+  - Start AGT
+
+#### Linking turn to new row ( after row exit in Casters FWD)
+
+ > [video of linking a turn into a new row](https://photos.app.goo.gl/J6HHaiCmEJbM9MUt7)
+   - stay in caster FWD mode
+   - select WP to west or east, start of the next row that needs works
+   - Start AGT
+   - On arrival, switch to AXLE FWD
+   - Click on path of the WP at end of row that you just arrived, which will automatically select the WP on CAB end of row
+- Start AGT, playing close attention on robot row entry
 
 ## Open Areas
 
