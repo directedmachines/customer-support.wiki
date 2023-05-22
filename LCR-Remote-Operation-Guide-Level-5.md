@@ -339,10 +339,10 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 - At the CAB end always place a exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
 - At the open end of the rows put the WPs about 3m past the end of the panels and place them all in a parameter domain that does not have bias, sets max Z to 5m, max X to 3m and the minOpening to the size of the mowing deck (no less than 1400mm, ever). For 10ft deck with trimmers on end, set to 3000mm
 
- > Example settings for main in-row domain
+ > Settings for domain on open row end, linked WPs
 ![Screenshot 2023-05-22 at 12 12 51 PM](https://github.com/directedmachines/customer-support/assets/978440/04e69218-970c-4d1c-8fd2-c1b402f1f4fe)
 
- > Settings for domain on open row end
+ > Settings for large domain over rows, with CAB end shown
 ![Screenshot 2023-05-22 at 12 12 06 PM](https://github.com/directedmachines/customer-support/assets/978440/26e3d4c4-26b9-453d-921d-88fce488e1e2)
 
 ### Operational Instructions
