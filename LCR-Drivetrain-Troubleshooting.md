@@ -134,6 +134,7 @@ The major faults reported through email alerts are
 * Over-current (mask 1544 decimal) - Controller is using maximum current. Can happen on AUX (mower) when the blades stall, or on drive wheel controllers when robot stalls (wheels have traction but robot can not move). Autonomy will stop on its own on stall.
 * Temperature - Pay attention to the alert and look for temperatures close to 80C. If temperatures are close to 80C, stop using the robot, give it 10 minutes to cool off
 * [Left|Right|AUX] Controller disconnected - USB did not enumerate these controllers. Likely USB hub is faulty due to ground loop with frame/tray. SSH in and look at kernel messages, look for USB errors activating USB ports
+  * Check if the motor controllers are in firmware update mode - SSH in the robot and execute the command `dfu-util -l`
 
 Example report email:
 ![Screenshot from 2022-08-29 16-31-24](https://user-images.githubusercontent.com/978440/187316473-5751dcbf-bbd9-4508-8706-9797a627bf62.png)
