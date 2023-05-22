@@ -20,12 +20,13 @@ To troubleshoot:
 - Ensure there are no exclusion areas defined in the AGT plan
 - If no obvious obstacles are detected review the UI stream for the active depth sensor. Detected obstacles may be caused by a corrupted depth image, see: [LCR Realsense Camera Troubleshooting - Corrupted depth image](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#persistent-obstacles-close-warning--corrupted-depth-image)
 
-## Path Oscillation in Rows
+## Heading Oscillation
 
 If the LCR is not behaving as expected while inside a row, it is very likely the plan is mis-configred. Other times, rarely, it might be due to
  - [Drive Train Faults](Lcr-Drivetrain-Troubleshooting)
  - [Sensor Faults](LCR-Sensor-Troubleshooting)
  - GPS antenna is not placed on top of axle, center of solar panel (got knocked out of its magnetic base)
+ - Magnetic heading is not correct, GPS based corrections not applied. Click on the map in AGT UI, select "Display magnetic heading corrections" to see the pose estimator heading clusters. Large corrections (over 20 degrees) indicate need for re calibration
 
 For configuration related causes
 
