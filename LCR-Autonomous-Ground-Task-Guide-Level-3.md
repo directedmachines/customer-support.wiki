@@ -84,8 +84,6 @@ To create a waypoint path:
 
 > You can zoom in two additional times when using the cloud to make plans, if you set the map mode to "map" instead of "satellite". Keep in mind though, that plans need to be designed so that at the highest _SATELLITE_ zoom level there are small gaps in between Work Areas and Exclusion Areas. These gaps will appear different at different zoom levels so always keep that in mind. And still always assume 6ft of slop.
 
-ADD SCREENSHOT HERE
-
 ## Bad Practices
 
 > Complex overlapping paths
@@ -154,7 +152,7 @@ The second step is to select the waypoints and destination to visit. The order y
 
 > If you touch / click a waypoint already in the route, nothing happens.
 
-[Video with route clear and creation](https://photos.app.goo.gl/tmpNaRM9fm24pfvp9)
+[Video with route clear and creation](https://photos.app.goo.gl/DpxHJ7yFNdag5kG37)
 
 # Heatmap to Waypoints
 Using the heatmap trace of where the LCR has been, you can trace an area or obstacle in real life, and then in the UI use the heatmap to place your waypoints, exclusion area, or work area. In CLOUD plan edit, the heatmap shows back 24 hours.
