@@ -105,16 +105,19 @@ Please review and perform part of the checklist mentioned in the [remote operati
 Specifically, do the following steps **before** remote operation
  * Check Axle and Caster cameras, make sure they are updating and view is clear of obstacles
  * If warning about obstacles or faults are displayed in the UI, do not operate the robot
- * Keyboard control when active heading control is enabled, uses the magnetic orientation sensor so verify heading indicator (compass icon in upper right) is stable and pointing in the expected orientation (see check list in Guide 5, mentioned above)
  * If internet connection is unreliable, do not operate the robot
 
- > It is **strongly** recommended obstacle avoidance is always enabled when translating or rotating 
+ > It is **strongly** recommended obstacle avoidance is always enabled when translating or rotating. You can create and load a custom plan in AGT UI, "remote-manual", with a parameter domain and a simple work area, used just to set obstacle avoidance parameters
 
 ## Keyboard control
 
 With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
- > To enable keyboard control **you must click on the camera image, anywhere but the joystick**. Keyboard control will be disabled if the Manual UI tab/window looses focus
+ * To enable keyboard control **you must click on the camera image, anywhere but the joystick**. Keyboard control will be disabled if the Manual UI tab/window looses focus
+ * Set the "translation sensitivity" slider to 0.5 (50%)
+ * Set the "turn sensitivity" slider to 0.2
+ * experiment with these values in open space
+ * press the arrow
 
 ### Selecting camera image
 
@@ -135,14 +138,15 @@ The camera image displayed depends on the active direction (axle vs caster).
 
  > Due to to limited field of view from active camera be extra cautious when turning.
 
+ > Translation sensitivity should be at least at 40% for wheeled and 5% for tracked robots, less if close to structure
+
  > Turn sensitivity should be at least at 20% for wheeled and 25% for tracked robots (see next section)
 
  * left turn - press and hold SHIFT and press **once** the Left Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
- * right turn - press and hold SHIFT and press **once** the Right Arrow key on the keyboard. The robot will take its current heading and add 10 degrees in a counter clock wise direction. For example, if robot is oriented towards 180 deg (south), it will aim for 170 degrees (SSE)
+ * right turn - press and hold SHIFT and press **once** the Right Arrow key on the keyboard.
+ * only hold arrow buttons down for up to 2 seconds, never more.
 
-The robot might stop just short of the 10 degree left/right target heading, due to traction, obstacles. You can press a turn arrow key again to attempt more rotation.
-
-### Adjust turn sensitivity
+### Adjust turn/translation sensitivity
 
 When controlling a robot remotely with the keyboard, you will likely need to adjust the **turn sensitivity** slider higher, possibly to 0.25, so robot can turn with the brief turn signals from the keyboard.
 In the image below, its set to 0.1, which is too low for keyboard control.
@@ -153,15 +157,13 @@ In the image below, its set to 0.1, which is too low for keyboard control.
 
 ### Translating with Up / Down Arrow keys
 
+ > Remember to set translation sensitivity to 50% or lower when first using a robot remotely, so direct human control has a safe experience.
+
 To translate, for a short fixed interval
  * press and hold the SHIFT key
  * press the Up Arrow key for forward motion
  * press the Down Arrow key for reverse motion
  * let go of a key to stop translation within one second of pressing
-
-### Translation with mouse joystick + keyboard
-
-If you use the mouse + joystick to move the robot while the green indicator is active, the robot will attempt to stay centered on the desired orientation, allowing you to drive towards a goal in the horizon without relying on the mouse for turning.
 
 # Next Steps
 * [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide)
