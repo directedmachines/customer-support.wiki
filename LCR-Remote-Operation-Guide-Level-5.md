@@ -292,43 +292,47 @@ Waypoints when placed and outside of the row must be positioned in the center of
  * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png">
  * <img width="300" src="https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png">
 
-## Tracked solar rows
-
-Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sensor settings do not detect any obstacles, when robot is centered and in between one set of posts.
-
-The solution is to have the depth sensor active region contain more of the sky so we see the panels **above** the robot.
-
-### Depth camera settings
-
-Navigate to the realsense-camera-casters-depth (and front-depth) UI
-
-* Set the top of the active region to 30% (so we see more of the sky)
- * <img width="600" src="https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png">
-
-
-### Parameter domain settings
-
-* set X detection distance to 4000mm
-* set Z detection distance to 6000mm
-* set bias to match distance to panel surface, or panel lip, if panels are horizontal/parallel to ground. That value will change through the day, use different plans for different times of day
-* set max obstacle height mm to 2000mm
-* set minObstacleHeightMM to 900mm
-* set minSpatialAccuracyMM to 500mm (to disable GPS 2D localization while in rows)
 
 ## Wide rows nursery
 
-Wide nursery rows are placed as such to give the trees room to grow. These sites will ideally be using a wide mower with trimmer extensions to do a single pass per row.
+Wide nursery rows are placed as such to give the trees room to grow. These sites will ideally be using a wide mower with trimmer extensions to do a single pass per row. We rely on GPS and compass to keep us mostly centered, with obstacle avoidance correcting direction when the implement starts intersecting with obstacles.
+
+* remember to set the implement width correctly in task settings, or the domain minOpenSpaceMM
+* accurate placement of WPs is important
 
 ### Parameter domain settings
 
 * Axle AUX power to 64% in this case, but adjust based on the growth being mowed
 * set minSpatialAccuracyMM to 1000mm (to enable GPS 2D localization while in rows)
 * set heading error threshold degrees to 52
-* set obstacle detection limit (Z) to 9500mm
+* set obstacle detection limit (Z) to 8000mm
 * set obstacle detection limit (X) to 4200mm
 * set min obstacle height to 820mm
-* set max obstacle height to 1500mm
+* set max obstacle height to 1400mm
 * ensure 4 bias settings are off or set to 0
+
+## Tracked solar rows
+
+Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sensor settings do not detect any obstacles, when robot is centered and in between one set of posts.
+
+Optimal time to mow is early morning and late afternoon when we can see the back side of the panels on one side, and bias of it, given a stable depth return. Depth readings on the front panel side can be corrupted due to reflections
+### Depth camera settings
+
+Navigate to the realsense-camera-casters-depth (and front-depth) UI
+
+* Set the top of the active region to 35% (so we see more of the sky)
+* Set the height of region to 30%
+ * <img width="600" src="https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png">
+
+
+### Parameter domain settings
+
+* set X detection distance to 3500mm
+* set Z detection distance to 7500mm
+* set bias to match distance to back side of panels, using positive bias if back side to the right, negative if to the right
+* bias should be set to half the mowing deck width + 200mm. For a 3000mm deck, use 1700mm
+* set max obstacle height mm to 1400mm
+* set minObstacleHeightMM to 750mm
 
 ## Tracked solar rows with CAB
 
@@ -338,6 +342,13 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 - The CAB end of rows, being a dead end, has WPs that terminate there and do not connect east<-> west to their neighbors.
 - At the CAB end always place a exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
 - At the open end of the rows put the WPs about 3m past the end of the panels and place them all in a parameter domain that does not have bias, sets max Z to 5m, max X to 3m and the minOpening to the size of the mowing deck (no less than 1400mm, ever). For 10ft deck with trimmers on end, set to 3000mm
+- set the speed gain to 50%, so we slow down when exiting rows
+- on the CAB end of the rows, place a domain over the terminal WPs, with velocity gain of 30% so we slow down approaching CAB
+- set the minObstacleHeightMM to 500mm, so we can see the low CAB lines
+- set maxDistanceZMM to 3000mm
+
+ > Settings for domain on CAB end (closed end of row)
+![Screenshot 2023-06-01 at 11 20 15 AM](https://github.com/directedmachines/customer-support/assets/978440/7a9782b2-82d8-42af-b56e-58daa91d8a56)
 
  > Settings for domain on open row end, linked WPs
 ![Screenshot 2023-05-22 at 12 12 51 PM](https://github.com/directedmachines/customer-support/assets/978440/04e69218-970c-4d1c-8fd2-c1b402f1f4fe)
