@@ -56,6 +56,7 @@ The operator is expected to have SSH access to the robot, so they can log in and
    1. Enumerate rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/rs-enumerate-devices`
    1. Reset rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/dm-rs-reset`
    1. Upgrade rs firmware:  `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/updateFirmwareRealsense.sh`
+1. List if pi camera is detected: `vcgencmd get_camera`
 
 ## Persistent "Obstacles Close" Warning / Corrupted Depth Image
 
