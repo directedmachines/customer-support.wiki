@@ -262,7 +262,9 @@ The AGT Plans are stored as JSON files on each robot and also replicated on the 
 
 Section in plan showing the tags and pendingDelete tag to be removed:
  > Before
-`"tags": {
+
+`
+"tags": {
     "googleMapTilt": "0",
     "reset": "false",
     "id": "LCR24ZS0-xxxxxxx",
@@ -273,8 +275,12 @@ Section in plan showing the tags and pendingDelete tag to be removed:
     "obstaclePolicy": "AVOID",
     "graphSyncTimeEpochSeconds": "1686597626",
     "pendingDelete": "true"
-  },`
-> After
+  },
+`
+
+  > After
+
+`
 "tags": {
     "googleMapTilt": "0",
     "reset": "false",
@@ -285,7 +291,8 @@ Section in plan showing the tags and pendingDelete tag to be removed:
     "implWidthMM": "1415",
     "obstaclePolicy": "AVOID",
     "graphSyncTimeEpochSeconds": "1686597626"
-  },
+  }
+`
 
 
 
