@@ -4,7 +4,8 @@
   * [Notifications](#notifications)
   * [Warnings](#warning)
   * [Self Disable Causes](#self-disable-causes)
-  * [Deleted Plan Recovery](#plan-recovery)
+  * [Advanced Topics](#advanced-topics)
+    * [Deleted Plan Recovery](#plan-recovery)
 
 # Overview
 
