@@ -4,6 +4,7 @@
   * [Notifications](#notifications)
   * [Warnings](#warning)
   * [Self Disable Causes](#self-disable-causes)
+  * [Deleted Plan Recovery](#plan-recovery)
 
 # Overview
 
@@ -246,4 +247,45 @@ This alert is sent when an autonomous task is completing a work area and it reac
 
 ### "destination reached: W[0|1| ...]"
 This alert is sent when the destination waypoint is reached as expected.
+
+# Advanced Topics
+## Plan Recovery
+
+The AGT Plans are stored as JSON files on each robot and also replicated on the fleet management nodes. When a plan is marked deleted, we add a tag, `pendingDelete`, in the tags section. To recover the plan:
+ * SSH into robot
+ * edit plan json file, in dCentralizedSystems/cap-config/config
+ * remove `pendingDelete` from the tags section
+ * save file
+ * restart runtime
+ * load AGT UI, and selected the recovered plan
+
+Section in plan showing the tags and pendingDelete tag to be removed:
+ > Before
+`"tags": {
+    "googleMapTilt": "0",
+    "reset": "false",
+    "id": "LCR24ZS0-xxxxxxx",
+    "undoVersion": "85",
+    "googleMapTypeId": "hybrid",
+    "reqGenerateEdgeSamples": "true",
+    "implWidthMM": "1415",
+    "obstaclePolicy": "AVOID",
+    "graphSyncTimeEpochSeconds": "1686597626",
+    "pendingDelete": "true"
+  },`
+> After
+"tags": {
+    "googleMapTilt": "0",
+    "reset": "false",
+    "id": "LCR24ZS0-xxxxxx",
+    "undoVersion": "85",
+    "googleMapTypeId": "hybrid",
+    "reqGenerateEdgeSamples": "true",
+    "implWidthMM": "1415",
+    "obstaclePolicy": "AVOID",
+    "graphSyncTimeEpochSeconds": "1686597626"
+  },
+
+
+
 
