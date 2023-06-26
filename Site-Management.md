@@ -29,7 +29,8 @@ The plan view in fleet management should be used to generate activity reports. F
 
 ## Overview plan
 
- 1. Create a plan (or clone an existing site plan) using this naming scheme: <org>-<site>-overview
+ 1. Connect remotely to a robot associated with a site
+ 1. Create a plan (or clone an existing site plan) using this naming scheme: `<org>-<site>-overview`
  1. Associate plan with siteId if it was not cloned
  1. Create a parameter domain for each section of the site that needs to be tracked, or one large domain covering the entire site
  1. Enter a name for each domain and **Commit Changes**
