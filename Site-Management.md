@@ -8,11 +8,11 @@ Commercial deployments of multiple LCRs are often associated with a geographic l
 3. Edit the name (alias) and commit changes
 4. Refresh Fleet page, search for new site by alias and click on its marker.
 5. Drag the marker to the proper site location on the map.
-4. In fleet view, search for a robot meant for this site, click **Inspect** and enter the site ID in the robot siteId field. Click **Commit Changes**.
-5. Repeat siteId update for all robots, remembering to **Commit Changes** each time.
+6. In fleet view, search for a robot meant for this site, click **Inspect** and enter the site ID in the robot siteId field. Click **Commit Changes**.
+7. Repeat siteId update for all robots, remembering to **Commit Changes** each time.
+   1. Update the NTRIP caster information as well in `sensors-ntrip-corrections-default.json`
 
 # Media
-
 The operator should create media albums in Google Photos for both the site activity (using site ID and alias) and for each robot.
 The album name template is
  * (Site ID) (Alias) Activity
