@@ -22,18 +22,6 @@ A more detailed walkthrough of the sequence can be seen in the video:
 
 [Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
 
-Some examples of statistics to display telemetry data for are as follows:<br>
-"left_motor"<br>
-"amps"<br>
-"volts"<br>
-"watts"<br>
-"e-stop"<br>
-"temp" - degrees in Celsius
-
-If a specific point is not selected, the entire time frame will be displayed on a graph, for more precise data you can click on the heatmap and it will display +/- 1 minute from that point.
-
-
-
 ## Charge state
 
 Click / touch the battery icon on the upper left corner to see the latest charge rate (in watts) and estimate time to full charge (in hours)
@@ -45,7 +33,16 @@ Click / touch the battery icon on the upper left corner to see the latest charge
 
 ## Metrics and motion path
 
-The user can select a timespan, touch/click refresh, then inspect the motion path of the robot. Be clicking on the path itself you can see relevant metrics for that point in time and quickly traverse the timeseries +/- a minute around that point in space and time.
+The user can select a timespan, touch/click refresh, then inspect the motion path of the robot. By clicking on the path itself you can see relevant metrics for that point in time and quickly traverse the timeseries +/- a minute around that point in space and time.  If a specific point on the heatmap is not selected, the aggregate data will be shown for the whole timeline.
+
+Some examples of statistics to display telemetry data for are as follows:<br>
+"left_motor"<br>
+"amps"<br>
+"volts"<br>
+"watts"<br>
+"e-stop"<br>
+"temp" - degrees in Celsius
+
 ![](https://user-images.githubusercontent.com/978440/91234801-e959d080-e6e8-11ea-8a38-cec605f42048.png)
 
 The video below shows the sequence from fleet management page all the way to clicking on the robot motion path and typing in the metrics you want to visualize for that point in the path:
