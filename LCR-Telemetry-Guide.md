@@ -21,6 +21,7 @@ All times and dates use GMT in the format: YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28
 A more detailed walkthrough of the sequence can be seen in the video:
 
 [Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
+
 Some examples of statistics to display telemetry data for are as follows:<br>
 "left_motor"<br>
 "amps"<br>
