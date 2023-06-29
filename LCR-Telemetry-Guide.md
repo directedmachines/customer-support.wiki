@@ -12,13 +12,26 @@ This tutorial is an introduction to the telemetry user interface.
 To inspect robot telemetry, click on the robot icon you want to inspect, in the fleet management list
 ![Fleet view](https://user-images.githubusercontent.com/978440/91235201-e57a7e00-e6e9-11ea-8c43-206eb67b8770.png)
 
-In the robot specific page, called the Details View, click on the "Telemetry Settings" button to expose the following controls
+In the robot specific page, called the Details View, click on the "Inspect Telemetry" button to expose the following controls.
+A heatmap will not be displayed until a time span has been selected and you click refresh.
+All times and dates use GMT in the format YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28T10:32:00")
 
 ![Telemetry Settings](https://user-images.githubusercontent.com/978440/91236514-fa0c4580-e6ec-11ea-8539-d3dbb73d27cb.png)
 
 A more detailed walkthrough of the sequence can be seen in the video:
 
 [Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
+Some examples of statistics to display telemetry data for are as follows:
+"left_motor"
+"amps"
+"volts"
+"watts"
+"e-stop"
+"temp" - degrees in Celsius
+
+If a specific point is not selected, the entire time frame will be displayed on a graph, for more precise data you can click on the heatmap and it will display +/- 1 minute from that point.
+
+
 
 ## Charge state
 
