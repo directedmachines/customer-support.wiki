@@ -14,7 +14,7 @@ To inspect robot telemetry, click on the robot icon you want to inspect, in the 
 
 In the robot specific page, called the Details View, click on the "Inspect Telemetry" button to expose the following controls.
 A heatmap will not be displayed until a time span has been selected and you click refresh.
-All times and dates use GMT in the format YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28T10:32:00")
+All times and dates use GMT in the format: YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28T10:32:00")
 
 ![Telemetry Settings](https://user-images.githubusercontent.com/978440/91236514-fa0c4580-e6ec-11ea-8539-d3dbb73d27cb.png)
 
