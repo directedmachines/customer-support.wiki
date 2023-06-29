@@ -131,7 +131,16 @@ Before doing any electrical diagnostics:
 The motor controller service will send alerts when the MC reports faults through FW and serial connection.
 Details on MC protocol and faults found in the [firmware wiki](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports).
 The major faults reported through email alerts are
-* Over-current (mask 1544 decimal) - Controller is using maximum current. Can happen on AUX (mower) when the blades stall, or on drive wheel controllers when robot stalls (wheels have traction but robot can not move). Autonomy will stop on its own on stall.
+* Over-current - Controller is using maximum current. Can happen on AUX (mower) when the blades stall or when stopping and starting quickly (regen), or on drive wheel controllers when robot stalls (wheels have traction but robot cannot move). Autonomy will stop on its own on stall.
+* Over-current when idle
+   * If the LCR is idle and has an over-current fault it is likely due to a short or damage to the motor controller. See the following email alert as an example and note it is idle ("I: 1" in the report in the first line):
+```
+RIGHT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:027.15C T2:026.90C VB:54.77V M+:06.97V M-:10.69V IF:-000.06A IR:-000.28A W:900 MF:1 FS:4194320(0) ES:1 I:1
+300AMC Firmware Faults:
+MC_STATUS_OVER_CURRENT_ERROR:
+MC_STATUS_SYSTEM_SAFETY_FAULT:
+DRV8353 Faults: none.
+``` 
 * Temperature - Pay attention to the alert and look for temperatures close to 80C. If temperatures are close to 80C, stop using the robot, give it 10 minutes to cool off
 * [Left|Right|AUX] Controller disconnected - USB did not enumerate these controllers. Likely USB hub is faulty due to ground loop with frame/tray. SSH in and look at kernel messages, look for USB errors activating USB ports
   * Check if the motor controllers are in firmware update mode - SSH in the robot and execute the command `dfu-util -l`
