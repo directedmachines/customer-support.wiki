@@ -21,12 +21,12 @@ All times and dates use GMT in the format YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28T
 A more detailed walkthrough of the sequence can be seen in the video:
 
 [Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
-Some examples of statistics to display telemetry data for are as follows:
-"left_motor"
-"amps"
-"volts"
-"watts"
-"e-stop"
+Some examples of statistics to display telemetry data for are as follows:<br>
+"left_motor"<br>
+"amps"<br>
+"volts"<br>
+"watts"<br>
+"e-stop"<br>
 "temp" - degrees in Celsius
 
 If a specific point is not selected, the entire time frame will be displayed on a graph, for more precise data you can click on the heatmap and it will display +/- 1 minute from that point.
