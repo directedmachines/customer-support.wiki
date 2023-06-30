@@ -123,14 +123,15 @@ Before continuing, a destination must be selected, so additional information is 
 
  1. Select a destination by clicking the target work area (WA) or waypoint (WP).
  2. Verify the target is indicated in the text label, above the green "Start" button and is also displayed in red
- 3. You **must** ensure the correct target is selected, otherwise the LCR might attempt an in place turn and damage objects close to it.
- 4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds, once autonomy starts (x, z)
- 5. If the turn speed is above |0.03| do not start autonomy, seek advice
- 6. If bias is enabled in the domain, verify the biasMM showing in AGT matches your expectation: negative bias for structure on left, positive for structure on right
- 7. In Task settings (implement width mm), or in domain settings (minOpeningWidthMM), verify the implement width is correct: For example, for a 8ft deck, use 8 * 12 * 25.4 => 2500mm
+ 3. You **must** ensure the correct target and vehicle orientation is selected, otherwise the LCR might attempt an in place turn and damage objects close to it.
+ 4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds once autonomy starts (tx, tz)
+ 5. If the turn speed (tx) is above 3% or below -3% do not start autonomy, seek advice.
+ 6. If the translation speed (tz) is above task speed parameter, seek advice.
+ 7. If bias is enabled in the domain, verify the biasMM showing in AGT matches your expectation: negative bias for structure on left, positive for structure on right
+ 8. In Task settings (implement width mm), or in domain settings (minOpeningWidthMM), verify the implement width is correct: For example, for a 8ft deck, use 8 * 12 * 25.4 => 2500mm
 
- > AGT UI expected display with target selected, notice (0,0.19) indicates zero x and 0.19 (19%) translation
- > <img src="https://user-images.githubusercontent.com/978440/178162353-990b904c-92fe-469a-89d9-ffd8f549c49f.png" width=600>
+ > AGT UI expected display with target selected, notice (tx:-1%,tz:19%) indicates there will be a minor turning to the left to orient the robot and tz:19% translation speed. 
+ >  <img src="https://github.com/directedmachines/customer-support/blob/master/documentation/media/autonomyStart.PNG" width=400>
 
 If no warnings are displayed in the AGT UI screen, the LCR appears the proper distance from obstacles, or next to no obstacles, it is now appropriate to start autonomy.
 
