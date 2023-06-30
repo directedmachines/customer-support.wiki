@@ -131,7 +131,9 @@ Before continuing, a destination must be selected, so additional information is 
  8. In Task settings (implement width mm), or in domain settings (minOpeningWidthMM), verify the implement width is correct: For example, for a 8ft deck, use 8 * 12 * 25.4 => 2500mm
 
  > AGT UI expected display with target selected, notice (tx:-1%,tz:19%) indicates there will be a minor turning to the left to orient the robot and tz:19% translation speed. 
- >  <img src="https://github.com/directedmachines/customer-support/blob/master/documentation/media/autonomyStart.PNG" width=400>
+ >
+
+  <img src="https://github.com/directedmachines/customer-support/blob/master/documentation/media/autonomyStart.PNG" width=400>
 
 If no warnings are displayed in the AGT UI screen, the LCR appears the proper distance from obstacles, or next to no obstacles, it is now appropriate to start autonomy.
 
