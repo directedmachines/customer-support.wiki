@@ -39,7 +39,10 @@ This is the fifth tutorial on autonomous tasks focusing on remote operation of a
 * A focused operator without any cognitive impairment, with no distractions. You **must** operate in a distraction free environment during LCR remote operation
 
 # Connectivity
-
+## Gain Permissions
+You must send your public IPv4 address to the software team on Slack.<br>
+You can find your IPv4 address by going to: https://www.whatismyip.com/<br>
+Once you load the site, copy and paste your IPv4 and send it in Slack.<br>
 ## Logging In
 1.  Open any web browser.
 2.  Navigate to https://directedmachines.com/dashboard/ui/.
