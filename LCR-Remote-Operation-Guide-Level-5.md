@@ -203,7 +203,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
  1. West bound (270) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
  1. East bound (90) bias in MM, negative 45% of mower width
  1. Always start with larger bias distance, do some autonomy, adjust.
- 1. Obstacle min height should be 300 mm and max height 1200 mm
+ 1. Obstacle min height should be 600 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm
  1. Click / Touch **Commit Changes** to save changes for the domain
@@ -310,9 +310,9 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 
 ### Parameter domain settings
 
-* Axle AUX power to 64% in this case, but adjust based on the growth being mowed
+* Axle AUX power to 60% in this case, but adjust based on the growth being mowed
 * set minSpatialAccuracyMM to 1000mm (to enable GPS 2D localization while in rows)
-* set heading error threshold degrees to 52
+* set heading error threshold degrees to 30
 * set obstacle detection limit (Z) to 8000mm
 * set obstacle detection limit (X) to 4200mm
 * set min obstacle height to 820mm
