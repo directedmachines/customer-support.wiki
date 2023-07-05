@@ -210,12 +210,28 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
- 1. West bound (270) bias in MM, negative, set to amount of offset from low side panel lip. For example, on a 16ft row, a 2000mm offset towards the high side is OK 
+ 1. First select the appropriate plan for High Side Autonomy.
+ 1. This plan is designed to be moved to different sections of work area. To move the plan do the following:
+    *  Click "Edit Plan"
+    *  Click the plan that you wish to edit, in this case it will be the High Side Autonomy Plan
+    *  Hold shift and click and drag one of the waypoints to intersect with the high side of the panel (see image below)
+![highAutonomousWPIntersections](https://github.com/directedmachines/customer-support/assets/8802194/ddf59e85-2634-4f2c-90bf-d23e04d84fb2)
+
+    *  Ensure exclusion zones are still aligned with intersection roads. (see image below)  <b>You will manually drive through these to avoid collector posts.</b>
+![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
+
+ 1. Once the plan is in place, ensure that task speed is set to 20%
+ 1. West bound bias should be set to 1900mm, East bound bias should be set to -1900mm (this will allow weaving between the posts to get better depth under the high side)
+ 1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to recognize the posts as obstacles and weave around them)
+ 1. Obstacle detection distance Z should be 4000 mm
+ 1. Obstacle detection distance X should be at least 4000 mm
+ 1. If any changes were made make sure to touch/click commit changes
+<!--1. West bound (270) bias in MM, negative, set to amount of offset from low side panel lip. For example, on a 16ft row, a 2000mm offset towards the high side is OK 
  1. East bound (90) bias in MM, negative, similar amount as west bound.
  1. Since you are offsetting away from low side panel edge, start with a number that is no more than 120% of half the mower width. This will offset the vehicle a little bit, then you can iterate
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
- 1. Obstacle detection distance X should be at least 3000 mm
+ 1. Obstacle detection distance X should be at least 3000 mm-->
 
 ### Open area traverse, away from panels
 
