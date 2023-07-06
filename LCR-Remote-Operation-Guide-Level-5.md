@@ -217,7 +217,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
     *  Hold shift and click and drag one of the waypoints to intersect with the high side of the panel (see image below)
 ![highAutonomousWPIntersections](https://github.com/directedmachines/customer-support/assets/8802194/ddf59e85-2634-4f2c-90bf-d23e04d84fb2)
 
-    *  Ensure exclusion zones are still aligned with intersection roads. (see image below)  <b>You will manually drive through these to avoid collector posts.</b>
+    *  Ensure exclusion zones are still aligned with intersection roads. (see image below)  <b>You will manually drive through these to avoid collector posts.</b><br>
 ![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
 
  1. Once the plan is in place, ensure that task speed is set to 20%
