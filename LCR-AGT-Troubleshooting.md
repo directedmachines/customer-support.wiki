@@ -204,6 +204,13 @@ Generic catch all for pose-estimator issues. Rarely seen.
 ### "power draw too low on AUX motor"
 This alert is sent when the AUX is enabled but the power draw is too low. It can be caused by the mower height being too high so it is not cutting, if a mower belt breaks, or if a mower blade becomes loose.
 
+If something may be stuck in the aux motors, attempt to run the motor in reverse to spin the blades backwards to dislodge what may be stuck.  To do this do the following:
+1. Swap to manual control.
+1. Open settings
+1. Turn aux power to -50%
+1. Move the robot forwards in manual with aux enabled about 10 meters
+1. Return to autonomous control and attempt to continue the task, if this was successful the amperage should return to a normal level and whatever was stuck in the blades has been dislodged.
+
 ### "possible stall, current draw high on AUX motor"
 This alert is sent when the AUX is enabled and the current draw is too high. It is usually caused by the mower stalling when something is blocking the motion of the blades. For our mower see the [LCR 48in electric mowing deck guide - maintenance](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#maintenance). 
 
