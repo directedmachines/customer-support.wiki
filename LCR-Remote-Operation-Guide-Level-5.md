@@ -211,7 +211,7 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
  1. First select the appropriate plan for High Side Autonomy.
- 1. This plan is designed to be moved to different sections of work area. To move the plan do the following:
+ 1. This plan is designed to be moved to different sections of the area that we are working in. To move the plan do the following:
     *  Click "Edit Plan"
     *  Click the plan that you wish to edit, in this case it will be the High Side Autonomy Plan
     *  Hold shift and click and drag one of the waypoints to intersect with the high side of the panel (see image below)
@@ -222,7 +222,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 
  1. Once the plan is in place, ensure that task speed is set to 20%
  1. West bound bias should be set to 1900mm, East bound bias should be set to -1900mm (this will allow weaving between the posts to get better depth under the high side)
- 1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to recognize the posts as obstacles and weave around them)
+ 1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to ignore objects smaller than the post)
  1. Obstacle detection distance Z should be 4000 mm
  1. Obstacle detection distance X should be at least 4000 mm
  1. If any changes were made make sure to touch/click commit changes
