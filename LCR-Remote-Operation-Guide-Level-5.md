@@ -200,23 +200,23 @@ Examples of domain covering solar row plan, with WPs on row entries and exits
 
 ### Under panel low side Bias
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
- 1. West bound (270) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
- 1. East bound (90) bias in MM, negative 45% of mower width
+ 1. West bound (270 deg) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
+ 1. East bound (90 deg) bias in MM, negative 45% of mower width
  1. Always start with larger bias distance, do some autonomy, adjust.
  1. Obstacle min height should be 600 mm and max height 1200 mm
- 1. Obstacle detection distance Z should be 4500 mm
- 1. Obstacle detection distance X should be at least 3000 mm
+ 1. Obstacle detection distance Z should be 5000 mm
+ 1. Obstacle detection distance X should be at least 3200 mm
  1. Click / Touch **Commit Changes** to save changes for the domain
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
+#### Using High Side Posts to Weave
  1. First select the appropriate plan for High Side Autonomy.
  1. This plan is designed to be moved to different sections of the area that we are working in. To move the plan do the following:
     *  Click "Edit Plan"
     *  Click the plan that you wish to edit, in this case it will be the High Side Autonomy Plan
     *  Hold shift and click and drag one of the waypoints to intersect with the high side of the panel (see image below)
 ![highAutonomousWPIntersections](https://github.com/directedmachines/customer-support/assets/8802194/ddf59e85-2634-4f2c-90bf-d23e04d84fb2)
-
     *  Ensure exclusion zones are still aligned with intersection roads. (see image below)  <b>You will manually drive through these to avoid collector posts.</b><br>
 ![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
 
@@ -232,6 +232,18 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. Obstacle min height should be 300 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 4500 mm
  1. Obstacle detection distance X should be at least 3000 mm-->
+
+#### Using low side lip to hold under high side
+ 1. Use the same plans as low side bias / centerline
+ 1. Change the bias to be in the order of the deck width but experimentation is needed
+   1. use point cloud and plan with bias on the side of the high side posts
+   1. manually move robot so its parallel the low side panel lip, but with the mowing deck edge about 10cm from high side posts
+   1. use point cloud reading to determine distance to **low side** structure
+   1. use that reading as the bias
+ 1. For example if heading west, low side panels will be on the right, high side on the left
+ 1. For a 2400mm deck, hold a positive 2000mm from the right (low side) which will be put the machine under the high side with left side of mowing deck just clearing the support posts
+
+ > This is an advanced plan, that requires depth camera configuration changes, do not use unless authorized 
 
 ### Open area traverse, away from panels
 
