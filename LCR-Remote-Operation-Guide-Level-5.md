@@ -224,17 +224,14 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 ![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
 
  1. Once the plan is in place, ensure that task speed is set to 20%
- 1. West bound bias should be set to 1900mm, East bound bias should be set to -1900mm (this will allow weaving between the posts to get better depth under the high side)
+ 1. West bound bias should be set to 1340mm, East bound bias should be set to -1250mm (this will allow weaving between the posts to get better depth under the high side)
  1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to ignore objects smaller than the post)
  1. Obstacle detection distance Z should be 4000 mm
  1. Obstacle detection distance X should be at least 4000 mm
  1. If any changes were made make sure to touch/click commit changes
-<!--1. West bound (270) bias in MM, negative, set to amount of offset from low side panel lip. For example, on a 16ft row, a 2000mm offset towards the high side is OK 
- 1. East bound (90) bias in MM, negative, similar amount as west bound.
- 1. Since you are offsetting away from low side panel edge, start with a number that is no more than 120% of half the mower width. This will offset the vehicle a little bit, then you can iterate
- 1. Obstacle min height should be 300 mm and max height 1200 mm
- 1. Obstacle detection distance Z should be 4500 mm
- 1. Obstacle detection distance X should be at least 3000 mm-->
+ 1. Active depth camera sensor (front, if going axle FWD, casters, if caster FWD) settings need to be changed so active region matches screen shot below
+![Screenshot 2023-07-09 at 3 27 42 PM](https://github.com/directedmachines/customer-support/assets/978440/2a38eae2-507f-4758-8bc4-5643f87b14ce)
+
 
 #### Using low side lip to hold under high side
  1. Use the same plans as low side bias / centerline
