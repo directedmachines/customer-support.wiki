@@ -91,6 +91,9 @@ The operator must use the user interface published by the robot to gain awarenes
 
 Using the user interface windows, the operate first should determine LCR state:
 
+* In Manual UI, verify Turn and Translation sensitivity settings are appropriate for **remote** manual
+  * In rows, translation sensitivity should be no more than 0.3
+  * In rows, wheeled, turn sensitivity should be no more than 0.25, for tracked no more than 0.3
 * Verify magnetic orientation
   * Orientation of green LCR icon is aligned with row
     * <img src="https://user-images.githubusercontent.com/978440/178157425-fe03e1a0-8ae3-4d8a-8e71-e2e1dab7a73c.png" width=200>
