@@ -263,9 +263,14 @@ The AGT Plans are stored as JSON files on each robot and also replicated on the 
  * SSH into robot
  * edit plan json file, in dCentralizedSystems/cap-config/config
  * remove `pendingDelete` from the tags section
+ * remove `siteId` from the tags section
  * save file
  * restart runtime
  * load AGT UI, and selected the recovered plan
+ * Edit plan
+ * make a small change, anywhere, to cause changes to propagate to fleet nodes
+ * Associate siteId (if applicable) with plan
+ * freeze plan
 
 Section in plan showing the tags and pendingDelete tag to be removed:
  > Before
@@ -274,7 +279,8 @@ Section in plan showing the tags and pendingDelete tag to be removed:
 "tags": {
     "googleMapTilt": "0",
     "reset": "false",
-    "id": "LCR24ZS0-xxxxxxx",
+    "id": "LCR24ZS0-xxxxxxxxx",
+    "siteId": "SITEORCH-74xxxxxxxx"
     "undoVersion": "85",
     "googleMapTypeId": "hybrid",
     "reqGenerateEdgeSamples": "true",
@@ -300,7 +306,5 @@ Section in plan showing the tags and pendingDelete tag to be removed:
     "graphSyncTimeEpochSeconds": "1686597626"
   }
 `
-
-
 
 
