@@ -259,7 +259,29 @@ This alert is sent when the destination waypoint is reached as expected.
 # Advanced Topics
 ## Plan Recovery
 
-The AGT Plans are stored as JSON files on each robot and also replicated on the fleet management nodes. When a plan is marked deleted, we add a tag, `pendingDelete`, in the tags section. To recover the plan:
+The AGT Plans are stored as JSON files on each robot and also replicated on the fleet management nodes. When a plan is marked deleted, we add a tag, `pendingDelete`, in the tags section.
+
+### Using fleet management plan editor
+The user friendly way to restore a plan uses the fleet management plan editor (not available on edge device AGT UI)
+Steps:
+
+* Login to fleet management
+* Click on site / robot associated with plan that was deleted
+* Select an existing plan, to load the plan edit UI
+* Click on the map
+* Click on "Create / Restore Plan"
+* Type the exact name of the plan that was deleted
+* Page will refresh and plan will load, with a warning: "Pending Delete"
+* To restore the plan, click "Edit Plan"
+
+![Screenshot 2023-07-09 at 8 39 48 PM](https://github.com/directedmachines/customer-support/assets/978440/778931b9-8ec9-4057-b7df-ccc52528ecb7)
+![Screenshot 2023-07-09 at 8 40 06 PM](https://github.com/directedmachines/customer-support/assets/978440/9b377f2b-4273-4e92-9130-6446b54f6f4f)
+
+
+
+### Using SSH and directed edit of JSON file
+
+To recover the plan:
  * SSH into robot
  * edit plan json file, in dCentralizedSystems/cap-config/config
  * remove `pendingDelete` from the tags section
