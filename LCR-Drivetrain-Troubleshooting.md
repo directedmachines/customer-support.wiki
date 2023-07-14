@@ -108,10 +108,12 @@ Here are images of the primary 50-2 chain with a bent / broken link, causing it 
 </pre>
 </details>
 
+## Motor Terminal Repair
+If Motor Terminal breaks - Follow Instructions for Assembly 000000 - DM (A) Motor Terminal Repair
+
 ## Motor Replacement
 ME1602 Motor Replacement [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/ERwCszvMQ7tAnL_-ECXFw4wBMxAjvJ2rYTzbACkzU6f6mQ?e=RSrG0H)
-## Motor Terminal Repair
-Follow Instructions for Assembly 000000 - DM (A) Motor Terminal Repair
+
 
 ## Electrical
 
