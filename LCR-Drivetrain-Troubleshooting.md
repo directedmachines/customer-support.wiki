@@ -7,7 +7,7 @@
   * [Software](#software)
   * [Electro-Mechanical](#electro-mechanical)
   * [Chain Reduction Diagnosis](#chain-reduction-diagnosis)
-  * [Motor Terminal Repair]()
+  * [Motor Terminal Repair](#motor-replacement)
   * [Motor Replacement](#motor-replacement)
   * [Electrical](#electrical)
   * [Software/Firmware](#softwarefirmware)
