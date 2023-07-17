@@ -21,7 +21,24 @@ The album name template is
 # Plan aggregation
 
 Robot plans should also be associated with a siteId. A site level plan is then shared across all robots and changes to it are propagated to the edge, by clicking **Synchronize** on the robot AGT UI.
-Associating the siteId with plan can be done by editing the plan in fleet management UI, or by following the [Guide 4 instructions](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4#sites)
+
+## Initial synchronization
+
+ > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
+
+To associate a robot with site plans (assuming the robot does not have any plans associated with the site ID)
+
+1. Connect to one of the robots that will operate on the site
+1. Using a web browser, navigate to the AGT UI
+1. Create a new plan using the following naming scheme: <site alias>-<robot-alias>-<default>
+1. Edit the plan and associate the site ID with the plan
+  1. Click anywhere on the map
+  1. Copy and paste the site ID into the input box of the dialog, then close the dialog
+  1. In Task Settings, click **Synchronize**
+  1. the Plan Selector will now show all plans associated with the site. A page refresh might be required
+1. Repeat with all the remaining robots for the site
+1. Avoid making changes to site plans, directly on the robot. Use Fleet Management instead, then synchronize on the robots.
+1. Any change made to a site associated plan affects **all** robots
 
 # Work Reports
 
