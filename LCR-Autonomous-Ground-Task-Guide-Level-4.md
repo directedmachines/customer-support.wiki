@@ -6,7 +6,6 @@
   * [Best Practices](#best-practices)
   * [Parameter domains](#parameter-domains)
   * [Visual localization (GPS Denied)](#visual--compass-localization-mode)
-  * [Sites](#sites)
   * [Examples](#examples)
     * [Blueberry rows](#blueberry-rows)
     * [Solar rows](#solar-rows)
@@ -140,32 +139,6 @@ When the visual + compass localization is used, the robot arrow icon will change
 ![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png)
 
 Another example [here](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Example-Case:-GPS-Denied-Forest-Trail).
-
-# Sites
-
-A site is a first level construct that enables sharing of plans and a convenient way to visualize telemetry across multiple robots all working in the same area.
-A site must be created by one of the engineers and can then be found using the fleet management UI using the same means as finding a robot.
-
- > ![](https://user-images.githubusercontent.com/978440/160956908-c949f714-6e79-4802-a9c6-ae1eef37e809.png)
-
-## Plan sharing
-
-To share a plan between multiple robots:
-
-1. Connect to one of the robots that operates on the site
-1. Using a web browser, navigate to the AGT UI
-1. If the plan does not exist, create a new plan
-1. If the plan exists, edit the plan and associate the site ID with the plan
-  1. Click anywhere on the map
-  1. Copy and paste the site ID into the input box of the dialog, then close the dialog
-1. Repeat with all the remaining robots for the site
-
-After all robots have the same plan (**the name of the plan must be identical** on all robots), connect back to the original robot used, and start editing the plan.
-Connect to the remaining robots and "synchronize" the plan, which will bring all the changes to each robot. From this point on, any change made to a plan associated with a site ID on any robot, will update the plan in the cloud and will affect all robots that synchronize with it.
-
- > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
-
-
 
 # Examples
 
