@@ -5,7 +5,8 @@
   * [Warnings](#warning)
   * [Self Disable Causes](#self-disable-causes)
   * [Advanced Topics](#advanced-topics)
-    * [Deleted Plan Recovery](#plan-recovery)
+    * [Plan Version Recovery](#plan-version-recovery)
+    * [Plan Deletion Recovery](#plan-deletion-recovery)
 
 # Overview
 
@@ -268,7 +269,33 @@ This alert is sent when an autonomous task is completing a work area and it reac
 This alert is sent when the destination waypoint is reached as expected.
 
 # Advanced Topics
-## Plan Recovery
+## Plan Version Recovery
+
+Plans are versioned documents that are indexed in every fleet node, with the latest version also present on edge devices: all robots associated with the same site for example, will have local versions matching the last time each synchronized to fleet nodes.
+The "undo" button in the UI, asks the NavigationGraphService, which is the code component managing plans, to restore a previous **documentVersion** and make it the most recent.
+
+When a plan gets overwritten by a new version, on occasion, UNDO might not work. The previous versions however all exist in the fleet nodes index, and can be retrieved as JSON documents, then those documents can be used to restore the latest version
+
+### Recovery Steps
+
+ * Login to fleet management and navigation to the plan editor for the plan you wish to recover. For a deleted plan please see the next section
+ * cut and paste the link portion of the URL, from the web browser address bar, as seen below (replace the "XXXX" with proper robot id):
+  * complete URL: `https://directedmachines.com/navigation/graphs/remote/default:LCR24ZS0-XXXXXXXX/ui`
+  * Link portion: `/navigation/graphs/remote/default:LCR24ZS0-XXXXXXXXXX`
+ * in a different tab in the web browser, fill in the following URL, that issues a query for the latest version (implicitly) to the index, press enter to load the JSON document
+  * `https://directedmachines.com/core/document-index?documentSelfLink=/navigation/graphs/remote/default:LCR24ZS0-XXXXXXXX`
+  * scroll down the JSON document and note the `documentVersion` field: `"documentVersion":78`
+ * update the query url to include a documentVersion query parameter, using the **previous version**
+   * `https://directedmachines.com/core/document-index?documentSelfLink=/navigation/graphs/remote/default:LCR24ZS0-XXXXXXXX&documentVersion=77`
+ * Download the contents of the page by right clicking somewhere on that tab contents and selecting Download file. It will download a file
+ * In the original tab, with the plan UI loaded, drag and drop the JSON file into the Map Update dialog (click on map to show the dialog, while in "frozen" mode"
+ * plan contents are now updated to those of the JSON file
+
+
+
+
+
+## Plan Deletion Recovery
 
 The AGT Plans are stored as JSON files on each robot and also replicated on the fleet management nodes. When a plan is marked deleted, we add a tag, `pendingDelete`, in the tags section.
 
