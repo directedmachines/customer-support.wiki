@@ -92,11 +92,18 @@ The image can be stored locally on robots, or on public URLs.
 Different satellite image providers can provide a large image with the 2x pairs of lat/long values that define the boundaries or tiled images with individual lat/long boundaries to allow visualization of the images.
 Ensure the image is compatible with the projection used by Google so it aligns with GPS
 
-## KML overlay (NOT SUPPORTED)
-This feature is not currently supported by the UI. Here is an example that shows how to [Display KML files using the Google Maps API](https://developers.google.com/maps/documentation/javascript/kml). 
-One drawback is these KML files have to be on public URLs. 
+## KML overlay
+KML files can be visualized on a plan using Google's KmlLayer object. Steps below:
+1. Open the KML file in https://www.google.com/earth/versions/#earth-pro and remove any unnecessary layers. Try to keep the file as small as possible. If larger than 2 MB speak with the engineering team. 
+2. Save the file with a filename created using `uuidgen`, e.g., `4bfe2580-dd85-472c-ba18-39d6579e016e.kml`
+3. Upload the image to the AWS image folder `s3://retail-ui-media/images/`, ensure you make the file public.
+4. To visualize the KML, edit a plan either directly on the robot or on fleet management for a site plan
+5. Click anywhere on the map and add the KML file URL under the second green box labeled `Type site KML reference...`
+6. Click "Close Dialog" then "Freeze Plan" and refresh the page and the KML should now be visualized
 
-Other KML parsers can be used that can use local KML files such as [geocodezip](https://github.com/geocodezip/geoxml3)
+In the future other KML parsers could be used that can use local KML files such as [geocodezip](https://github.com/geocodezip/geoxml3) 
+
+References: [KmlLayer](https://developers.google.com/maps/documentation/javascript/kml)
 
 
 ## GeoJSON overlay (NOT SUPPORTED)
