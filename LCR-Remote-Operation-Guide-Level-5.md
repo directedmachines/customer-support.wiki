@@ -370,6 +370,9 @@ Navigate to the realsense-camera-casters-depth (and front-depth) UI
 * set max obstacle height mm to 1400mm
 * set minObstacleHeightMM to 750mm
 
+ > Certain sites have panels mounted higher. Use 1000mm for minObstacleHeight and 1700mm for maxObstacleHeightMM
+ [Video of parameter domain tuning](https://photos.app.goo.gl/mDvroBxmo4NNBnid9)
+
 ## Tracked solar rows with CAB
 
 ### Plan Design
