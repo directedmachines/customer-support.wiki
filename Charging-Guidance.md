@@ -1,5 +1,6 @@
 # Overview
 - The LCR has a low power draw when idle, but it still must receive some charge either from solar or an AC charger.
+- The LCR must be charged immediately if energy level falls below 20%, otherwise there is risk to batteries.
 - AC charging may be required in winter months due to shorter days and cold temperatures
 - **WARNING: Batteries can be damaged if charged below 3°C (37.4°F) AT ANY POINT DURING AC CHARGING**. In cold weather please move to a heated space and allow the batteries to warm up before AC charging. We are not responsible for damage to batteries if charged below this temperature threshold. 
 
