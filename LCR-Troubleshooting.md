@@ -53,14 +53,13 @@ The link for the data stream can be seen in the "documentSelfLink" field in the 
 ` "documentSelfLink": "/data-streams/actuators/motor-controllers/aux1"`
 
 ## Failure to login to robot, through browser
-
-Very rarely, local SD card corruption can cause failure to authenticate a user. Follow these steps to restore the runtime:
+If CAP was started without a cell connection the most recent login credentials may be incorrect. Follow these steps to restore the runtime:
 
 1. SSH into robot
 1. execute the following commands, to delete the local runtime index and restart:
-  1. `sudo systemctl stop dcentralizedcaphost.service`
-  1. `rm -rf /var/local/xenon/8000`
-  1. `sudo systemctl restart dcentralizedcaphost.service`
+   1. `sudo systemctl stop dcentralizedcaphost.service`
+   1. `rm -rf /var/local/xenon/8000`
+   1. `sudo systemctl restart dcentralizedcaphost.service`
 
 ## Accessing Logs
 
