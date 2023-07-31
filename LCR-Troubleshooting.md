@@ -53,13 +53,14 @@ The link for the data stream can be seen in the "documentSelfLink" field in the 
 ` "documentSelfLink": "/data-streams/actuators/motor-controllers/aux1"`
 
 ## Failure to login to robot, through browser
-If CAP was started without a cell connection the most recent login credentials may be incorrect. Follow these steps to restore the runtime:
-
-1. SSH into robot
-1. execute the following commands, to delete the local runtime index and restart:
-   1. `sudo systemctl stop dcentralizedcaphost.service`
-   1. `rm -rf /var/local/xenon/8000`
-   1. `sudo systemctl restart dcentralizedcaphost.service`
+1. Ensure the operator credentials are the most recent version available for that robot and are for "MobileRobotRaspberryPiHost" not "Linux". 
+1. Ensure you are in a new incognito tab and the username is correct for remote login.
+1. If CAP was started without a cell connection the most recent login credentials may be incorrect. Follow these steps to restore the runtime:
+   1. SSH into robot
+   1. execute the following commands, to delete the local runtime index and restart:
+      1. `sudo systemctl stop dcentralizedcaphost.service`
+      1. `rm -rf /var/local/xenon/8000`
+      1. `sudo systemctl restart dcentralizedcaphost.service`
 
 ## Accessing Logs
 
