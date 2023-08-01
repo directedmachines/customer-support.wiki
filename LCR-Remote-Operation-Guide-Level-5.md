@@ -133,7 +133,7 @@ Before continuing, a destination must be selected, so additional information is 
  4. Once a target is a selected, the LCR green icon will display text indicating the turn and translation speeds once autonomy starts (tx, tz)
  5. If the turn speed (tx) is above 3% or below -3% do not start autonomy, seek advice.
  6. If the translation speed (tz) is above task speed parameter, seek advice.
- 7. If bias is enabled in the domain, verify the biasMM showing in AGT matches your expectation: negative bias for structure on left, positive for structure on right
+ 7. If bias is enabled in the domain, verify the biasMM showing in AGT matches your expectation: negative bias for structure on left, positive for structure on right (Make sure to check the orientation settings for the directions you will be working.  If there are no settings for the orientation, it will default to the "any" settings").
  8. In Task settings (implement width mm), or in domain settings (minOpeningWidthMM), verify the implement width is correct: For example, for a 8ft deck, use 8 * 12 * 25.4 => 2500mm
 
  > AGT UI expected display with target selected, notice (tx:-1%,tz:19%) indicates there will be a minor turning to the left to orient the robot and tz:19% translation speed. 
@@ -202,9 +202,9 @@ Examples of domain covering solar row plan, with WPs on row entries and exits
  * <img width="300" src="https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png">
 
 ### Under panel low side Bias
-Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound bias is positive (and small, less than 0.10 usually), east bound negative
- 1. West bound (270 deg) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
- 1. East bound (90 deg) bias in MM, negative 45% of mower width
+Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound (Orientation 270) bias is positive (and small, less than 0.10 usually), east bound (Orientation 90) negative
+ 1. West bound (Orientation 270) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
+ 1. East bound (Orientation 90) bias in MM, negative 45% of mower width
  1. Always start with larger bias distance, do some autonomy, adjust.
  1. Obstacle min height should be 600 mm and max height 1200 mm
  1. Obstacle detection distance Z should be 5000 mm
@@ -224,7 +224,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 ![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
 
  1. Once the plan is in place, ensure that task speed is set to 20%
- 1. West bound bias should be set to 1340mm, East bound bias should be set to -1250mm (this will allow weaving between the posts to get better depth under the high side)
+ 1. West bound (Orientation 270) bias should be set to 1340mm, East bound (Orientation 90) bias should be set to -1250mm (this will allow weaving between the posts to get better depth under the high side)
  1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to ignore objects smaller than the post)
  1. Obstacle detection distance Z should be 4000 mm
  1. Obstacle detection distance X should be at least 4000 mm
