@@ -84,7 +84,7 @@ It is recommended that the operator initially does unsupervised autonomy a singl
 
 ## Parameter domains
 
-There are various parameters that apply to waypoints, paths and work areas. You can set parameters on each construct, or, draw a polygon that encompasses the primitives and enforces the same path planning and navigation parameters when the robot is active and within the domain area.
+There are various parameters that apply to waypoints, paths and work areas. You can set parameters on each construct, or, draw a polygon that encompasses the primitives and enforces the same path planning and navigation parameters when the robot is active and within the domain area.  The domain areas also contain settings for the 4 cardinal directions, and you can set each direction to have different parameters.  If outside the range of the direction, or there is nothing set for that specific direction, the parameter domain will default to the "any" parameters.
 
 ### Enabling parameters
 
@@ -102,7 +102,9 @@ Most parameters in a domain are disabled (not set). To enable them, please [read
 
  > ![](https://user-images.githubusercontent.com/978440/160957813-7b5a9a04-b9de-428f-9dc9-505c4130c3c8.png)
 
- > ![](https://user-images.githubusercontent.com/978440/160955351-bb6b7bce-f173-438a-a3f3-c7f081c72860.png)
+ > ![image](https://github.com/directedmachines/customer-support/assets/8802194/d5328952-723e-4c36-9b44-fd84b0495e3f)
+
+ <!-- ![](https://user-images.githubusercontent.com/978440/160955351-bb6b7bce-f173-438a-a3f3-c7f081c72860.png)-->
 
 ### Obstacle Avoidance Bias
 
@@ -114,12 +116,19 @@ Bias is an obstacle avoidance feature used during autonomy that instructs the ro
 
 The MM value is the distance, in X Axis (short axis, left, right) from the center of the robot, the GPS puck essentially, to the obstacle we detect The implement width is not used in bias behavior. But the operator must consider it when selecting a bias value ...
  #### Examples
- * north bias of +1000mm - if robot is heading north, sees an obstacle to right, and its 1200mm away, turn towards it, so it eventually becomes 1000mm away
+ * Orientation 0 bias of +1000mm - if robot is heading north, sees an obstacle to right, and its 1200mm away, turn towards it, so it eventually becomes 1000mm away
  * under panel mow, low side - assume a 2200mm deck, and we want to cut 100mm under low panel edge. Half the implement (mowing deck) width is 1100, but, we want to go under, overlap, with panel edge. So, we set bias to -1000mm, if panel edge is to our left.
  * If you try to select a bias less between -500 and 500mm, we will ignore you, set bias to 0mm
 
-Example settings for bias towards the south, from an obstacle to the north, 2000mm, when going east or west
-![](https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png)
+Example settings for an East bias while moving North(Orientation 0) by 1590mm (the robot will stay as close to 1590mm from objects to its East).
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/ddf53583-21c8-4816-8601-0844ef08d1a1)
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/3be2b490-0c97-4021-a128-808276f5322c)
+ 
+
+<!-- Example settings for bias towards the south, from an obstacle to the north, 2000mm, when going east or west
+![](https://user-images.githubusercontent.com/978440/180331321-12bd1a49-e432-4a8a-89bc-5ff763e9f881.png) -->
 
 
 ## Visual / compass localization mode
