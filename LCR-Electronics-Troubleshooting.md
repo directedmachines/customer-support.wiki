@@ -52,13 +52,20 @@ You can connect to the wifi network but the UI does no show up when you try any 
 * The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
 * When connecting to the wifi network it may warn for you to "use this network as is" if you don't select this you won't have access to the UI. Forget the network and reconnect. 
 
-## LTE
-### No LTE Connection
-#### No LTE Connection: Symptoms
-If a robot doesn't have an LTE connection 
-* The google maps images will not load in the telemetry/agt pages
-* The AGT will load in offline mode (blue waypoints and paths INSERT IMAGE LINK HERE)
-* The edge.directedmachines.com:8000 url may not work either
+## Cellular Internet
+### AGT UI / Satellite maps will not load
+
+If the modem is not connected to a cell network:
+ * it can not publish telemetry ( a yellow warning icon will be shown in fleet management)
+ * AGT UI will not load satellite images in google map view and will be in offline mode
+ * The edge.directedmachines.com:8000 URL may not work either (use http://192.168.8.100:8000 instead)
+
+### Abrupt loss of connection during remote sessions
+
+If the robot has solid connectivity when stationary, but connection is lost when active, there is likely a poor electrical connection
+
+ * check the power leads into the modem power connector. Make sure everything is secure and tight from modem to 12V bus bar
+ * check the SMA connectors (gold connectors on modem) connecting antennas to modem
 
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
@@ -68,6 +75,9 @@ If a robot doesn't have an LTE connection
   * Ensure eth0 IP is 192.168.1.100 when running `ifconfig`
 * Directly connect laptop to modem using ethernet cable and test connectivity (ping github.com from command line).
   * When connected by ethernet can log into the modem at 192.168.8.1 and check the settings are correct (follow instructions for _#003737 - DM (A) Advanced Cellular Connectivity Kit_)
+
+The Pepwave modem has a WAN RSSI page that will display the signal strength during the past hour. The support team can help get that information:
+![RSSI Long RnD on top of side - 607pm S start - 609 NE - 611 NW - 614 S end](https://github.com/directedmachines/customer-support/assets/978440/8bfb2138-12a5-48df-8ebc-72112bff9ab9)
 
 Before taking any further actions contact a software team member on slack and ask for advice.
 
