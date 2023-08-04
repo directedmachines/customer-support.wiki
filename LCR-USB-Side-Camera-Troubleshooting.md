@@ -49,7 +49,13 @@ Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color
 ### Camera not enumerated
 
 Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
-Devices on the 1-1 usb1 path are likely the USB color cameras
+Devices on the 1-1 usb1 path are likely the USB color cameras.
+
+To check video enumeration through the UI, search for "dashboard/devices/video".
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
+
+Verify the cameras are listed.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
 
 ```
 $ ls -la /sys/class/video4linux/
