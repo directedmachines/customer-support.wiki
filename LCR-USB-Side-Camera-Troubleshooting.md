@@ -32,24 +32,6 @@ The operator is expected to have SSH access to the robot, so they can log in and
  * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.50.10), or static VPN IP)
  * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
 
-# Inspect Camera UI
-
-First thing to check is to ensure that the camera(s) are enumerated and being picked up by the system.
-
-### Check Camera Enumeration
-
-Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
-Devices on the 1-1 usb1 path are likely the USB color cameras.
-
-To check video enumeration through the UI, search for "dashboard/devices/video".
-
-![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
-
-Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1/1-1.xx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
-
-
-To check via command line:
-
 ```
 $ ls -la /sys/class/video4linux/
 total 0
@@ -72,6 +54,26 @@ lrwxrwxrwx  1 root root 0 Oct 28 22:05 video9 -> ../../devices/platform/scb/fd50
 
 ```
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
+
+# Inspect Camera UI
+
+First thing to check is to ensure that the camera(s) are enumerated and being picked up by the system.
+
+### Check Camera Enumeration
+
+Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
+Devices on the 1-1 usb1 path are likely the USB color cameras.
+
+To check video enumeration through the UI, search for "dashboard/devices/video".
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
+
+Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1/1-1.xx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
+
+
+To check via command line:
+
+
 
 ### From manual UI
  * Once confirmed cameras are enumerated, continue with the following steps
