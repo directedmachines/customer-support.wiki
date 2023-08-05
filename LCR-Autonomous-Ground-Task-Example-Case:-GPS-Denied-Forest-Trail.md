@@ -17,7 +17,9 @@ To enable visual localization mode, draw a **parameter domain** over the paths y
 
 When the visual + compass localization is used, the robot arrow icon will change color to blue with a "fuzzy" green border.
 
-![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/7911fa8f-87f7-4807-8599-033e5ec6e0bd)
+
+<!-- ![Screenshot of active robot in autonomous mode, visual localization enabled](https://user-images.githubusercontent.com/978440/160958169-771c5703-35a3-4dbd-9310-f2830cb600de.png) -->
 
 # Approach
 The area in question that needed to be traversed was a 300+m forest trail surrounded by tall trees that had poor GPS signal.
