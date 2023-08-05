@@ -47,6 +47,9 @@ To check video enumeration through the UI, search for "dashboard/devices/video".
 
 Verify the cameras are listed.  The side cameras will start with 1-1.xxx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
 
+
+To check via command line:
+
 ```
 $ ls -la /sys/class/video4linux/
 total 0
