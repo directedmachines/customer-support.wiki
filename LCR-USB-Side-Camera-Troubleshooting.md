@@ -73,7 +73,7 @@ lrwxrwxrwx  1 root root 0 Oct 28 22:05 video9 -> ../../devices/platform/scb/fd50
 ```
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
 
-###From manual UI
+### From manual UI
  * Once confirmed cameras are enumerated, continue with the following steps
  * touch gear icon
  * in service search input box, type usb
