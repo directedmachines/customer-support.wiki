@@ -5,6 +5,7 @@
   * [Warnings](#warning)
   * [Self Disable Causes](#self-disable-causes)
   * [Advanced Topics](#advanced-topics)
+    * [Plan Copy between existing plans](#plan-copy-between-existing-plans)
     * [Plan Version Recovery](#plan-version-recovery)
     * [Plan Deletion Recovery](#plan-deletion-recovery)
 
@@ -269,6 +270,24 @@ This alert is sent when an autonomous task is completing a work area and it reac
 This alert is sent when the destination waypoint is reached as expected.
 
 # Advanced Topics
+## Plan Copy between existing plans
+When creating a new plan you can you use the Create / Restore option to copy an existing plan. If you are trying however to replace the contents of an existing plan (to update it for example using a different plan), you can use a JSON file drag and drop.
+
+Steps:
+ * load the plan you want to use as the source in the Fleet Management Plan UI
+ * download the json of the plan you like (remove the /ui suffix and open a browser tab:
+http://directedmachines.com/navigation/graphs/remote/mbb-marg5-puppet-time:SITEORCH-XXXXXXXX)
+* click on the tab with raw JSON and "Download" as a JSON file
+* use the fleet plan UI to load the plan (an empty plan for example) you want to update with new contents
+* Click on the "Telemetry" button to show the telemetry time range dialog
+* Drag and drop the JSON file from your file explorer, anywhere in that dialog
+* page will reload with new plan contents. Plan name remains the same as the plan you are updating
+
+ > Telemetry dialog where you drag and drop the JSON file
+
+<img width="600" alt="Screenshot 2023-08-05 at 8 43 47 AM" src="https://github.com/directedmachines/customer-support/assets/978440/7a963868-e6ee-41ab-adb2-a95436966b31">
+
+
 ## Plan Version Recovery
 
 Plans are versioned documents that are indexed in every fleet node, with the latest version also present on edge devices: all robots associated with the same site for example, will have local versions matching the last time each synchronized to fleet nodes.
