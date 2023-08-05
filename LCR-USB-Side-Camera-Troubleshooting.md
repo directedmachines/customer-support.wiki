@@ -34,19 +34,9 @@ The operator is expected to have SSH access to the robot, so they can log in and
 
 # Inspect Camera UI
 
-From manual UI
- * touch gear icon
- * in service search input box, type usb
- * click in the main link for the usb left or right camera
- * expect to see streaming video. If camera disabled, enabled
+First thing to check is to ensure that the camera(s) are enumerated and being picked up by the system.
 
-Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color/ui/`
-
-<img src="https://user-images.githubusercontent.com/978440/199298144-e6894634-91e2-44ff-a467-f45c888eb49a.png" width=300>
-
-<img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
-
-### Camera not enumerated
+### Check Camera Enumeration
 
 Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
 Devices on the 1-1 usb1 path are likely the USB color cameras.
@@ -55,7 +45,7 @@ To check video enumeration through the UI, search for "dashboard/devices/video".
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
 
-Verify the cameras are listed.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
+Verify the cameras are listed.  The side cameras will start with 1-1.xxx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
 
 ```
 $ ls -la /sys/class/video4linux/
@@ -79,6 +69,20 @@ lrwxrwxrwx  1 root root 0 Oct 28 22:05 video9 -> ../../devices/platform/scb/fd50
 
 ```
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
+
+###From manual UI
+ * Once confirmed cameras are enumerated, continue with the following steps
+ * touch gear icon
+ * in service search input box, type usb
+ * click in the main link for the usb left or right camera
+ * expect to see streaming video. If camera disabled, enabled
+
+Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color/ui/`
+
+<img src="https://user-images.githubusercontent.com/978440/199298144-e6894634-91e2-44ff-a467-f45c888eb49a.png" width=300>
+
+<img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
+
 
 ### Video Completion handler error
 
