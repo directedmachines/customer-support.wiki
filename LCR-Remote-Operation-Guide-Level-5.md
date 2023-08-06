@@ -213,27 +213,15 @@ Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and st
 
 ### Under panel high side
 Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the underside of the high side panels ( cavity where robot can fit under)
-#### Using High Side Posts to Weave
- 1. First select the appropriate plan for High Side Autonomy.
- 1. This plan is designed to be moved to different sections of the area that we are working in. To move the plan do the following:
-    *  Click "Edit Plan"
-    *  Click the plan that you wish to edit, in this case it will be the High Side Autonomy Plan
-    *  Hold shift and click and drag one of the waypoints to intersect with the high side of the panel (see image below)
-![highAutonomousWPIntersections](https://github.com/directedmachines/customer-support/assets/8802194/ddf59e85-2634-4f2c-90bf-d23e04d84fb2)
-    *  Ensure exclusion zones are still aligned with intersection roads. (see image below)  <b>You will manually drive through these to avoid collector posts.</b><br>
-![highAutonomousExclusionZone](https://github.com/directedmachines/customer-support/assets/8802194/80852f78-5e17-421c-9232-ed77fdcc6de0)
+#### Using High Side Panels for Bias
+ 1. Use the same plan that you are doing low side bias with.
+ 1. Set the orientation to the opposite direction as the low side (i.e. if your lowside is 270, high side should be 90)
+ 1. Keep all settings same that were used from lowside. (Settings should look similar to the image below)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/a8b7251c-7bf6-4ab9-9411-382f4b7c3401)
 
- 1. Once the plan is in place, ensure that task speed is set to 20%
- 1. West bound (Orientation 270) bias should be set to 1340mm, East bound (Orientation 90) bias should be set to -1250mm (this will allow weaving between the posts to get better depth under the high side)
- 1. Ensure obstacle min height is set to 1000mm, and obstacle max height is set to 1500mm, and obstacle width is set to 200mm (this will allow the robot to ignore objects smaller than the post)
- 1. Obstacle detection distance Z should be 4000 mm
- 1. Obstacle detection distance X should be at least 4000 mm
- 1. If any changes were made make sure to touch/click commit changes
- 1. Active depth camera sensor (front, if going axle FWD, casters, if caster FWD) settings need to be changed so active region matches screen shot below
-![Screenshot 2023-07-09 at 3 27 42 PM](https://github.com/directedmachines/customer-support/assets/978440/2a38eae2-507f-4758-8bc4-5643f87b14ce)
+ 1. If high side panels are on the right, then use a +1000mm bias, if high side panels are on the left, use -1000mm bias.
 
-
-#### Using low side lip to hold under high side
+<!-- #### Using low side lip to hold under high side
  1. Use the same plans as low side bias / centerline
  1. Change the bias to be in the order of the deck width but experimentation is needed
    1. use point cloud and plan with bias on the side of the high side posts
@@ -243,7 +231,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. For example if heading west, low side panels will be on the right, high side on the left
  1. For a 2400mm deck, hold a positive 2000mm from the right (low side) which will be put the machine under the high side with left side of mowing deck just clearing the support posts
 
- > This is an advanced plan, that requires depth camera configuration changes, do not use unless authorized 
+ > This is an advanced plan, that requires depth camera configuration changes, do not use unless authorized -->
 
 ### Open area traverse, away from panels
 
