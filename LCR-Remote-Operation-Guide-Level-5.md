@@ -308,7 +308,6 @@ Waypoints when placed and outside of the row must be positioned in the center of
 
  * <img width="300" src="https://user-images.githubusercontent.com/98975278/207227013-08163b97-ab22-4fc8-b706-837e540e6fb7.png">
  * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231760-3f4119eb-ca6e-4276-a652-b01856e526f1.png">
- * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231914-23266e55-b340-409a-9b3f-da1e453aedce.png">
 
  > Exclusion zones placed around inverters. Note that the path is centered in all cardinal directions.
  * <img width="300" src="https://user-images.githubusercontent.com/98975278/207228540-14924c57-609e-4721-a63e-89657dca3054.png">
