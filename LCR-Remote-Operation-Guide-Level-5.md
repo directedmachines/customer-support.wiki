@@ -273,7 +273,9 @@ Note that the domain which an LCR is heading **into** takes priority. For exampl
 The outside-row parameter domain settings are:
 
  * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png">
- * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751184-cd7d3615-7648-433d-9480-decad54a0705.png">
+ ![image](https://github.com/directedmachines/customer-support/assets/8802194/6835518d-1ff5-4bfb-8f74-030f163c3719)
+
+Ensure under "any" orientation bias is set to 0 or disable.  Also ensure that under each other orientation (0, 90, 180, 270) the bias is set to 0 or disabled as well.
 
 All together, a plan with automatic turn linking should resemble this example of properly overlapped domain topology with centered waypoints:
 
