@@ -216,7 +216,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 #### Using High Side Panels for Bias
  1. Use the same plan that you are doing low side bias with.
  1. Set the orientation to the opposite direction as the low side (i.e. if your lowside is 270, high side should be 90)
- 1. Keep all settings same that were used from lowside. (Settings should look similar to the image below)
+ 1. While doing under panel high side, we shift the obstacle detection height up, to look at the panels. (Settings should look similar to the image below)
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/a8b7251c-7bf6-4ab9-9411-382f4b7c3401)
 
  1. If high side panels are on the right, then use a +1000mm bias, if high side panels are on the left, use -1000mm bias.
