@@ -273,7 +273,7 @@ Note that the domain which an LCR is heading **into** takes priority. For exampl
 The outside-row parameter domain settings are:
 
  * <img width="300" src="https://user-images.githubusercontent.com/69372771/205751170-ce82a651-2310-42c2-96ed-f895380f8643.png">
- ![image](https://github.com/directedmachines/customer-support/assets/8802194/6835518d-1ff5-4bfb-8f74-030f163c3719)
+ * ![image](https://github.com/directedmachines/customer-support/assets/8802194/6835518d-1ff5-4bfb-8f74-030f163c3719)
 
 Ensure under "any" orientation bias is set to 0 or disable.  Also ensure that under each other orientation (0, 90, 180, 270) the bias is set to 0 or disabled as well.
 
@@ -315,8 +315,9 @@ Waypoints when placed and outside of the row must be positioned in the center of
 
  > Parameter Domain for west fence line differs from the rest of the site, this is more an open area than it is an access road however with the exclusion zone and the panels there is enough of a road here to navigate. No bias is applied to the path since the objects are more than 3000mm
 
- * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png">
- * <img width="300" src="https://user-images.githubusercontent.com/98975278/207232178-7652f128-5cdf-4683-9f48-5fc4819133d1.png">
+ * <img width="300" src="https://user-images.githubusercontent.com/98975278/207231303-f5c855df-edb5-43ce-9a76-25497aa33a8d.png"> 
+ * ![image](https://github.com/directedmachines/customer-support/assets/8802194/0493e3e5-e7c8-4a74-9072-e088d2b31aeb)
+
 
 
 ## Wide rows nursery
