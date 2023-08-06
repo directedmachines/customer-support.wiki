@@ -383,6 +383,7 @@ Navigate to the realsense-camera-casters-depth (and front-depth) UI
 ![Screenshot 2023-05-22 at 12 12 51 PM](https://github.com/directedmachines/customer-support/assets/978440/04e69218-970c-4d1c-8fd2-c1b402f1f4fe)
 
  > Settings for large domain over rows, with CAB end shown
+
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/8e7256f6-8393-4fa1-89f0-4120fb48bcc1)
 
 ### Operational Instructions
