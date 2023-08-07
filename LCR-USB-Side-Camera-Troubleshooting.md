@@ -133,11 +133,21 @@ To check video enumeration through the UI, search for "dashboard/devices/video".
 Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1/1-1.xx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
 
 
-To check via command line:
+## Cameras are not enumerating
+### Restore Defaults
+ * Open the settings (click the cogwheel)
+ * Search for `sensors/generic-cameras/usbcam-left-color' or 'sensors/generic-cameras/usbcam-right-color'
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/f31cdd50-861e-4455-9d60-43f90b8d7cea)
+ * Click on the "state" button
+ * Press `RESTORE_DEFAULT`. Then press the `Patch` button.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/2fd9c5bb-e59d-4a93-b36f-65a45f697220)
+ * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart`
 
 
 
-### From manual UI
+# From Manual UI (Cameras are Enumerating)
  * Once confirmed cameras are enumerated, continue with the following steps
  * touch gear icon
  * in service search input box, type usb
