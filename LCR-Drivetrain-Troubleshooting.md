@@ -87,7 +87,9 @@ If robot turns only left or only right when attempting to drive straight forward
 
 Any of the chains can break, usually it is just a master link that has fallen off and can be re-inserted.
 
-This can indicate misalignment. Another Potential sign of misalignment is loud popping noises. [Technical Bulletin 9 (TB9)](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins#overview) shows instructions to upgrade Shaft Two for better alignment 
+This can indicate misalignment. Another Potential sign of misalignment is loud popping noises.
+
+Shaft Two Upgrade [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ea-DkCG875BBmojcawk1ZekBN7Wo7ZMuGb8J33HGpTSoUw?e=CHrbEh)
 
 Helpful Instructions for repairing a popped chain [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EQcTDQdoVLhBhpvzVGdvMKEBeviE8-gCQR79aWrrbmueUg?e=v20iYb)
 
