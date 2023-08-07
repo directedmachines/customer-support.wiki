@@ -91,6 +91,8 @@ You can sometimes recover the camera using one of the following steps
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/6c430314-7c36-4576-8b2e-d6c704e1e352)
  * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart`
+ * Once restarted, use the same search query as above, and click on the white button. (i.e. `sensors/realsense-cameras/casters-color`)
+ * Click `Enable`
 
 ##SSH
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 12 devices, 6 per realsense camera. Note: you may see additional devices if side USB cameras are installed (usually 2x per camera). 
