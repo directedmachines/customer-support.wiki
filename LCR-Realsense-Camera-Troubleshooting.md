@@ -78,7 +78,21 @@ You can sometimes recover the camera using one of the following steps
 ## Image frozen or missing
 
 ### Camera not enumerated
+##Manual UI
+## Cameras are not enumerating
+### Restore Defaults
+ * Open the settings (click the cogwheel)
+ * Search for `sensors/realsense-cameras`
+ * Find the specific realsense camera that you need to enumerate
 
+![image](https://github.com/directedmachines/customer-support/assets/8802194/22f00d8e-cecd-4099-9220-29f8ceef3199)
+ * Click on the "state" button
+ * Press `RESTORE_DEFAULTS`. Then press the `Patch` button.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/6c430314-7c36-4576-8b2e-d6c704e1e352)
+ * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart`
+
+##SSH
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 12 devices, 6 per realsense camera. Note: you may see additional devices if side USB cameras are installed (usually 2x per camera). 
 
 #### Missing Camera Device List
