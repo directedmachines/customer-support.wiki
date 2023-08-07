@@ -144,6 +144,8 @@ Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/2fd9c5bb-e59d-4a93-b36f-65a45f697220)
  * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart`
+ * Once restarted, use the same search query as above, and click on the white button. (i.e. `sensors/generic-cameras/usbcam-right-color`)
+ * Click `Enable`
 
 
 
