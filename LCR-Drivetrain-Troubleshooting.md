@@ -89,9 +89,7 @@ Any of the chains can break, usually it is just a master link that has fallen of
 
 This can indicate misalignment. Another Potential sign of misalignment is loud popping noises.
 
-Shaft Two Upgrade [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ea-DkCG875BBmojcawk1ZekBN7Wo7ZMuGb8J33HGpTSoUw?e=CHrbEh)
-
-Helpful Instructions for repairing a popped chain [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EQcTDQdoVLhBhpvzVGdvMKEBeviE8-gCQR79aWrrbmueUg?e=v20iYb)
+Helpful Instructions for **repairing a popped chain** [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EQcTDQdoVLhBhpvzVGdvMKEBeviE8-gCQR79aWrrbmueUg?e=v20iYb)
 
 ## Example: Popped Chain
 <details>
