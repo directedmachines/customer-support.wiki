@@ -33,6 +33,7 @@ Please contact support@directedmachines.com for any questions.
 * [Trimmer Maintenance](https://github.com/directedmachines/customer-support/wiki/Trimmer-Maintenance)
 
 # Troubleshooting
+* [LCR Self Repair Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Self-Repair-Guide)
 * [General](LCR-Troubleshooting)
 * Warnings and Alerts
   * [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
