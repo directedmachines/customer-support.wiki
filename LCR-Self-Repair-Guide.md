@@ -93,7 +93,7 @@ The bench grinder is useful for sharpening, shaping, and polishing material. Ide
 **Working on robot, mower ePTO, implements, or equipment**
  -	E-stop the robot
  -	Turn the large, red disconnect switch on the electronics tray to cut off power to the motor controllers
- -      If working on any part with a motor (reduction, mower, ePTO or otherwise) unplug that motor's cable from the tray to ensure the motor cannot be spun by the LCR
+ -	If working on any part with a motor (reduction, mower, ePTO or otherwise) unplug that motor's cable from the tray to ensure the motor cannot be spun by the LCR
 
 Do not do any powered or dangerous work alone at the shop (this includes some heavy lifting). In an emergency it is essential to have someone who can come to your aid when you call for help.
 
