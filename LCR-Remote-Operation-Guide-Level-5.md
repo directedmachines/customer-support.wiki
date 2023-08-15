@@ -205,12 +205,13 @@ Examples of domain covering solar row plan, with WPs on row entries and exits
  * <img width="300" src="https://user-images.githubusercontent.com/978440/178620794-ce6d8c85-8a07-4011-a5bb-d262c116ad92.png">
  * <img width="300" src="https://user-images.githubusercontent.com/978440/178619329-3956ebdf-7ae3-4d85-ab25-5e3ae30d12b5.png">
 
-### Under panel low side Bias
+### Low side panel under mow
 Use Bias (see AGT Guide 4), so the robot follows the low side panel edge, and stops if it can not see it. Assuming low side panel edge is on north side of every row, going west bound (Orientation 270) bias is positive (and small, less than 0.10 usually), east bound (Orientation 90) negative
  1. West bound (Orientation 270) bias in MM, positive, to 45% of mower width (for example, +1000mm for a 2100mm wide mower)
  1. East bound (Orientation 90) bias in MM, negative 45% of mower width
  1. Always start with larger bias distance, do some autonomy, adjust.
  1. Obstacle min height should be 600 mm and max height 1200 mm
+ 1. Object width min should be 150 mm to filter grass and brush in row
  1. Obstacle detection distance Z should be 5000 mm
  1. Obstacle detection distance X should be at least 3200 mm
  1. Click / Touch **Commit Changes** to save changes for the domain
@@ -229,13 +230,19 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. Use the same plans as low side bias / centerline
  1. Change the bias to be in the order of the deck width but experimentation is needed
    1. use point cloud and plan with bias on the side of the high side posts
-   1. manually move robot so its parallel the low side panel lip, but with the mowing deck edge about 10cm from high side posts
-   1. use point cloud reading to determine distance to **low side** structure
+   1. set the min Object height to 1400mm and max Object height to 1800 mm
+   1. set the max distance Z to about 5500mm
+   1. set the max distance X to about 4000mm
+   1. commit domain setting for that orientation, freeze plan
+   1. manually move robot so its parallel the row axis but with the mowing deck edge about 10cm from high side posts
+   1. use point cloud reading to determine distance to **high side** structure. Always have a WP selected when determining bias so domain settings are applied
    1. use that reading as the bias
  1. For example if heading west, low side panels will be on the right, high side on the left
- 1. For a 2400mm deck, hold a positive 2000mm from the right (low side) which will be put the machine under the high side with left side of mowing deck just clearing the support posts
+ 1. For a 2400mm deck, hold a positive 1000mm from the left (high side) which will be put the machine under the high side with left side of mowing deck just clearing the support posts
 
- > This is an advanced plan, that requires depth camera configuration changes, do not use unless authorized -->
+ > Domain settings for mowing under the high side, using a bias to the top of the structure
+![Screen Shot 2023-08-15 at 1 38 25 PM](https://github.com/directedmachines/customer-support/assets/978440/29170d6f-6b03-4d58-9a81-c1b4eda426a1)
+
 
 ### Open area traverse, away from panels
 
