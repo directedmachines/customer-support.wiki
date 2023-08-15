@@ -156,6 +156,8 @@ If LCR autonomy is enabled make sure windows remain visible. If operator must pa
 
  > **Do not leave browser tabs with streaming camera images, it wastes cellular bandwidth and incurs costs**
 
+If weather deteriorates with heavy rain hindering cameras, stop autonomy immediately.
+
 ## Post checklist
 
 After remote operation is complete, the operator must:
