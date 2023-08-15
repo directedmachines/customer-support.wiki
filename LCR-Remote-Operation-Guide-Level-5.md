@@ -125,7 +125,7 @@ Using the user interface windows, the operate first should determine LCR state:
     * <img src ="https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png" width=600>
 > If uncertain, **have a Buddy (peer operator) verify the robot and environment look good!**
 
-* Using the Site Telemetry Overview page, select the proper fleet and plan for the LCR. View fleet telemetry to understand the location of all LCRs and be aware of any LCRs that might block path to target
+* Using the Site Telemetry Overview page, select the proper fleet and plan for the LCR. View fleet telemetry to understand the location of all LCRs in the fleet and be aware of any LCRs that might block the path to the target
 
 Before continuing, a destination must be selected, so additional information is displayed in the AGT UI.
 
