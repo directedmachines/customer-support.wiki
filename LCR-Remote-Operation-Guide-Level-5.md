@@ -89,8 +89,7 @@ The operator must use the user interface published by the robot to gain awarenes
 
 ## Pre checklist
 
-Search Github for open issues on LCR, checking both with LCR ID and alias:
-* Read and interpret any issues on whether the LCR is safe to use
+Search Github for open issues on LCR, checking both with LCR ID and alias. Read and interpret any issues on whether the LCR is safe to use
 
 Using the user interface windows, the operate first should determine LCR state:
 
