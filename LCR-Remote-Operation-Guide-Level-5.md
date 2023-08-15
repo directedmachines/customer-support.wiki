@@ -91,6 +91,8 @@ The operator must use the user interface published by the robot to gain awarenes
 
 Using the user interface windows, the operate first should determine LCR state:
 
+* Search Github for open issues on LCR, checking both with LCR ID and alias
+  * Read and interpret any issues on whether the LCR is safe to use
 * In Manual UI, verify Turn and Translation sensitivity settings are appropriate for **remote** manual
   * In rows, translation sensitivity should be no more than 0.3
   * In rows, wheeled, turn sensitivity should be no more than 0.25, for tracked no more than 0.3
