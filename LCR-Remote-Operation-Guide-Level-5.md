@@ -126,6 +126,10 @@ Using the user interface windows, the operate first should determine LCR state:
 
 
 > If uncertain, **have a Buddy (peer operator) verify the robot and environment look good!**
+* Using the Site Telemetry Overview page,
+  * Select the proper fleet and plan for the LCR
+  * Look at fleet telemetry to understand the location of all LCRs
+  * Ensure no LCRs will be in the target path
 
 Before continuing, a destination must be selected, so additional information is displayed in the AGT UI.
 
