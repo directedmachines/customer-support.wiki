@@ -43,13 +43,13 @@ Have the assigned Engineer or Technician QA and sign off on your assembly. Then 
 
 # Essential Tools and Their Proper Use
 ## Torque Wrench
-The torque wrench is used to apply specific torque values to fasteners, ensuring proper tightness without over-tightening. Our torque wrenches must be set to a specific value when used and returned to 10 ft-lb when not in use. Watch this YouTube tutorial [ADD LINK] to understand how to use a torque wrench correctly.
+The torque wrench is used to apply specific torque values to fasteners, ensuring proper tightness without over-tightening. Our torque wrenches must be set to a specific value when used and returned to 10 ft-lb when not in use. Watch [this YouTube tutorial](https://www.youtube.com/watch?v=3v3hLvuO_KU) to understand how to use a torque wrench correctly.
 ## Angle Grinder
-The angle grinder is used for cutting and grinding metal. Safety is paramount when using this tool. You must always use the blade guard and always use safety glasses. The blade attachments can explode and lodge in your flesh or eyes. Watch this YouTube tutorial [ADD LINK] to learn about angle grinder safety and usage.
+The angle grinder is used for cutting and grinding metal. Safety is paramount when using this tool. You must **always use the blade guard** and **always use safety glasses**. The blade attachments can explode and lodge in your flesh or eyes. Watch [this YouTube tutorial](https://www.youtube.com/watch?v=JKQMu12XS_Q) to learn about angle grinder safety and usage.
 ## Horizontal Bandsaw
-The horizontal bandsaw is employed to cut various materials accurately. Ideally you will not need to use this machine. Proper material clamping and blade tensioning are vital. Watch this YouTube tutorial [ADD LINK] to master the safe operation of a horizontal bandsaw.
+The horizontal bandsaw is employed to cut various materials accurately. Ideally you will not need to use this machine. Proper material clamping and blade tensioning are vital. Watch [this YouTube tutorial](https://www.youtube.com/watch?v=7MAsIpNq2go) to master the safe operation of a horizontal bandsaw.
 ## Bench Grinder
-The bench grinder is useful for sharpening, shaping, and polishing material. Ideally you will not need to use this machine. Maintain proper wheel balance and use appropriate safety precautions. Watch this YouTube tutorial [ADD LINK] for bench grinder safety and proper usage.
+The bench grinder is useful for sharpening, shaping, and polishing material. Ideally you will not need to use this machine. Maintain proper wheel balance and use appropriate safety precautions. Watch [this YouTube tutorial](https://www.youtube.com/watch?v=wQ8zxPBzYFk) for bench grinder safety and proper usage.
 
 # Deeper Safety Specifics
 
