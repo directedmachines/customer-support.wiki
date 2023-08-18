@@ -88,7 +88,7 @@ The bench grinder is useful for sharpening, shaping, and polishing material. Ide
  -	Weight limit areas
  -	Hazardous terrain
  -	Security measures or electrified fences
- -	Dangerous animals
+ -	Dangerous animals. Never touch any bugs, especially ones that look "soft". Assume any animal will bite you. Report ANY wildlife related injuries so we can research and mitigate risks.
 
 **Working on robot, mower ePTO, implements, or equipment**
  -	E-stop the robot
