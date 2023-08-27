@@ -262,6 +262,9 @@ No destination selected, pick a waypoint or work area.
 ### "plan ID does not match state: %s"
 The plan ID does not match the most recent plan ID from the cloud. Go to the AGT UI, select View Auto Task -> synchronize to fix. 
 
+### "W[X] does not reach A[X]"
+Ensure that a waypoint is connected to a work area, by directly clicking on the point of work area (i.e A0) when creating waypoint paths. See: [LCR Autonomous Ground Task Guide Level 3](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3)
+
 ## Misc 
 ### "completion threshold reached"
 This alert is sent when an autonomous task is completing a work area and it reaches the completion threshold. If the task stopped earlier than desired you can edit the work area setting "completion (%)" see: [LCR Autonomous Ground Task Guide Level 1 - Work area settings](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-1#work-area-settings)
