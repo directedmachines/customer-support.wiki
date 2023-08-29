@@ -157,6 +157,20 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 </pre>
 </details>
 
+## Mower Deck Level Adjustments
+
+Mower decks are connected to 3PT hitch cores, supported by two pairs of essential hardware: short-length chains for lift arm supports and either long-length chains or turnbuckles for lift deck supports. Adjusting either of these lift supports significantly affects the mower deck's position. Refer to the visualization image below for a clearer understanding of the deck leveling dynamics.
+
+<img src="https://github.com/directedmachines/customer-support/assets/115822073/63fb956b-6747-4898-b884-85d40bad4aaa" height="420">
+
+### Deck Adjustment Breakdown:
+
+* Modifying the lift arm support (blue highlight on chain) affects the deck's front height level.
+* Modifying the lift deck support (orange highlight on chain or turnbuckle) affects the deck's rear height level.
+* Adjusting both supports together changes the overall deck height.
+
+For instance, to elevate the front of the deck by 10 degrees: raise the lift arm support by one or two chains, and lower the lift deck support by two or three chains. This tweak will slope the deck (Note: avoid this adjustment for heavy vegetation near solar panels).
+
 # Troubleshooting
 ## SAFETY
 - keep clear of mower while troubleshooting
