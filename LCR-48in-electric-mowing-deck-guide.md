@@ -161,7 +161,7 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 Mower decks are connected to 3PT hitch cores, supported by two pairs of essential hardware: short-length chains for lift arm supports and either long-length chains or turnbuckles for lift deck supports. Adjusting either of these lift supports significantly affects the mower deck's position. Refer to the visualization image below for a clearer understanding of the deck leveling dynamics.
 
-<img src="https://github.com/directedmachines/customer-support/assets/115822073/63fb956b-6747-4898-b884-85d40bad4aaa" height="420">
+<img src="https://github.com/directedmachines/customer-support/assets/115822073/63fb956b-6747-4898-b884-85d40bad4aaa" height="450">
 
 ### Deck Adjustment Breakdown:
 
