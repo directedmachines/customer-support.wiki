@@ -117,7 +117,7 @@ With the web browser tab for Manual UI loaded and in focus, you can use the keyb
  * Set the "translation sensitivity" slider to 0.5 (50%)
  * Set the "turn sensitivity" slider to 0.2
  * experiment with these values in open space
- * press the arrow
+ * press the SHIFT + arrow key to move the robot
 
 ### Selecting camera image
 
