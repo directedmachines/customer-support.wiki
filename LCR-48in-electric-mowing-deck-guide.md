@@ -7,11 +7,11 @@
   * [Belt Change](#belt-change)
   * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
-  * [Common issues and solutions](#common-issues-and-solutions)
 * [Troubleshooting](#troubleshooting)
-  * [](#)
-  * [](#)
-  * [](#)
+  * [Drive Train](#drive-train)
+  * [Mower Mechanics](#mower-mechanics)
+  * [Mower auto disables when clicked in the manual ui](#mower-auto-disables-when-clicked-in-the-manual-ui)
+  * [Excessive Faults/Alerts from AUX](#excessive-faultsalerts-from-aux)
 
 # Overview
 
