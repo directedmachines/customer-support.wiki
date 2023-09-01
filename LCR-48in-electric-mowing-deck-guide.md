@@ -67,17 +67,7 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
 </pre>
 </details>
 
-
-
-
-
-
-
-
-
-
-
-
+ 
 
 ## Belt change
 ### Belt Specs
@@ -165,8 +155,8 @@ Mower decks are connected to 3PT hitch cores and are supported by two pairs of e
 
 ### Deck Adjustments
 
-* Modifying the lift arm support (blue highlight on chain) affects the deck's front height level.
-* Modifying the lift deck support (orange highlight on chain or turnbuckle) affects the deck's rear height level.
+* Modifying **lift-arm** support (blue highlight on chain) affects deck's **front **height level.
+* Modifying **lift-deck** support (orange highlight on chain or turnbuckle) affects deck's **rear **height level.
 * Adjusting both supports together changes the overall deck height.
 
 ### Conditions
