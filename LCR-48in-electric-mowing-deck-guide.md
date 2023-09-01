@@ -1,8 +1,17 @@
 # Table of Contents
-  * [Overview](#overview)
-  * [Safety](#safety)
-  * [Maintenance](#maintenance)
-  * [Troubleshooting](#troubleshooting)
+* [Overview](#overview)
+* [Safety](#safety)
+  * [Safety Checklist](#safety-checklist)
+* [Maintenance](#maintenance)
+  * [Disconnecting Mower From LCR](#disconnecting-mower-from-lcr)
+  * [Belt Change](#belt-change)
+  * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
+  * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
+  * [Common issues and solutions](#common-issues-and-solutions)
+* [Troubleshooting](#troubleshooting)
+  * [](#)
+  * [](#)
+  * [](#)
 
 # Overview
 
