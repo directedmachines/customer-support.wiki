@@ -180,7 +180,7 @@ When dealing with sloped decks, where the front is elevated, follow these steps:
 
 > Pros:
 > - Effectively handles high-volume vegetation growth, even at 0.50 aux power.
-> - Performs well on sloped terrains, especially when facing uphill.
+> - Performs well on sloped terrains
 
 > Cons:
 > - Increased risk of deck flipping when driving on the caster side.
@@ -200,6 +200,7 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 #### Additional Tips:
 
 - When mowing near solar panels, prioritize safety at all times. Avoid using slope-adjusted decks in such areas. If utilizing the flat deck adjustment, it's advisable to use the maximum height when mowing areas with high vegetation growth.
+
 
 # Troubleshooting
 ## SAFETY
