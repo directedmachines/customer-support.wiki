@@ -7,6 +7,7 @@
   * [Belt Change](#belt-change)
   * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
+  * [Common issues and solutions](#common-issues-and-solutions)
 * [Troubleshooting](#troubleshooting)
   * [Drive Train](#drive-train)
   * [Mower Mechanics](#mower-mechanics)
@@ -200,6 +201,19 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 
 - When mowing near solar panels, prioritize safety at all times. Avoid using slope-adjusted decks in such areas. If utilizing the flat deck adjustment, it's advisable to use the maximum height when mowing areas with high vegetation growth.
 
+## Common Issues and Solutions
+
+### Cannot insert Lift-Arm to Stub Shafts
+
+Overtime, essential parts hold LCRs together will be accumulated in dirt, grease, or rust. In some cases, lift-arms can become too difficult to re-insert back into stub shafts after simple maintenances. Follow these steps:
+
+<img src="https://github.com/directedmachines/customer-support/assets/115822073/d25ac7e2-a200-417a-a9ae-18f5aec43048" width="370">
+<br><br>
+
+- Add lubricant inside lift-arm ball, and on stub shaft. If still stuck, then,
+- Use your phone, **set translation to .20**, then,
+- Manually move the LCR slowly to wiggle-room on one hand **whilst pushing** the lift-arm with another hand
+- If no success, then for near guaranteed result: lay on back and kick the lift-arm in with your base foot
 
 # Troubleshooting
 ## SAFETY
