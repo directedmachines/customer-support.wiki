@@ -3,9 +3,10 @@
 * [Safety](#safety)
   * [Safety Checklist](#safety-checklist)
 * [Maintenance](#maintenance)
-  * [Disconnecting Mower From LCR](#disconnecting-mower-from-lcr)
+  * [Disconnecting mowing deck From LCR](#disconnecting-mower-from-lcr)
   * [Belt Change](#belt-change)
   * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
+  * [Attaching mowing deck to LCR](#attaching-mowing-deck)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
   * [Common issues and solutions](#common-issues-and-solutions)
 * [Troubleshooting](#troubleshooting)
@@ -31,14 +32,6 @@ Before beginning any mower related procedure/maintenance follow the Safety Check
 # Maintenance
 
 The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, providing power to the three blades underneath. A tension pulley, with a spring and eye bolt, provides enough lateral force on the belt to prevent slipping.  Pay attention for wear on flat side such as scratches, fraying on the edges, as well as cracking between teeth or missing teeth on the pulley. Keep pulleys and belt, especially the drive pulley attached to the motor, clear of debris; clean off grass, sticks, dirt, and moisture using a brush, blower, or by hand.
-
-
-
-
-
-
-
-
 
 ## Disconnecting Mower From LCR
 <details>
@@ -77,8 +70,6 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
 </pre>
 </details>
 
- 
-
 ## Belt change
 ### Belt Specs
  * BX94 V Belt, Rubber, 5/8" x 97" OC
@@ -86,7 +77,6 @@ The 48" Mower deck comes with a ribbed belt that is attached to 8 pulleys, provi
  * Take a photo or create a diagram to record the route of the belt. Note the direction of the teeth on the belt, and which pulleys the belts rests upon.
  * Remove locknut on eyebolt attached to the motor bracket.
  * Remove belt carefully, one pulley at a time.
-
 
 ### Installation
 
@@ -154,11 +144,33 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 <img src="https://user-images.githubusercontent.com/80867566/182720893-0c903b57-a096-4100-9d4c-68ed1dda995f.jpg" height="300" alt="Untangled Image">
 
 #### Done
+
+</pre>
+</details>
+
+## Attaching mowing deck
+
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
+
+<img src="https://github.com/directedmachines/customer-support/assets/115822073/d25ac7e2-a200-417a-a9ae-18f5aec43048" width="350">
+
+<br>
+- Use Manual UI on your phone, **set translation to .20**, then, carefully position the LCR parallel the mowing deck
+- Approach mowing lower lift arms so they are right under the stub shafts of the 3PT hitch base
+- Add lubricant inside lift-arm ball, and on stub shaft then push towards shaft base.
+- Manually move/wiggle the LCR slowly on one hand, **whilst pushing** the lift-arm with another hand
+- If lift arm ball joint is being difficult, use a rubber mallet and tap the lift-arm in the stub shaft
+
 </pre>
 </details>
 
 ## Mowing Deck Adjustments and Conditions
 
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
 Mower decks are connected to 3PT hitch cores and are supported by two pairs of essential hardware: short-length chains for lift arm supports, and either long-length chains or turnbuckles for lift deck supports. Adjusting either of these lift supports significantly affects the mower deck's position. Refer to the visualization image below for a clearer understanding of the deck leveling dynamics.
 
 <img src="https://github.com/directedmachines/customer-support/assets/115822073/63fb956b-6747-4898-b884-85d40bad4aaa" width="450">
@@ -201,19 +213,8 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 
 - When mowing near solar panels, prioritize safety at all times. Avoid using slope-adjusted decks in such areas. If utilizing the flat deck adjustment, it's advisable to use the maximum height when mowing areas with high vegetation growth.
 
-## Common Issues and Solutions
-
-### Cannot insert Lift-Arm to Stub Shafts
-
-<img src="https://github.com/directedmachines/customer-support/assets/115822073/d25ac7e2-a200-417a-a9ae-18f5aec43048" width="350">
-<br><br>
-
-Overtime, essential parts hold LCRs together will be accumulated in dirt, grease, or rust. In some cases, lift-arms can become too difficult to re-insert back into stub shafts after simple maintenances. Follow these steps:
-
-- Add lubricant inside lift-arm ball, and on stub shaft then push. If still stuck, then,
-- Use your phone, **set translation to .20**, then,
-- Manually move/wiggle the LCR slowly on one hand, **whilst pushing** the lift-arm with another hand
-- If no success, then for near guaranteed result: lay on back and kick the lift-arm in with your base foot
+</pre>
+</details>
 
 # Troubleshooting
 ## SAFETY
