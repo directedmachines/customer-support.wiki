@@ -205,10 +205,10 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 
 ### Cannot insert Lift-Arm to Stub Shafts
 
-Overtime, essential parts hold LCRs together will be accumulated in dirt, grease, or rust. In some cases, lift-arms can become too difficult to re-insert back into stub shafts after simple maintenances. Follow these steps:
-
-<img src="https://github.com/directedmachines/customer-support/assets/115822073/d25ac7e2-a200-417a-a9ae-18f5aec43048" width="370">
+<img src="https://github.com/directedmachines/customer-support/assets/115822073/d25ac7e2-a200-417a-a9ae-18f5aec43048" width="350">
 <br><br>
+
+Overtime, essential parts hold LCRs together will be accumulated in dirt, grease, or rust. In some cases, lift-arms can become too difficult to re-insert back into stub shafts after simple maintenances. Follow these steps:
 
 - Add lubricant inside lift-arm ball, and on stub shaft then push. If still stuck, then,
 - Use your phone, **set translation to .20**, then,
