@@ -157,19 +157,49 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 </pre>
 </details>
 
-## Mower Deck Level Adjustments
+## Mowing Deck Adjustments and Conditions
 
-Mower decks are connected to 3PT hitch cores, supported by two pairs of essential hardware: short-length chains for lift arm supports and either long-length chains or turnbuckles for lift deck supports. Adjusting either of these lift supports significantly affects the mower deck's position. Refer to the visualization image below for a clearer understanding of the deck leveling dynamics.
+Mower decks are connected to 3PT hitch cores and are supported by two pairs of essential hardware: short-length chains for lift arm supports, and either long-length chains or turnbuckles for lift deck supports. Adjusting either of these lift supports significantly affects the mower deck's position. Refer to the visualization image below for a clearer understanding of the deck leveling dynamics.
 
 <img src="https://github.com/directedmachines/customer-support/assets/115822073/63fb956b-6747-4898-b884-85d40bad4aaa" width="450">
 
-### Deck Adjustment Breakdown:
+### Deck Adjustments
 
 * Modifying the lift arm support (blue highlight on chain) affects the deck's front height level.
 * Modifying the lift deck support (orange highlight on chain or turnbuckle) affects the deck's rear height level.
 * Adjusting both supports together changes the overall deck height.
 
-For instance, to elevate the front of the deck by 10 degrees: raise the lift arm support by one or two chains, and lower the lift deck support by two or three chains. This tweak will slope the deck (Note: avoid this adjustment for heavy vegetation near solar panels).
+### Conditions
+Maintaining the correct mower deck adjustments is crucial for achieving optimal mowing results across various terrains and types of vegetation. Below are the recommended adjustments based on different conditions:
+
+#### Sloped Decks (Elevated Nose Decks):
+When dealing with sloped decks, where the front is elevated, follow these steps:
+
+- Raise the lift-arm support by one or two chains.
+- Drop the lift-deck support by at least two chains.
+
+> Pros:
+> - Effectively handles high-volume vegetation growth, even at 0.50 aux power.
+> - Performs well on sloped terrains, especially when facing uphill.
+
+> Cons:
+> - Increased risk of deck flipping when driving on the caster side.
+> - Caution: Avoid using this deck adjustment near solar panels.
+
+#### Even/Flat Decks:
+For even or flat decks, make adjustments based on your judgment by balancing the chain levels to achieve the best fit.
+
+> Pros:
+> - Provides efficient mowing for medium-low vegetation growth.
+> - Safest option for caster-side driving.
+
+> Cons:
+> - More challenging to tackle high vegetation growth; therefore,
+> - Requires higher aux power when dealing with significant vegetation growth.
+
+#### Additional Tips:
+
+- When mowing near solar panels, prioritize safety at all times. Avoid using slope-adjusted decks in such areas. If utilizing the flat deck adjustment, it's advisable to use the maximum height when mowing areas with high vegetation growth.
 
 # Troubleshooting
 ## SAFETY
