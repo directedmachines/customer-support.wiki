@@ -212,7 +212,7 @@ Overtime, essential parts hold LCRs together will be accumulated in dirt, grease
 
 - Add lubricant inside lift-arm ball, and on stub shaft then push. If still stuck, then,
 - Use your phone, **set translation to .20**, then,
-- Manually move the LCR slowly to wiggle-room on one hand **whilst pushing** the lift-arm with another hand
+- Manually move/wiggle the LCR slowly on one hand, **whilst pushing** the lift-arm with another hand
 - If no success, then for near guaranteed result: lay on back and kick the lift-arm in with your base foot
 
 # Troubleshooting
