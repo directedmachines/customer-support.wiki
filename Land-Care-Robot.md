@@ -45,6 +45,6 @@ Please contact support@directedmachines.com for any questions.
 * [Sensors](LCR-Sensor-Troubleshooting)
   * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
-* [Electronics / Wiring](LCR-Electronics-Troubleshooting)
+* [Electronics / Wiring/Connectivity](LCR-Electronics-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
 * [Mower Deck](LCR-48in-electric-mowing-deck-guide)
