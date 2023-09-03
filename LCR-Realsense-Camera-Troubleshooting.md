@@ -353,3 +353,22 @@ Execute the command below, then wait 2 minutes before attempting connection of V
 ```
 $ sudo reboot now
 ```
+
+## Point Cloud Not Showing Structure When Bias Enable
+
+* After going through the preflight check list and not seeing structures on the right like shown in the picture below. 
+
+![screenshot_2023-08-27_at_1 55 26_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/704fbea9-d058-494b-a064-54802e6a516e)
+
+
+
+* To resolve this issue, search for the front depth camera UI. 
+![screenshot_2023-08-27_at_1 55 37_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/07606af7-a598-443b-b8bb-cc7e02549326)
+
+* After clicking on "sensors/realsense-cameras/front-depth", click on "Configure Sensor" 
+![screenshot_2023-08-27_at_1 55 51_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/1b4e33fb-cc4a-4e37-8ec2-dd2cefe9a992)
+
+    *The correct configuration for the realsense camera is the "region left" is 0.02 and the "region width" is 
+      0.98. The top and height values are automatic. 
+
+
