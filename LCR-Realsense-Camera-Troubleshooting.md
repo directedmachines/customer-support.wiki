@@ -9,6 +9,7 @@
   * [Camera Recovery](#camera-recovery)
   * [Cable unplug/plug](#cable-unplugplug)
   * [Reboot](#reboot)
+  * [Point Cloud Not Showing Structure When Bias Enable](#point-cloud-not-showing-structure-when-bias-enable)
 
 # Overview
 The LCR uses 2x Realsense D435 / D455 cameras for visual navigation. The cameras are sensitive to environmental and electrical conditions and are often the cause of many faults.
