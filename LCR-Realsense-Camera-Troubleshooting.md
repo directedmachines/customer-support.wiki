@@ -362,10 +362,10 @@ $ sudo reboot now
 
 
 
-* To resolve this issue, search for the front depth camera UI. 
+* To resolve this issue, search for the front depth camera UI and click on "sensors/realsense-cameras/front-depth . 
 ![screenshot_2023-08-27_at_1 55 37_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/07606af7-a598-443b-b8bb-cc7e02549326)
 
-* After clicking on "sensors/realsense-cameras/front-depth", click on "Configure Sensor" 
+* Click on "Configure Sensor" 
 ![screenshot_2023-08-27_at_1 55 51_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/1b4e33fb-cc4a-4e37-8ec2-dd2cefe9a992)
 
     *The correct configuration for the realsense camera is the "region left" is 0.02 and the "region width" is 
