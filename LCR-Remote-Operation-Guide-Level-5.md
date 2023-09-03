@@ -123,6 +123,11 @@ Using the user interface windows, the operate first should determine LCR state:
   * The obstacles should **never** intersect or be less than 0.5 meters from the LCR bounding box and/or implement box
   * A nominal view of the point cloud, with a solar panel low edge on the left side is shown below
     * <img src ="https://user-images.githubusercontent.com/978440/178157453-63349e9c-0c9e-496c-84a8-b4ec08e4df8e.png" width=600>
+
+If the yellow "obstacle" pyramid do not appear on the point cloud visualization page, stop immediately and verify the realsense is setup properly. By checking in the troubleshooting guide under realsense will help ensure for proper parameters.  
+
+       * https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting
+
 > If uncertain, **have a Buddy (peer operator) verify the robot and environment look good!**
 
 * Using the Site Telemetry Overview page, select the proper fleet and plan for the LCR. View fleet telemetry to understand the location of all LCRs in the fleet and be aware of any LCRs that might block the path to the target
