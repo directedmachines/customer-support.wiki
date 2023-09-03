@@ -362,7 +362,7 @@ $ sudo reboot now
 
 
 
-* To resolve this issue, search for the front depth camera in the UI and click on "sensors/realsense-cameras/front-depth . 
+* To resolve this issue, search for the front depth camera in the UI and click on "sensors/realsense-cameras/front-depth". 
 ![screenshot_2023-08-27_at_1 55 37_pm_720](https://github.com/directedmachines/customer-support/assets/142531454/07606af7-a598-443b-b8bb-cc7e02549326)
 
 * Click on "Configure Sensor" 
