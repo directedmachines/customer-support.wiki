@@ -338,6 +338,12 @@ Steps:
 ![Screenshot 2023-07-09 at 8 40 06 PM](https://github.com/directedmachines/customer-support/assets/978440/9b377f2b-4273-4e92-9130-6446b54f6f4f)
 
 
+## Plan synchronization failure
+
+If a plan is associated with a site, loading the AGT UI will cause a synchronization with the fleet cloud nodes. Sometimes the synchronization fail. To force a plan edit, add the following URL parameters and reload AGT. Then proceed to edit the plan, which will force synchronization with the fleet nodes:
+
+`?allowEdit&forceEdit`
+
 
 ### Using SSH and directed edit of JSON file
 
