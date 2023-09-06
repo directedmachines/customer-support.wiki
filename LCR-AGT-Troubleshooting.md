@@ -8,6 +8,7 @@
     * [Plan Copy between existing plans](#plan-copy-between-existing-plans)
     * [Plan Version Recovery](#plan-version-recovery)
     * [Plan Deletion Recovery](#plan-deletion-recovery)
+    * [Plan Synchronization Failure](#plan-synchronization-failure)
 
 # Overview
 
