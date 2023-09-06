@@ -216,6 +216,40 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 </pre>
 </details>
 
+## Common Issues and Solutions
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
+
+### X-Wing Repairs
+
+During mows, it is common to get caught up in tall foliage that can tug on the mowing deck and add stress to certain parts causing them to bend.  One of the common areas are the Lift Arm Brackets (X-Wings).  If these brackets become bent, you can bend them back to their original state quite easily using another LCR, a personal vehicle, or other large mobile objects.
+
+First ensure that the mowing deck is disconnected from the LCR so there is no chance that deck will swing around off the ground.
+
+Once on the ground determine which direction the brackets need to be bent to be restored to their original shape.
+
+#### Traversal Direction
+
+Counter force will need to be applied to each of the brackets arms in order to bend them back into place, as well as ensure the deck stays stationary.  This can be accomplished by attaching chains to the lift arm, or the lift arm bracket itself.  Then apply force in both directions to bend the bracket back to acceptable position.  Note image below.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/b0060c5b-f186-43df-a10b-ddf8d420deef)
+
+
+#### Perpendicular to the Traversal Direction
+
+Force should only need to be applied in a single direction here.  You can use the caster side of the LCR to back into the lift arm bracket and provide force to start pushing it back into position.  Just be aware of colliding with the auxiliary motor.  Note image below.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/fb219cf2-d95b-417e-ba2a-e4270ca892d1)
+
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/4bf92d4d-18d8-4afb-a8ac-345b79bc2aed)
+
+Ensure lift arm brackets are back to an acceptable position.
+
+</details>
+
+
 # Troubleshooting
 ## SAFETY
 - keep clear of mower while troubleshooting
