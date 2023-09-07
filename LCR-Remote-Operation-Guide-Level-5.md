@@ -83,6 +83,7 @@ The operator must use the user interface published by the robot to gain awarenes
 
 1. Use the camera views (front color / depth, reverse color, wide view, sides) to gain awareness
 1. use reverse view on occasion to verify mowing performance
+1. Do not use when connection is poor and environment requires frequent intervention
 1. go slow (task speed 15%) in plans that are not familiar or when conditions are poor (light, weather, latency)
 1. ask others for help if you sense poor behavior from autonomy or any aspect of software interface
 1. minimize risk
@@ -113,6 +114,8 @@ Using the user interface windows, the operate first should determine LCR state:
 * Touch / Click on task settings and verify
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
+  * client timeout - if connection is poor or close supervision required set connection timeout to 5 seconds
+    * <img src="https://github.com/directedmachines/customer-support/assets/978440/f3fa64f9-adfb-4cbb-b774-13d0d5ca17fe" width=200>
   * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
     * <img src="https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png" width=200>
   * Zero turn should be enabled, so we can link sharp turns, outside rows
