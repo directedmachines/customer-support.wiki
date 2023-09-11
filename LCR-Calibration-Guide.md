@@ -54,6 +54,10 @@ Calibration records the magnetometer readings from the inertial measurement unit
 
 > Verify the compass indicator points towards the approximate magnetic heading the LCR is facing.
 
+Pose Estimator UI after Calibration:
+![image](https://github.com/directedmachines/customer-support/assets/59752324/a165d952-9274-4a2f-9f2a-3bf16c7ff842)
+Note correctionDeg is 19deg, which is added to mag heading, to give us a nice due to east heading.
+
 # Troubleshooting
 
 * If the LCR was not able to rotate smoothly during the calibration because of the terrain it is on, you need to click "Configure Calibration" and _raise_ the rotation speed and try again. The default rotation speed is 0.11 (11% power). Raise it to 0.12 and repeat the Calibrations Instructions.
