@@ -274,16 +274,21 @@ Check the following from the Drive Train Troubleshooting Page:
 * SSH into the LCR and check for stale host-specific override files for actuators-navigators-default
 
 ## Excessive Faults/Alerts from AUX
+
+The mowing deck energy draw is related to the belt tension. If belts are too tight, the mowing will draw too many amps and overheat the motor and belt.
+
+ * For 48" decks, the no load draw, operating at 50%, over low grass, should be below 50A
+ * For 96" decks, the no load draw, operating at 50% should be below 120A
+
 Test:
 1. Using Manual UI with deck raised so it is touching NO GRASS or foliage
 1. set AUX power to 50%
 1. enable AUX
 1. Very very slowly (we just want aux coming on, but not moving) move robot, so AUX is on.
-1. While doing that, with second phone or laptop (or remote coworker) connected to LCR, Navigate to [IP]/data-streams/actuators/motor-controllers/aux1
-1. check "amps": { "AUX1":
-1. With no load on the mower, the mowing deck should not be drawing a current above 80-90A
+1. Continue mowing for 1 minute
+1. Using the telemetry UI page in the fleet management UI for the robot, search for "amps" and verify draw for AUX motor. This can be done on the telemetry page of the robot itself
 
-If the amps are higher than 90, we must search for a mechanical hinderance:
+If the amps are higher than he values above, we must search for a mechanical hinderance:
 1. You MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
 1. check belt tension: too much tension? across core mower and extension
 1. Visually inspect under deck, all spindles (clog, jam?)
