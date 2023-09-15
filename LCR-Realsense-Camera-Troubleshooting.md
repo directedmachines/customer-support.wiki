@@ -76,6 +76,13 @@ You can sometimes recover the camera using one of the following steps
 * Using the UI, select "restart" to restart the runtime, which will re-initialize the sensor streams
 * verify depth camera view by going to the front/casters depth image UI
 
+## Shadows Causing False Obstacles
+The realsense cameras use stero visuals in order to create the depth image.  When creating this depth image the cameras project a ground plane.  When there is a solid shadow that projects out into the horizon, the cameras can mistake that for a chasm or indentation in the ground.  This can then in turn cause the camera to believe that there are obstacles below the projected ground plane.  In the images below you can see the solid shadow line projected from the fixed solar panels, and the depth image making an assumption that there is a chasm to avoid.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/0fcf10d0-072a-422e-98b7-38f72343c5b5)
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/09ca3198-1186-4d96-9c63-d57afca54357)
+
 ## Image frozen or missing
 
 ### Camera not enumerated
