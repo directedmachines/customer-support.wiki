@@ -162,6 +162,11 @@ Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color
 
 <img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
 
+<!-- work in progress by Kurt ## Ensure Camera Paths are set properly
+To verify camera paths, first navigate to the camera in which you are troubleshooting, in this example using the left usb color camera.  Select the gear icon in the User Interface.  In the search bar type in `/sensors/generic-cameras/usbcam-left-color`.  Then click on the stats(text) button.  This will pull up information about the camera.  Find the address for the current camera in the text file.  It should look something like: `"address":"/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0-video-index0"`
+
+Then from the gear icon, search for `kernel` -->
+
 
 ### Video Completion handler error
 
