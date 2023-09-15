@@ -118,7 +118,7 @@ The LCR is inside a parameter domain that has been configured to apply a bias. O
 ## Shadows Causing False Positive
 In some cases a shadow with a defined line that extends into the horizon can confuse the sensors.  The sensors will pick this up as a chasm in the depth view as it will be attempting to project a ground plane based on the stereo sensors.
 
-Always ensure that when the bias fails, or if false obstacles are seen, ensure they are correlated with the point cloud.  These obstacles that seem to appear below the ground plane will show up as orange dots on the point cloud map, as seen in the image below.
+Always ensure that when the bias fails, or if false obstacles are seen, ensure they are correlated with the point cloud.  These obstacles that seem to appear below the ground plane will show up as orange dots on the point cloud map, as seen in the image below.  For further explanation please see: [Depth-Sensors-and-False-Obstacles](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#shadows-causing-false-obstacles)
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/41d8ec53-6683-4637-8ecf-c8a763bf6fa3)
 
