@@ -87,7 +87,7 @@ The operator must use the user interface published by the robot to gain awarenes
 1. go slow (task speed 15%) in plans that are not familiar or when conditions are poor (light, weather, latency)
 1. ask others for help if you sense poor behavior from autonomy or any aspect of software interface
 1. minimize risk
-1. When mowing in a row with dense and/or heavy foliage, ensure task speed is set to 15%(or slower) and aux power is set to 65%.  This will help prevent the aux motor from pushing higher amperage.
+1. When mowing in a row with dense and/or heavy foliage, ensure task speed is set to 15%(or slower) and aux power is set to 65%.  This will help prevent the aux motor from pushing higher amperage that could potentially damage aux motor.
 
 ## Pre checklist
 
