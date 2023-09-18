@@ -37,6 +37,11 @@ Some false positives are possible with this alert, its general purpose is to pro
 ### Hardware Fault: "AUX1 HW fault: R: M:0 T:0 P:0 V:0 T1:076.70C T2:063.70C VB:52.33V M+:10.90V M-:10.55V IF:-000.68A IR:-000.49A W:1500 MF:1 FS:4719104(1544) ES:0 I:0"
 This email is sent when a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR) experiences a fault and includes the associated ["R: 0" report string](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports#faults). This is usually due to over-current on the motor driver and the fault should be auto-cleared by CAP.
 
+#### Hardware Fault while Idle (report contains "I:1")
+e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1`
+This alert is caused when current is detected but the robot is supposed to be idle. See details here: 
+[LCR Drivetrain Troubleshooting: Motor Controller Faults](https://github.com/directedmachines/customer-support/wiki/Lcr-Drivetrain-Troubleshooting#motor-controller-faults) in "Over-current when idle" section
+
 ### Motor wiring disconnect: "AUX1 disconnected (check wiring, motor brushes): R: M:119 T:0 P:0 V:0 T1:032.10C T2:032.50C VB:48.68V M+:04.97V M-:00.00V IF:0000.16A IR:0000.16A W:1500 MF:0 FS:0(0) ES:0 I:0"
 This notification is sent when there is voltage across the motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current and includes the associated motor controller ["R: 0" report string](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports#faults). This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor. Additional details here: [LCR Drivetrain Troubleshooting - wiring](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#wiring)
 
