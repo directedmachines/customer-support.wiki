@@ -6,6 +6,12 @@
 
 > Example: It is 5°C (41°F) at 4 PM when the LCR is plugged-in and the temperature drops to 1°C (33.8°F) (below the 3°C (37.4°F) threshold). Irreversible damage can result. 
 
+# Signs of Dangerously Low Power
+ - Tray lights turning off when pressing the hitch switch
+
+https://github.com/directedmachines/customer-support/assets/8802194/8b867138-9ac3-47e6-b423-e7a55118fea2
+
+
 # Solar Charging
 For proper solar charging please follow the guidance below:
 - Solar charge in an open, unshaded space without any objects covering the solar panel.
