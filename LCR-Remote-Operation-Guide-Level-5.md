@@ -235,6 +235,13 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 
  1. If high side panels are on the right, then use a +1000mm bias, if high side panels are on the left, use -1000mm bias.
 
+### Unfinished row exclusion area
+ 1. An exclusion area can be used to mark unfinished rows for future reference.
+ 1. Name the exclusion area with the work that needs to be completed.
+ 1. Upon completing the work, the exclusion area should be deleted.
+![Screenshot from 2023-10-03 13-35-13](https://github.com/directedmachines/customer-support/assets/38078467/ac6624a9-5d5c-4e4c-872e-518d31d7d315)
+
+
 <!-- #### Using low side lip to hold under high side
  1. Use the same plans as low side bias / centerline
  1. Change the bias to be in the order of the deck width but experimentation is needed
