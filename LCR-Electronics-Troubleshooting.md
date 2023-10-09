@@ -148,6 +148,10 @@ If you do not see a negative wattSecs number, robot is not charging from the sun
    * Alt SCC Genasun: Should be green or flashing green
    * DM SCC board: Should be flashing green. If the "solar fault" LED is flashing red, press the small black "reset" button just below the DB9 connector and restart the robot from the UI ([video here](https://photos.google.com/share/AF1QipNvZtEqpTsDjNCTseuqYyp-uBklF9qv8fD-S8Cn_Jb0doJumddsqUGJ85pzAy_Wsg?key=LURXLXNxMjVxeWx1c2I5U2prY3A4UTZOVGd4TkpR)).
 
+If no charging is reported, this could mean the pico tray is not reporting.
+ * Look at the pico-controllers/tray-4260 stream in the CAP UI
+ * If the stream is not updating, reboot the robot to restore the pico  
+
 # AC (shore power) Troubleshooting
 
 The robot will charge from AC if the robot onboard charger unit is connected through an extension cord to an AC 110V circuit (or 240V).
