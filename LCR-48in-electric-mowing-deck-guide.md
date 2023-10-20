@@ -297,3 +297,7 @@ If the amps are higher than he values above, we must search for a mechanical hin
 1. One or more than one of the spindles, may feel "stuck"
 1. take images, then report findings in repair Issue for the LCR in question
 1. In the issue mention the mowing deck as the part we are inspecting / repairing (different SAP # depending on width)
+
+A shorted motor might also be the cause of a high current:
+1. Test continuity of the motor +/- studs to the motor frame
+1. If continuity is found, the motor is shorted and needs to be replaced
