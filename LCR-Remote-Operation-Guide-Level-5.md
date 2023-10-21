@@ -369,14 +369,6 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sensor settings do not detect any obstacles, when robot is centered and in between one set of posts.
 
 Optimal time to mow is early morning and late afternoon when we can see the back side of the panels on one side, and bias of it, given a stable depth return. Depth readings on the front panel side can be corrupted due to reflections
-### Depth camera settings
-
-Navigate to the realsense-camera-casters-depth (and front-depth) UI
-
-* Set the top of the active region to 35% (so we see more of the sky)
-* Set the height of region to 30%
- * <img width="600" src="https://user-images.githubusercontent.com/978440/195204865-0fe540b2-cd0e-402b-8848-b25684a1e7c5.png">
-
 
 ### Parameter domain settings
 
