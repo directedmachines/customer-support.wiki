@@ -242,7 +242,7 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 ![Screenshot from 2023-10-03 13-35-13](https://github.com/directedmachines/customer-support/assets/38078467/ac6624a9-5d5c-4e4c-872e-518d31d7d315)
 
 
-<!-- #### Using low side lip to hold under high side
+#### Using low side lip to hold under high side
  1. Use the same plans as low side bias / centerline
  1. Change the bias to be in the order of the deck width but experimentation is needed
    1. use point cloud and plan with bias on the side of the high side posts
