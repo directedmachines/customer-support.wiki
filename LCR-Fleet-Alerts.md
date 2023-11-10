@@ -45,6 +45,8 @@ This alert is caused when current is detected but the robot is supposed to be id
 ### Motor wiring disconnect: "AUX1 disconnected (check wiring, motor brushes): R: M:119 T:0 P:0 V:0 T1:032.10C T2:032.50C VB:48.68V M+:04.97V M-:00.00V IF:0000.16A IR:0000.16A W:1500 MF:0 FS:0(0) ES:0 I:0"
 This notification is sent when there is voltage across the motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current and includes the associated motor controller ["R: 0" report string](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports#faults). This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor. Additional details here: [LCR Drivetrain Troubleshooting - wiring](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#wiring)
 
+It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#pi-troubleshooting)
+
 ### "(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection"
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
