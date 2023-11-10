@@ -175,7 +175,7 @@ If the wattSecs is not indicating a number of 700W or more of charging:
    * `"Nov  6 15:56:58 LCR24ZS0 kernel: [975268.409668] Voltage normalised (0x00000000)",`
    * `"Nov  6 15:59:47 LCR24ZS0 kernel: [975437.251767] usb 2-1: USB disconnect, device number 33",`
 * The 5V supply to the Pi is unstable. The issue seems to get worse the more USB peripherals are plugged in
-* To fix, replace the AltSCC tray with the 004679 Tray Brain
+* To fix, install the 004679 Tray Controller Board, replacing the currently installed tray board
    * If Tray Brain is not available, recommended to unplug all non essential USB peripherals (analog speakers, unneeded cams, etc)
 
 
