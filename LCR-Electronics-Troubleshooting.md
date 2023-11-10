@@ -7,6 +7,7 @@
   * [Solar Troubleshooting](#solar-troubleshooting)
   * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
   * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
+  * [Pi Troubleshooting](#pi-troubleshooting)
 
 # Overview
 
