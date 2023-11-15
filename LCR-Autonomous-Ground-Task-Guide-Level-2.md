@@ -78,16 +78,20 @@ Before any work area or exclusion area can be modified, you must select it, by c
 
 Open work areas can be any polygonal shape and size, but best practices follow this approach for an work area:
   * Draw your exclusion areas first.
+  * Draw a Parameter Domain to cover the entirety of your Work Area.  The parameter domain is more robust and will ensure fewer incidents when mowing a Work Area.  The parameter domain will also help prevents false positives are you are able to more accurately describe your obstacle avoidance policies.
+  * Always ensure your Parameter Domain extends beyond the expected work area.
   * Then break the remaining work area down into 4-sided polygons, without any angles that are too acute.
   * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
   * Polygon sides should be limited to 50m x 50m maximum, otherwise you lose too much progress when adjusting boundaries mid-mow.
   * Link the polygons like waypoints, in an order that does not send the LCR through an exclusion area while going from one to the next.
 * Bad and good example comparison:  
 ![open area polygons](https://user-images.githubusercontent.com/59752324/179086231-f6dcc530-ed4a-4e46-adfe-e8e88f3805e9.png)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/b9c86349-8fc6-4ea7-aaaa-6ad7bdd70512)
+  * The above image shows the use of a parameter domain in a rough area that will have obstacles.
 * Always closely monitor the first perimeter pass in a work area, to make sure boundaries are safe and where you want them in the real world.
 * When rough mowing open areas for the first time, the robot may stop on a false positive. If this occurs, it will say "Unsafe to move" or "IDLE". In this case, do the following:
   * Open Manual UI
-  * Disable OA
+  * Draw the parameter domain to encompass your work areas.
   * If color image loads, but you see close obstacles that you can mow down, its a false positive
   * with OA disabled in Manual, go to AGT, and resume autonomy, if you are doing Open Area mowing with obstacles disabled
   * Screenshot:
