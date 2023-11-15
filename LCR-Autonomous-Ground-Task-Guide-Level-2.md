@@ -80,6 +80,7 @@ Open work areas can be any polygonal shape and size, but best practices follow t
   * Draw your exclusion areas first.
   * Draw a Parameter Domain to cover the entirety of your Work Area.  The parameter domain is more robust and will ensure fewer incidents when mowing a Work Area.  The parameter domain will also help prevents false positives are you are able to more accurately describe your obstacle avoidance policies.
   * Always ensure your Parameter Domain extends beyond the expected work area.
+  * [Parameter Domains explained here](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-4#parameter-domains)
   * Then break the remaining work area down into 4-sided polygons, without any angles that are too acute.
   * Leave 2-3m or so gaps between these work areas and the initial exclusion/hazard areas.
   * Polygon sides should be limited to 50m x 50m maximum, otherwise you lose too much progress when adjusting boundaries mid-mow.
