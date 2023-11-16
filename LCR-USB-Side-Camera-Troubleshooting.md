@@ -162,10 +162,17 @@ Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color
 
 <img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
 
-<!-- work in progress by Kurt ## Ensure Camera Paths are set properly
-To verify camera paths, first navigate to the camera in which you are troubleshooting, in this example using the left usb color camera.  Select the gear icon in the User Interface.  In the search bar type in `/sensors/generic-cameras/usbcam-left-color`.  Then click on the stats(text) button.  This will pull up information about the camera.  Find the address for the current camera in the text file.  It should look something like: `"address":"/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0-video-index0"`
+## Ensure Camera Paths are set properly
+To verify camera paths, first navigate to the camera in which you are troubleshooting, in this example using the left usb color camera.  Select the gear icon in the User Interface.  In the search bar type in `/sensors/generic-cameras/usbcam-left-color`.  Then click on the `state(text)` button.  This will pull up information about the camera.  Find the address for the current camera in the text file.  The index we are concerned with will always be index0  It should look something like: 
 
-Then from the gear icon, search for `kernel` -->
+![image](https://github.com/directedmachines/customer-support/assets/8802194/a28d17ee-5c9b-4b4a-b310-b40346bc41bd)
+
+You can then verify that the camera is being picked up in the device list by clicking the gear icon and searching 'devices/video' and clicking `state(text)`.  You should be able to find a matching path:
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/4233dfe8-fb18-413f-920c-e86ae7e4b5c4)
+
+
+
 
 
 ### Video Completion handler error
