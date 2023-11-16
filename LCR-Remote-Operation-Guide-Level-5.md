@@ -386,10 +386,10 @@ Optimal time to mow is early morning and late afternoon when we can see the back
 
 - Split plans into pairs of inverter blocks, and further split into sub plans for north/south or east/west segments, to keep plans small,  30 400m rows max
 - The CAB end of rows, being a dead end, has WPs that terminate there and do not connect east<-> west to their neighbors.
-- At the CAB end always place a exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
+- At the CAB end always place an exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
 - At the open end of the rows put the WPs about 3m past the end of the panels and place them all in a parameter domain that does not have bias, sets max Z to 5m, max X to 3m and the minOpening to the size of the mowing deck (no less than 1400mm, ever). For 10ft deck with trimmers on end, set to 3000mm
 - Set the speed gain to 50%, so we slow down when exiting rows
-- Max Z in the primary parameter domain should be set to about 7m so you stop well before approaching CAB.   
+- Max Z in the primary parameter domain should be at least 4x the bias. For example, if bias is 1500mm, max Z should be 6000mm. The planner will reduce the z distance for the forward direction, when it approaches a WP that is a dead end so it can still get within 2m of the CAB
 
  > Settings for domain heading towards CAB(closed end of row)
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/117429f5-7105-4833-8d97-cce00f3c179f)
