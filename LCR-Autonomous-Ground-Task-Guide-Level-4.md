@@ -56,6 +56,7 @@ Example video of editing an existing plan, adding paths, exclusion areas and par
 # Best practices
 
 ##Updating Plans
+
 When updating plans, it is recommended to update on the fleet manager rather than on the robot itself.  When updating from the fleet manager, it will always update the plan appropriately since you are directly working with the files in the cloud.  If updating from the robot, the robot will send any changes from the plan it currently has to the cloud.  If the plan the robot has is mismatched it will overwrite what is up on the cloud to the robots current plan.  This can lead to erasing any changes that were made by another operator, or by yourself when operating multiple robots.
 
 Whenever working with a robot, it is always good to synchronize the plan once you select it, as the robots will not automatically update plans.  By synchronizing every time you get the robot, this will help prevent overwriting what is currently on the cloud, or other work someone else has done.
