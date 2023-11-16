@@ -372,15 +372,13 @@ Optimal time to mow is early morning and late afternoon when we can see the back
 
 ### Parameter domain settings
 
-* set X detection distance to 3500mm
-* set Z detection distance to 7500mm
+* set heading error threshold to 23 degrees, this will prevent the robot from drifting across the row
+* set X detection distance to a minimum 3600mm
+* set Z detection distance to a minimum 6000mm (when heading towards the open end of a row) or 9000mm (when heading towards CAB)
 * set bias to match distance to back side of panels, using positive bias if back side to the right, negative if to the right
 * bias should be set to half the mowing deck width + 200mm. For a 3000mm deck, use 1700mm
-* set max obstacle height mm to 1400mm
-* set minObstacleHeightMM to 750mm
-
- > Certain sites have panels mounted higher. Use 1000mm for minObstacleHeight and 1700mm for maxObstacleHeightMM
- [Video of parameter domain tuning](https://photos.app.goo.gl/mDvroBxmo4NNBnid9)
+* set max obstacle height mm to 2300mm
+* set minObstacleHeightMM to 1100mm
 
 ## Tracked solar rows with CAB
 
@@ -390,20 +388,18 @@ Optimal time to mow is early morning and late afternoon when we can see the back
 - The CAB end of rows, being a dead end, has WPs that terminate there and do not connect east<-> west to their neighbors.
 - At the CAB end always place a exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
 - At the open end of the rows put the WPs about 3m past the end of the panels and place them all in a parameter domain that does not have bias, sets max Z to 5m, max X to 3m and the minOpening to the size of the mowing deck (no less than 1400mm, ever). For 10ft deck with trimmers on end, set to 3000mm
-- set the speed gain to 50%, so we slow down when exiting rows
-- on the CAB end of the rows, place a domain over the terminal WPs, with velocity gain of 30% so we slow down approaching CAB
-- set the minObstacleHeightMM to 500mm, so we can see the low CAB lines
-- set maxDistanceZMM to 3000mm
+- Set the speed gain to 50%, so we slow down when exiting rows
+- Max Z in the primary parameter domain should be set to about 7m so you stop well before approaching CAB.   
 
- > Settings for domain on CAB end (closed end of row)
-![Screenshot 2023-06-01 at 11 20 15 AM](https://github.com/directedmachines/customer-support/assets/978440/7a9782b2-82d8-42af-b56e-58daa91d8a56)
+ > Settings for domain heading towards CAB(closed end of row)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/117429f5-7105-4833-8d97-cce00f3c179f)
+
+>Settings for domain heading towards open end of row
+![image](https://github.com/directedmachines/customer-support/assets/8802194/3ad1ba62-a302-4d86-8d5a-d5fb4affd40c)
 
  > Settings for domain on open row end, linked WPs
-![Screenshot 2023-05-22 at 12 12 51 PM](https://github.com/directedmachines/customer-support/assets/978440/04e69218-970c-4d1c-8fd2-c1b402f1f4fe)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/08fa7623-d2a0-4018-92ec-f6a38f2e2586)
 
- > Settings for large domain over rows, with CAB end shown
-
-![image](https://github.com/directedmachines/customer-support/assets/8802194/8e7256f6-8393-4fa1-89f0-4120fb48bcc1)
 
 ### Operational Instructions
 
@@ -415,13 +411,14 @@ Optimal time to mow is early morning and late afternoon when we can see the back
 - Robot should be AXLE FWD heading into row, aligned
 - Select WP at CAB end of row
 - Start AGT
-- if AGT stops short of CAB (CAB should always be visible at bottom of screen)
-      -  Switch to Manual UI
+- AGT will stop short of CAB (CAB should always be visible at bottom of screen)
       - Make sure AXLE FWD is selected, and you are seeing the CAB at all times
-      - enable AUX
       - using keyboard control and arrow keys, inch closer to CAB until its at bottom of front color view
       - select CASTERS FWD in Manual UI and verify clearance from panels on all sides
-      - switch back to AGT UI
+      - move forwards and towards the opposite side of the row
+      - switch back to AXLE FWD and approach cab on the opposite side of the row.
+      - Swap to CASTERS FWD and select the WP at the opposite end of the row.
+
 #### Heading towards open end of row (return pass)
 
  > [video of open row exit approach and AGT stop](https://photos.app.goo.gl/Rc86RCjFTvPBrcHLA)
