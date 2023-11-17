@@ -87,7 +87,7 @@ Open work areas can be any polygonal shape and size, but best practices follow t
   * Link the polygons like waypoints, in an order that does not send the LCR through an exclusion area while going from one to the next.
 * Bad and good example comparison:  
 ![open area polygons](https://user-images.githubusercontent.com/59752324/179086231-f6dcc530-ed4a-4e46-adfe-e8e88f3805e9.png)
-![image](https://github.com/directedmachines/customer-support/assets/8802194/b9c86349-8fc6-4ea7-aaaa-6ad7bdd70512)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/b19db20a-d9cc-40ad-b2ce-03a452b36075)
   * The above image shows the use of a parameter domain in a rough area that will have obstacles.
 * Always closely monitor the first perimeter pass in a work area, to make sure boundaries are safe and where you want them in the real world.
 * When rough mowing open areas for the first time, the robot may stop on a false positive. If this occurs, it will say "Unsafe to move" or "IDLE". In this case, do the following:
