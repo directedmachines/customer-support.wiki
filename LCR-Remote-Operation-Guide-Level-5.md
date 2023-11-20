@@ -191,10 +191,11 @@ The screen capture video below showcases autonomy in a fixed solar row, with sev
 
 # Plan Design
 
-Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud.
+Note that when using https://directedtmachines.com/dashboard/ui to edit your plans, you must "Synchronize" once you return to the LCR. On the robot's AGT UI select "Edit", then "Synchronize" to import the plans from the cloud. For all plan creation, ensure to follow [Plan Design: Best Practices](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3#best-practices)
 
 ## Fixed Solar Rows
 
+ 1. For all plan creation, ensure to follow [Plan Design: Best Practices](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3#best-practices)
  1. Parameter domains must cover all WPs and paths. All autonomy must happen within a domain
  1. Use a WP on row entry and row exit, which will force the robot to stop, before exit. WP can be placed on last panel before row exit
  1. Verify Task Settings are correct, implement width is accurate. For example, 84" deck should use 2100 mm for width
@@ -350,6 +351,7 @@ Waypoints when placed and outside of the row must be positioned in the center of
 
 Wide nursery rows are placed as such to give the trees room to grow. These sites will ideally be using a wide mower with trimmer extensions to do a single pass per row. We rely on GPS and compass to keep us mostly centered, with obstacle avoidance correcting direction when the implement starts intersecting with obstacles.
 
+* For all plan creation, ensure to follow [Plan Design: Best Practices](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3#best-practices)
 * remember to set the implement width correctly in task settings, or the domain minOpenSpaceMM
 * accurate placement of WPs is important
 
@@ -368,7 +370,9 @@ Wide nursery rows are placed as such to give the trees room to grow. These sites
 
 Tracked solar panels change their position as the sun moves through the sky posing a different set of challenges. In addition, the co-linear support posts are about 10m apart, at the limit of the depth sensor range, so when the panels are parallel to ground, default sensor settings do not detect any obstacles, when robot is centered and in between one set of posts.
 
-Optimal time to mow is early morning and late afternoon when we can see the back side of the panels on one side, and bias of it, given a stable depth return. Depth readings on the front panel side can be corrupted due to reflections
+Optimal time to mow is early morning and late afternoon when we can see the back side of the panels on one side, and bias of it, given a stable depth return. Depth readings on the front panel side can be corrupted due to reflections.
+
+For all plan creation, ensure to follow [Plan Design: Best Practices](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3#best-practices)
 
 ### Parameter domain settings
 
@@ -384,6 +388,7 @@ Optimal time to mow is early morning and late afternoon when we can see the back
 
 ### Plan Design
 
+- For all plan creation, ensure to follow [Plan Design: Best Practices](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-3#best-practices)
 - Split plans into pairs of inverter blocks, and further split into sub plans for north/south or east/west segments, to keep plans small,  30 400m rows max
 - The CAB end of rows, being a dead end, has WPs that terminate there and do not connect east<-> west to their neighbors.
 - At the CAB end always place an exclusion area on the other side (outside the row) of the CAB, about 2m from the CAB itself. This will allow us to get close enough using bias on panels, then stop when we detect the exclusion area
