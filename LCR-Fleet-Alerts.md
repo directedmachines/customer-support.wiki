@@ -33,7 +33,7 @@ Some false positives are possible with this alert, its general purpose is to pro
   * restart CAP runtime
 
 ### Slow Update Rate
-A slow update rate will occur when a plan has too many items in it.  This means that the topological planner is taking too long to localize. To verify the topological planner is the issue, in the logs you can search for `java.util.concurrent.CancellationException: queue limit exceeded (operationQueue for update on /navigation/topological-path-planners/default)]`
+A slow update rate will occur when a plan has too many items in it, or too long of paths.  This means that the topological planner is taking too long to localize. To verify the topological planner is the issue, in the logs you can search for `java.util.concurrent.CancellationException: queue limit exceeded (operationQueue for update on /navigation/topological-path-planners/default)]`
  * To ensure smoother planning on the robots end, try to keep total path length less than 20 total kilometers.  All paths that are used are split in 1m samples bi-directionally(i.e. a 20 meter path has 40 total samples).  Getting into Km's, the number of samples add up very quickly.
  * To alleviate the issue in larger plans, split the large plan into multiple smaller plans. 
 
