@@ -32,6 +32,11 @@ Some false positives are possible with this alert, its general purpose is to pro
   * delete file: dCentralizedSystems/cap-config/config/mgmt-self-monitoring-task-default.<ROBOT-ID>.json
   * restart CAP runtime
 
+### Slow Update Rate
+A slow update rate will occur when a plan has too many items in it.  This means that the topological planner is taking too long to localize. To verify the topological planner is the issue, in the logs you can search for `java.util.concurrent.CancellationException: queue limit exceeded (operationQueue for update on /navigation/topological-path-planners/default)]`
+ * To ensure smoother planning on the robots end, try to keep total path length less than 20 total kilometers.  All paths that are used are split in 1m samples bi-directionally(i.e. a 20 meter path has 40 total samples).  Getting into Km's, the number of samples add up very quickly.
+ * To alleviate the issue in larger plans, split the large plan into multiple smaller plans. 
+
 ## Hardware Issues
 
 ### Hardware Fault: "AUX1 HW fault: R: M:0 T:0 P:0 V:0 T1:076.70C T2:063.70C VB:52.33V M+:10.90V M-:10.55V IF:-000.68A IR:-000.49A W:1500 MF:1 FS:4719104(1544) ES:0 I:0"
