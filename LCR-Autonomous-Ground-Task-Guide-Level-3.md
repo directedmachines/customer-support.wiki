@@ -70,6 +70,8 @@ To create a waypoint path:
 
 ## Best practices
 
+> Ensure total length of all paths does not exceed 12 kilometers.  This will ensure smooth planning when navigating.
+
 > Satellite images are out of date and of low resolution so placing waypoints using them is risky
 
 > Drive the robot in manual control, creating a trace, then use that trace to place waypoints and paths
