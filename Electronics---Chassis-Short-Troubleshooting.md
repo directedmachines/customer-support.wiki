@@ -5,7 +5,7 @@
 
 # Overview
 
-This page covers diagnosis of a current short in the electronics or chassis.
+This page covers diagnosis of a short in the electronics or chassis.
 
 # Diagnosis
 - Use a multimeter to test for the voltages and continuity of the following. A manual of our multimeter can be accessed [here](https://github.com/directedmachines/customer-support/files/13506582/ms8233d.pdf)
