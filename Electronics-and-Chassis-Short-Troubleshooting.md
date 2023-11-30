@@ -9,7 +9,8 @@
 This page covers diagnosis of a short in the electronics or chassis.
 
 # Symptoms
-______________ (maybe put this in overview)
+______________ (maybe put this in overview) _________________
+There are a number of symptoms that might indicate a short.
 
 # Diagnosis
 - Use a multimeter to test for the voltages and continuity of the following. A manual of our multimeter can be accessed [here](https://github.com/directedmachines/customer-support/files/13506582/ms8233d.pdf)
@@ -51,6 +52,7 @@ ______________ (maybe put this in overview)
 
 ## Physical Diagnosis
 - If one of the above tests fail ---
+- Examine all wiring for any breaks, frays, or disconnects
 
 # Parts
 Here are the parts referred to on this page:
