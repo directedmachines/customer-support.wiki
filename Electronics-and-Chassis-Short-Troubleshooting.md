@@ -50,8 +50,12 @@ There are a number of symptoms that might indicate a short.
    - [M- on RMC](#motor-controllers---3007) to Backplane. Should not beep
 
 ## Physical Diagnosis
-- If one of the above tests fail ---
-- Examine all wiring for any breaks, frays, or disconnects
+- If one of the above tests fail, use the following steps to locate the issue
+- Carefully examine all wiring for any breaks, frays, or disconnects
+- Begin disconnecting all USB devices from the USB Hub and Pi, starting with the side cameras and axle/caster cameras
+   - After each disconnect, recheck continuity to see if the issue has been resolved
+   - Use this method to narrow down if a USB device is causing the short
+- Disconnect both antenna SMA connectors from the modem and test continuity
 
 # Parts
 Here are the parts referred to on this page:
