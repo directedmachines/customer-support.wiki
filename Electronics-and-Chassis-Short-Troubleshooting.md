@@ -38,7 +38,6 @@ There are a number of symptoms that might indicate a short.
 - Check continuity between:
    - [Large copper GND busbar](#busbars---2770) and [large copper 48V busbar](#busbars---2770). Should not beep
    - [Large copper GND busbar](#busbars---2770) and GND post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should beep (unless [isolated 48V -> 12V converter](https://github.com/directedmachines/customer-support/assets/38078467/f72076cd-beef-42c7-9516-63da1150dc6d) is used)
-
    - [Large copper GND busbar](#busbars---2770) to 12V post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should not beep
    - [Large copper GND busbar](#busbars---2770) to backplane. Should not beep.
    - The GND post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679) to 12V post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should not beep
@@ -56,7 +55,7 @@ There are a number of symptoms that might indicate a short.
 
 # Parts
 Here are the parts referred to on this page:
-## AltSCC (on old LCRs) - 3988
+## AltSCC (on old LCRs) - 003988
 - AltSCC refers to the entire board (green) with:
    - GND Post (black)
    - 12V Post (red)
@@ -66,7 +65,7 @@ Here are the parts referred to on this page:
 
 
 
-## Tray Brain (on new LCRs) - 4679
+## Tray Brain (on new LCRs) - 004679
 - Tray Brain refers to the entire board (green) with:
    - GND Post (black)
    - 12V Post (red)
@@ -74,13 +73,13 @@ Here are the parts referred to on this page:
 ![Screenshot from 2023-11-29 16-24-57 (1)](https://github.com/directedmachines/customer-support/assets/38078467/5292875a-2955-4128-a978-139278bdd75d)
 
 
-## Motor Controllers - 3007
+## Motor Controllers - 003007
 - AUXMC (left), LMC (middle), RMC (right) with:
    - M+ (red), M- (black)
 
 ![Screenshot from 2023-11-29 16-36-10](https://github.com/directedmachines/customer-support/assets/38078467/c2555db6-c012-4696-89ee-dea79c21fb2c)
 
-## Busbars - 2770
+## Busbars - 002770
 - GND Busbar (left) and 48V Busbar (right)
 
 ![Screenshot from 2023-11-29 16-41-03](https://github.com/directedmachines/customer-support/assets/38078467/e6120573-097a-4edd-b02a-64a44626d8d8)
