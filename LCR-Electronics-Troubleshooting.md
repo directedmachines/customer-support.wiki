@@ -8,6 +8,7 @@
   * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
   * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
   * [Pi Troubleshooting](#pi-troubleshooting)
+  * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
 
 # Overview
 
@@ -179,4 +180,6 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 * To fix, install the 004679 Tray Controller Board, replacing the currently installed tray board
    * If Tray Brain is not available, recommended to unplug all non essential USB peripherals (analog speakers, unneeded cams, etc)
 
+# Continuity and Shorts Troubleshooting
+Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics---Chassis-Short-Troubleshooting)
 
