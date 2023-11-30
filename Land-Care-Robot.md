@@ -47,4 +47,5 @@ Please contact support@directedmachines.com for any questions.
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
 * [Electronics / Wiring/ Connectivity](LCR-Electronics-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
+* [Electronics / Chasis Short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 * [Mower Deck](LCR-48in-electric-mowing-deck-guide)
