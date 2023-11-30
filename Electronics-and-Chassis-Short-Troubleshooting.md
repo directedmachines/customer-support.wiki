@@ -36,7 +36,7 @@ There are a number of symptoms that might indicate a short.
    - Ensure the red lead is connected to the right hole labeled "VΩHzLive"
    - The buzzer will sound if the resistance of a circuit under test is less than 100Ω
 - Check continuity between:
-   - [Large copper GND busbar](#busbars---2770) and large copper 48V busbar. Should not beep
+   - [Large copper GND busbar](#busbars---2770) and [large copper 48V busbar](#busbars---2770). Should not beep
    - [Large copper GND busbar](#busbars---2770) and GND post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should beep (unless [isolated 48V -> 12V converter](https://github.com/directedmachines/customer-support/assets/38078467/f72076cd-beef-42c7-9516-63da1150dc6d) is used)
 
    - [Large copper GND busbar](#busbars---2770) to 12V post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should not beep
