@@ -1,11 +1,15 @@
 # Table of Contents
   * [Overview](#overview)
+  * [Symptoms](#symptoms)
   * [Diagnosis](#diagnosis)
   * [Parts](#parts)
 
 # Overview
 
 This page covers diagnosis of a short in the electronics or chassis.
+
+# Symptoms
+______________
 
 # Diagnosis
 - Use a multimeter to test for the voltages and continuity of the following. A manual of our multimeter can be accessed [here](https://github.com/directedmachines/customer-support/files/13506582/ms8233d.pdf)
@@ -17,7 +21,7 @@ This page covers diagnosis of a short in the electronics or chassis.
    - Ensure the black lead is connected to "COM"
    - Ensure the red lead is connected to the right hole labeled "VΩHzLive"
 - Measure the voltage between:
-   - Large copper GND busbar and large copper 48V busbar. Should read ~50-57V
+   - [Large copper GND busbar](#busbars) and large copper 48V busbar. Should read ~50-57V
    - Large copper GND busbar and GND post on AltSCC/Tray Brain. Should read ~0V
    - Large copper GND busbar and 12V post on AltSCC/Tray Brain. Should read ~12V
    - Large copper GND busbar and VBUS post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if AltSCC installed). Should read ~5V
