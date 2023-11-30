@@ -181,5 +181,5 @@ If the wattSecs is not indicating a number of 700W or more of charging:
    * If Tray Brain is not available, recommended to unplug all non essential USB peripherals (analog speakers, unneeded cams, etc)
 
 # Continuity and Shorts Troubleshooting
-Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics---Chassis-Short-Troubleshooting)
+Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
