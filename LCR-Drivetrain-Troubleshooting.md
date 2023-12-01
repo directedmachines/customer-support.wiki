@@ -197,9 +197,9 @@ Check the following wiring points
  * Perform a continuity test with a multimeter to make sure each motor lead all the way to motor controller MOT+ and MOT- is connected. This might require two people to do safely
  * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
 
-### Chassis or Electronics Short
+### Electronics and Chassis Short
 May be indicated by the following alert:
 - `LEFT_MOTOR: device address opened previously but no longer exists, check for USB disconnects or chassis shorts`
 
-Follow the [Chassis and Electronics Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
