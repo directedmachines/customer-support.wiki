@@ -361,6 +361,9 @@ Execute the command below, then wait 2 minutes before attempting connection of V
 $ sudo reboot now
 ```
 
+## Electronics and Chassis Short
+Sometimes causes the cameras to fail to enumerate. Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting/_edit)
+
 ## Point Cloud Not Showing Structure When Bias Enable
 
 * After going through the preflight check list and not seeing structures on the right like shown in the picture below. 
@@ -378,5 +381,3 @@ $ sudo reboot now
     *The correct configuration for the realsense camera is the "region left" is 0.02 and the "region width" is 
       0.98. The top and height values are automatic. 
 
-## Electronics and Chassis Short
-Sometimes causes the cameras to fail to enumerate. Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting/_edit)
