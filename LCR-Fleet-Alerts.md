@@ -61,6 +61,9 @@ This email is sent when the robot stops receiving the "R: 0" report strings from
 ### "Restarting (100.000000) capture process for left, counter now: 2626, last sample at 0, process live: true"
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
+### "Capture process returned nonzero exit code (<EXIT_CODE>)"
+This happens when a camera stops reporting. Check for corrosion in camera, check for short to chassis. See camera troubleshooting wiki for more details.
+
 ## Autonomous Ground Task (AGT)
 ### "Plan version change, now at version <VERSION_NUMBER>"
 Each time an AGT plan is changed the updated plan in .json format is emailed along with a version number. This can be used to restore lost plans. 
