@@ -9,8 +9,18 @@
 This page covers diagnosis of a short in the electronics or chassis.
 
 # Symptoms
-______________ (maybe put this in overview) _________________
-There are a number of symptoms that might indicate a short.
+There are a number of symptoms that might indicate a short:
+- A failure of a USB port on the USB hub or Pi:
+   - Could indicate a short burning out the USB port
+- A motor controller device disappearing, as indicated in the [Drivetrain Wiki](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#softwarefirmware), or by the following alert:
+   - `LEFT_MOTOR: device address opened previously but no longer exists, check for USB disconnects or chassis shorts`
+- USB cameras not enumerating, as indicated in the [USB Side Cam Wiki](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#damaged-camera-corroded-electronics), the [Realsense Camera Wiki](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#cameras-are-not-enumerating), or by the following alert:
+   - `usbcam-left-color: Capture process returned nonzero exit code: (3.000000) Error initializing the camera stream`
+- A sudden reboot, as indicated in the Kernel log as:
+   - `\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000`  
+`Nov 30 09:27:46 LCR24ZS0-698843510034ccf56 systemd-modules-load[141]: Inserted module 'i2c_dev'",`
+
+
 
 # Diagnosis
 - Use a multimeter to test for the voltages and continuity of the following. A manual of our multimeter can be accessed [here](https://github.com/directedmachines/customer-support/files/13506582/ms8233d.pdf)
