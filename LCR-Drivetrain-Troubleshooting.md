@@ -12,6 +12,7 @@
   * [Electrical](#electrical)
   * [Software/Firmware](#softwarefirmware)
   * [Wiring](#wiring)
+  * [Electronics and Chassis Short](#electronics-and-chassis-short)
 
 # Safety
 Whenever working on the Reductions, always start by **Engaging the Estop**, and **Turn Off the Motor Power Switch** (Large Yellow Switch on side of LCR frame)
