@@ -170,7 +170,7 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 * If circuit trips need to check the max current setting (Setting #28). It depends what the circuit breaker is rated for, (MaxBreakerCurrent*120V)/58V = Current Setting. 20A is good if we're limiting it to 10A from the outlet. 30A is better if the outlet can handle 15A.
 
 # Pi Troubleshooting
-## Pi Under-voltage 
+## Pi Under-Voltage 
 * Can manifest with "Drive MC sample late", "AUX MC sample late", "MC Disconnected", or "E-Stop engaged" alerts
 * Check kernal log for:
    * `"Nov  6 15:56:54 LCR24ZS0 kernel: [975264.239616] Under-voltage detected! (0x00050005)",`
@@ -179,6 +179,10 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 * The 5V supply to the Pi is unstable. The issue seems to get worse the more USB peripherals are plugged in
 * To fix, install the 004679 Tray Controller Board, replacing the currently installed tray board
    * If Tray Brain is not available, recommended to unplug all non essential USB peripherals (analog speakers, unneeded cams, etc)
+
+## Pi to Tray Brain USB Failure
+- Can manifest with similar symptoms to the Pi under-voltage symptoms listed above, or continuity symptoms listen in the [Continuity and Shorts Troubleshooting wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+- Diagnose by wiggling the USB C to USB C cable connecting the Pi to the tray brain. If this causes Pi LEDs to flicker or shutoff, the USB cable needs to be replaced.
 
 # Continuity and Shorts Troubleshooting
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
