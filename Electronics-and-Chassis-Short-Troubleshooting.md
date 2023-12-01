@@ -16,6 +16,9 @@ There are a number of symptoms that might indicate a short:
    - `LEFT_MOTOR: device address opened previously but no longer exists, check for USB disconnects or chassis shorts`
 - USB cameras not enumerating, as indicated in the [USB Side Cam Wiki](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#damaged-camera-corroded-electronics), the [Realsense Camera Wiki](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting#cameras-are-not-enumerating), or by the following alert:
    - `usbcam-left-color: Capture process returned nonzero exit code: (3.000000) Error initializing the camera stream`
+- USB devices continuously responding/not responding, as indicated in the kernel log as:
+   - `LCR24ZS0-6916625187c4bd849 kernel: [90918.848556] usb 1-1.4.2.3.3: new full-speed USB device number 99 using xhci_hcd`     
+     `LCR24ZS0-6916625187c4bd849 kernel: [90918.848807] usb 1-1.4.2.3.3: Device not responding to setup address.`
 - A sudden reboot, as indicated in the Kernel log as:
    - `\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000`  
 `Nov 30 09:27:46 LCR24ZS0-698843510034ccf56 systemd-modules-load[141]: Inserted module 'i2c_dev'",`
