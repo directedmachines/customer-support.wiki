@@ -9,6 +9,7 @@
   * [Camera Recovery](#camera-recovery)
   * [Cable unplug/plug](#cable-unplugplug)
   * [Reboot](#reboot)
+  * [Electronics and Chassis Short](#electronics-and-chassis-short)
   * [Point Cloud Not Showing Structure When Bias Enable](#point-cloud-not-showing-structure-when-bias-enable)
 
 # Overview
