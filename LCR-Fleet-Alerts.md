@@ -62,7 +62,10 @@ This email is sent when the robot stops receiving the "R: 0" report strings from
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
 ### "Capture process returned nonzero exit code (<EXIT_CODE>)"
-This happens when a camera stops reporting. Check for corrosion in camera, check for short to chassis. See camera troubleshooting wiki for more details.
+Alert describes a camera-capture issue, could be cause by an unplugged camera, corrosion, or a short to chassis.
+See:  
+[LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)  
+[LCR USB Side Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting)
 
 ## Autonomous Ground Task (AGT)
 ### "Plan version change, now at version <VERSION_NUMBER>"
