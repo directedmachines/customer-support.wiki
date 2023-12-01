@@ -334,6 +334,12 @@ $dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
+### Electronics and Chassis Short
+May be indicated by the following alert:
+- `usbcam-left-color: Capture process returned nonzero exit code: (3.000000) Error initializing the camera stream`
+
+Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+
 ## Reboot
 
 A OS reboot can sometimes resolve kernel driver issues and camera FW.
