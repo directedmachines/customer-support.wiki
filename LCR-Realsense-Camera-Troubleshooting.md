@@ -217,9 +217,6 @@ $ dmesg
 
 Camera must be unplugged and replaced. Camera case should be opened and electronics inspected for corrosion
 
-### Electronics and Chassis Short
-Sometimes causes the cameras to fail to enumerate. Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting/_edit)
-
 ## "Another user is active" Stuck in Manual UI
 
 A mis behaving camera can cause the entire runtime to issue faults and prevent motion. A common sign is that other USB peripherals will stop working.
@@ -381,4 +378,5 @@ $ sudo reboot now
     *The correct configuration for the realsense camera is the "region left" is 0.02 and the "region width" is 
       0.98. The top and height values are automatic. 
 
-
+## Electronics and Chassis Short
+Sometimes causes the cameras to fail to enumerate. Follow the [Electronics and Chassis Short Troubleshooting Wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting/_edit)
