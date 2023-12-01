@@ -4,6 +4,7 @@
   * [Root Causes](#root-causes)
   * [SSH](#ssh)
   * [Inspect Camera UI](#inspect-camera-ui)
+  * [Electronics and Chassis Short](#electronics-and-chassis-short)
   * [Reboot](#reboot)
 
 # Overview
