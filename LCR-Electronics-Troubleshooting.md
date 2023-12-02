@@ -179,6 +179,7 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 * The 5V supply to the Pi is unstable. The issue seems to get worse the more USB peripherals are plugged in
 * To fix, install the 004679 Tray Controller Board, replacing the currently installed tray board
    * If Tray Brain is not available, recommended to unplug all non essential USB peripherals (analog speakers, unneeded cams, etc)
+   * If Tray Brain is already installed, try following the Pi to Tray Brain USB Failure guide below.
 
 ## Pi to Tray Brain USB Failure
 - Can manifest with similar symptoms to the Pi under-voltage symptoms listed above, or continuity symptoms listen in the [Continuity and Shorts Troubleshooting wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
