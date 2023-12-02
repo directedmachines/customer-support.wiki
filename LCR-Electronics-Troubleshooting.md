@@ -182,7 +182,9 @@ If the wattSecs is not indicating a number of 700W or more of charging:
    * If Tray Brain is already installed, try following the Pi to Tray Brain USB Failure guide below.
 
 ## Pi to Tray Brain USB Failure
-- Can manifest with similar symptoms to the Pi under-voltage symptoms listed above, or continuity symptoms listen in the [Continuity and Shorts Troubleshooting wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+- Can manifest with similar symptoms to the Pi under-voltage symptoms listed above, or continuity symptoms listen in the [Continuity and Shorts Troubleshooting wiki](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) including the following:
+   - Under-voltage alerts in the Kernel log
+   - A sudden Pi reboot or restart
 - Diagnose by wiggling the USB C to USB C cable connecting the Pi to the tray brain. If this causes Pi LEDs to flicker or shutoff, the USB cable needs to be replaced.
 
 # Continuity and Shorts Troubleshooting
