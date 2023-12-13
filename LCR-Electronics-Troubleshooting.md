@@ -71,6 +71,8 @@ If the robot has solid connectivity when stationary, but connection is lost when
  * check the power leads into the modem power connector. Make sure everything is secure and tight from modem to 12V bus bar
  * check the SMA connectors (gold connectors on modem) connecting antennas to modem
 
+If the robot is in an area with poor connectivity and is often losing connection, follow the [Poor Connectivity Area](#poor-connectivity-area) guide below
+
 #### No LTE Connection: Fixes
 * Ensure the antennas are intact and properly connected to the modem, the ethernet cable connects the modem to the pi, and the modem is powered and status lights are green. 
 * Unplug and replug the ethernet cable to the pi, SSH into the robot
@@ -87,6 +89,28 @@ Before taking any further actions contact a software team member on slack and as
 
 * Power cycle the modem (unplug and replug power cable) and wait 5 minutes for it to boot back up.
 * Could be related to bad USB peripherals.
+
+#### Poor Connectivity Area
+
+If the robot is operating in an area with poor connectivity, it might fully lose connection with the fleet and require a modem reboot to bring it back online.
+
+Rather than rebooting the modem in person, the modem can be scheduled to reboot daily by following these steps:
+- Connect to the modem wifi and login to https://192.168.8.1/cgi-bin/MANGA/support.cgi
+- Select the time interval for the reboot to occur
+
+![image](https://github.com/directedmachines/customer-support/assets/38078467/f0c4794c-a01b-4b3a-a39f-e7b05678752f)
+- To confirm the reboot is scheduled, return to the modem dashboard page. There should be a reboot scheduled notice at the bottom of the page
+
+![image](https://github.com/directedmachines/customer-support/assets/38078467/53b91620-e186-4579-805c-1c1a87aeba1d)
+
+### Rebooting vs Resetting
+
+A full modem reboot can take upwards of 10 minutes to complete. If only a reset is necessary, it can be done by following these steps:
+- Connect to the modem wifi and access the dashboard
+- Go to the cell connection details page, and click the question mark in the top right to find the option to reset
+
+![image](https://github.com/directedmachines/customer-support/assets/38078467/aeb9c002-78f7-4ef2-9a22-9e47167f1196)
+
 
 # Speakers
 
