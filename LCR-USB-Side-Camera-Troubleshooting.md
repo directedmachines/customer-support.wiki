@@ -164,17 +164,30 @@ Example UI URL: `http://ipaddress:8000/sensors/generic-cameras/usbcam-left-color
 <img src="https://user-images.githubusercontent.com/978440/199298161-a526beae-3352-42f3-b34c-d368635f5379.png" width=300>
 
 ## Ensure Camera Paths are set properly
-To verify camera paths, first navigate to the camera in which you are troubleshooting, in this example using the left usb color camera.  Select the gear icon in the User Interface.  In the search bar type in `/sensors/generic-cameras/usbcam-left-color`.  Then click on the `state(text)` button.  This will pull up information about the camera.  Find the address for the current camera in the text file.  The index we are concerned with will always be index0  It should look something like: 
+To verify camera paths, first navigate to the camera in which you are troubleshooting, in this example using the left usb color camera.  Select the gear icon in the User Interface.  In the search bar type in `/sensors/generic-cameras/usbcam-left-color`.  Then click on the `state(text)` button.  This will pull up information about the camera.  Find the address for the current camera in the text file.  The address displayed here is what the system is expecting the address to be.
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/a28d17ee-5c9b-4b4a-b310-b40346bc41bd)
 
-You can then verify that the camera is being picked up in the device list by clicking the gear icon and searching 'devices/video' and clicking `state(text)`.  You should be able to find a matching path:
+You can then verify that the camera is being picked up in the device list by clicking the gear icon and searching 'devices/video' and clicking `state(text)`.  The addresses listed here give information for devices that are currently plugged in.  You should be able to find a matching path:
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/4233dfe8-fb18-413f-920c-e86ae7e4b5c4)
 
+If a matching file path is not found between the `devices/video` file and the expected path in the device's information file, then one of two things can be done.
+
+The first option is to remove the host specific file, and perform a runtime restart to reset the expected path to its default.  To do this, navigate to the specific camera, i.e. `/sensors/generic-cameras/usbcam-left-color` and click on the `state` button (UI page shown below). At the top of the page, click the button `RESTORE_DEFAULTS` then in the bottom left click `PATCH`.  Perform a runtime restart and recheck expected camera path and detected camera paths.
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/c5446b54-befb-4541-a288-f254ca710139)
 
 
+If removing the host specific file did not work, adjust the port in which the device is plugged in.  Refresh the devices page and see where the device is now plugged into.  If this does not work, you can manually update the expected file path under the specific device.  To do this you will need to SSH into the robot.  Once SSH'd in, enter the following navigation:
+`cd dCentralizedSystems/cap-config/config`
 
+Once there enter `ls` to see all files.  You should see something like this:
+![image](https://github.com/directedmachines/customer-support/assets/8802194/c4d5d54a-ab8b-4748-9db0-3b1da90e4d19)
+
+The files with ".LCR24ZS0-*****" are the host specific files.  These are the files we will want to change, ensure you are updating the correct file though.  If you are having issues with the left usb camera, ensure to update the left usb camera file.  While SSH'd you can use Nano or any other terminal text editor.  Navigate to the address line, and update it to the populated address from your `devices/video` list.
+
+Once path is manually updated, perform a runtime restart on the robot.  Then retrace the above steps to see if the path updated correctly.
 
 ### Video Completion handler error
 
