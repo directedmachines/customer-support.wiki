@@ -1,5 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
+  * [USB Port Topology](#usb-port-topology)
   * [Connectivity](#connectivity)
   * [Speakers](#speakers)
   * [Charging State](#charging-state)
@@ -13,6 +14,43 @@
 # Overview
 
 This page covers diagnosis of low current electrical and electronics components.
+
+# USB Port Topology
+## Pi
+![Pi 4 USB Topology](https://github.com/directedmachines/customer-support/assets/8184416/257e0507-f168-4627-a4e1-f3411d5071e1)
+| Location | USB Path Segment | Full Path | 
+|-|-|-|
+Pi Top Left | `1.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.3:1.0`
+Pi Bottom Left | `1.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4:1.0`
+Pi Top Right | `1.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.1:1.0`
+Pi Bottom Right | `1.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.2:1.0`
+
+## Pluggable 60W USB Hub
+![Pluggable 60W Hub Topology](https://github.com/directedmachines/customer-support/assets/8184416/312b88b0-201e-4ea5-b000-ffe67cfa0b50)
+
+### Hub 1
+Assumes Hub 1 plugged into Pi Bottom Left (`1.4`)
+| Location | USB Path Segment | Full Path | 
+|-|-|-|
+Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.3:1.0`
+Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0`
+Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.1:1.0`
+Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.4:1.0`
+Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2:1.0`
+Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.1:1.0`
+Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0`
+
+### Hub 2
+This assumes Hub 2 is plugged into Port 5 of Hub 1 (`1.4.2`)
+| Location | USB Path Segment | Full Path | 
+|-|-|-|
+Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0`
+Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.2:1.0`
+Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.1:1.0`
+Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.4:1.0`
+Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.2:1.0`
+Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.1:1.0`
+Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.4:1.0`
 
 # Connectivity
 ## Connectivity Overview
