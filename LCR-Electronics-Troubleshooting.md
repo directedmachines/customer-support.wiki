@@ -16,6 +16,9 @@
 This page covers diagnosis of low current electrical and electronics components.
 
 # USB Port Topology
+The USB topology is like a tree, and the ports further down the branches have longer addresses based on where the earlier hubs are plugged in. 
+![USB Topology Tree](https://github.com/directedmachines/customer-support/assets/8184416/77a4b695-1939-491d-af41-9cd18d30ca1b)
+
 ## Pi
 ![Pi 4 USB Topology](https://github.com/directedmachines/customer-support/assets/8184416/257e0507-f168-4627-a4e1-f3411d5071e1)
 | Location | USB Path Segment | Full Path | 
