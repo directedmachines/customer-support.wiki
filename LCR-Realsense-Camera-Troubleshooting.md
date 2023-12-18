@@ -87,7 +87,7 @@ The realsense cameras use stero visuals in order to create the depth image.  Whe
 ## Image frozen or missing
 
 ### Camera not enumerated
-##Manual UI
+## Manual UI
 ## Cameras are not enumerating
 ### Restore Defaults
  * Open the settings (click the cogwheel)
@@ -103,7 +103,7 @@ The realsense cameras use stero visuals in order to create the depth image.  Whe
  * Once restarted, use the same search query as above, and click on the white button. (i.e. `sensors/realsense-cameras/casters-color`)
  * Click `Enable`
 
-##SSH
+## SSH
 * issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 12 devices, 6 per realsense camera. Note: you may see additional devices if side USB cameras are installed (usually 2x per camera). 
 
 #### Missing Camera Device List
