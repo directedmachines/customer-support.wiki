@@ -32,6 +32,20 @@ Troubleshooting may require a connection to the robot operating system through S
 
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
 
+# GPS Sensor
+![Screenshot from 2023-12-26 11-02-10](https://github.com/directedmachines/customer-support/assets/8184416/ebfcfa9d-508f-4e7a-9c14-beb3e1b43fad)
+- The GPS accuracy is shown in mm under the "GPS" header in the top-right corner of the screen in the manual and AGT UIs. If the color is grey, there is no RTK lock, if the color is yellow, it is in RTK float, if green it is RTK Fix. 
+- To save data the GPS corrections are not applied when idle, when transistioning from idle to active (e.g., connecting to an LCR after a long period of inactivity), please allow a couple minutes for the GPS to lock into the fix. 
+- If the GPS never reaches float/fix, check the following
+   - Ensure the `sensors/ntrip-corrections` service is enabled and has valid entries for `gatewayReference`, `username`, and `key`.
+   - Ensure the robot is active by going to the manual UI or AGT screens
+   - Check the `sensors/ublox-gps-serial/default/stats` and ensure the `gpsRtcm3Rx` value is incrementing (increments each time we receive a correction from the NTRIP service)
+   - If the corrections are streaming properly and the GPS chip is still not achieving fix, it can be reset using the following steps:
+      - SSH into the robot and stop the runtime: `sudo systemctl start dcentralizedcaphost.service`
+      - Run the script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P/updateFirmwareZEDF9P.sh` and ensure it exists successfully
+      - Restart the runtime: `sudo systemctl start dcentralizedcaphost.service`
+      - Connect to the LCR and confirm the GPS is achieving float/fix.
+
 # Inertial Measurement Unit
 ## Pico Brain
 The Pico Brain (#004216) consists of a [Rasperry Pi Pico micro controller](https://www.adafruit.com/product/5056) + an [Adafruit TDK InvenSense ICM-20948 9-DoF IMU](https://www.adafruit.com/product/4554).
