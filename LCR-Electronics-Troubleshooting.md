@@ -99,6 +99,12 @@ You can connect to the wifi network but the UI does no show up when you try any 
 * When connecting to the wifi network it may warn for you to "use this network as is" if you don't select this you won't have access to the UI. Forget the network and reconnect. 
 
 ## Cellular Internet
+
+### Pepwave MAX BR1 Modem Resources
+
+* [HTTP API (through SSH + curl)](https://download.peplink.com/resources/Peplink-Router-API-Documentation-for-Firmware-8.2.1.pdf)
+* [SMS Control Commands](https://download.peplink.com/resources/SMS+Control+Command+Reference.pdf)
+
 ### AGT UI / Satellite maps will not load
 
 If the modem is not connected to a cell network:
