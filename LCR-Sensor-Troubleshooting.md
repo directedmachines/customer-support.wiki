@@ -2,6 +2,7 @@
   * [Overview](#overview)
   * [SSH Access](#ssh-access)
   * [Realsense Cameras](#realsense-cameras)
+  * [GPS Sensor](#gps-sensor)
   * [Inertial Measurement Unit](#inertial-measurement-unit)
 
 # Overview
