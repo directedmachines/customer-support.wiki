@@ -35,17 +35,23 @@ Please contact support@directedmachines.com for any questions.
 # Troubleshooting
 * [LCR Self Repair Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Self-Repair-Guide)
 * [General](LCR-Troubleshooting)
-* Warnings and Alerts
-  * [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
-  * [Autonomous Ground Task (AGT) Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
-  * [Fleet Email Alerts](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts)
-* [Autonomous Ground Task (AGT)](LCR-AGT-Troubleshooting)
+
+#### Warnings and Alerts
+* [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
+* [Autonomous Ground Task (AGT) Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
+* [Fleet Email Alerts](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts)
+#### Robot Control 
 * [Manual Control](LCR-Manual-Control-Troubleshooting)
-* [Drive Train](Lcr-Drivetrain-Troubleshooting)
+* [Autonomous Ground Task (AGT)](LCR-AGT-Troubleshooting)
+
+#### Electronics
+* [Electronics / Wiring/ Connectivity](LCR-Electronics-Troubleshooting)
 * [Sensors](LCR-Sensor-Troubleshooting)
   * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
-* [Electronics / Wiring/ Connectivity](LCR-Electronics-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
 * [Electronics / Chasis Short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+
+#### Mechanical
+* [Drive Train](Lcr-Drivetrain-Troubleshooting)
 * [Mower Deck](LCR-48in-electric-mowing-deck-guide)
