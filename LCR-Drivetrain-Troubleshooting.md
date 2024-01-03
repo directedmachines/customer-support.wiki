@@ -10,9 +10,8 @@
   * [Motor Terminal Repair](#motor-terminal-repair)
   * [Motor Replacement](#motor-replacement)
   * [Electrical](#electrical)
-  * [Software/Firmware](#softwarefirmware)
-  * [Wiring](#wiring)
-  * [Electronics and Chassis Short](#electronics-and-chassis-short)
+    * [Disconnected Motor](#disconnected-motor)
+    * [300A MC Troubleshooting](#300a-mc-troubleshooting)
 
 # Safety
 Whenever working on the Reductions, always start by **Engaging the Estop**, and **Turn Off the Motor Power Switch** (Large Yellow Switch on side of LCR frame)
@@ -141,4 +140,4 @@ Check the following wiring points:
 * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
 
 ### 300A MC Troubleshooting
-See [Troubleshooting: 300 Amp Motor Controllers] (https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#300-amp-motor-controllers) for detailed 300A MC debugging. 
+See [Troubleshooting: 300 Amp Motor Controllers](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#300-amp-motor-controllers) for detailed 300A MC debugging. 
