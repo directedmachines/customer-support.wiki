@@ -185,6 +185,29 @@ If it is an issue with the motor controller you can add `"options":["CONSOLE_LOG
 
 ## Wiring
 
+### DM (A) MC AUX Dongle
+![screenshot_from_2024-01-02_11-35-49](https://github.com/directedmachines/customer-support/assets/8184416/a489bdcb-fcd2-40ff-850d-923d406c92fc)
+
+- A DM (A) MC AUX Dongle (P/N 004500) is installed on AUX MCs to allow CAP to differentiate them from the L/R MCs.
+- This is a safety measure to prevent USB cables from being wired improperly
+  - Prevents sending high power to a L/R drivetrain motor when trying to power the AUX mower motor
+- Legacy robots without the dongle still function, but the AUX MC will display "E" on the LED display
+
+### 300A MC LED Displays
+The 300A motor controllers have 7-segment LED displays that provide information about the MC state. The display depends on whether a DM (A) MC AUX Dongle is installed, and which Hub USB port the MC is connected to.
+
+<img src='https://github.com/directedmachines/customer-support/assets/8184416/2d40c596-56e2-4b36-a422-da5dbf677f79' width = 500>
+
+#### With Dongle
+- A dongle should only be installed on the AUX MC (see previous section)
+- If a dongle is installed, the MC will display "A" using it's internal firmware even when there is no communication with our CAP software on the Pi.
+- When CAP software connects, if it expects it to be a L/R MC it will display an "E". This is a hard error and the MC will not be functional. 
+
+#### Without Dongle
+- If no dongle, the MCs do not display anything until they communicate with the Pi and then the software tells it what letter to display.
+   - If pi software expects it to be a L/R MC it will display an "L/P" (P represents R for "right")
+   - If pi software expects it to be an AUX MC it will display an "E" since it is an AUX MC and there is no dongle. This is a soft error and the MC will still be functional to support legacy robots without dongles.
+
 ### Motor controller not plugged in to correct USB port
 If the motor controller is not found in CAP, it may be plugged into the incorrect port. SSH into the robot and list the ports using `ls -al /dev/serial/by-id` and compare with the "portName" or "altPortName" in the motor controller .json files. 
 * L/R Motors: `actuators-dcentralized-motor-controllers-default.json`
