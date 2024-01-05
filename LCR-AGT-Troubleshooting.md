@@ -287,10 +287,15 @@ Steps:
  * download the json of the plan you like (remove the /ui suffix and open a browser tab:
 http://directedmachines.com/navigation/graphs/remote/mbb-marg5-puppet-time:SITEORCH-XXXXXXXX)
 * click on the tab with raw JSON and "Download" as a JSON file
+* edit the JSON file in a text editor and modify the "documentSelfLink" field value to match exactly the plan
+name you are using as the target:
+    * Original: `"documentSelfLink": "/navigation/graphs/remote/bad-name-inv2202-oa:SITESOLR-xxxxxxxxx"`
+    * Edited value: `"documentSelfLink": "/navigation/graphs/remote/better-name-inv2202-oa:SITESOLR-xxxxxxxxx"`
+* save the JSON file contents
 * use the fleet plan UI to load the plan (an empty plan for example) you want to update with new contents
 * Click on the "Telemetry" button to show the telemetry time range dialog
 * Drag and drop the JSON file from your file explorer, anywhere in that dialog
-* page will reload with new plan contents. Plan name remains the same as the plan you are updating
+* page will reload with new plan contents. Plan name remains the same as the plan you are using as the target (currently loaded on UI when you drag and dropped the JSON file)
 
  > Telemetry dialog where you drag and drop the JSON file
 
@@ -318,10 +323,6 @@ When a plan gets overwritten by a new version, on occasion, UNDO might not work.
  * Download the contents of the page by right clicking somewhere on that tab contents and selecting Download file. It will download a file
  * In the original tab, with the plan UI loaded, drag and drop the JSON file into the Map Update dialog (click on map to show the dialog, while in "frozen" mode"
  * plan contents are now updated to those of the JSON file
-
-
-
-
 
 ## Plan Deletion Recovery
 
