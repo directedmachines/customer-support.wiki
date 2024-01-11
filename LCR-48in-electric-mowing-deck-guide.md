@@ -305,6 +305,9 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
    1. Troubleshooting:
+      1. If remote, attempt to run the motor in reverse to dislodge possible clogged grass
+         1. In the Manual UI, turn AUX power to -50% and enable AUX. Move robot forward about 10 meters
+         1. Return to autonomous control and check if AUX amps have returned to normal. If not, continue the troubleshooting below
       1. Use hands + gloves to move the belt, making sure the deck can freely rotate all spindles
          1. Check under side of spindles and blade hubs for clogged grass
          1. Adjust spring tension if the belt is hard to move
@@ -318,3 +321,6 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
    1. Troubleshooting:
       1. MC gate driver is not turning on, so there is zero PWM output
       1. MC is likely damaged. Check for corrosion, post images of MC
+
+
+##
