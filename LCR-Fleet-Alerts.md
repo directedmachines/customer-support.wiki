@@ -54,6 +54,8 @@ This notification is sent when there is voltage across the motor controller (AUX
 
 It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#pi-troubleshooting)
 
+For an AXLE_AUX_MOTOR disconnect, review the [Indication of a Disconnect Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#indication-of-a-disconnected-motor-not-mc)
+
 ### "(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection"
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
