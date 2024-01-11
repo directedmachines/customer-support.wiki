@@ -322,7 +322,6 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. If deck is clear mechanically, check for a failed motor or a motor + / - cable shorting to the frame
          1. Check AUX cables and motor leads for any damage
             - ![Screenshot from 2024-01-11 14-17-30](https://github.com/directedmachines/customer-support/assets/38078467/685f656a-8a35-40e0-babc-6218c06a5b2d)
-
          1. Check for continuity between the motor + / - leads and the motor frame
          1. If continuity is found but no cable damage is seen, the motor is damaged
 
