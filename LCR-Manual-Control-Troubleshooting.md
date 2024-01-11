@@ -66,4 +66,7 @@ The warning displays when multiple users are active (the listed OS and ID follow
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Disconnected"
 The motor controllers communicate with USB to the CPU and USB enumeration failed. See [Drive Train Electronics Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) for LEFT and RIGHT motors or [Indication of a Disconnected Motor](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#indication-of-a-disconnected-motor-not-mc) for AUX motor
 
+### 'Invalid db9 switch state'
+Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
+
 # AUX Operation
