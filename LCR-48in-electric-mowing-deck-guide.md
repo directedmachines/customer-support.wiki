@@ -295,8 +295,8 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 ### Disconnected Motor
    1. Diagnosing:
       1. Possible Warnings/Alerts:
-         1. [AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-wiring-disconnect-leftrightaxle_aux_motor-disconnected-check-panel-switch-wiring-motor-brushes) Fleet Alert
-         1. [AXLE_AUX_MOTOR Controller Disconnected](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) Manual UI Warning
+         1. ["AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-wiring-disconnect-leftrightaxle_aux_motor-disconnected-check-panel-switch-wiring-motor-brushes) Fleet Alert
+         1. ["AXLE_AUX_MOTOR Controller Disconnected"](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) Manual UI Warning
       1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
    1. Troubleshooting:
       1. Check for continuity between the + motor lead to the + MC lead, repeat for - motor lead to the - MC lead. Continuity is expected
@@ -305,7 +305,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 ### Stalled motor
    1. Diagnosing:
       1. Possible Warnings/Alerts:
-         1. [possible stall, current draw high on AUX motor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT Warning
+         1. ["possible stall, current draw high on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT Warning
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
    1. Troubleshooting:
