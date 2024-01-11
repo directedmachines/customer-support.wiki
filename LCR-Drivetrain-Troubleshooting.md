@@ -118,7 +118,7 @@ ME1602 / ME0909 Motor Replacement [Linked Here](https://dcentralized.sharepoint.
 
 ## Electrical
 The drive (and AUX) motors are connected to the DM Motor controllers inside the high current electronics tray (HCE tray). The following will cause drive train problems or complete lack of motion:
- * [Disconnected Motor(#disconnected-motor): A high-power cable has come loose either inside the HCE tray or between the tray and the motor leads, or the motor itself is damaged
+ * [Disconnected Motor](#disconnected-motor): A high-power cable has come loose either inside the HCE tray or between the tray and the motor leads, or the motor itself is damaged
  * Battery is too low - In this case Manual UI would have indicated a Low Power warning and battery indicator would show a depleted state
  * Motor controller is overheating or reaching fault state due to over current - check email alerts for the robot.
  * The motor controller firmware or the USB driver is in a bad state or MC is damaged
