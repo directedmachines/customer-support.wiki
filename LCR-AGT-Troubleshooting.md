@@ -240,7 +240,7 @@ Magnetic heading (combined with GPS sensor) indicate that robot orientation is t
 This is a general catchall for the LCR not progressing along a path. Check the path is not blocked and the robot can be driven in manual mode. 
 
 ### "lack of progress in work area"
-This is a general catchall for the LCR not progressing along a path. Check the path is not blocked and the robot can be driven in manual mode. 
+This alert is sent when an autonomous task is completing a work area but the completion percentage is not increasing. This can be caused by skinny plans or if the LCR becomes stuck. 
 
 ### "low power"
 The LCR is below 20% power. When in low-power mode the robot can drive but it will be slower and AUX will be disabled.
