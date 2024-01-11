@@ -288,16 +288,33 @@ Test:
 1. Continue mowing for 1 minute
 1. Using the telemetry UI page in the fleet management UI for the robot, search for "amps" and verify draw for AUX motor. This can be done on the telemetry page of the robot itself
 
-If the amps are higher than he values above, we must search for a mechanical hinderance:
-1. You MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
-1. check belt tension: too much tension? across core mower and extension
-1. Visually inspect under deck, all spindles (clog, jam?)
-1. disconnect belts from all spindles
-1. inspect every spindle and try, using your hands, rotating the blade.
-1. One or more than one of the spindles, may feel "stuck"
-1. take images, then report findings in repair Issue for the LCR in question
-1. In the issue mention the mowing deck as the part we are inspecting / repairing (different SAP # depending on width)
+If the amps are higher than the values above, follow the [stalled motor guide](#indication-of-a-stalled-motor)
 
-A shorted motor might also be the cause of a high current:
-1. Test continuity of the motor +/- studs to the motor frame
-1. If continuity is found, the motor is shorted and needs to be replaced
+
+## Troubleshooting Decision Tree
+### Indication of a disconnected motor (**not MC**)
+   1. Diagnosing:
+      1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
+      1. AXLE_AUX_MOTOR disconnected Alert
+   1. Troubleshooting:
+      1. Check for continuity between the + motor lead to the + MC lead, repeat for - motor lead to the - MC lead. Continuity is expected
+      1. If no continuity, check the blade contacts inside the Anderson plug
+      1. Check RED cable and BLACK cable from motor leads to MC + / - leads
+### Indication of a stalled motor
+   1. Diagnosing:
+      1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
+![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
+   1. Troubleshooting:
+      1. Use hands + gloves to move the belt, making sure the deck can freely rotate all spindles
+         1. Check under side of spindles and blade hubs for clogged grass
+         1. Adjust spring tension if the belt is hard to move
+      1. If deck is clear mechanically, check for a failed motor or a motor + / - cable shorting to the frame
+         1. Check for continuity between the motor + / - leads and the motor frame
+         1. If continuity is found, check AUX cables and motor leads for any damage
+         1. If no external damage is seen, the motor is damaged
+### Indication of a failed MC
+   1. Diagnosing:
+      1. Telemetry shows ZERO volts and ZERO amps, but power to AUX is _______________
+   1. Troubleshooting:
+      1. MC gate driver is not turning on, so there is zero PWM output
+      1. MC is likely damaged. Check for corrosion, post images of MC
