@@ -304,6 +304,8 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. Check RED cable and BLACK cable from motor leads to MC + / - leads
 ### Stalled motor
    1. Diagnosing:
+      1. Possible Warnings/Alerts:
+         1. [possible stall, current draw high on AUX motor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT Warning
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
    1. Troubleshooting:
