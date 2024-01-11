@@ -49,7 +49,7 @@ e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+
 This alert is caused when current is detected but the robot is supposed to be idle. See details here: 
 [LCR Drivetrain Troubleshooting: Motor Controller Faults](https://github.com/directedmachines/customer-support/wiki/Lcr-Drivetrain-Troubleshooting#motor-controller-faults) in "Over-current when idle" section
 
-### Motor wiring disconnect: "AUX disconnected (check wiring, motor brushes): R: M:119 T:0 P:0 V:0 T1:032.10C T2:032.50C VB:48.68V M+:04.97V M-:00.00V IF:0000.16A IR:0000.16A W:1500 MF:0 FS:0(0) ES:0 I:0"
+### Motor wiring disconnect: "AXLE_AUX / LEFT / RIGHT_MOTOR disconnected (check panel switch, wiring, motor brushes)"
 This notification is sent when there is voltage across the motor controller (AUX, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor.
 
 For a LEFT or RIGHT MOTOR disconnect, review the [Drivetrain Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#disconnected-motor)
