@@ -292,7 +292,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 
 
 ## Troubleshooting Decision Tree
-### Indication of a disconnected motor (**not MC**)
+### Disconnected Motor
    1. Diagnosing:
       1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
       1. AXLE_AUX_MOTOR disconnected Alert is seen
@@ -300,7 +300,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. Check for continuity between the + motor lead to the + MC lead, repeat for - motor lead to the - MC lead. Continuity is expected
       1. If no continuity, check the blade contacts inside the Anderson plug
       1. Check RED cable and BLACK cable from motor leads to MC + / - leads
-### Indication of a stalled motor
+### Stalled motor
    1. Diagnosing:
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
@@ -315,7 +315,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. Check AUX cables and motor leads for any damage
          1. Check for continuity between the motor + / - leads and the motor frame
          1. If continuity is found but no cable damage is seen, the motor is damaged
-### Indication of a failed MC
+### Failed Motor Controller
    1. Diagnosing:
       1. Telemetry shows ZERO volts and ZERO amps, but power to AUX is expected
    1. Troubleshooting:
