@@ -64,6 +64,6 @@ If the fault won't clear follow the e-stop troubleshooting instructions here: [E
 The warning displays when multiple users are active (the listed OS and ID following the ':' depends on the user's computer). Ensure that multiple browser tabs, phones, computers, or remote SSH connections are not active. If the issue persists it could be due to USB instability, see [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
 
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Disconnected"
-The motor controllers communicate with USB to the CPU and USB enumeration failed. See [Drive Train Electronics Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected).
+The motor controllers communicate with USB to the CPU and USB enumeration failed. See [Drive Train Electronics Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) for LEFT and RIGHT motors or [Indication of a Disconnected Motor](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide/_edit#indication-of-a-disconnected-motor-not-mc) for AUX motor
 
 # AUX Operation
