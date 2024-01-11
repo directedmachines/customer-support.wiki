@@ -298,7 +298,6 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. [AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-wiring-disconnect-leftrightaxle_aux_motor-disconnected-check-panel-switch-wiring-motor-brushes) Fleet Alert
          1. [AXLE_AUX_MOTOR Controller Disconnected](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) Manual UI Warning
       1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
-      1. AXLE_AUX_MOTOR disconnected Alert is seen
    1. Troubleshooting:
       1. Check for continuity between the + motor lead to the + MC lead, repeat for - motor lead to the - MC lead. Continuity is expected
       1. If no continuity, check the blade contacts inside the Anderson plug
