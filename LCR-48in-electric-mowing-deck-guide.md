@@ -320,10 +320,12 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. Return to autonomous control and check if AUX amps have returned to normal. If not, continue the troubleshooting below
       1. Use hands + gloves to move the belt, making sure the deck can freely rotate all spindles
          1. Check under side of spindles and blade hubs for clogged grass
+            - ![img_9919_960](https://github.com/directedmachines/customer-support/assets/38078467/27ff4b98-2952-4d14-846c-9364c4b17789)
+![20240103_100505](https://github.com/directedmachines/customer-support/assets/38078467/ef62e54a-156b-4274-9254-a874216150e0)
          1. Adjust spring tension if the belt is hard to move
       1. If deck is clear mechanically, check for a failed motor or a motor + / - cable shorting to the frame
          1. Check AUX cables and motor leads for any damage
-            - ![Screenshot from 2024-01-11 14-17-30](https://github.com/directedmachines/customer-support/assets/38078467/685f656a-8a35-40e0-babc-6218c06a5b2d)
+            - ![296067548-685f656a-8a35-40e0-babc-6218c06a5b2d (1)](https://github.com/directedmachines/customer-support/assets/38078467/40d1416f-d43c-409a-bb27-190d8a02111c)
          1. Continuity check:
             1. (**+ Motor Lead** to **Motor Frame**) and (**- Motor Lead** to **Motor Frame**)
                1. Continuity expected: **False**
