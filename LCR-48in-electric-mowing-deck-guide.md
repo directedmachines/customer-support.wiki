@@ -296,12 +296,14 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
    1. Diagnosing:
       1. Possible Warnings/Alerts:
          1. ["AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-wiring-disconnect-leftrightaxle_aux_motor-disconnected-check-panel-switch-wiring-motor-brushes) Fleet Alert
+         1. ["power draw too low on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#power-draw-too-low-on-aux-motor) AGT UI Warning
          1. ["AXLE_AUX_MOTOR Controller Disconnected"](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) Manual UI Warning
       1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
    1. Troubleshooting:
-      1. Check for continuity between the + motor lead to the + MC lead, repeat for - motor lead to the - MC lead. Continuity is expected
-      1. If no continuity, check the blade contacts inside the Anderson plug
-      1. Check RED cable and BLACK cable from motor leads to MC + / - leads
+      1. Continuity check:
+         1. (**+ Motor Lead** to **+ MC Lead**) and (**- Motor Lead** to **- MC Lead**)
+            1. Continuity expected: **True**
+            1. If **False**: Inspect the blade contacts inside the Anderson plug. Inspect RED and BLACK cable from motor leads to MC + / - leads 
 
 ### Stalled motor
    1. Diagnosing:
@@ -309,7 +311,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) Fleet Alert
             - ![image](https://github.com/directedmachines/customer-support/assets/38078467/c0061af1-da5c-4182-b11c-832e2dde1032)
          1. ["Over current detected on AXLE_AUX_MOTOR"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected-on-axle_aux_motor-200945750-amps-over-60-seconds) Fleet Alert
-         1. ["possible stall, current draw high on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT Warning
+         1. ["possible stall, current draw high on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT UI Warning
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
             - ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
    1. Troubleshooting:
@@ -322,8 +324,10 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. If deck is clear mechanically, check for a failed motor or a motor + / - cable shorting to the frame
          1. Check AUX cables and motor leads for any damage
             - ![Screenshot from 2024-01-11 14-17-30](https://github.com/directedmachines/customer-support/assets/38078467/685f656a-8a35-40e0-babc-6218c06a5b2d)
-         1. Check for continuity between the motor + / - leads and the motor frame
-         1. If continuity is found but no cable damage is seen, the motor is damaged
+         1. Continuity check:
+            1. (**+ Motor Lead** to **Motor Frame**) and (**- Motor Lead** to **Motor Frame**)
+               1. Continuity expected: **False**
+               1. If **True**: If no cable damage was found, the motor has failed
 
 ### Failed Motor Controller
    1. Diagnosing:
@@ -331,6 +335,3 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
    1. Troubleshooting:
       1. MC gate driver is not turning on, so there is zero PWM output
       1. MC is likely damaged. Check for corrosion, post images of MC
-
-
-##
