@@ -307,6 +307,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
             1. If **False**: Inspect the blade contacts inside the Anderson plug. Inspect RED and BLACK cable from motor leads to MC + / - leads 
 
 ### Stalled motor
+   1. You **MUST** follow the [Safety Checklist](#safety) before beginning any in-person mower maintenance.
    1. Diagnosing:
       1. Expected Warnings / Alerts:
          1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) Fleet Alert
@@ -319,7 +320,6 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
       1. If remote, attempt to run the motor in reverse to dislodge possible clogged grass
          1. In the Manual UI, turn AUX power to -50% and enable AUX. Move robot forward about 10 meters
          1. Return to autonomous control and check if AUX amps have returned to normal. If not, continue the troubleshooting below
-      1. You **MUST** follow the [Safety Checklist](#safety) before beginning any in-person mower maintenance.
       1. Use hands + gloves to move the belt, making sure the deck can freely rotate all spindles
          1. Check under side of spindles and blade hubs for clogged grass
             - ![img_9919_960](https://github.com/directedmachines/customer-support/assets/38078467/27ff4b98-2952-4d14-846c-9364c4b17789)
