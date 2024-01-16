@@ -38,7 +38,7 @@ There are a number of symptoms that might indicate a short:
    - [Large copper GND busbar](#busbars---002770) and [large copper 48V busbar](#busbars---002770). Should read ~50-57V
    - [Large copper GND busbar](#busbars---002770) and GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~0V
    - [Large copper GND busbar](#busbars---002770) and 12V post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should read ~12V
-   - [Large copper GND busbar](#busbars---2770) and VBUS post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if [AltSCC](#altscc-on-old-lcrs---003988) installed). Should read ~5V
+   - [Large copper GND busbar](#busbars---2770) and 12V post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if [AltSCC](#altscc-on-old-lcrs---003988) installed). Should read ~5V
    - The GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---4679) and 12V post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~12V
    - The GND post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679) and VBUS post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if [AltSCC](#altscc-on-old-lcrs---003988) installed). Should read ~5V
 
