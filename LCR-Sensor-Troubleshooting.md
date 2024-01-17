@@ -42,9 +42,9 @@ Troubleshooting may require a connection to the robot operating system through S
    - Ensure the robot is active by going to the manual UI or AGT screens
    - Check the `sensors/ublox-gps-serial/default/stats` and ensure the `gpsRtcm3Rx` value is incrementing (increments each time we receive a correction from the NTRIP service)
    - If the corrections are streaming properly and the GPS chip is still not achieving fix, it can be reset using the following steps:
-      - SSH into the robot and stop the runtime: `sudo systemctl start dcentralizedcaphost.service`
+      - SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
       - Run the script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P/updateFirmwareZEDF9P.sh` and ensure it exists successfully
-      - Restart the runtime: `sudo systemctl start dcentralizedcaphost.service`
+      - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
       - Connect to the LCR and confirm the GPS is achieving float/fix.
 
 # Inertial Measurement Unit
