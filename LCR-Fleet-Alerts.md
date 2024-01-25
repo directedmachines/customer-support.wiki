@@ -2,7 +2,7 @@
   * [Overview](#overview)
   * [General Alerts](#general-alerts)
   * [Hardware Issues](#hardware-issues)
-  * [Autonomous Ground Task (AGT)](#autonomous-ground-task-agt)
+  * [Software Issues](#software-issues)
 
 ## Overview
 Email alerts are sent from: "[fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)" with the subject
@@ -76,3 +76,7 @@ Alert describes a camera-capture issue, could be cause by an unplugged camera, c
 See:  
 [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)  
 [LCR USB Side Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting)
+
+## Software Issues
+
+### "Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"
