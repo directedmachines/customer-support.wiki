@@ -29,6 +29,29 @@ Troubleshooting may require a connection to the robot operating system through S
   1. `ssh pi@<ipaddress>`
  1. you will be prompted for a password. The password will either be given to you by the software team, or, your PC will have a private key file that enables it to connect without password
 
+## Sensors by-path and by-id
+- The list of usb serial devices (excluding cameras) can be found in the UI under:
+  - `http://<IP-ADDRESS>:8000/dashboard/devices/serial`
+- It can also be printed over ssh using `ls -al /dev/serial/by-id` and `ls -al /dev/serial/by-path`
+- NOTE: if devices are shown by-path but not by-id then there is likely an issue with the kernel versions. See [this thread](https://www.reddit.com/r/debian/comments/1331wlr/comment/jjiwisj/?utm_source=share&utm_medium=web2x&context=3) as reference and an example of the device list below:
+```json
+{
+  "devs_by_id": {},
+  "devs_by_path": {
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.4:1.0": "../../ttyACM5",
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.1:1.0": "../../ttyACM2",
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0": "../../ttyACM3",
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.3:1.0": "../../ttyACM4",
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.1:1.0": "../../ttyACM1",
+    "/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.3:1.0": "../../ttyACM0"
+  },
+  "documentVersion": 0,
+  "documentUpdateTimeMicros": 0,
+  "documentExpirationTimeMicros": 0
+}
+```
+
+
 # Realsense Cameras
 
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
