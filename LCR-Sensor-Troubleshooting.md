@@ -29,7 +29,8 @@ Troubleshooting may require a connection to the robot operating system through S
   1. `ssh pi@<ipaddress>`
  1. you will be prompted for a password. The password will either be given to you by the software team, or, your PC will have a private key file that enables it to connect without password
 
-## Sensors by-path and by-id
+## List Connected USB Serial Devices
+- Serial devices can be listed by their [USB port topology](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#usb-port-topology) path (by-path) or by more human readable description (by-id)
 - The list of usb serial devices (excluding cameras) can be found in the UI under:
   - `http://<IP-ADDRESS>:8000/dashboard/devices/serial`
 - It can also be printed over ssh using `ls -al /dev/serial/by-id` and `ls -al /dev/serial/by-path`
