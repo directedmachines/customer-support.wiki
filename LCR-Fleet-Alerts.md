@@ -80,3 +80,4 @@ See:
 ## Software Issues
 
 ### "Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"
+The GPS can be reset by following the [GPS Failed to Initialize Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting/_edit#gps-failed-to-initialize)
