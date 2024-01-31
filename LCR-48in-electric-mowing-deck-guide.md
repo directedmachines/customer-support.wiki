@@ -331,7 +331,10 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. Continuity check:
             1. (**+ Motor Lead** to **Motor Frame**) and (**- Motor Lead** to **Motor Frame**)
                1. Continuity expected: **False**
-               1. If **True**: If no cable damage was found, the motor has failed
+               1. If **True**: If no cable damage was found, the motor has likely failed
+         1. Test mower in person at various Aux speeds (50%, 65%, 75%)
+            1. The motor speed not changing as the aux speed changes is indicative of a failed motor
+            1. A constant high amps in telemetry even as the motor ramps up and down is indicative of a failed motor
 
 ### Failed Motor Controller
    1. Diagnosing:
