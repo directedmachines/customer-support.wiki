@@ -49,7 +49,7 @@ This email is sent when a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR) ex
 
 If the alert is reoccurring, review the  [Mowing Deck Stalled Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
-#### Hardware Fault while Idle
+#### Over Current while Idle
 A hardware fault is sent but the report contains "I:1".
 e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1`
 This alert is caused when current is detected but the robot is supposed to be idle. See details here: 
