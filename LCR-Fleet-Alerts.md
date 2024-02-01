@@ -46,17 +46,16 @@ A slow update rate will occur when a plan has too many items in it, or too long 
 ### 300A Motor Controller (300AMC)
 
 #### Hardware/Firmware Fault
-`AXLE_AUX_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:076.70C T2:063.70C VB:52.33V M+:10.90V M-:10.55V IF:-000.68A IR:-000.49A W:1500 MF:1 FS:4719104(1544) ES:0 I:0`
+`AXLE_AUX_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:076.70C T2:063.70C VB:52.33V M+:10.90V M-:10.55V IF:-000.68A IR:-000.49A W:1500 MF:1 FS:4719104(1544) ES:0 I:0` 
+
 This email is sent when a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR) experiences a fault and includes the associated ["R: 0" report string](https://github.com/dCentralizedSystems/firmware/wiki/USB-Commands-and-Reports#faults). This is usually due to over-current on the motor driver and the fault should be auto-cleared by CAP.
 
 If the alert is reoccurring, review the  [Mowing Deck Stalled Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
 #### Over Current while Idle
-A hardware fault is sent but the report contains "I:1".
-e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1` 
+`LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1` 
 
-This alert is caused when current is detected but the robot is supposed to be idle. See details here: 
-[LCR Drivetrain Troubleshooting: Motor Controller Faults](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#over-current-when-idle).
+A hardware fault is sent but the report contains "I:1". This alert is caused when current is detected but the robot is supposed to be idle. See details here: [LCR Drivetrain Troubleshooting: Motor Controller Faults](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#over-current-when-idle).
 
 #### Over Current Detected
 `Over current detected on AXLE_AUX_MOTOR: 200.945750 amps over 60 seconds` 
@@ -76,7 +75,7 @@ For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Gui
 It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#pi-troubleshooting)
 
 #### Toggling Serial Connection
-'(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection'
+`(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection`
 
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
@@ -98,6 +97,6 @@ See:
 ## Software Issues
 
 ### Failure initializing GPS
-'Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout'
+`Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout`
 
 The GPS can be reset by following the [GPS Failed to Initialize Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting/_edit#gps-failed-to-initialize)
