@@ -59,7 +59,8 @@ This alert is caused when current is detected but the robot is supposed to be id
 The motor is likely stalling due to a clog or a failed motor.
 Review the  [Mowing Deck Stalled Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
-#### Motor wiring disconnect: "LEFT|RIGHT|AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
+#### Motor Disconnected
+"LEFT|RIGHT|AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
 This notification is sent when there is voltage across the motor controller (AUX, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor.
 
 For a LEFT or RIGHT MOTOR disconnect, review the [Drivetrain Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#disconnected-motor)
