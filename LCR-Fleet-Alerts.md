@@ -18,12 +18,14 @@ The following charge-level alerts are sent when different thresholds are reached
 * Voltage is 47.710000, estimated charge is 49.965795
 * Voltage is 53.470000, estimated charge is 19.873410, setting power state to [LOW_POWER]
 
-### Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to master
+### Code Branch Mismatch
+Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to master
 When the code branch is mismatched the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
 
 If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost. 
 
-### Large delta (1800 s) since last sample, self monitoring possibly stuck
+### Self Monitoring Possibly Stuck
+`Large delta (1800 s) since last sample, self monitoring possibly stuck`
 
 Some false positives are possible with this alert, its general purpose is to prompt some careful examination of the robot software runtime state. Some possible causes:
  * The robot might have been disconnected from the internet / cell network and just synchronized time. Alert can be ignored after operator verifies robot state
@@ -51,16 +53,20 @@ If the alert is reoccurring, review the  [Mowing Deck Stalled Motor Guide](https
 
 #### Over Current while Idle
 A hardware fault is sent but the report contains "I:1".
-e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1`
+e.g. `LEFT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:026.75C T2:026.40C VB:56.16V M+:00.00V M-:28.05V IF:-000.29A IR:-000.19A W:900 MF:1 FS:4718608(1552) ES:0 I:1` 
+
 This alert is caused when current is detected but the robot is supposed to be idle. See details here: 
 [LCR Drivetrain Troubleshooting: Motor Controller Faults](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#over-current-when-idle).
 
-#### "Over current detected on AXLE_AUX_MOTOR: 200.945750 amps over 60 seconds"
+#### Over Current Detected
+`Over current detected on AXLE_AUX_MOTOR: 200.945750 amps over 60 seconds` 
+
 The motor is likely stalling due to a clog or a failed motor.
 Review the  [Mowing Deck Stalled Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
 #### Motor Disconnected
-"LEFT|RIGHT|AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
+`LEFT|RIGHT|AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)` 
+
 This notification is sent when there is voltage across the motor controller (AUX, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor.
 
 For a LEFT or RIGHT MOTOR disconnect, review the [Drivetrain Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#disconnected-motor)
@@ -69,16 +75,21 @@ For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Gui
 
 It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#pi-troubleshooting)
 
-#### "(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection"
+#### Toggling Serial Connection
+'(1.000000) LEFT_MOTOR: No response for 5 seconds, toggling serial connection'
+
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
 ### Realsense and Generic Cameras
+#### Capture Process Restart
+`Restarting (100.000000) capture process for left, counter now: 2626, last sample at 0, process live: true`
 
-#### "Restarting (100.000000) capture process for left, counter now: 2626, last sample at 0, process live: true"
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
-#### "Capture process returned nonzero exit code (<EXIT_CODE>)"
+#### Nonzero Exit Code
+`Capture process returned nonzero exit code (<EXIT_CODE>)` 
+
 Alert describes a camera-capture issue, could be cause by an unplugged camera, corrosion, or a short to chassis.
 See:  
 [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)  
@@ -86,5 +97,7 @@ See:
 
 ## Software Issues
 
-### "Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"
+### Failure initializing GPS
+'Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout'
+
 The GPS can be reset by following the [GPS Failed to Initialize Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting/_edit#gps-failed-to-initialize)
