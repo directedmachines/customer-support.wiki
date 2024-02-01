@@ -80,13 +80,21 @@ It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Tr
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
-#### Device no longer exists
+#### Device No Longer Exists
 `LEFT_MOTOR: device address opened previously but no longer exists, check for USB disconnects or chassis shorts` 
 
 Could be caused by:
 1. A motor controller being physically unplugged during repairs or a flaky USB cable
 2. A motor controller reset that is done very ~50 days (will be designed out in the future)
 3. [Electronics instability or chassis short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting). 
+
+#### High Temperature
+`High temperature sensed on LEFT_MOTOR: 696.250000 C`
+
+- The high-temperature alert is only sent at very high temperatures, and firmware should stop the MC before it gets hot enough to trigger alerts
+- This alert likely indicates a broken temperature sensor
+- In rare cases this could be due to a serious problem such as a fire in the electronics tray
+
 
 ### Realsense and Generic Cameras
 #### Capture Process Restart
