@@ -63,7 +63,7 @@ Troubleshooting may require a connection to the robot operating system through S
 - To save data the GPS corrections are not applied when idle, when transistioning from idle to active (e.g., connecting to an LCR after a long period of inactivity), please allow a couple minutes for the GPS to lock into the fix. 
 
 ### GPS Failed to Initialize
-- Expected Alert: ["Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#failure-initializing-gps-devicejavalangillegalstateexception-device-query-timeout)
+- Expected Alert: ["Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#failure-initializing-gps)
 - If the GPS is failing to initialize, it can be reset using the following steps:
    - SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
    - Run the script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P/updateFirmwareZEDF9P.sh` and ensure it exits successfully
