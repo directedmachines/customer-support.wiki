@@ -296,7 +296,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 ### Disconnected Motor
    1. Diagnosing:
       1. Expected Warnings / Alerts:
-         1. ["AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-wiring-disconnect-leftrightaxle_aux_motor-disconnected-check-panel-switch-wiring-motor-brushes) Fleet Alert
+         1. ["AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#motor-disconnected) Fleet Alert
          1. ["power draw too low on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#power-draw-too-low-on-aux-motor) AGT UI Warning
          1. ["AXLE_AUX_MOTOR Controller Disconnected"](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected) Manual UI Warning
       1. Telemetry shows near zero amps, but voltage across AUX is as expected (ie, 30V for 60% AUX power)
@@ -310,7 +310,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
    1. You **MUST** follow the [Safety Checklist](#safety) before beginning any in-person mower maintenance.
    1. Diagnosing:
       1. Expected Warnings / Alerts:
-         1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) Fleet Alert
+         1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected) Fleet Alert
             - ![image](https://github.com/directedmachines/customer-support/assets/38078467/c0061af1-da5c-4182-b11c-832e2dde1032)
          1. ["Over current detected on AXLE_AUX_MOTOR"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected-on-axle_aux_motor-200945750-amps-over-60-seconds) Fleet Alert
          1. ["possible stall, current draw high on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT UI Warning
