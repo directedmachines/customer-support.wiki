@@ -310,9 +310,9 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
    1. You **MUST** follow the [Safety Checklist](#safety) before beginning any in-person mower maintenance.
    1. Diagnosing:
       1. Expected Warnings / Alerts:
-         1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected) Fleet Alert
+         1. ["AXLE_AUX_MOTOR HW fault"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#hardwarefirmware-fault) Fleet Alert
             - ![image](https://github.com/directedmachines/customer-support/assets/38078467/c0061af1-da5c-4182-b11c-832e2dde1032)
-         1. ["Over current detected on AXLE_AUX_MOTOR"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected-on-axle_aux_motor-200945750-amps-over-60-seconds) Fleet Alert
+         1. ["Over current detected on AXLE_AUX_MOTOR"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#over-current-detected) Fleet Alert
          1. ["possible stall, current draw high on AUX motor"](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#possible-stall-current-draw-high-on-aux-motor) AGT UI Warning
       1. Telemetry shows stall amps (220 or above for several seconds) under little to no load    
             - ![image](https://github.com/directedmachines/customer-support/assets/38078467/94654fa2-5aa5-4b87-9db2-b9509735b1bd)
