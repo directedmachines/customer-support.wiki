@@ -61,12 +61,15 @@ There are a number of symptoms that might indicate a short:
    - [M- on LMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M+ on RMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M- on RMC](#motor-controllers---003007) to Backplane. Should not beep
+   - Modem frame to Backplane. Should not beep
 
 ## Physical Diagnosis
 - If one of the above tests fail, use the following steps to locate the issue
+   - Note the above continuity testing may not find a short inside a USB device
 - Carefully examine all wiring for any breaks, frays, or disconnects
+   - ![image](https://github.com/directedmachines/customer-support/assets/38078467/e9688627-fb0a-44eb-9592-3848b49cb920)
 - Begin disconnecting all USB devices from the USB Hub and Pi, starting with the side cameras and axle/caster cameras
-   - After each disconnect, recheck continuity to see if the issue has been resolved
+   - After each disconnect, recheck continuity and the kernel logs to see if the issue has been resolved
    - Use this method to narrow down if a USB device is causing the short
 - Disconnect both antenna SMA connectors from the modem and test continuity
 
