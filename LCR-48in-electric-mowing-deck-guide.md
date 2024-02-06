@@ -305,6 +305,8 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
          1. (**+ Motor Lead** to **+ MC Lead**) and (**- Motor Lead** to **- MC Lead**)
             1. Continuity expected: **True**
             1. If **False**: Inspect the blade contacts inside the Anderson plug. Inspect RED and BLACK cable from motor leads to MC + / - leads 
+               - ![image](https://github.com/directedmachines/customer-support/assets/38078467/4b5c41f0-6b28-46ce-9424-d2fc2612b788)
+
 
 ### Stalled motor
    1. You **MUST** follow the [Safety Checklist](#safety) before beginning any in-person mower maintenance.
