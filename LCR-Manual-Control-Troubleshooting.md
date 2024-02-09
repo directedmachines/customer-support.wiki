@@ -64,13 +64,13 @@ If the fault won't clear follow the e-stop troubleshooting instructions here: [E
 The warning displays when multiple users are active (the listed OS and ID following the ':' depends on the user's computer). Ensure that multiple browser tabs, phones, computers, or remote SSH connections are not active. If the issue persists it could be due to USB instability, see [Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
 
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Disconnected"
-The motor controllers communicate with USB to the CPU and USB enumeration failed. 
-
 For a LEFT or RIGHT MOTOR disconnect, review the [Drivetrain Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#disconnected-motor)
 
 For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#disconnected-motor)
 
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Disconnected"
+The motor controllers communicate with USB to the CPU and USB enumeration failed. 
+
 Follow the [Motor Controller Disconnected guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected)
 
 ### 'Invalid db9 switch state'
