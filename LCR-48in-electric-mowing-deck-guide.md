@@ -8,6 +8,7 @@
   * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
   * [Attaching mowing deck to LCR](#attaching-mowing-deck)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
+  * [Repair Broken Motor Lead](#repair-broken-motor-lead)
   * [Common issues and solutions](#common-issues-and-solutions)
 * [Troubleshooting](#troubleshooting)
   * [Drive Train](#drive-train)
@@ -319,7 +320,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
                1. Inspect the blade contacts inside the Anderson plug. 
                   - ![image](https://github.com/directedmachines/customer-support/assets/38078467/4b5c41f0-6b28-46ce-9424-d2fc2612b788)
                1. Inspect RED and BLACK cable from motor leads to MC + / - leads 
-               1. Inspect motor + / - leads. If a lead is broken, follow the [Motor Terminal Repair guide](link)
+               1. Inspect motor + / - leads. If a lead is broken, follow the [Repair Broken Motor Lead](#repair-broken-motor-lead)
 
 
 ### Stalled motor
