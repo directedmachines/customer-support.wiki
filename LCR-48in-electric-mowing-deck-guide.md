@@ -217,6 +217,17 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 </pre>
 </details>
 
+## Repair Broken Motor Lead
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
+
+- Instructions given for Reduction Motors, but work with Mower Motors as well. Skip portions called out for right motor only - they are not relevant to mowers.
+- [Motor Terminal Repair](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ef6d5-vwNLtLnQhgu8CRqJIBU5F3EbPubgKYFmW2Rx3_NQ?e=LNFsIf)
+ 
+</pre>
+</details>
+
 ## Common Issues and Solutions
 <details>
 <summary>Click here to expand instructions dropdown</summary>
