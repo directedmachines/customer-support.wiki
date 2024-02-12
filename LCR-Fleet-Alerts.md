@@ -85,7 +85,7 @@ This email is sent when the robot stops receiving the "R: 0" report strings from
 
 Could be caused by:
 1. A motor controller being physically unplugged during repairs or a flaky USB cable
-2. A motor controller reset that is done very ~50 days (will be designed out in the future)
+2. A motor controller reset that is done every ~50 days (will be designed out in the future)
 3. [Electronics instability or chassis short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting). 
 
 #### High Temperature
