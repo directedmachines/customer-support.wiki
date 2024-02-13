@@ -22,39 +22,39 @@ The USB topology is like a tree, and the ports further down the branches have lo
 
 ## Pi
 ![Pi 4 USB Topology](https://github.com/directedmachines/customer-support/assets/8184416/257e0507-f168-4627-a4e1-f3411d5071e1)
-| Location | USB Path Segment | Full Path | Device |
-|-|-|-|-|
-Pi Top Left | `1.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.3:1.0` | Pico Tray |
-Pi Bottom Left | `1.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4:1.0` | USB Hub 1 |
-Pi Top Right | `1.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.1:1.0` | Caster Camera |
-Pi Bottom Right | `1.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.2:1.0` | Axle Camera |
+| Location | USB Path Segment | Full Path | Device | Tape Colors |
+|-|-|-|-|-|
+Pi Top Left | `1.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.3:1.0` | Pico Tray | Pink - Red |
+Pi Bottom Left | `1.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4:1.0` | USB Hub 1 | Pink - Brown |
+Pi Top Right | `1.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.1:1.0` | Caster Camera | Pink - Blue |
+Pi Bottom Right | `1.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.2:1.0` | Axle Camera | Pink - Green |
 
 ## Pluggable 60W USB Hub
 ![Pluggable 60W Hub Topology](https://github.com/directedmachines/customer-support/assets/8184416/312b88b0-201e-4ea5-b000-ffe67cfa0b50)
 
 ### Hub 1
 Assumes Hub 1 plugged into Pi Bottom Left (`1.4`)
-| Location | USB Path Segment | Full Path | Device | 
-|-|-|-|-|
-Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.3:1.0` | Aux MC |
-Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0` | Left MC |
-Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.1:1.0` | Right MC |
-Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.4:1.0`| Pico Brain |
-Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2:1.0` | USB Hub 2 |
-Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.1:1.0` | GPS |
-Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0` | Speakers |
+| Location | USB Path Segment | Full Path | Device | Tape Colors |
+|-|-|-|-|-|
+Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.3:1.0` | Aux MC | No Tape |
+Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0` | Left MC | No Tape |
+Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.1:1.0` | Right MC | No Tape |
+Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.4:1.0`| Pico Brain | Brown - White |
+Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2:1.0` | USB Hub 2 | Brown - Yellow |
+Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.1:1.0` | GPS | Brown - Blue |
+Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0` | Speakers | Brown - Green |
 
 ### Hub 2
 This assumes Hub 2 is plugged into Port 5 of Hub 1 (`1.4.2`)
-| Location | USB Path Segment | Full Path | Device |
-|-|-|-|-|
-Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0` | Left Side Camera |
-Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.2:1.0` | Right Side Camera |
-Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.1:1.0` | Dock Camera |
-Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.4:1.0` | |
-Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.2:1.0` | |
-Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.1:1.0` | |
-Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.4:1.0` | |
+| Location | USB Path Segment | Full Path | Device | Tape Colors |
+|-|-|-|-|-|
+Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0` | Left Side Camera | Yellow - Green |
+Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.2:1.0` | Right Side Camera | Yellow - Red |
+Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.1:1.0` | | |
+Port 4 | `.3.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.4:1.0` | Dock Camera | Yellow - Blue |
+Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.2:1.0` | | |
+Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.1:1.0` | | |
+Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.4:1.0` | | |
 
 # Connectivity
 ## Connectivity Overview
