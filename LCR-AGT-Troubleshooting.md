@@ -33,6 +33,12 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
  - GPS antenna is not placed on top of axle, center of solar panel (got knocked out of its magnetic base)
  - Magnetic heading is not correct, GPS based corrections not applied. Click on the map in AGT UI, select "Display magnetic heading corrections" to see the pose estimator heading clusters. Large corrections (over 20 degrees) indicate need for re calibration
 
+ - To test for GPS or magenetics, perform the following steps:
+  1. Move the robot into an open area
+  1. Create two waypoints connected by a path that follow the North -> South azimuth
+  1. Move the robot down the newly created path
+ - If the magnetics follow the direction of the robot, we know the gps is off, if the magnetometer reading oscillates before the robot turns, then it is the magnetics that are off and recalibration is needed.
+
 For configuration related causes
 
 - Carefully review task settings (implement width, set task speed lower) and parameter domain settings
