@@ -9,6 +9,7 @@
     * [Plan Version Recovery](#plan-version-recovery)
     * [Plan Deletion Recovery](#plan-deletion-recovery)
     * [Plan Synchronization Failure](#plan-synchronization-failure)
+    * [AGT Page Reload Looping](#agt-page-reload-looping)
 
 # Overview
 
@@ -400,5 +401,5 @@ Section in plan showing the tags and pendingDelete tag to be removed:
     "graphSyncTimeEpochSeconds": "1686597626"
   }
 `
-
-
+## AGT Page Reload Looping
+When attempting to load the AGT page and the page partially loads, then automatically refreshes, the robot is stuck in a reload loop.  To alleviate this, we need to SSH into the robot and delete the host specific default graph.  Once ssh'd into the robot, perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where <hostname> is the robots identification.
