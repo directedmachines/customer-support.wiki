@@ -2,6 +2,24 @@
 
 Commercial deployments of multiple LCRs are often associated with a geographic location, a work site. Fleet management uses the Site construct to group robots, their navigation plans and their telemetry, simplifying operations.
 
+# Planning
+
+Use github to create a project for the site using the proper naming template. Each site project must have the following settings
+* A In Progress column for all work planned in the current week
+* A Blocked column for repairs/upgrades blocked due to various factors (waiting on parts)
+* A ToDo column for items scheduled further out
+* A Landscaping column for manual landscaping work
+* The Project Settings README must contain
+  * Site ID
+  * KML link to site, used in all plans
+  * Links to robot albums
+  * A site specific section with guidance on hazards and parameters
+  * Example README: https://github.com/orgs/dCentralizedSystems/projects/26/settings
+
+Please clone one of the existing projects and rename, for example: https://github.com/orgs/dCentralizedSystems/projects/26
+
+Note
+
 # Site creation
 1. Log into fleet management dashboard
 2. Find an existing site from the same organization (if possible) and click **Clone**.
