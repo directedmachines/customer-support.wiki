@@ -114,8 +114,8 @@ Specifically, do the following steps **before** remote operation
 With the web browser tab for Manual UI loaded and in focus, you can use the keyboard to send discrete translation and turn suggestions to the robot.
 
  * To enable keyboard control **you must click on the camera image, anywhere but the joystick**. Keyboard control will be disabled if the Manual UI tab/window looses focus
- * Set the "translation sensitivity" slider to 0.5 (50%)
- * Set the "turn sensitivity" slider to 0.2
+ * Set the "translation sensitivity" slider to 0.35 (35%)
+ * Set the "turn sensitivity" slider to 0.3
  * experiment with these values in open space
  * press the SHIFT + arrow key to move the robot
 
