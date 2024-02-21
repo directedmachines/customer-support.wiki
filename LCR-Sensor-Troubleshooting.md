@@ -74,6 +74,8 @@ Troubleshooting may require a connection to the robot operating system through S
 If the GPS never reaches float/fix, check the following:
 - Ensure the robot is active by going to the manual UI or AGT screens
 - Ensure the `sensors/ntrip-corrections` service is enabled and has valid entries for `gatewayReference`, `username`, and `key`.
+- Ensure the corrections provider defined by gatewayReference is online and functional:
+  - e.g. Check station is shown in green at https://www.myfloridagps.com/DMap/ for Florida LCRs
 - Check the `sensors/ublox-gps-serial/default/stats` and ensure the `gpsRtcm3Rx` value is incrementing (increments each time we receive a correction from the NTRIP service)
 - Ensure the modem firewall is configured to allow GPS related subnets
    - Login to the modem and go to Advanced -> Firewall -> Content Blocking
