@@ -58,6 +58,16 @@ Troubleshooting may require a connection to the robot operating system through S
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
 
 # GPS Sensor
+All robots have a GPS sensor positioned above the intersection of the robot midline and the main drive axles. 
+
+## RTK/NTRIP/RTCM
+* Real-time kinematic positioning (RTK) is the application of surveying to correct for common errors in current satellite navigation (GNSS) systems
+* NTRIP stands for "Networked Transport of RTCM via Internet Protocol".
+* RTCM is a communication protocol for sending differential GPS (DGPS) to a GPS receiver from a secondary source
+* Differential GPS uses GPS basestations with a known survey location to produce corrections that improve the accuracy of nearby (ideally <25 km) mobile GPS receivers. It can decrease from +/- ~3m accuracy to +/- ~3 cm accuracy. 
+* This accuracy is impacted by obstacles such as buildings/trees so even with GPS corrections the accuracy may be low
+
+## GPS Status Indicator
 ![Screenshot from 2023-12-26 11-02-10](https://github.com/directedmachines/customer-support/assets/8184416/ebfcfa9d-508f-4e7a-9c14-beb3e1b43fad)
 - The GPS accuracy is shown in mm under the "GPS" header in the top-right corner of the screen in the manual and AGT UIs. If the color is grey, there is no RTK lock, if the color is yellow, it is in RTK float, if green it is RTK Fix. 
 - To save data the GPS corrections are not applied when idle, when transistioning from idle to active (e.g., connecting to an LCR after a long period of inactivity), please allow a couple minutes for the GPS to lock into the fix. 
