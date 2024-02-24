@@ -42,9 +42,9 @@ The album name template is
 * AGT plans can either be:
   1. Robot-specific - editable on robots, not shared
   2. Site-associated - editable on the site's page in the fleet management dashboard, shared between robots.
-* If a robot is associated with a site, its plans should, in general, also be associated with that site so they can be shared
+* If a robot is associated with a site, its plans should, in general, also be associated with that site so they can be shared with other LCRs
 * To synchronize site plans, a user must click **Synchronize** on the robot AGT UI.
-* To create a site associated plans, one can either
+* How to create site associated plans:
   * Associate an existing plan with a siteID (see [Initial Synchronization](#initial-synchronization))
   * Create a new plan on the LCR from a plan already associated with a site (siteID is automatically applied)
   * Create a new plan from within an existing plan in the fleet management dashboard
