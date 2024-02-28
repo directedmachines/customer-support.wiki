@@ -16,6 +16,7 @@
     * [Access Road Traversal](#access-road-traversal)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
+  * [Telemetry](#telemetry)
   * [Media](#media)
    
   
