@@ -13,10 +13,11 @@
     * [Wide rows (nursery)](#wide-rows-nursery)
     * [Tracked solar rows](#tracked-solar-rows)
     * [Tracked solar rows with CAB](#tracked-solar-rows-with-cab)
+    * [Access Road Traversal](#access-road-traversal)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
   * [Media](#media)
-    * [Solar rows](#solar-rows)
+   
   
 # Overview
 
@@ -442,6 +443,21 @@ For all plan creation, ensure to follow [Plan Design: Best Practices](https://gi
    - Click on path of the WP at end of row that you just arrived, which will automatically select the WP on CAB end of row
 - Start AGT, playing close attention on robot row entry
 
+## Access Road Traversal
+
+When navigating a robot through an access road, if the access road is surrounded by structures (plants, solar panels), then keep robot speed around 30%, and monitor the robot cameras closely for traffic, hazards, if the robot is getting too close to the structure, or other potential issues while navigating along the access road.
+
+![accessRoadExampleImage](https://github.com/directedmachines/customer-support/assets/109101735/467bab96-25c9-4e56-8819-19c48c22c276)
+
+> Example image of access road with structures on either side, which are marked by exclusion areas. In spaces like this where you have structures on either side, robot speed should be set around 30%.
+
+
+When navigating in a more open space, however, then the speed can be increased to 40%, but the operator must pay attention to other robots and vehicles.
+
+![openSpaceExampleImage](https://github.com/directedmachines/customer-support/assets/109101735/f1ef16cb-3798-4919-b972-c9354e9fe170)
+
+> Example image of a more open space, since there is no obstruction in the area under normal circumstances, it is okay to set the robot speed to 40%, however keep an eye out for other operators robots, vehicles in the area, or other obstacles.
+
 ## Open Areas
 
 Please review [AGT Guide 2](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2#Multiple-work-areas)
@@ -459,7 +475,7 @@ It is strongly recommended you use the keyboard to control the robot when operat
 # Telemetry
 At the end of each day of AGT, screenshot last 12 hours of telemetry and add to relevant album to show progress.
 
-## Fixed Solar Rows
+# Media
  > https://photos.app.goo.gl/BPPaa6T3qAKhuKZv9
 
 
