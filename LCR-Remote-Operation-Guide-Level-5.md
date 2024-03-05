@@ -13,6 +13,7 @@
     * [Wide rows (nursery)](#wide-rows-nursery)
     * [Tracked solar rows](#tracked-solar-rows)
     * [Tracked solar rows with CAB](#tracked-solar-rows-with-cab)
+    * [Exclusions in row](#exclusions-in-row)
     * [Access Road Traversal](#access-road-traversal)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
@@ -444,13 +445,26 @@ For all plan creation, ensure to follow [Plan Design: Best Practices](https://gi
    - Click on path of the WP at end of row that you just arrived, which will automatically select the WP on CAB end of row
 - Start AGT, playing close attention on robot row entry
 
+
+## Exclusions in row
+
+Use exclusion areas to mark hazards in a row. Some example of dangerous obstacles that should be marked are
+ * Collector posts offset from solar supports
+ * deep ditches
+ * loose cabling
+ * construction debris
+
+Add an exclusion area that blocks the entire row and annotate with a comment indicating what the hazard is.
+![Screen Shot 2024-03-04 at 5 37 27 PM](https://github.com/directedmachines/customer-support/assets/978440/8460b03f-5ce4-41b0-9cf3-90bbbfc14fd3)
+ > Example screenshot of plan with exclusion area added mid row
+
 ## Access Road Traversal
 
 When navigating a robot through an access road, if the access road is surrounded by structures (plants, solar panels), then keep robot speed around 30%, and monitor the robot cameras closely for traffic, hazards, if the robot is getting too close to the structure, or other potential issues while navigating along the access road.
 
 ![accessRoadExampleImage](https://github.com/directedmachines/customer-support/assets/109101735/467bab96-25c9-4e56-8819-19c48c22c276)
 
-> Example image of access road with structures on either side, which are marked by exclusion areas. In spaces like this where you have structures on either side, robot speed should be set around 30%.
+ > Example image of access road with structures on either side, which are marked by exclusion areas. In spaces like this where you have structures on either side, robot speed should be set around 30%.
 
 
 When navigating in a more open space, however, then the speed can be increased to 40%, but the operator must pay attention to other robots and vehicles.
