@@ -14,7 +14,7 @@
     * [Tracked solar rows](#tracked-solar-rows)
     * [Tracked solar rows with CAB](#tracked-solar-rows-with-cab)
     * [Exclusions in row](#exclusions-in-row)
-    * [CAB and row boundaries trimming](CAB-and-row-boundaries-trimming)
+    * [CAB and row boundaries trimming](#CAB-and-row-boundaries-trimming)
     * [Access Road Traversal](#access-road-traversal)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
