@@ -14,6 +14,7 @@
     * [Tracked solar rows](#tracked-solar-rows)
     * [Tracked solar rows with CAB](#tracked-solar-rows-with-cab)
     * [Exclusions in row](#exclusions-in-row)
+    * [CAB and row boundaries trimming](CAB-and-row-boundaries-trimming)
     * [Access Road Traversal](#access-road-traversal)
     * [Open Areas](#open-areas)
   * [Remote Manual](#remote-manual)
@@ -466,12 +467,25 @@ When navigating a robot through an access road, if the access road is surrounded
 
  > Example image of access road with structures on either side, which are marked by exclusion areas. In spaces like this where you have structures on either side, robot speed should be set around 30%.
 
-
 When navigating in a more open space, however, then the speed can be increased to 40%, but the operator must pay attention to other robots and vehicles.
 
 ![openSpaceExampleImage](https://github.com/directedmachines/customer-support/assets/109101735/f1ef16cb-3798-4919-b972-c9354e9fe170)
 
 > Example image of a more open space, since there is no obstruction in the area under normal circumstances, it is okay to set the robot speed to 40%, however keep an eye out for other operators robots, vehicles in the area, or other obstacles.
+
+## CAB and row boundaries trimming
+
+Vegetation growing by cable above ground lines and row exits can be managed using a AGT with waypoint navigation.
+* Please a path perpendicular to row exits, close enough that mowing deck underlaps solar panels, but not so close robot can collide.
+* for CAB, place path parallel to CAB, so mower edge never gets closers than 6" to CAB cables
+* make sure an exclusion area is placed over the CAB/solar panels
+* Set a parameter domain with the following settings, so we see the CAB line/solar panels, but ignore low grass (below camera sensor)
+* Use low speed (15% task speed)
+
+ > Example settings and path for cleaning up row exits
+![Screenshot 2024-03-06 at 8 43 44 AM](https://github.com/directedmachines/customer-support/assets/978440/13c0156a-91f5-492e-be19-6f962c071654)
+
+
 
 ## Open Areas
 
