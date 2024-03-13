@@ -54,11 +54,11 @@ The following settings will need to be set, for autonomy to proceed in areas wit
 
 Even with the settings above, the LCR might refuse to move in overgrown areas. For those cases, you can set the "Obstacle Type" parameter in "Configure Task" Settings, in AGT, to **user-defined*. The LCR will now only consider exclusion areas as obstacles and ignore physical obstacles.
 
+
 # Visualization
-
 The O.A Point Cloud Visualization UI, accessed through an icon on bottom right of Manual and AGT UI, offers insights into O.A behavior.
+<img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
 
- > <img width="271" alt="Screen Shot 2022-08-03 at 8 24 51 PM" src="https://user-images.githubusercontent.com/978440/182756430-f12c705d-802c-403d-b364-3f20b36d680a.png">
 
 ## Coordinate System
 ![Screenshot from 2024-03-13 12-04-50](https://github.com/directedmachines/customer-support/assets/8184416/18b099c3-961e-48f6-b31a-6a953d598c16)
@@ -75,27 +75,58 @@ Rotations are measured CCW about the X,Y, and Z axes
 
 If an obstacle appears to the right of center of the concentric circles, and towards the top of the image, then its to the front and right of the **active direction of motion (Axle vs Casters FWD)**.
 
+
+## UI Controls
+Use the mouse or touch screen to rotate the visualization or zoom in / out.
+Different layers can be turned off using the "Configure" settings in the top-left corner. 
+
+![Screenshot from 2024-03-13 10-32-14](https://github.com/directedmachines/customer-support/assets/8184416/f8e9e335-7ae0-489e-a8c1-29bdf822ec16)
+
+
+## Grid
+- The bright white grid lines indicate 1 meter intervals
+- The dimmer grey grid lines indicate 0.5 meter intervals
+
+![Screenshot from 2024-03-13 13-44-10](https://github.com/directedmachines/customer-support/assets/8184416/7ae61626-e5c9-4a90-9206-51054a080093)
+
+
+## LCR plus implement Convex Hull
+The light brown rectangles represent the LCR frame and implement.
+> Please note the implement size: if it appears small, the Implement Width was not set properly in the AGT Settings, a critical parameter for safe navigation
+
+Image below shows LCR in Axle forward mode (implement mounted in 3PT), about 2.5m wide, with obstacle to the right
+
+![Screen Shot 2022-07-31 at 2 04 22 PM](https://user-images.githubusercontent.com/978440/182759157-cf96a677-9ba7-4d50-9b02-7c59fa933118.png)
+
+
+## Active Detection Region
+The green rectangle is the active region where obstacles will be considered:
+ * obstacle height min and max defines the height of the active region and its distance from the ground plan
+ * detection distance Z defines the length of the rectangle and how far the LCR will consider obstacles before making decisions
+ * detection distance X defines the width of the rectangle and how far to the left or right the LCR will consider obstacles
+ * depth returns that are within the Active Detection Region will show as green
+
+
 ## Obstacle Point Cloud
 Obstacle returns from the depth sensor are shown by colored dots
-- :brown_square:  Brown: Brown points are at or below the ground plane
-- :white_circle: White: White points are closer to the ground
-- :blue_square: Blue: Blue points are closer to the sky
-- :green_square: Green : Green points are within the [Active Detection Region](#active-detection-region)
+- :brown_square:  Brown points are at or below the ground plane
+- :white_circle: White points are closer to the ground
+- :blue_square: Blue points are closer to the sky
+- :green_square: Green points are within the [Active Detection Region](#active-detection-region)
 
 ![Screenshot from 2024-03-13 13-36-44](https://github.com/directedmachines/customer-support/assets/8184416/d8ca8ff5-6656-422b-b08a-702d6348894a)
 
-## Obstacle "Fence"
 
+## Obstacle "Fence"
 - All the obstacle returns are processed and fused into a single 360 degree "fence" that defines where a robot can and cannot drive
 - This is represented by vertical white posts
 - If exclusion areas are within view they are represented by vertical red posts
 
 ![Screenshot from 2024-03-13 13-39-03](https://github.com/directedmachines/customer-support/assets/8184416/48bffb2b-ffc0-4a7a-a054-437403d045b7) ![Screenshot from 2024-03-13 10-25-19](https://github.com/directedmachines/customer-support/assets/8184416/3b93b91c-a43b-4962-9430-6f4daa153a9e)
 
+
 ## Left and Right Obstacle Goal Posts
-
 The yellow text at the bottom of the point cloud visualization indicates 3 key pieces of information
-
 * The velocity O.A is suggesting to the planners, based on the obstacles detected:
   * X scalar is the turn magnitude, with negative being a left turn, normalized in the [-1,1] region
   * Z scalar is the translation magnitude, always a positive number in [0,1]. Its value is proportional to opening between obstacles, closest obstacle and other parameters. The value can be multipled by robot top speed to get a meters/second number
@@ -107,37 +138,6 @@ See example of a far obstacle, intersecting robot "width", but far and to the le
 <img width="473" alt="Screen Shot 2022-10-10 at 10 08 02 AM" src="https://user-images.githubusercontent.com/978440/194929422-29b9517f-d1ae-4011-a38c-b427817a9182.png">
 
 
-## UI Controls
-
-Use the mouse or touch screen to rotate the visualization or zoom in / out.
-
-Different layers can be turned off using the "Configure" settings in the top-left corner. 
-
-![Screenshot from 2024-03-13 10-32-14](https://github.com/directedmachines/customer-support/assets/8184416/f8e9e335-7ae0-489e-a8c1-29bdf822ec16)
-
-## Grid
-
-- The bright white grid lines indicate 1 meter intervals
-- The dimmer grey grid lines indicate 0.5 meter intervals
-
-## Active Detection Region
-
-The green rectangle is the active region where obstacles will be considered:
- * obstacle height min and max defines the height of the active region and its distance from the ground plan
- * detection distance Z defines the length of the rectangle and how far the LCR will consider obstacles before making decisions
- * detection distance X defines the width of the rectangle and how far to the left or right the LCR will consider obstacles
- * depth returns that are within the Active Detection Region will show as green
-
-## LCR plus implement Convex Hull
-
-The light brown rectangles represent the LCR frame and implement.
-
-> Please note the implement size: if it appears small, the Implement Width was not set properly in the AGT Settings, a critical parameter for safe navigation
-
-Image below shows LCR in Axle forward mode (implement mounted in 3PT), about 2.5m wide, with obstacle to the right
-
-![Screen Shot 2022-07-31 at 2 04 22 PM](https://user-images.githubusercontent.com/978440/182759157-cf96a677-9ba7-4d50-9b02-7c59fa933118.png)
-
 ## Bumper Visualization
 - The bumper visualization shows bumper locations if they are defined in the `actuators/pico-controllers/tray-4260` state. 
 - The color indicates the bumper status (see examples in image below):
@@ -147,8 +147,8 @@ Image below shows LCR in Axle forward mode (implement mounted in 3PT), about 2.5
 
 ![Screenshot from 2024-03-13 10-29-28](https://github.com/directedmachines/customer-support/assets/8184416/7e4516ab-963b-4f6b-bdea-bbdd0c5a504b)
 
-## Examples
 
+## Examples
  > View of point cloud from the top, zoomed out. Note obstacle to right and front
 
 <img width="800" alt="Screen Shot 2022-08-03 at 8 32 07 PM" src="https://user-images.githubusercontent.com/978440/182757530-dc445772-7280-497e-9d44-4da1a65422a2.png">
