@@ -38,7 +38,13 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
   1. Move the robot into an open area
   1. Create two waypoints connected by a path that follow the North -> South azimuth
   1. Move the robot down the newly created path
- - If the magnetics follow the direction of the robot, we know the gps is off, if the magnetometer reading oscillates before the robot turns, then it is the magnetics that are off and recalibration is needed.
+
+ - If the magnetics follow the direction of the robot, we know the gps is off, if the magnetometer reading oscillates before the robot turns, such as if the robots green indicator in the AGT UI appears to be significantly off center or has an improper angle, then it is the magnetics that are off and recalibration is needed, so perform the following steps:
+  1. Move the robot into an open area, spaced such that it can freely rotate fully without hitting anything
+  1. Click on the bar magnet icon labeled "MAG" to open the pose estimation service, and click "Configure" in the top left.
+  1. Hit "Reset" in the top left, then in the center click "Start", and wait until the robot has fully calibrated
+  1. Move the robot in a straight line when the rotation is finished to complete calibration
+
 
 For configuration related causes
 
