@@ -224,7 +224,11 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### "Pose Estimation (GPS and/or IMU) Fault"
-Generic catch all for pose-estimator issues. Rarely seen. 
+Generic catch all for pose-estimator issues. Please check
+ * Pico Brain (004216) serial device listed in serial devices list
+ * Pico Brain Stream Sample updating with compass / IMU data
+
+You might need to open caster side enclosure and check USB C connection to Pico Brain device. 
 
 ## Electrical
 ### "power draw too low on AUX motor"
