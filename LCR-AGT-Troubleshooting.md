@@ -39,11 +39,10 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
   1. Create two waypoints connected by a path that follow the North -> South azimuth
   1. Move the robot down the newly created path
 
- - If the magnetics follow the direction of the robot, we know the gps is off, if the magnetometer reading oscillates before the robot turns, or is otherwise miscalculating the robots position, such as if the robots green indicator in the AGT UI appears to be significantly off center or has an improper angle, then it is the magnetics that are off and recalibration is needed, so perform the following steps:
-  1. Move the robot into an open area, spaced such that it can freely rotate fully without hitting anything
-  1. Click on the bar magnet icon labeled "MAG" to open the pose estimation service, and click "Configure" in the top left.
-  1. Hit "Reset" in the top left, then in the center click "Start", and wait until the robot has fully calibrated
-  1. Move the robot in a straight line when the rotation is finished to complete calibration
+ - If the magnetics follow the direction of the robot, then the issue is found with the GPS and not with the magnetometer. If this issue is found with the magnetometer, such as if:
+  1. Magnetic indicator is oscillating, even when robot is stationary: likely a calibration is needed (See the [Calibration Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Calibration-Guide))
+  1. Position indicator (green arrow) of robot, even when robot is stationary, moves, jumps on the map: GPS antenna likely not connected properly to GPS board, or antenna has fallen off
+  1. Robot path oscillates when navigating a straight path between WPs: GPS antenna not placed in center of rotation
 
  - If the GPS reads a red "N/A", perform the following steps:
   1. First, in the manual UI, hit the cog in the bottom left and search "Serial" for the serial device list (dashboard/devices/serial), and "System" for the system log (core/management/system-log). 
