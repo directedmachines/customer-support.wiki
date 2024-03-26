@@ -45,6 +45,12 @@ If the LCR is not behaving as expected while inside a row, it is very likely the
   1. Hit "Reset" in the top left, then in the center click "Start", and wait until the robot has fully calibrated
   1. Move the robot in a straight line when the rotation is finished to complete calibration
 
+ - If the GPS reads a red "N/A", perform the following steps:
+  1. First, in the manual UI, hit the cog in the bottom left and search "Serial" for the serial device list (dashboard/devices/serial), and "System" for the system log (core/management/system-log). 
+  1. In the serial device list, the device will be found under state(text) as "/dev/serial/by-id/usb-u-blox_AG_-_www.u-blox.com_u-blox_GNSS_receiver-if00": "../../ttyACM2", if this is not found then the GPS is unplugged, open an issue in GitHub for it to be plugged back in.
+  1. In the system log you should find "[GPS_ROV_HUB_BOARD configured in GPS_NORMAL mode]" by searching (ctrl+F) for "GPS", if you don't, then the GPS is not configured properly and the LCR should be restarted. If this does not fix the issue, create a GitHub issue for the GPS to be inspected.
+  1. If everything is functioning properly, open the GPS Service Stream (click on stream(text)), and verify that it is updating, this is done by refreshing the page and noting that everything is updating properly. If it is not, the LCR should be restarted. If this does not work, try to reboot the LCR. If the reboot fails, open an issue in GitHub for the LCR to be manually inspected.
+
 
 For configuration related causes
 
