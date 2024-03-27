@@ -37,30 +37,36 @@ If you are using your own phone or a PC,
 Touch the Icon for Manual UI in the center of home screen. This will launch a web browser with the Manual UI.
 
 ## Gamepad Icon
-From any other UI page _Tap_ / _click_ the "gamepad" icon at the bottom right corner of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
+From any other UI page _Tap_ / _click_ the "gamepad" icon at the bottom of most UI pages to load the manual control screen, including the dashboard (see first use guide on how to launch your browser and display the robot dashboard)
 
-***
-![](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/TutorialBottomBar.png)
+![image (3)](https://github.com/directedmachines/customer-support/assets/109101735/ff0417ab-c767-43a3-bca7-8c2c29a01bb6)
+
 
 # User Interface Overview
-![](https://user-images.githubusercontent.com/978440/165596161-fcb16064-f0bc-4df3-bfda-fb1fdea69ff9.png)
+![image (4)](https://github.com/directedmachines/customer-support/assets/109101735/56c9263b-1139-40f3-a897-505701ddbbfe)
+
+In this image, we see the main Manual UI page. On this screen, we see the two side cameras on the left and right, and the main camera over most of the screen. We also see whether our drive is enabled or disabled, our direction, and the robots gps, magnetics, and charge state. We also see any alerts, which may appear in yellow for caution, or in red for urgent alerts such as the drive being disabled.
+
+Finally, in the center of the screen there is a red and yellow circle, this is our joystick. If connecting from a computer and not present at the robot, it is not recommended to use the joystick and instead operate the LCR by having your page tabbed onto the image (you MUST click the main image, not just onto the tab), and using shift+direction keys to move the robot, shift+up to move the robot forwards, shift+left to turn the robot left, shift+right to turn the robot right, and shift+down to reverse. It is not recommended to use the input to reverse the robot unless absolutely necessary, in most cases if you are axle forward and need to immediately turn around, it is preferred to change the direction to caster, and then move forwards. This both provides the robot with more power, and is less confusing to control.
+
+If you are connecting via a mobile device (tablet, phone, etc.), and are physically present at the robot, then the joystick provides more accurate turning, and a more responsive control scheme overall. When remote, you cannot tell where the robot is moving, and the freedom of this movement is very dangerous unless able to see the entirety of the robot, so do not attempt this remotely. If you are operating the robot with the joystick, simply hold up to move forwards, left/right to turn left/right, or down to reverse. The ability to move in ordinal directions as well as cardinal directions introduces the ability to move up-left, up-right, down-left, or down-right, which again is very dangerous to move in remotely, but can be very handy when physically present.
 
 ## UI Settings
 
- > ![](https://user-images.githubusercontent.com/978440/165595973-f37666c5-df0e-4389-a5bf-edbab85ea65e.png)
+![image (5)](https://github.com/directedmachines/customer-support/assets/109101735/041a6108-54e2-45cf-9f53-b7aee5070798)
+
 
 ***
 
 Touch / click the **Configure** button to reveal the user motion control settings:
 
-* **Axle side / caster side** - The LCR is bi-directional and these buttons let you control which direction is "forward". You will notice the camera view change when selecting caster side vs axle side. The direction of motion is independently controlled by the autonomous task, these buttons are used for setting direction in manual control only
-* **Turn Sensitivity** - The slider makes it easier to drive the LCR in straight lines (smaller values means it takes more deflection on screen joystick to turn). Turning in place (zero turn) will be disabled if sensitivity is very low. The turn sensitivity slider affects:
-  * Keyboard control - set high when attempting to turn robot remotely, with keyboard
-  * Mouse / touch screen control - set low (0.1) when using mouse or touchscreen to turn robot, in person, especially with wheeled robots
+* **Axle AUX** - This controls whether the motor on the mower is engaged or not. Axle AUX On engages the motor at the defined Axle AUX Power to the right of the control toggle, where Axle AUX Off disengages the mower motor.
+* **Obstacles** - Determines whether the robot will be able to move while obstacles are detected. It is important to have this disengaged in most circumstances, as the robot will regularly register false-positives where it can move without hitting anything but gets close, so will not allow movement if this is active. 
+* **Turn Sensitivity** - Determines the sensitivity at which the LCR will turn. Generally for autonomy kept around 0.33.
+* **Translation Sensitivity** - Determines the sensitivity at which the LCR will move translationally. Generally for autonomy kept around 0.33.
 * **Turn for obstacle** - The slider changes how the LCR will react when it encounters obstacles, while user is moving the joystick: low values, LCR will not attempt to turn and go around, it will simply stop, slow down. Large values, the LCR will attempt to turn, blending obstacle avoidance with user suggestion
-* **Gamepad Turn Sensitivity** - The slider affects how quickly we turn, only when using a gamepad controller. Same applies to Gamepad translation slider
+* **Gamepad Turn Sensitivity** - The slider affects how quickly we turn, only when using a gamepad controller. Same applies to Gamepad translation slider, but for translational motion.
 * **Zero turn** - Controls turning in place when joystick is deflected directly to the left or right of screen. Disable if an attachment is being pulled or pushed that requires restricted radius turns
-* **AUX** - Controls the axle side AUX output, which is usually connected to a mower or ePTO. To enable AUX output, touch / click this button, then move the robot using the joystick or gamepad. After 60 seconds of inactivity the AUX toggles off automatically.
 
 
 ## Joystick (Touch motion control)
