@@ -24,6 +24,18 @@ When the code branch is mismatched the UI will periodically restart+rebuild to t
 
 If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost. 
 
+### Failure loading config mgmt-self-monitoring-tasks-default.json
+
+`Failure loading config mgmt-self-monitoring-tasks-default.json: java.lang.IllegalArgumentException: Unparseable JSON body: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $`
+
+This type of alert indicates a corruption of the self monitoring state. Syslog may show abrupt reboots, such as starting runtime and abruptly running the reboot cycle.
+
+The cause of this issue may be one of two things:
+1. The Pi is not powered properly. In this case, verify the wiring is not damaged, and is routed properly before further diagnosis is required.
+2. The SD card is not seated properly or is otherwise corrupt. In this case, verify the SD card is seated properly before further diagnosis on the SD card is required.
+
+
+
 ### Self Monitoring Possibly Stuck
 `Large delta (1800 s) since last sample, self monitoring possibly stuck`
 
