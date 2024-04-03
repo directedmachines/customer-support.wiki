@@ -45,7 +45,9 @@ Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb
 Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0` | Speakers | Brown - Green |
 
 ### Hub 2
-This assumes Hub 2 is plugged into Port 5 of Hub 1 (`1.4.2`)
+- This assumes Hub 2 is plugged into Port 5 of Hub 1 (`1.4.2`)
+- Note that video devices show up as `/dev/v4l/` rather than `/dev/serial/` 
+
 | Location | USB Path Segment | Full Path | Device | Tape Colors |
 |-|-|-|-|-|
 Port 1 | `.3.3` | `/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0` | Left Side Camera | Yellow - Green |
