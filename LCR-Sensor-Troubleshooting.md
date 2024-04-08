@@ -162,7 +162,7 @@ Click for telemetry details
       "CHANNEL3_ONE_THIRD_VSYS": 1.646
     }
 ```
-- If the CHANNEL 0 and 1 voltages above do not look correct, the blue current sensor (see image below) may be broken, or the plug may not be fully seated, or the wiring between the current sensor plug and the pico may be disconnected.
+- If the CHANNEL 0 and 1 voltages above do not look correct, the blue current sensor (004317 - Sensor, Current LEM 50A) may be broken, or the plug may not be fully seated, or the wiring between the current sensor plug and the pico may be disconnected.
   - Measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
     - `OCD`: Skip, not connected
     - `Vref`: Should be ~1.65V
