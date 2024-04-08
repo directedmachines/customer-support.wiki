@@ -4,7 +4,8 @@
   * [Realsense Cameras](#realsense-cameras)
   * [GPS Sensor](#gps-sensor)
   * [Inertial Measurement Unit](#inertial-measurement-unit)
-
+  * [Pico Tray Brain](#pico-tray-brain)
+    * [Current Sensor](#current-sensor)
 # Overview
 
 This page helps with narrowing down sensor faults. It covers advanced topics that require knowledge of basic linux commands.
@@ -137,7 +138,45 @@ The output of the Pico IMU can be found at the following link when connected to 
 5. If it does not you can ssh into the robot and connect to the device directly to over serial and see if it responds to commands (contact software team to assist)
 6. Reboot the robot, wait for the runtime to start, and check the robot logs/data stream and see if the pico successfully connects on startup.
 
+# Pico Tray Brain
+- The 004260 Pico Tray is the "brain" of the 004679 DM (A) Tray Brain and 003988 DM (A) SCC Alternative (AKA AltSCC). 
+  - See [diagrams of 004679 and 003988](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting#parts)
+## Current Sensor
 
+### ADC Reference Voltage Alert
+```
+tray-4260-current
+Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico Tray 004260 and sensor wiring.
+Click for telemetry details
+```
 
+- The ADC reference voltage is outside of the acceptable range  
+- Check the data stream (`stream (text)`) for the `actuators/pico-controllers/tray-4260` service (`http://<IP_ADDRESS>:8000/data-streams/actuators/pico-controllers/tray-4260?jsonStyle=HTML`)
+  - Example below, `CHANNEL0` is the `Vref` from the current sensor and should be ~1.65V. `CHANNEL1` is the `Vout` from the current sensor and should be ~1.65V but higher/lower when large positive/negative currents are being sensed.
+```
+  "scalarMaps": {
+    "volts": {
+      "CHANNEL1": 1.687,
+      "CHANNEL2": 0.757,
+      "CHANNEL0": 1.685,
+      "CHANNEL3_ONE_THIRD_VSYS": 1.646
+    }
+```
+- If the CHANNEL 0 and 1 voltages above do not look correct, the blue current sensor (see image below) may be broken, or the plug may not be fully seated, or the wiring between the current sensor plug and the pico may be disconnected.
+  - Measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
+    - `OCD`: Skip, not connected
+    - `Vref`: Should be ~1.65V
+    - `Vout`: Should be ~1.65V
+    - `GND`: Should be 0V and have continuity with 12V GND on the Tray Brain
+    - `+Uc`: Should be 3.3V
+![pxl_20240408_192612396](https://github.com/directedmachines/customer-support/assets/8184416/dbe3505d-e0ec-4062-832d-e1569802683a)
+
+### Out of range output
+```
+tray-4260-current
+Out of range output detected (-72.79 amps). Inspect Pico Tray 004260 and sensor wiring.
+Click for telemetry details
+```
+- This is likely caused by high-current charging, but may be caused by a faulty sensor as well. 
 
 
