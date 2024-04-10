@@ -87,7 +87,9 @@ The plan view in fleet management should be used to generate activity reports. F
 
 ## Charging
 When setting up a charging station in a plan, you should first place a waypoint that is approximately 3 meters away from the charging dock location.  If the dock is pointing North, place the waypoint 3 meters North of that.  This will allow autonomy to get near the dock without fear of crashing into it.  See image below.
+
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/1f4e659b-122a-4219-9961-3033dae69137)
+
 The CNXX waypoints are the lead up to the dock.
 If there are more robots than charging stations, it is good practice to include a staging area as well for docking.  This will allow robots to congregate in the charging area, and avoid risk of crashing robots into each other when moving around the charging area.  If there is not enough space directly near the charging stations, then the staging area can be offset.  See the 3 different examples of charging areas below:
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/e29d3470-f864-416c-bd3d-9af1cf7eed4f)
