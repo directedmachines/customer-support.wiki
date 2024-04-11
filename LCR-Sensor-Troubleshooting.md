@@ -73,9 +73,8 @@ All robots have a GPS sensor positioned above the intersection of the robot midl
 - The GPS accuracy is shown in mm under the "GPS" header in the top-right corner of the screen in the manual and AGT UIs. If the color is grey, there is no RTK lock, if the color is yellow, it is in RTK float, if green it is RTK Fix. 
 - To save data the GPS corrections are not applied when idle, when transistioning from idle to active (e.g., connecting to an LCR after a long period of inactivity), please allow a couple minutes for the GPS to lock into the fix. 
 
-### GPS Failed to Initialize
-- Expected Alert: ["Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout"](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#failure-initializing-gps)
-- If the GPS is failing to initialize, it can be reset using the following steps:
+### GPS Accuracy Troubleshooting
+- An inaccurate GPS reading can be resolved by forcing a firmware update using the following steps:
    - SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
    - Run the script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P/updateFirmwareZEDF9P.sh` and ensure it exits successfully
    - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
