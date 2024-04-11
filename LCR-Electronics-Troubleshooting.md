@@ -153,8 +153,16 @@ Rather than rebooting the modem in person, the modem can be scheduled to reboot 
 
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/53b91620-e186-4579-805c-1c1a87aeba1d)
 
-### Rebooting vs Resetting
+### Rebooting and Resetting
 
+#### Reboot
+A modem reboot can be done by following these steps:
+- Connect to the modem wifi and access the dashboard
+- Go to the System page, select Reboot in the options on the left, and click Reboot. Ensure the proper Firmware is selected for the reboot
+
+![image](https://github.com/directedmachines/customer-support/assets/38078467/dc481f1e-b884-465a-8266-46dcbcb87a80)
+
+#### Reset
 A full modem reboot can take upwards of 10 minutes to complete. If only a reset is necessary, it can be done by following these steps:
 - Connect to the modem wifi and access the dashboard
 - Go to the cell connection details page, and click the question mark in the top right to find the option to reset
