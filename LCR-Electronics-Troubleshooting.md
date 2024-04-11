@@ -169,6 +169,11 @@ A full modem reboot can take upwards of 10 minutes to complete. If only a reset 
 
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/aeb9c002-78f7-4ef2-9a22-9e47167f1196)
 
+### Modem Continuity Test
+The frame of the modem should be isolated from the LCR tray. To ensure isolation:
+- Use a multimeter on continuity mode to test for continuity between the modem and the tray. Continuity should not be found
+- If continuity is found, use velcro or electrical tape to ensure no part of the modem touches the metal tray
+- Continue to isolate the modem and test with the multimeter until no continuity is found
 
 # Speakers
 
