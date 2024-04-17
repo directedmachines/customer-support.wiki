@@ -247,22 +247,19 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
 ![Screenshot from 2023-10-03 13-35-13](https://github.com/directedmachines/customer-support/assets/38078467/ac6624a9-5d5c-4e4c-872e-518d31d7d315)
 
 
-#### Using low side lip to hold under high side
- 1. Use the same plans as low side bias / centerline
+#### Using high side to hold cutting for low side
+ 1. Use the same plans as low side bias just the opposite direction
  1. Change the bias to be in the order of the deck width but experimentation is needed
    1. use point cloud and plan with bias on the side of the high side posts
-   1. set the min Object height to 1400mm and max Object height to 1800 mm
-   1. set the max distance Z to about 5500mm
-   1. set the max distance X to about 4000mm
+   1. set the min Object height to 1500mm and max Object height to 1900 mm
+   1. set object width to 155mm
+   1. set the max distance Z to about 8000mm
+   1. set the max distance X to about 4500mm
    1. commit domain setting for that orientation, freeze plan
-   1. manually move robot so its parallel the row axis but with the mowing deck edge about 10cm from high side posts
+   1. manually move robot so its parallel the row axis but with the mowing deck edge just under low side lip
    1. use point cloud reading to determine distance to **high side** structure. Always have a WP selected when determining bias so domain settings are applied
    1. use that reading as the bias
  1. For example if heading west, low side panels will be on the right, high side on the left
- 1. For a 2400mm deck, hold a positive 1000mm from the left (high side) which will be put the machine under the high side with left side of mowing deck just clearing the support posts
-
- > Domain settings for mowing under the high side, using a bias to the top of the structure
-![Screen Shot 2023-08-15 at 1 38 25 PM](https://github.com/directedmachines/customer-support/assets/978440/29170d6f-6b03-4d58-9a81-c1b4eda426a1)
 
 
 ### Open area traverse, away from panels
