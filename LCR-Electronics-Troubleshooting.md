@@ -257,6 +257,16 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 * If circuit trips need to check the max current setting (Setting #28). It depends what the circuit breaker is rated for, (MaxBreakerCurrent*120V)/58V = Current Setting. 20A is good if we're limiting it to 10A from the outlet. 30A is better if the outlet can handle 15A.
 
 # Pi Troubleshooting
+
+## Pi LED Blink Patterns
+
+### Power LED (Red)
+- The power LED should be solidly lit. A blinking power LED indicates possible [Pi under-voltage](#pi-under-voltage). No light indicates the Pi is not receiving power.
+
+### Activity LED (Green)
+- If the Pi has an SD card inserted, the activity LED should blink in an irregular pattern. A regular pattern of short and/or long blinks indicates a possible failed or corrupted SD card.
+
+
 ## Pi Under-Voltage 
 * Can manifest with "Drive MC sample late", "AUX MC sample late", "MC Disconnected", or "E-Stop engaged" alerts
 * Check kernal log for:
