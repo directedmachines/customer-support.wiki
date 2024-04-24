@@ -88,7 +88,7 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 
 ### Wifi connected, UI not Loading
 #### Wifi connected, UI not Loading: Symptoms
-You can connect to the wifi network but the UI does no show up when you try any of the following URLs
+You can connect to the wifi network but the UI does not show up when you try any of the following URLs
  * http://edge.directedmachines.com:8000
  * http://192.168.8.100:8000
  * http://192.168.50.10:8000
