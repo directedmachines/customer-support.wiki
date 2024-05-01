@@ -57,7 +57,9 @@ To associate a robot with site plans (assuming the robot does not have any plans
 
 1. Connect to one of the robots that will operate on the site
 1. Using a web browser, navigate to the AGT UI
-1. Create a new plan using the following naming scheme: `<company alias>-<site alias>-<robot-alias>-<default>`
+1. Load the *default* plan on the robot AGT UI
+1. Verify default plan does not have a site ID
+1. Create a new plan using the following naming scheme: `<robot-alias>-<site alias>-<onboarding>`
 1. Edit the plan and associate the site ID with the plan
   1. Click anywhere on the map
   1. Copy and paste the site ID into the input box of the dialog, then close the dialog
