@@ -135,15 +135,18 @@ Ensure the image is compatible with the projection used by Google so it aligns w
 
 ## KML overlay
 KML files can be visualized on a plan using Google's KmlLayer object. Steps below:
-1. Open the KML file in https://www.google.com/earth/versions/#earth-pro and remove any unnecessary layers. Try to keep the file as small as possible. 
+1. Download Google Earth Pro https://www.google.com/earth/versions/#earth-pro. A few tips to make using Google Earth a little bit better:
+   1. Disable the tilt while zooming (Tools -> Options -> Navigation -> "Do not automatically tilt while zooming")
+   2. Reset tilt + compass (View -> reset -> tilt + compass)
+2. Open the KML file in Google Earth Pro and remove any unnecessary layers. Try to keep the file as small as possible. 
    1. Set the line width of each folder to 0.1 to decrease clutter: [Set line width screenshot](https://github.com/directedmachines/customer-support/assets/8184416/d227d33a-a2a0-41d6-91a8-ad27c9e318f3).
    2. Remove any images from the KMZ. These will have a distinct name scheme vs the outlining that we want (FTD for images, 20070 for outline, for example)
    3. Save as a compressed KMZ. If larger than 2 MB speak with the engineering team ([3MB max filesize set by google earth](https://developers.google.com/maps/documentation/javascript/kmllayer#restrictions)).
-2. Save the file with a filename created using `uuidgen`, e.g., `4bfe2580-dd85-472c-ba18-39d6579e016e.kml`
-3. Upload the image to the AWS image folder `s3://retail-ui-media/images/`, ensure you make the file public.
-4. To visualize the KML, edit a plan either directly on the robot or on fleet management for a site plan
-5. Click anywhere on the map and add the KML file URL under the second green box labeled `Type site KML reference...`
-6. Click "Close Dialog" then "Freeze Plan" and refresh the page and the KML should now be visualized
+3. Save the file with a filename created using `uuidgen`, e.g., `4bfe2580-dd85-472c-ba18-39d6579e016e.kml`
+4. Upload the image to the AWS image folder `s3://retail-ui-media/images/`, ensure you make the file public.
+5. To visualize the KML, edit a plan either directly on the robot or on fleet management for a site plan
+6. Click anywhere on the map and add the KML file URL under the second green box labeled `Type site KML reference...`
+7. Click "Close Dialog" then "Freeze Plan" and refresh the page and the KML should now be visualized
 
 In the future other KML parsers could be used that can use local KML files such as [geocodezip](https://github.com/geocodezip/geoxml3) 
 
