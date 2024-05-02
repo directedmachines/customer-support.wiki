@@ -287,5 +287,3 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 # Continuity and Shorts Troubleshooting
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
-# Charge Station Troubleshooting
-Information on resolving issues with charge stations, ranging from continuity checks and verifying voltage output to finding corrosion on dock contact plates or robot bumper contacts, can be found in the [DM Solar Charge Station Troubleshooting PowerPoint](https://github.com/directedmachines/customer-support/files/15183478/DM.Solar.Charge.Station.Troubleshooting.PPT.pdf)
