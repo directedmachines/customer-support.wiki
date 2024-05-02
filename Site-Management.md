@@ -138,6 +138,7 @@ KML files can be visualized on a plan using Google's KmlLayer object. Steps belo
 1. Download Google Earth Pro https://www.google.com/earth/versions/#earth-pro. A few tips to make using Google Earth a little bit better:
    1. Disable the tilt while zooming (Tools -> Options -> Navigation -> "Do not automatically tilt while zooming")
    2. Reset tilt + compass (View -> reset -> tilt + compass)
+   3. Google Earth may open in a 0x0 window. On windows machines, to fix this, left click Google Earth Pro on your taskbar, and press Alt+Space, release, and press M for Maximize (or select Maximize if able), this will maximize the window and display it properly.
 2. Open the KML file in Google Earth Pro and remove any unnecessary layers. Try to keep the file as small as possible. 
    1. Set the line width of each folder to 0.1 to decrease clutter: [Set line width screenshot](https://github.com/directedmachines/customer-support/assets/8184416/d227d33a-a2a0-41d6-91a8-ad27c9e318f3).
    2. Remove any images from the KMZ. These will have a distinct name scheme vs the outlining that we want (FTD for images, 20070 for outline, for example)
