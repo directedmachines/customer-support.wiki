@@ -35,6 +35,8 @@ Please contact support@directedmachines.com for any questions.
 # Troubleshooting
 * [LCR Self Repair Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Self-Repair-Guide)
 * [General](LCR-Troubleshooting)
+* [DM Solar Charge Station Troubleshooting](https://github.com/directedmachines/customer-support/files/15183478/DM.Solar.Charge.Station.Troubleshooting.PPT.pdf)
+
 
 #### Warnings and Alerts
 * [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
