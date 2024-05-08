@@ -51,6 +51,7 @@ Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb
 
 | Location | USB Path Segment | Full Path | Device | Tape Colors |
 |-|-|-|-|-|
+Hub Actual | `.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3` | USB Hub | N/A |
 Port 1 | `.3.3` | `/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.3:1.0` | Left Side Camera | Yellow - Green |
 Port 2 | `.3.2` | `/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.2:1.0` | Right Side Camera | Yellow - Red |
 Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.3.1:1.0` | | |
