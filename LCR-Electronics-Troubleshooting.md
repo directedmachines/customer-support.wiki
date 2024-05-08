@@ -36,6 +36,7 @@ Pi Bottom Right | `1.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:0
 Assumes Hub 1 plugged into Pi Bottom Left (`1.4`)
 | Location | USB Path Segment | Full Path | Device | Tape Colors |
 |-|-|-|-|-|
+Hub Actual | `.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3` | USB Hub | N/A |
 Port 1 | `.3.3` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.3:1.0` | Aux MC | No Tape |
 Port 2 | `.3.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0` | Left MC | No Tape |
 Port 3 | `.3.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.1:1.0` | Right MC | No Tape |
@@ -57,6 +58,10 @@ Port 4 | `.3.4` | `/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-
 Port 5 | `.2` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.2:1.0` | | |
 Port 6 | `.1` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.1:1.0` | | |
 Port 7 | `.4` | `/dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.2.4:1.0` | | |
+
+## Kernel messages
+### Error: clear tt 1 (10a1) error -71
+Indicates chip in the USB hub is damaged, potentially from a device shorting to robot frame.
 
 # Connectivity
 ## Connectivity Overview
