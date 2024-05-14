@@ -18,6 +18,13 @@ Use github to create a project for the site using the proper naming template. Ea
 
 Please clone one of the existing projects and rename, for example: https://github.com/orgs/dCentralizedSystems/projects/26
 
+## Onboarding Issues
+
+When work first starts on a site, after project has been created, the following GitHub issues should be created and set to In Progress:
+ * Inverter Pad cleanup, with a check list for all inverters
+ * Overview plan creation with domains covering each inverter generation area
+ * Robot plan synchronization (onboarding to site plans), with checklist for each robot assigned to site
+
 Note
 
 # Site creation
