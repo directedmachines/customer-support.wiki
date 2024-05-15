@@ -76,6 +76,21 @@ DRV8353 Faults: none.</code>
 #### Temperature
 Pay attention to the alert and look for temperatures close to 80C. If temperatures are close to 80C, stop using the robot, give it 10 minutes to cool off
 
+#### Failed Start
+If motor controller functionality is not working (i.e. 4th motor controller not able to read lift arm). 
+First open the process log to see if the motor controller is enumerating (see image below)
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/1683a152-63c5-454f-ad43-a84616fc2100)
+
+Here all four motor controllers are enumerating.
+The next step is to look at the service log (see image below)
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/b7094e44-b795-4ae0-afbb-9c28149029a2)
+
+The log tells us that a motor controller is enumerating but is expected in a different port.
+Verify that motor controllers are plugged into the correct ports.
+
+
 #### [LEFT|RIGHT|AXLE_AUX_MOTOR] Controller disconnected
 - May show up if the following is seen in kernel: `"May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796998.621627] usb 1-1.4.3.1: USB disconnect, device number 29", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796998.896420] usb 1-1.4.3.1: new full-speed USB device number 30 using xhci_hcd", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049613] usb 1-1.4.3.1: New USB device found, idVendor=0483, idProduct=df11, bcdDevice=22.00", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049641] usb 1-1.4.3.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049650] usb 1-1.4.3.1: Product: STM32  BOOTLOADER", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049657] usb 1-1.4.3.1: Manufacturer: STMicroelectronics", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049663] usb 1-1.4.3.1: SerialNumber: 2061339B4256"`
 - USB cable from MC to HUB not plugged in or damaged
