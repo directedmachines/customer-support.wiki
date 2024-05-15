@@ -73,6 +73,14 @@ The motor controllers communicate with USB to the CPU and USB enumeration failed
 
 Follow the [Motor Controller Disconnected guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected)
 
+### "LEFT|RIGHT|AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
+
+First, attempt a remote recovery and follow the [Motor Controller Disconnected guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected)
+
+If the problem persists, have the panel switch, wiring and motor brushes inspected for poor connection / damage.
+
+This problem has also been known to be caused by a MC that is not properly secured.
+
 ### 'Invalid db9 switch state'
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
 
