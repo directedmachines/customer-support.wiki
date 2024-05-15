@@ -111,6 +111,23 @@ The plan view in fleet management should be used to generate activity reports. F
 <img src="https://github.com/directedmachines/customer-support/assets/978440/64eb6849-c558-4348-8af5-ee6f9b3deb39" width=600>
 <img src="https://github.com/directedmachines/customer-support/assets/978440/aaabda07-7060-4c1d-86f3-198f63e1f7ec" width=600>
 
+## Access Road Plan
+Access road plans are used to navigate the sites.  When navigating a site mowing will be disabled until you are at the appropriate section.  Access road plans will contain the following:
+* Waypoints along physical access roads to navigate the site
+* Waypoints around the outside of inverter blocks to allow navigation to the staging areas of mowing plans
+* Exclusion areas around all solar panel blocks
+* Exclusion areas around obstacles such as charging docks, containers, or other physical obstacles
+* One parameter domain that encompasses the entire site with the following settings in the any orientation
+     * 20 degree error threshold
+     * Aux motor disabled
+     * 4000 mm x and z object detection range
+     * 1000mm to 2000mm object height
+     * 250mm object width
+
+See example of access road plan below
+![image](https://github.com/directedmachines/customer-support/assets/8802194/549dd8cd-3413-4a2c-aae7-300c1187ce1b)
+
+
 ## Charging
 When setting up a charging station in a plan, you should first place a waypoint that is approximately 3 meters away from the charging dock location.  If the dock is pointing North, place the waypoint 3 meters North of that.  This will allow autonomy to get near the dock without fear of crashing into it.  See image below.
 
