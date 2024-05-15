@@ -76,4 +76,7 @@ Follow the [Motor Controller Disconnected guide](https://github.com/directedmach
 ### 'Invalid db9 switch state'
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
 
+### "AXLE_AUX_MOTOR SAMPLE LATE"
+A Stale sample was generated from the AUX MC. Usually caused by a high current for an extended period of time. This is indicative of high growth, or something otherwise clogging the AUX MC. Recommended steps include reversing briefly until the AUX MC reports nominal amperage, then continuing forwards, this will clear any stuck foliage in the mower blades. If this does not resolve the issue, the speed may need to be reduced, or the aux motor power may need to be increased to combat the higher growth.
+
 # AUX Operation
