@@ -84,11 +84,11 @@ All sites should have the following plans
 # Plan Naming Conventions
 When creating plans for a site follow the following naming convention
 
-* <customer name>-<site name>-inv<lower number>-<higher number>-(oa)
-* <customer name> - use acronym if possibly.  for example `dm` for directed machines
-* <site name> - primary name of a site.  If a solar site is called Sunfields Solar Array, just use `sunfields`
-* <lower number> - if creating a plan for multiple inverters put the lower number here.  If doing a block of inverters from 1101 to 1104 put `1101` here
-* <higher number> - if creating a plan for multiple inverters put the higher number here.  If doing a block of inverters from 1101 to 1104 put `1104` here
+* `<customer name>-<site name>-inv<lower number>-<higher number>-(oa)`
+* `<customer name>` - use acronym if possibly.  for example `dm` for directed machines
+* `<site name>` - primary name of a site.  If a solar site is called Sunfields Solar Array, just use `sunfields`
+* `<lower number>` - if creating a plan for multiple inverters put the lower number here.  If doing a block of inverters from 1101 to 1104 put `1101` here
+* `<higher number>` - if creating a plan for multiple inverters put the higher number here.  If doing a block of inverters from 1101 to 1104 put `1104` here
 * (oa) - include `oa` if this is a plan for open areas
 
 Complete example: `dm-sunfields-inv1101-1104` for rows and `dm-sunfields-inv1101-1104-oa` for open areas around those inverters 
