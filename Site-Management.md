@@ -178,6 +178,9 @@ With the overview plan loaded,
  1. click on the **Telemetry** button and specify a time range
  1. click **Refresh** and wait until the telemetry processing status stops updating. A time span of over a week can take several minutes depending on activity
  1. click on **Generate Report**. A JSON human readable document will be downloaded with per robot, per work area aggregations and a site level summary. The heat map visualized on the map should also be included using a screenshot. 
+* For a daily report use the "UTC 24H" button to auto set the start and end times for a 24 hour period.  This uses GMT as the time zone. (See image below)
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/620b74db-7a81-4338-b501-4273b9e201d3)
 
 # Creating a site overlay 
 Overlays provide additional context to remote operators and can replace outdated or low-resolution satellite images. Below are instructions on how to create these overlays. 
