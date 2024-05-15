@@ -225,7 +225,7 @@ Obstacles are present **opposite** the direction of motion (casters or axle FWD)
 Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
 ### "Disabled due to AUX Motor sample is late or marked UNSAFE"
-Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. Reverse the robot with the mower running until the motor starts to return to normal levels.
+Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. If there is not high growth, review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
