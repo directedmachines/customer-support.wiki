@@ -125,7 +125,8 @@ Access road plans are used to navigate the sites.  When navigating a site mowing
      * 250mm object width
 
 See example of access road plan below
-![image](https://github.com/directedmachines/customer-support/assets/8802194/549dd8cd-3413-4a2c-aae7-300c1187ce1b)
+![image](https://github.com/directedmachines/customer-support/assets/8802194/14f3050e-616c-4d60-93e6-ba01fab738ee)
+
 
 
 ## Charging
