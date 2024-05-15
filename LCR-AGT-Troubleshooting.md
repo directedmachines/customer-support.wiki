@@ -224,6 +224,9 @@ Obstacles are present **opposite** the direction of motion (casters or axle FWD)
 ### "Disabled due to path blocked for 5 seconds"
 Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
+### "Disabled due to AUX Motor sample is late or marked UNSAFE"
+Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. Reverse the robot with the mower running until the motor starts to return to normal levels.
+
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
 This is a warning that pauses autonomy. Should start again on its own, otherwise debug the [GPS sensor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
