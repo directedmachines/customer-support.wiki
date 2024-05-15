@@ -122,12 +122,43 @@ Access road plans are used to navigate the sites.  When navigating a site mowing
      * Aux motor disabled
      * 4000 mm x and z object detection range
      * 1000mm to 2000mm object height
-     * 250mm object width
+     * 150mm object width
 
 See example of access road plan below
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/14f3050e-616c-4d60-93e6-ba01fab738ee)
 
+## Key Areas of Concern for AGT
+### Generation Areas
+Generation areas concern all areas within solar panel rows.  There are multiple variations of generation areas to be concerned about:
+1. Fixed Panels with Collector Posts
+1. Fixed Panels with CAB
+1. Tracker Panels with CAB
+1. Tracker Panels with Collector Posts
+Each of the different areas will require different parameters.  Please review [plan design](https://github.com/directedmachines/customer-support/wiki/LCR-Remote-Operation-Guide-Level-5#plan-design) for general parameter values.
 
+When dealing with CAB sites, if growth is minimal, return back to the beginning of the row using caster forward.  If growth is dense, carefully turn around at the end of the row and maintain axle forwards.  This will prevent the deck from catching on tall growth and being pulled upwards.
+
+### Open Areas
+Areas surrounding generation areas.  These are completed using work areas with a spiral pattern.  Open areas should minimally be 50ft of area outside generation areas up to extending to fence lines.  
+
+When designing open area plans ensure to do the following:
+1. Place exclusion areas around all generation areas concerned in the specific plan
+1. Place exclusion areas on any known obstacles (i.e. inverters)
+1. Set a large parameter domain that will encompass all open areas for the specific plan. Set parameters under the any orientation as follows
+     * ensure aux motor is enabled (~65% use higher for denser growth)
+     * set object detection to 4000mm for x and z values
+     * set object height from 1000mm to 2000mm
+     * set object width to 150mm
+1. Review [AGT Guide 2](https://github.com/directedmachines/customer-support/wiki/LCR-Autonomous-Ground-Task-Guide-Level-2) for work area design.  The following parameters for a work area are generalized:
+     * For 48 inch deck with 2x 24 inch extensions, set grid size to ~1850mm
+     * Set completion percentage to 100%
+
+
+### Road Margins
+These areas will be along access roads within generation areas or the entry side of generation areas.  These can be done autonomously using GPS or bias settings, whichever is safer to maintain a line away from obstacles.  Ensure there are exclusion areas over the physical obstacles to prevent the robot from going into that area. These can generally be completed in one pass per side of the access road or the row entry side of generation areas.
+
+### Fence Lines
+Borders of generation sites.  Some fences are large enough to use bias settings within a parameter domain along a path to cut along the fence.  If the fence is too small for the object detection to use bias, use gps to cut along the fence line.  Ensure there is an exclusion area placed along the fence line to ensure the robot does not swing into the fence or attempt to mow the fence as this will damage both the mowing deck and the fence.
 
 ## Charging
 When setting up a charging station in a plan, you should first place a waypoint that is approximately 3 meters away from the charging dock location.  If the dock is pointing North, place the waypoint 3 meters North of that.  This will allow autonomy to get near the dock without fear of crashing into it.  See image below.
