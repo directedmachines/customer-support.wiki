@@ -77,6 +77,7 @@ DRV8353 Faults: none.</code>
 Pay attention to the alert and look for temperatures close to 80C. If temperatures are close to 80C, stop using the robot, give it 10 minutes to cool off
 
 #### [LEFT|RIGHT|AXLE_AUX_MOTOR] Controller disconnected
+- May show up if the following is seen in kernel: `"May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796998.621627] usb 1-1.4.3.1: USB disconnect, device number 29", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796998.896420] usb 1-1.4.3.1: new full-speed USB device number 30 using xhci_hcd", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049613] usb 1-1.4.3.1: New USB device found, idVendor=0483, idProduct=df11, bcdDevice=22.00", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049641] usb 1-1.4.3.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049650] usb 1-1.4.3.1: Product: STM32  BOOTLOADER", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049657] usb 1-1.4.3.1: Manufacturer: STMicroelectronics", "May  8 14:04:19 LCR24ZS0-756933705b2f75136 kernel: [796999.049663] usb 1-1.4.3.1: SerialNumber: 2061339B4256"`
 - USB cable from MC to HUB not plugged in or damaged
 - The motor controller is stuck in Device Firmware Upgrade (DFU) mode
   - Check if the motor controllers are in DFU mode
@@ -85,6 +86,9 @@ Pay attention to the alert and look for temperatures close to 80C. If temperatur
     - restart runtime, may successfully kick them out of dfu mode
     - Full robot battery disconnect/power cycle 
 - USB hub is damaged due to ground loop. Look at kernel log messages, look for USB errors activating USB ports, and no USB peripherals are enumerating.
+
+The following Fleet Alert email is also indicative of this problem:
+![image](https://github.com/directedmachines/customer-support/assets/109101735/f7cf6933-e06a-49e0-aade-013a6b1a6573)
 
 
 ### DM (A) MC AUX Dongle
