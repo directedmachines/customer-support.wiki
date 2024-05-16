@@ -84,7 +84,8 @@ This problem has also been known to be caused by a MC that is not properly secur
 ### 'Invalid db9 switch state'
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
 
-"Disabled due to AUX Motor sample is late or marked UNSAFE"
+### 'Disabled due to AUX Motor sample is late or marked UNSAFE'
+
 Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. If there is not high growth, or if the current does not return to a normal value (under 100A with no growth, or under 200A with low growth), review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
 # AUX Operation
