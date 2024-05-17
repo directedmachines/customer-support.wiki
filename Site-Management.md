@@ -214,38 +214,41 @@ Ensure the image is compatible with the projection used by Google so it aligns w
 
 ### Assign Coordinate System
 1. Click the "Autocad Map 3D Coordinate System" button at the bottom of the window (Marked FLHP-EF in the image below)
-2. If no coordinate system is defined, look for coordinate system information in the drawing. If none given, assume the State Plane Coordinate System (SPCS) in feet for the US, and find the system that matches the site (e.g., Florida East Zone, US
+2. If no coordinate system is defined, look for coordinate system information in the drawing. If none given, assume the State Plane Coordinate System (SPCS) in feet for the US, and find the system that matches the site (e.g., Florida East Zone, US)
+
 ![331421684-461d8a12-7d55-4b43-9ea7-62fd622a98d2](https://github.com/directedmachines/customer-support/assets/8184416/d4561f5a-673e-4617-ac2a-47dd824d44a5)
 
 ### Determine layers to export
 1. Open layers view (LAYER PROPERTIES MANAGER)
-2. Right click "All" and create a New Group Filter + copy all layers from all into that filter
+2. Right click "All" and create a New Group Filter + drag to copy all layers from "All" into that filter
 3. Set active layer to 0, and freeze all layers besides 0.
 4. Unfreeze/freeze layers and freeze then delete from the group filter if we don't want to include them in the export
-5. Can update Name or Description to be more descriptive and/or update colors/line styles. 
+5. Can update Name or Description to be more descriptive and/or update colors/line styles. These descriptions won't be exported to KML
 
 ### Clean up layers
 1. Layer may be constructed from blocks and these must be "exploded" before they can be exported
-2. Go to "Express tools" at the top of the page. 
-3. Hide all layers we don't want to export, and select all objects
+2. Go to "Express tools" at the top of the page
+3. Hide all layers we don't want to export, and select all objects by clicking then dragging a box over the map
 4. Click "Explode" to explode the block references
 5. Continue until no block references are shown when you select all the objects (shown under properties in top left corner of the screen when objects are selected)
-![331420468-e5cde27e-2779-4e38-a00b-f5a1b92dab07](https://github.com/directedmachines/customer-support/assets/8184416/8c299dc6-18ac-47d7-888e-c4932edcfea0)
+ 
+![331420468-e5cde27e-2779-4e38-a00b-f5a1b92dab07](https://github.com/directedmachines/customer-support/assets/8184416/8c299dc6-18ac-47d7-888e-c4932edcfea0) 
 
 ### Export PDF
 1. Go to the Output tab at the top and click "Plot"
 2. Set "What to plot:" to "Extents"
 3. Click "Fit to paper" under Plot Scale
 4. Set the Drawing orientation to match the shape of the drawing
-5. Click "Preview" and ensure everything looks cood
-6. Click "Ok" and save the pdf with the name of the site
+5. Click "Preview" and ensure everything looks good
+6. Click "Ok" and save the PDF with the name of the site
+
 ![331422315-8b533ceb-1036-4b31-b4b0-7ec0b1ae7034](https://github.com/directedmachines/customer-support/assets/8184416/2a4c2c63-2e69-4e76-9b45-5cea98d6f9d2)
 
 
 ### Export KML/KMZ
-- Click the autocad button in the top-left corner, then Export -> Other GIS Formats
+- Click the AutoCAD button in the top-left corner, then Export -> Other GIS Formats
 - Enter a File name and select OGC / Google KML (*.kml, *.kmz)
-- Keep all settings default except set a coordinate conversion to `LL84` in the "Options"
+- Keep all settings default except set a coordinate conversion to `LL84` in the "Options" <br>
 ![331423095-0ea62b94-044f-4b2b-a26a-1b6f02a440b9](https://github.com/directedmachines/customer-support/assets/8184416/9ca62692-d953-4056-aa31-58e088f31594)
 - The export does not preserve layers, so it's better to hide layers and export each layer to an individual KML/KMZ file then combine later. 
 - Open the output in google earth and ensure that the coordinate conversion was completed successfully and delete any erroneous outputs (e.g. lines that span across multiple continents)
