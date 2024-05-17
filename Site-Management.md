@@ -249,7 +249,7 @@ Ensure the image is compatible with the projection used by Google so it aligns w
 ![331423095-0ea62b94-044f-4b2b-a26a-1b6f02a440b9](https://github.com/directedmachines/customer-support/assets/8184416/9ca62692-d953-4056-aa31-58e088f31594)
 - The export does not preserve layers, so it's better to hide layers and export each layer to an individual KML/KMZ file then combine later. 
 - Open the output in google earth and ensure that the coordinate conversion was completed successfully and delete any erroneous outputs (e.g. lines that span across multiple continents)
-- Follow steps here to prepare the KML for upload to AWS: https://github.com/directedmachines/customer-support/wiki/Site-Management#kml-overlay
+- Follow steps in [KML Overlay](#kml-overlay) section to prepare the KML for upload to AWS
 
 ### KML overlay
 KML files can be visualized on a plan using Google's KmlLayer object. Steps below:
