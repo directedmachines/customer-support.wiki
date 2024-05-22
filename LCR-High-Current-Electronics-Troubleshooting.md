@@ -14,6 +14,12 @@
  * Disable drive motors using side rotary switch
  * If tray cover is opened, you might need to disconnect batteries from tray
 
+# Batteries
+## 004175 Battery LiFePO4 48V
+Here is a video showing the process of replacing a terminal on the LiFePO4 batteries:
+https://dcentralized.sharepoint.com/:v:/s/dCentralizedSystems/ESdk0eRiADVKn4fOQktm5pUBmMIzwwHOZeqqAxTNtCAxxg?e=wq7zfS
+Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal, and a dry work environment.
+
 # Motor controllers
 ## 300 Amp Motor Controllers
 - 300A Motor Controllers power Left/Right drive and AUX motors (e.g, mower, PTO).
