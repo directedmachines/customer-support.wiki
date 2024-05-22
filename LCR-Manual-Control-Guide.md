@@ -124,7 +124,7 @@ With the web browser tab for Manual UI loaded and in focus, you can use the keyb
  * Set the "turn sensitivity" slider to 0.3
  * experiment with these values in open space
  * press the SHIFT + arrow key to move the robot
- * press the SHIFT + CTRL + array key to move the robot at 50% speed (multiplies current sensitivity values by 0.5)
+ * press the SHIFT + CTRL + arrow key to move the robot at 50% speed (multiplies current sensitivity values by 0.5)
 
 ### Selecting camera image
 
