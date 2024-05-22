@@ -1,6 +1,7 @@
 # Table of Contents
   * [Overview](#overview)
   * [Safety](#safety)
+  * [Batteries](#batteries)
   * [Motor controllers](#motor-controllers)
     * [300 Amp Motor Controllers](#300-amp-motor-controllers)
     * [25A Cytron Motor controller](#25a-cytron-motor-controller)
