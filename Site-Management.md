@@ -106,6 +106,10 @@ The plan view in fleet management should be used to generate activity reports. F
  1. Enter a name for each domain and **Commit Changes**
  1. Set the **Work Unit** to a distance or area unit, for each domain (towing vs mowing tasks)
  1. In Plan Settings set the implement width (for mowing applications)
+ 1. Wherever the Charging Docks are located, mark a WP and select WP type "Charge Dock"
+ 1. Name the charge dock something unique and relevant, i.e. "South Charging Dock", "GCDN" (Ground Charge Dock North), etc.
+ 1. In the "average daily generation in KWH" field, use the equation [Avg Sun producing hours * number of panels * min(SCC_watts, panel_watts)] to return the input. For example, a 12 panel ground dock that produces 300W per panel, use 4 hours * 12 * 300W -> 14kWh/Day.
+ 1. Use a conservative estimate to account for cloudy days.
 
  > Overview plan with named domains
 <img src="https://github.com/directedmachines/customer-support/assets/978440/64eb6849-c558-4348-8af5-ee6f9b3deb39" width=600>
