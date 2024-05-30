@@ -196,6 +196,9 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 ## "High current detected on Axle AUX Motor"
 - Review [LCR Mowing Deck Aux Alerts Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#excessive-faultsalerts-from-aux) to troubleshoot
 
+## "Graph cost 11 (hours) is too high, remove waypoints"
+- The number of waypoints has exceeded cost limits per plan. Resolve by dividing plan into sections (north/south) to minimize waypoints.
+
 # Self Disable Causes
 
 ## Obstacles
