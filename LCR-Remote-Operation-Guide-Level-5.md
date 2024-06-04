@@ -236,7 +236,8 @@ Use Bias (see AGT Guide 4), so the robot offsets from centerline towards the und
  1. Use the same plan that you are doing low side bias with.
  1. Set the orientation to the opposite direction as the low side (i.e. if your lowside is 270, high side should be 90)
  1. While doing under panel high side, we shift the obstacle detection height up, to look at the panels. (Settings should look similar to the image below)
-![image](https://github.com/directedmachines/customer-support/assets/8802194/a8b7251c-7bf6-4ab9-9411-382f4b7c3401)
+
+![334566694-dd0fd474-ee0e-46e1-83bb-42ef363e9f28](https://github.com/directedmachines/customer-support/assets/109101735/765e80b3-6dfe-4038-8c54-df3d546eb52f)
 
  1. If high side panels are on the right, then use a +1000mm bias, if high side panels are on the left, use -1000mm bias.
 
@@ -319,7 +320,7 @@ AGT plans for access road navigation next to walls, rows, and large inverters re
 Parameter domain settings (for fixed solar site):
 
 * GPS enabled (minSpatialAccuracyMM NOT set, or, above 1000mm)
-* maxDetectionZ at 8500 mm (we want to see far)
+* maxDetectionZ at 8000 mm (we want to see far)
 * maxDetectionX at 4000 mm
 * min Obstacle Height at <700 mm
 * max Obstacle Height at <1400 mm
