@@ -107,6 +107,19 @@ Could be caused by:
 - This alert likely indicates a broken temperature sensor
 - In rare cases this could be due to a serious problem such as a fire in the electronics tray
 
+### Pico Tray 004260
+#### Frame Short Detected
+`Frame short detected.`
+
+- This alert signals a short between the USB ground and the frame/chassis. This is a newer feature implemented in the Tray Controller 1.2 and 1.3. 
+- False positive alerts can be caused by:
+   - Older versions of Pico Tray (AltSCC or Tray Controller 1.1)
+   - The alerts can be overridden by setting a host-specific override with `"disableTrayShortDetection": true`, 
+- False negative alerts can be caused by:
+  - The mounting pad labeled "FRAME SHORT" in the [linked image](https://github.com/directedmachines/customer-support/assets/8184416/111bf942-df70-4df7-b02e-f8af10180dec) is not connected to a metal standoff or mounted to a nylon washer.
+- If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause.
+
+### Pico Brain 004216
 
 ### Realsense and Generic Cameras
 #### Capture Process Restart
