@@ -114,7 +114,7 @@ Could be caused by:
 - This alert signals a short between the USB ground and the frame/chassis. This is a newer feature implemented in the Tray Controller 1.2 and 1.3. 
 - False positive alerts can be caused by:
    - Older versions of Pico Tray (AltSCC or Tray Controller 1.1)
-   - The alerts can be overridden by setting a host-specific override with `"disableTrayShortDetection": true`, 
+   - The alerts can be overridden by setting a host-specific override to `dCentralizedSystems/cap-config/config/actuators-pico-controllers-tray-4260.json` with `"disableTrayShortDetection": true,`, or by connecting pin 19/GPIO14 of the green Pico tray PCB to 3.3V. 
 - False negative alerts can be caused by:
   - The mounting pad labeled "FRAME SHORT" in the [linked image](https://github.com/directedmachines/customer-support/assets/8184416/111bf942-df70-4df7-b02e-f8af10180dec) is not connected to a metal standoff or mounted to a nylon washer.
 - If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause.
