@@ -47,13 +47,13 @@ Please contact support@directedmachines.com for any questions.
 * [Autonomous Ground Task (AGT)](LCR-AGT-Troubleshooting)
 
 #### Electronics
-* [Main Electronics Troubleshooting Tree](https://dcentralized-my.sharepoint.com/:u:/g/personal/ben_lassley_directedmachines_com/EVQhbNxjJJpApOoYTVF0TlEBP97FIBixpCNd49slnqXWlQ?e=oFSRrB)
 * [Electronics / Wiring/ Connectivity](LCR-Electronics-Troubleshooting)
 * [Sensors](LCR-Sensor-Troubleshooting)
   * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
 * [Electronics / Chassis Short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+* [Main Electronics Troubleshooting Tree](https://dcentralized-my.sharepoint.com/:u:/g/personal/ben_lassley_directedmachines_com/EVQhbNxjJJpApOoYTVF0TlEBP97FIBixpCNd49slnqXWlQ?e=oFSRrB)
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
