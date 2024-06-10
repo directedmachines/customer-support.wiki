@@ -10,6 +10,7 @@
   * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
   * [Pi Troubleshooting](#pi-troubleshooting)
   * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
+  * [SD Card Troubleshooting](#sd-card-troubleshooting)
 
 # Overview
 
@@ -293,3 +294,24 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 # Continuity and Shorts Troubleshooting
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
+# SD Card Troubleshooting
+- SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
+- Possible causes of SD card failure may result from an issue with the pi, or any USB connection to the pi (axle/caster camera, for example)
+
+## SD Card Reprovisioning
+
+- If an SD card needs to be re-provisioned, changed from one robot to another, follow these steps:
+1. SSH into the robot
+1. `sudo raspi-config`
+1. Select "System"
+1. Select "Change Hostname" and change the host name to the new robot ID
+1. reboot the robot
+1. SSH back into the robot
+1. Stop the runtime on the robot `sudo systemctl stop dcentralizedcaphost.service`
+1. change directory to /cap-provisioning/pi/scripts `cd cap-provisioning/pi/scripts`
+1. change setUpEnvironment.sh for the robot to reflect the new robot ID `mv setUpEnvironment.(ROBOT-ID-OLD).sh setUpEnvironment.(ROBOT-ID-NEW).sh`
+1. edit the setUpEnvironment custom file so the robot ALIAS is the robot's new name `nano setUpEnvironment.(ROBOT-ID-NEW).sh`
+1. restart the runtime and tail the syslog to validate the new robot ID is active`tail -f /var/log/syslog`
+
+## Provisioning an SD Card
+- See [RaspberryPiSetup provisioning](https://github.com/dCentralizedSystems/provisioning/wiki/RaspberryPiSetUp#provisioning)
