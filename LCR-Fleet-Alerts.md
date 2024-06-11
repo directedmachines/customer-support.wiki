@@ -118,6 +118,10 @@ Could be caused by:
 - False negative alerts can be caused by:
   - The mounting pad labeled "FRAME SHORT" in the [linked image](https://github.com/directedmachines/customer-support/assets/8184416/111bf942-df70-4df7-b02e-f8af10180dec) is not connected to a metal standoff or mounted to a nylon washer.
 - If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause.
+  - The short may be continuous or intermittent when the LCR is moving. The `frameShortDetectedCount` stat under `http://<IP_ADDRESS>:8000/actuators/pico-controllers/tray-4260/stats` can help determine this:
+```json
+{"name":"frameShortDetectedCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718133062263002,"latestValue":308.0,"version":308}
+```
 
 ### Pico Brain 004216
 
