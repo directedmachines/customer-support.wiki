@@ -247,10 +247,16 @@ Generic catch all for pose-estimator issues. Please check
  * Pico Brain Stream Sample updating with compass / IMU data (check 004216 stream(text))
  * GPS Stream sample updating with GPS data (check ublox-gps-serial stream(text))
  * If issue persists, please proceed to [gps troubleshooting steps](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault)
- * If the GPS is showing up in the serial list but is not communicating, SSH into the robot and run the following commands in the order listed: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P`
-`./updateFirmwareZEDF9P.sh`
+ * If the GPS is showing up in the serial list but is not communicating, do the following:
+1. SSH into robot
+1. `cd ~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P`
+1. `sudo systemctl stop dcentralizedcaphost.service`
+1. `./updateFirmwareZEDF9P.sh`
+1. `sudo systemctl restart dcentralizedcaphost.service`
 
-You might need to open caster side enclosure and check USB C connection to Pico Brain device. 
+and if the above fails, we reboot the robot with `sudo reboot now`
+
+If all fails, you might need to open caster side enclosure and check USB C connection to Pico Brain device.
 
 ## Electrical
 ### "power draw too low on AUX motor"
