@@ -242,12 +242,13 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 
 ### "Pose Estimation (GPS and/or IMU) Fault"
 Generic catch all for pose-estimator issues. Please check
- * Pico Brain (004216) serial device listed in serial devices list
- * Pico Brain Stream Sample updating with compass / IMU data
- * GPS Serial Device listed in serial devices list
- * GPS Stream sample updating with GPS data
+ * Pico Brain (004216) serial device listed in serial devices list (in /devices/serial, shows as Pi_Pico_004216_*)
+ * GPS Serial Device listed in serial devices list (in /devices/serial, shows as u-blox_GNSS_receiver)
+ * Pico Brain Stream Sample updating with compass / IMU data (check 004216 stream(text))
+ * GPS Stream sample updating with GPS data (check ublox-gps-serial stream(text))
  * If issue persists, please proceed to [gps troubleshooting steps](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault)
- * If the GPS is showing up in the serial list but is not communicating, SSH into the robot and run the following script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P $ ./updateFirmwareZEDF9P.sh`
+ * If the GPS is showing up in the serial list but is not communicating, SSH into the robot and run the following commands in the order listed: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P`
+`./updateFirmwareZEDF9P.sh`
 
 You might need to open caster side enclosure and check USB C connection to Pico Brain device. 
 
