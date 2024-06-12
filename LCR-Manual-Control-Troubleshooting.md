@@ -92,4 +92,7 @@ Usually caused by a high current for an extended period of time. This is general
 `PicoTray4260: Frame short detected`
 See details here: https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#frame-short-detected
 
+### Inertial (IMU) Sensor Fault
+See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
+
 # AUX Operation
