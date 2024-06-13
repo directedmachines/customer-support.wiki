@@ -121,9 +121,10 @@ Could be caused by:
 - This alert signals a short between the USB ground and the frame/chassis. This is a newer feature implemented in the Tray Controller 1.2 and 1.3. 
 - The short may be continuous (always shorted) or intermittent (shorted when the LCR is moving or external relays/sensors are turned on)
   - The email alert is only sent once per session, so will always send on restart for a continuous short
-  - The `frameShortDetectedCount` stat under `http://<IP_ADDRESS>:8000/actuators/pico-controllers/tray-4260/stats` can help determine this:
+  - The `frameShortDetectedCount` stat under `http://<IP_ADDRESS>:8000/actuators/pico-controllers/tray-4260/stats` can help determine this. If the `"latestValue"` is equal to the `"receivedReportsCount"` stat `"latestValue"` then the short is continuous. Otherwise it is intermittent:
 ```json
-{"name":"frameShortDetectedCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718133062263002,"latestValue":308.0,"version":308}
+{"name":"frameShortDetectedCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718133062263002,"latestValue":308.0,"version":308},
+{"name":"receivedReportsCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718316281624001,"latestValue":25167.0,"version":25167}
 ```
 - False positive alerts can be caused by:
    - Older versions of Pico Tray (AltSCC or Tray Controller 1.1)
