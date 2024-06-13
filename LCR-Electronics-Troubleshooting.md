@@ -314,4 +314,6 @@ Information on testing for continuity between various electronics and components
 1. restart the runtime and tail the syslog to validate the new robot ID is active`tail -f /var/log/syslog`
 
 ## Provisioning an SD Card
-- See [RaspberryPiSetup provisioning](https://github.com/dCentralizedSystems/provisioning/wiki/RaspberryPiSetUp#provisioning)
+- You must have an internet connection
+- You must be signed into github with valid access to our private github
+- See [RaspberryPiSetup provisioning](https://github.com/dCentralizedSystems/provisioning/wiki/RaspberryPiSetUp#provisioning) for further details on script to run. In the field, given a valid new, flashed SD card you should be able to start at step 6 and continue from there.
