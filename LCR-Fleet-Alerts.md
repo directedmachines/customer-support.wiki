@@ -18,6 +18,10 @@ The following charge-level alerts are sent when different thresholds are reached
 * Voltage is 47.710000, estimated charge is 49.965795
 * Voltage is 53.470000, estimated charge is 19.873410, setting power state to [LOW_POWER]
 
+### Battery Voltage Not Detected
+
+Self monitoring service could not sense battery voltage, likely because all motor controllers or sensors that sense it are not enumerated due to hardware faults. See [Motor Controller Disconnected Section]()
+
 ### Code Branch Mismatch
 Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to master
 When the code branch is mismatched the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
