@@ -20,7 +20,7 @@ The following charge-level alerts are sent when different thresholds are reached
 
 ### Battery Voltage Not Detected
 
-Self monitoring service could not sense battery voltage, likely because all motor controllers or sensors that sense it are not enumerated due to hardware faults. See [Motor Controller Disconnected Section]()
+Self monitoring service could not sense battery voltage, likely because all motor controllers or sensors that sense it are not enumerated due to hardware faults. See [Motor Controller Disconnected Section](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected)
 
 ### Code Branch Mismatch
 Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to master
