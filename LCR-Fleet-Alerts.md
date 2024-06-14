@@ -169,6 +169,11 @@ Could be caused by:
   - a faulty sensor/sensor wiring
 - Additional information in [Pico Tray Sensor Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#pico-tray-brain)
 
+#### Unexpected ADC reference voltage
+`Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico Tray 004260 and sensor wiring.`
+
+- See [ADC Reference Voltage Alert](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#adc-reference-voltage-alert)
+
 ### Pico Brain 004216
 #### IMU Fault
 `IMU Fault Status Flag nonzero (<FAULT_CODE>)`
