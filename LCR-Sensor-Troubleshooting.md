@@ -144,9 +144,7 @@ The output of the Pico IMU can be found at the following link when connected to 
 
 ### ADC Reference Voltage Alert
 ```
-tray-4260-current
 Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico Tray 004260 and sensor wiring.
-Click for telemetry details
 ```
 
 - The ADC reference voltage is outside of the acceptable range  
@@ -172,9 +170,7 @@ Click for telemetry details
 
 ### Out of range output
 ```
-tray-4260-current
 Out of range output detected (-72.79 amps). Inspect Pico Tray 004260 and sensor wiring.
-Click for telemetry details
 ```
 - This is likely caused by high-current charging, but may be caused by a faulty sensor as well. 
 
