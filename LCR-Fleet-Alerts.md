@@ -161,6 +161,13 @@ Could be caused by:
 - Follow specific steps linked here to verify the frame short: https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Eej4GSVo2HtNpt14TuwlrocBGSeXskhhdiBYJR88X5HeBw?e=QhiTL9
 - If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause of the short.
 
+#### Out of range output detected
+`Out of range output detected (-72.79 amps). Inspect microcontroller, sensor, and sensor wiring.`
+
+- This alert is caused by
+  - high-current charging
+  - a faulty sensor/sensor wiring
+- Additional information in [Pico Tray Sensor Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#pico-tray-brain)
 
 ### Pico Brain 004216
 #### IMU Fault
