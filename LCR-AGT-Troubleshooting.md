@@ -191,7 +191,8 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
   - Check that the blue power LED is lit up, and the "GPS FIX" LED is flashing 1x/s. [Details here](https://www.ardusimple.com/simplertk2b-hookup-guide#leds). 
   - Power cycle the GPS board by unplugging and replugging the USB connector. Restart the robot from the UI.
   - Enable the GPS configuration through CAP by setting the state variable `initialConfigStage="CONFIGURE_GPS"` and restarting the robot from the UI. You can also add `"options":["CONSOLE_LOGGING"]` to the ublox configuration file to see detailed logs. 
-  - Download [UBLOX u-center](https://www.u-blox.com/en/product/u-center) on Windows (not u-center 2), connect the USB to the computer, and confirm you can receive GPS nmea messages. If the problem persists you can reinstall the [latest firmware](https://www.u-blox.com/en/product-resources?query=F9P&legacy=Current) (install instructions [here](https://ardupilot.org/rover/docs/common-gps-ublox-firmware-update.html)).  
+  - Download [UBLOX u-center](https://www.u-blox.com/en/product/u-center) on Windows (not u-center 2), connect the USB to the computer, and confirm you can receive GPS nmea messages.
+  - [update the FW on the GPS chip]()
 
 ## "High current detected on Axle AUX Motor"
 - Review [LCR Mowing Deck Aux Alerts Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#excessive-faultsalerts-from-aux) to troubleshoot
