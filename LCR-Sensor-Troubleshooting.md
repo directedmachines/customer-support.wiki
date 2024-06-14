@@ -141,6 +141,13 @@ The output of the Pico IMU can be found at the following link when connected to 
 - The 004260 Pico Tray is the "brain" of the 004679 DM (A) Tray Brain and 003988 DM (A) SCC Alternative (AKA AltSCC). 
   - See [diagrams of 004679 and 003988](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting#parts)
 ## Current Sensor
+### Out of range output
+```
+Out of range output detected (-72.79 amps). Inspect Pico Tray 004260 and sensor wiring.
+```
+- This alert is caused by
+  - high-current charging (no action)
+  - a faulty sensor/sensor wiring (check the ADC wiring and voltages in the following section)
 
 ### ADC Reference Voltage Alert
 ```
@@ -167,11 +174,4 @@ Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico 
     - `GND`: Should be 0V and have continuity with 12V GND on the Tray Brain
     - `+Uc`: Should be 3.3V
 ![pxl_20240408_192612396](https://github.com/directedmachines/customer-support/assets/8184416/dbe3505d-e0ec-4062-832d-e1569802683a)
-
-### Out of range output
-```
-Out of range output detected (-72.79 amps). Inspect Pico Tray 004260 and sensor wiring.
-```
-- This is likely caused by high-current charging, but may be caused by a faulty sensor as well. 
-
 
