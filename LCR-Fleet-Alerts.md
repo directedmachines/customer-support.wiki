@@ -114,6 +114,33 @@ Could be caused by:
 - This alert likely indicates a broken temperature sensor
 - In rare cases this could be due to a serious problem such as a fire in the electronics tray
 
+
+### Pico Devices
+#### Unresponsive Pico device
+`Device detected but unresponsive to version request on startup, not starting processing loop`
+
+- The pico serial device is detected by the kernel but not responding to serial commands
+- This can be caused by firmware getting hung up, software bugs, or mismatched versions
+- Power cycling the device, or reinstalling the firmware should fix it. If not, contact the engineering team
+
+#### Max failed Pico initializations
+`max failed initializations reached, firmware may require power cycle`
+
+- The pico serial device is detected by the kernel and semi-responsive to serial commands but initialization failed too many times. 
+- This can be caused by firmware getting hung up, software bugs, or mismatched versions
+- Power cycling the device, or reinstalling the firmware should fix it. If not, contact the engineering team
+
+#### Out of date Pico firmware version
+`Out of date firmware version detected (%s)`
+
+- The pico serial device is detected by the kernel and responsive
+- Older version of firmware was detected, the CAP runtime will restart and auto-update the firmware.
+
+#### Pico device no longer exists
+`Device address opened previously but no longer exists, check for USB disconnects, electrical noise from sense cables near high-current power cables, or chassis shorts`
+
+- Likely an electrical issue, see: https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting
+
 ### Pico Tray 004260
 #### Frame Short Detected
 `Frame short detected.`
@@ -136,6 +163,11 @@ Could be caused by:
 
 
 ### Pico Brain 004216
+#### IMU Fault
+`IMU Fault Status Flag nonzero`
+
+- See Inertial Measurement Unit - Pico Brain troubleshooting: https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#pico-brain
+
 
 ### Realsense and Generic Cameras
 #### Capture Process Restart
