@@ -131,7 +131,7 @@ Could be caused by:
 - Power cycling the device, or reinstalling the firmware should fix it. If not, contact the engineering team
 
 #### Out of date Pico firmware version
-`Out of date firmware version detected (%s)`
+`Out of date firmware version detected (VER: DM_PICO_##_##_##)`
 
 - The pico serial device is detected by the kernel and responsive
 - Older version of firmware was detected, the CAP runtime will restart and auto-update the firmware.
