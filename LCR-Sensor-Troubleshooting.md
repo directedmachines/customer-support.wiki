@@ -140,6 +140,24 @@ The output of the Pico IMU can be found at the following link when connected to 
 # Pico Tray Brain
 - The 004260 Pico Tray is the "brain" of the 004679 DM (A) Tray Brain and 003988 DM (A) SCC Alternative (AKA AltSCC). 
   - See [diagrams of 004679 and 003988](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting#parts)
+
+## Frame Short Detected 
+- This alert signals a short between the USB ground and the frame/chassis. This is a newer feature implemented in the Tray Controller 1.2 and 1.3. 
+- The short may be continuous (always shorted) or intermittent (shorted when the LCR is moving or external relays/sensors are turned on)
+  - The email alert is only sent once per session, so will always send on restart for a continuous short
+  - The `frameShortDetectedCount` stat under `http://<IP_ADDRESS>:8000/actuators/pico-controllers/tray-4260/stats` can help determine this. If the `"latestValue"` is equal to the `"receivedReportsCount"` stat `"latestValue"` then the short is continuous. If the numbers do not match, it is intermittent, or is a continuous short that started after the last CAP restart.:
+```json
+{"name":"frameShortDetectedCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718133062263002,"latestValue":308.0,"version":308},
+{"name":"receivedReportsCount","accumulatedValue":0.0,"lastUpdateMicrosUtc":1718316281624001,"latestValue":25167.0,"version":25167}
+```
+- False positive alerts can be caused by:
+   - Older versions of Pico Tray (AltSCC or Tray Controller 1.1)
+   - The alerts can be overridden by setting a host-specific override to `dCentralizedSystems/cap-config/config/actuators-pico-controllers-tray-4260.json` with `"disableTrayShortDetection": true,`, or by connecting pin 19/GPIO14 of the green Pico tray PCB to 3.3V. 
+- False negative alerts can be caused by:
+  - The mounting pad labeled "FRAME SHORT" in the [linked image](https://github.com/directedmachines/customer-support/assets/8184416/111bf942-df70-4df7-b02e-f8af10180dec) is not connected to a metal standoff or mounted to a nylon washer.
+- Follow specific steps linked here to verify the frame short: https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Eej4GSVo2HtNpt14TuwlrocBGSeXskhhdiBYJR88X5HeBw?e=QhiTL9
+- If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause of the short.
+
 ## Current Sensor
 ### Out of range output
 ```
