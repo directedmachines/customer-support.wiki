@@ -124,7 +124,7 @@ Could be caused by:
 - Power cycling the device, or reinstalling the firmware should fix it. If not, contact the engineering team
 
 #### Max failed Pico initializations
-`max failed initializations reached, firmware may require power cycle`
+`Max failed initializations reached, firmware may require power cycle`
 
 - The pico serial device is detected by the kernel and semi-responsive to serial commands but initialization failed too many times. 
 - This can be caused by firmware getting hung up, software bugs, or mismatched versions
