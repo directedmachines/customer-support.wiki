@@ -185,6 +185,7 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 - The GPS sensor does not have a fix and autonomy will be disabled until the fault is cleared.
 - See the image to the right that shows the LCR indoors, the warning "GPS Sensor Fault" and the red "N/A" under the GPS accuracy in the top right-hand corner.
 - Potential fixes
+  - [update the FW on the GPS chip](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#pose-estimation-gps-andor-imu-fault)
   - Ensure the LCR has a clear view of the sky
   - Ensure the GPS antenna is intact and the SMA connector is tightly connected to the GPS board. Restart the robot from the UI. 
   - Ensure the GPS board USB cable is connected to the USB Hub and the `usb-u-blox_AG_-_www.u-blox.com_u-blox_GNSS_receiver-if00` device shows up when running `ls -al /dev/serial/by-id` when sshd into the robot.
@@ -192,7 +193,6 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
   - Power cycle the GPS board by unplugging and replugging the USB connector. Restart the robot from the UI.
   - Enable the GPS configuration through CAP by setting the state variable `initialConfigStage="CONFIGURE_GPS"` and restarting the robot from the UI. You can also add `"options":["CONSOLE_LOGGING"]` to the ublox configuration file to see detailed logs. 
   - Download [UBLOX u-center](https://www.u-blox.com/en/product/u-center) on Windows (not u-center 2), connect the USB to the computer, and confirm you can receive GPS nmea messages.
-  - [update the FW on the GPS chip]()
 
 ## "High current detected on Axle AUX Motor"
 - Review [LCR Mowing Deck Aux Alerts Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#excessive-faultsalerts-from-aux) to troubleshoot
