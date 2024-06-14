@@ -164,15 +164,12 @@ Could be caused by:
 #### Out of range output detected
 `Out of range output detected (-72.79 amps). Inspect microcontroller, sensor, and sensor wiring.`
 
-- This alert is caused by
-  - high-current charging
-  - a faulty sensor/sensor wiring
-- Additional information in [Pico Tray Sensor Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#pico-tray-brain)
+- See [Pico Tray: Out of range output](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#out-of-range-output)
 
 #### Unexpected ADC reference voltage
 `Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico Tray 004260 and sensor wiring.`
 
-- See [ADC Reference Voltage Alert](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#adc-reference-voltage-alert)
+- See [Pico Tray: ADC Reference Voltage Alert](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#adc-reference-voltage-alert)
 
 ### Pico Brain 004216
 #### IMU Fault
