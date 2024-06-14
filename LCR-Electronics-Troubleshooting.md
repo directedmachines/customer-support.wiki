@@ -316,6 +316,9 @@ Information on testing for continuity between various electronics and components
 1. navigate to the self monitoring UI
 1. hit "Synch" at the bottom to synchronize, and confirm that numbers have updated by scrolling through the self monitoring UI.
 1. restart runtime again
+1. Select the gear icon in manual/AGT UI
+1. type "USB"
+1. enable Dock, Left, and Right cams by clicking on the main link for each
 
 ## Provisioning an SD Card
 - You must have an internet connection
