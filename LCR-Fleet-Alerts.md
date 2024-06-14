@@ -139,7 +139,8 @@ Could be caused by:
 #### Pico device no longer exists
 `Device address opened previously but no longer exists, check for USB disconnects, electrical noise from sense cables near high-current power cables, or chassis shorts`
 
-- Likely an electrical issue, see: https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting
+- Caused when a Pico device's USB cable is unplugged, the USB cable is damaged or has a bad connection 
+- Could also be an electrical issue, see: https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting
 
 ### Pico Tray 004260
 #### Frame Short Detected
