@@ -312,6 +312,10 @@ Information on testing for continuity between various electronics and components
 1. change setUpEnvironment.sh for the robot to reflect the new robot ID `mv setUpEnvironment.(ROBOT-ID-OLD).sh setUpEnvironment.(ROBOT-ID-NEW).sh`
 1. edit the setUpEnvironment custom file so the robot ALIAS is the robot's new name `nano setUpEnvironment.(ROBOT-ID-NEW).sh`
 1. restart the runtime and tail the syslog to validate the new robot ID is active`tail -f /var/log/syslog`
+1. log into robot after runtime restarts, with credentials for new robot alias
+1. navigate to the self monitoring UI
+1. hit "Synch" at the bottom to synchronize, and confirm that numbers have updated by scrolling through the self monitoring UI.
+1. restart runtime again
 
 ## Provisioning an SD Card
 - You must have an internet connection
