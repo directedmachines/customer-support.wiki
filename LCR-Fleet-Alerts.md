@@ -164,8 +164,9 @@ Could be caused by:
 
 ### Pico Brain 004216
 #### IMU Fault
-`IMU Fault Status Flag nonzero`
+`IMU Fault Status Flag nonzero (<FAULT_CODE>)`
 
+- Details of the parsed fault code will be included in the email
 - See Inertial Measurement Unit - Pico Brain troubleshooting: https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#pico-brain
 
 
