@@ -83,7 +83,7 @@ The motor is likely stalling due to a clog or a failed motor.
 Review the  [Mowing Deck Stalled Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
 #### Motor Disconnected
-`LEFT|RIGHT|AXLE_AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)` 
+`LEFT|RIGHT|AXLE_AUX_MOTOR: Motor disconnected (check motor disconnect switch, wiring, motor brushes)` 
 
 This notification is sent when there is voltage across the motor controller (AUX, LEFT_MOTOR, or RIGHT_MOTOR) leads but no current. This is usually caused by an unplugged motor, the motor disconnect switch being turned off, or broken wiring inside the motor. For the AUX motor, it can also be triggered by an overheating motor. As temperature goes up, resistance goes up and current goes to 0.
 
