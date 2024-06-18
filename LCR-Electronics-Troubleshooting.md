@@ -109,6 +109,10 @@ You can connect to the wifi network but the UI does not show up when you try any
 
 ## Cellular Internet
 
+The following diagnostics involve the cellular modem. The modem is configured with custom configuration at the factory.
+
+ > Modem Administration Web page is at http://192.168.8.1 when provisioned properly.
+
 ### Pepwave MAX BR1 Modem Resources
 
 * [HTTP API (through SSH + curl)](https://download.peplink.com/resources/Peplink-Router-API-Documentation-for-Firmware-8.2.1.pdf)
