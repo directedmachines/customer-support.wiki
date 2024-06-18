@@ -435,4 +435,14 @@ Section in plan showing the tags and pendingDelete tag to be removed:
   }
 `
 ## AGT Page Reload Looping
-When attempting to load the AGT page and the page partially loads, then automatically refreshes, the robot is stuck in a reload loop.  To alleviate this, we need to SSH into the robot and delete the host specific default graph.  Once ssh'd into the robot, perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where <hostname> is the robots identification.
+
+### Symptom Description:
+When attempting to load the AGT page and the page partially loads, then automatically refreshes, the robot is stuck in a reload loop.
+
+### Cause 1- Incorrect Date and/or Time:
+
+The simplest cause of this symptom is incorrect Date/Time on the user's operating system. Ensure your Date and Time is correct before 
+
+### Cause 2- Corrupted Host Specific Default Graph:
+
+  To alleviate this, we need to SSH into the robot and delete the host specific default graph.  Once ssh'd into the robot, perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where <hostname> is the robots identification.
