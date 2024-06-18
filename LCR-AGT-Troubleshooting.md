@@ -441,7 +441,7 @@ When attempting to load the AGT page and the page partially loads, then automati
 
 ### Cause 1- Incorrect Date and/or Time:
 
-The simplest cause of this symptom is incorrect Date/Time on the user's operating system. Ensure your Date and Time is correct before 
+The simplest possible cause of this symptom is incorrect Date/Time on the user's operating system. Ensure the Date and Time on your device is correct then attempt to load the AGT page again.
 
 ### Cause 2- Corrupted Host Specific Default Graph:
 
