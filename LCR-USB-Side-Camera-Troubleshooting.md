@@ -6,6 +6,7 @@
   * [Inspect Camera UI](#inspect-camera-ui)
   * [Electronics and Chassis Short](#electronics-and-chassis-short)
   * [Reboot](#reboot)
+  * [Waterproofing](#waterproofing)
 
 # Overview
 The LCR uses optional USB Color cameras, mounted on the side, to aid with remote autonomy
@@ -361,3 +362,12 @@ Execute the command below, then wait 2 minutes before attempting connection of V
 ```
 $ sudo reboot now
 ```
+
+## Waterproofing
+
+Fogging of the cameras, or just condensation on the lens, can happen when water gets into the camera enclosures. To fix this, the enclosure simply needs to be opened and cleaned of any condensation. After this, however, you've broken the waterproofing on the enclosure (may have already been broken, if fixing condensation and not a different repair), and need to apply methods to waterproof the enclosure once again.
+
+The top of the heat shrink is a common failure point, where we apply multiple layers of electrical tape to secure from water getting into the enclosure through a break from general use. see the image below for an unwrapped heat shrink:
+![20240613_130707](https://github.com/directedmachines/customer-support/assets/109101735/fe3e405c-881d-4e7c-badc-d0b39e89916c)
+
+The heat shrink is a common failure point, but we of course need to also re-seal the enclosure itself. This is done with Silicon, applied anywhere water may be able to get into the enclosure after cracking it open.
