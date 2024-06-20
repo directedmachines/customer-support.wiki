@@ -72,7 +72,7 @@ There are a number of symptoms that might indicate a short:
    - After each disconnect, recheck continuity and the kernel logs to see if the issue has been resolved
    - Use this method to narrow down if a USB device is causing the short
 - Disconnect both antenna SMA connectors from the modem and test continuity
-- Disconnect motor Anderson connectors from the tray and test for continuity between + and - lead of the 175A Anderson connector to the frame.
+- Disconnect motor Anderson connectors from the tray and test for continuity between + and - leads of the 175A Anderson connectors to the frame.
 
 # Parts
 Here are the parts referred to on this page:
