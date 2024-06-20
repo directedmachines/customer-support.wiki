@@ -144,7 +144,10 @@ Could be caused by:
 
 ### Pico Tray 004260
 #### Frame Short Detected
-`Frame short detected.`
+```
+Frame short detected.
+Check for damaged USB peripherals, motors, antennas, or wiring.
+```
 
 - See [Pico Tray: Frame short detected](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#frame-short-detected)
 
