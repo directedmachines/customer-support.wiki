@@ -186,6 +186,21 @@ The frame of the modem should be isolated from the LCR tray. To ensure isolation
 - If continuity is found, use velcro or electrical tape to ensure no part of the modem touches the metal tray
 - Continue to isolate the modem and test with the multimeter until no continuity is found
 
+###Modem Hot Swap
+
+If a network signal is verified and all other fixes fail to produce a signal, swap the modem using the steps below: 
+
+- Connect your device to the LCR's Raspberry Pi via wifi. 
+- Download the existing configuration: Select System -> Config -> Download
+- Swapping in the new modem:
+* Take Note of the Wifi Password on the bottom of the new modem's case.
+* Go to 192.168.50.1 and connect to the modem using: admin/admin.
+* Change the password to Admins2022
+* Upload Configuration to New Modem:Select System-> Config -> Upload Config
+- Ensure Cables are well connected and glands are tight.
+- Perform Modem Continuity Check
+- Perform Runtime Restart Via SSH
+
 # Speakers
 
 The speakers emit a tone when autonomy is about to start. If no sound is heard,
