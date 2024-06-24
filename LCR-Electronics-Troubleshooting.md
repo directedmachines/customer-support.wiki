@@ -186,7 +186,7 @@ The frame of the modem should be isolated from the LCR tray. To ensure isolation
 - If continuity is found, use velcro or electrical tape to ensure no part of the modem touches the metal tray
 - Continue to isolate the modem and test with the multimeter until no continuity is found
 
-###Modem Hot Swap
+### Modem Hot Swap
 
 If a network signal is verified and all other fixes fail to produce a signal, swap the modem using the steps below: 
 
