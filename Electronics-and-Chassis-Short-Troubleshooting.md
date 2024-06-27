@@ -68,8 +68,10 @@ There are a number of symptoms that might indicate a short:
    - Note the above continuity testing may not find a short inside a USB device
 - Carefully examine all wiring for any breaks, frays, or disconnects
    - ![image](https://github.com/directedmachines/customer-support/assets/38078467/e9688627-fb0a-44eb-9592-3848b49cb920)
-- Begin disconnecting all USB devices from the USB Hub and Pi, starting with the side cameras and axle/caster cameras
-   - After each disconnect, recheck continuity and the kernel logs to see if the issue has been resolved
+- Do a proper shutdown and disconnect all elevator terminals from the Tray Controller (e.g., headlights, modem, usb hub, buzzer, pi power)
+  - Check for continuity from the ground of each of these elevator terminals to the frame once unplugged to narrow down the source of the short. 
+- If short is in the USB hub or pi, begin disconnecting all USB devices, starting with the side cameras and axle/caster cameras
+   - After each disconnect, recheck continuity to see if the issue has been resolved. Kernel logs may also be helpful for internal USB shorts.
    - Use this method to narrow down if a USB device is causing the short
 - Disconnect both antenna SMA connectors from the modem and test continuity
 - Disconnect motor Anderson connectors from the tray and test for continuity between + and - leads of the 175A Anderson connectors to the frame.
