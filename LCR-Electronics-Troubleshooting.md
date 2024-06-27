@@ -164,6 +164,11 @@ Rather than rebooting the modem in person, the modem can be scheduled to reboot 
 
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/53b91620-e186-4579-805c-1c1a87aeba1d)
 
+#### No SIM Card Detected
+Make sure the SIM card is well seated into the correct slot on the modem.
+
+If the modem still cannot detect the SIM card, try swapping it for a different SIM card in the same slot. Wait for the modem to detect the new SIM card, then swap the old SIM card back into the slot. The modem should now detect it.
+
 ### Rebooting and Resetting
 
 #### Reboot
