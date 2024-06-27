@@ -73,6 +73,12 @@ There are a number of symptoms that might indicate a short:
    - Use this method to narrow down if a USB device is causing the short
 - Disconnect both antenna SMA connectors from the modem and test continuity
 - Disconnect motor Anderson connectors from the tray and test for continuity between + and - leads of the 175A Anderson connectors to the frame.
+- Disconnect dock anderson from tray and test for continuity between the ground contact plate and the frame
+- If tray brain + motors + dock are all disconnected and there is still a frame short:
+  - do a full LCR shutdown
+  - unplug the 350A battery connector
+  - test continuity between the GND contact on the batteries and the frame
+
 
 # Parts
 Here are the parts referred to on this page:
