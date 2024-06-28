@@ -9,6 +9,7 @@
     * [Plan Version Recovery](#plan-version-recovery)
     * [Plan Deletion Recovery](#plan-deletion-recovery)
     * [Plan Synchronization Failure](#plan-synchronization-failure)
+    * [Plans Missing Web Dashboard](#plans-missing-web-dashboard)
     * [AGT Page Reload Looping](#agt-page-reload-looping)
 
 # Overview
@@ -434,6 +435,23 @@ Section in plan showing the tags and pendingDelete tag to be removed:
     "graphSyncTimeEpochSeconds": "1686597626"
   }
 `
+
+
+## Plans Missing Web Dashboard
+
+### Symptom Description: 
+- AGT plans are displayed properly in AGT on LCR but are not shown on the web dashboard.
+
+### Cause 1: Plans are site-associated so don' show up in the WEB dashboard for a specific robot
+- To fix, navigate to the dashboard for the associated site
+
+### Cause 2: Plan Cache Expiration
+- plans had not been edited recently so the cached web version expired (1 year expiration)
+- To sync the older plans:
+  - make any edit to the plan locally on the LCR
+  - save the changes
+  - The plan will be resynched to the web
+
 ## AGT Page Reload Looping
 
 ### Symptom Description:
