@@ -234,6 +234,14 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 <summary>Click here to expand instructions dropdown</summary>
 <br>
 
+### Belt comes off
+
+If the belt keeps coming of the pulleys, check
+
+* Is tensioner eyebolt, attached to idler arm pulley properly tightened?
+* Is idler arm pivot bushing / bolt secure (not wobbly) on mowing deck?
+* Are idler pulley bearings in place, healthy? Check for seized or damaged bearings
+
 ### X-Wing Repairs
 
 During mows, it is common to get caught up in tall foliage that can tug on the mowing deck and add stress to certain parts causing them to bend.  One of the common areas are the Lift Arm Brackets (X-Wings).  If these brackets become bent, you can bend them back to their original state quite easily using another LCR, a personal vehicle, or other large mobile objects.
