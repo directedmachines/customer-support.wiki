@@ -55,6 +55,7 @@ The album name template is
   * Associate an existing plan with a siteID (see [Initial Synchronization](#initial-synchronization))
   * Create a new plan on the LCR from a plan already associated with a site (siteID is automatically applied)
   * Create a new plan from within an existing plan in the fleet management dashboard
+* Associate a KML with the plan (see section below)
 
 ## Initial synchronization
 
@@ -186,16 +187,35 @@ With the overview plan loaded,
 
 ![image](https://github.com/directedmachines/customer-support/assets/8802194/620b74db-7a81-4338-b501-4273b9e201d3)
 
-# Creating a site overlay 
-Overlays provide additional context to remote operators and can replace outdated or low-resolution satellite images. Below are instructions on how to create these overlays. 
+# Site Overlays
+Overlays provide additional context to remote operators and can replace outdated or low-resolution satellite images. Below are instructions on how to create these overlays.
 
-**Be cautious with overlays, especially with sites that do not have GPS data. Small distortions can lead to large differences between what is shown on the overlay and the actual GPS location.**
+## KML overlay
+KML files contain civil engineering data used for site construction. Our UI code renders them in addition to our navigation graph primitives.
+
+1. Download [Google Earth Pro](https://www.google.com/earth/versions/#earth-pro). Or use online [Google Earth](https://earth.google.com/web/@0,-0.22680005,0a,22251752.77375655d,35y,0h,0t,0r). A few tips to make using Google Earth a little bit better:
+   1. Disable the tilt while zooming (Tools -> Options -> Navigation -> "Do not automatically tilt while zooming")
+   2. Reset tilt + compass (View -> reset -> tilt + compass)
+   3. Google Earth may open in a 0x0 window. On windows machines, to fix this, left click Google Earth Pro on your taskbar, and press Alt+Space, release, and press M for Maximize (or select Maximize if able), this will maximize the window and display it properly.
+2. Open the KML file in Google Earth Pro and remove any unnecessary layers. Try to keep the file as small as possible. 
+   1. Set the line width of each folder to 0.1 to decrease clutter: [Set line width screenshot](https://github.com/directedmachines/customer-support/assets/8184416/d227d33a-a2a0-41d6-91a8-ad27c9e318f3).
+   2. Remove any images from the KMZ. These will have a distinct name scheme vs the outlining that we want (FTD for images, 20070 for outline, for example)
+   3. Save as a KML
+3. Save the file with a filename created using `uuidgen`:
+   1. `4bfe2580-dd85-472c-ba18-39d6579e016e-<customer>-<site-name>.kml`
+4. Upload the image to the AWS image folder `s3://retail-ui-media/maps/`, ensure you make the file public.
+5. To visualize the KML, edit a plan either directly on the robot or on fleet management for a site plan
+6. Click anywhere on the map and add the KML file URL under the second green box labeled `Type site KML reference...`
+7. Click "Close Dialog" then "Freeze Plan" and refresh the page and the KML should now be visualized
 
 ## Image overlay
 See examples of google maps image overlays here: [Custom Overlays](https://developers.google.com/maps/documentation/javascript/customoverlays)
 Image overlays are positioned on a map using a boundary defined by four numbers:
 1. The latitude + longitude of the south-west corner of the image
 2. The latitude + longitude of the north-east corner of the image
+
+ > **Be cautious with overlays, especially with sites that do not have GPS data. Small distortions can lead to large differences between what 
+ is shown on the overlay and the actual GPS location.**
 
 The image can be stored locally on robots, or on public URLs. 
 
@@ -257,29 +277,5 @@ Ensure the image is compatible with the projection used by Google so it aligns w
 - The export does not preserve layers, so it's better to hide layers and export each layer to an individual KML/KMZ file then combine later. 
 - Open the output in google earth and ensure that the coordinate conversion was completed successfully and delete any erroneous outputs (e.g. lines that span across multiple continents)
 - Follow steps in [KML Overlay](#kml-overlay) section to prepare the KML for upload to AWS
-
-### KML overlay
-KML files can be visualized on a plan using Google's KmlLayer object. Steps below:
-1. Download Google Earth Pro https://www.google.com/earth/versions/#earth-pro. A few tips to make using Google Earth a little bit better:
-   1. Disable the tilt while zooming (Tools -> Options -> Navigation -> "Do not automatically tilt while zooming")
-   2. Reset tilt + compass (View -> reset -> tilt + compass)
-   3. Google Earth may open in a 0x0 window. On windows machines, to fix this, left click Google Earth Pro on your taskbar, and press Alt+Space, release, and press M for Maximize (or select Maximize if able), this will maximize the window and display it properly.
-2. Open the KML file in Google Earth Pro and remove any unnecessary layers. Try to keep the file as small as possible. 
-   1. Set the line width of each folder to 0.1 to decrease clutter: [Set line width screenshot](https://github.com/directedmachines/customer-support/assets/8184416/d227d33a-a2a0-41d6-91a8-ad27c9e318f3).
-   2. Remove any images from the KMZ. These will have a distinct name scheme vs the outlining that we want (FTD for images, 20070 for outline, for example)
-   3. Save as a compressed KMZ. If larger than 2 MB speak with the engineering team ([3MB max filesize set by google earth](https://developers.google.com/maps/documentation/javascript/kmllayer#restrictions)).
-3. Save the file with a filename created using `uuidgen`, e.g., `4bfe2580-dd85-472c-ba18-39d6579e016e.kml`
-4. Upload the image to the AWS image folder `s3://retail-ui-media/images/`, ensure you make the file public.
-5. To visualize the KML, edit a plan either directly on the robot or on fleet management for a site plan
-6. Click anywhere on the map and add the KML file URL under the second green box labeled `Type site KML reference...`
-7. Click "Close Dialog" then "Freeze Plan" and refresh the page and the KML should now be visualized
-
-In the future other KML parsers could be used that can use local KML files such as [geocodezip](https://github.com/geocodezip/geoxml3) 
-
-References: [KmlLayer](https://developers.google.com/maps/documentation/javascript/kml)
-
-
-## GeoJSON overlay (NOT SUPPORTED)
-This feature is not currently supported by the UI. An example of displaying GeoJSON data is here: [Drag and Drop GeoJSON](https://developers.google.com/maps/documentation/javascript/examples/layer-data-dragndrop)
 
 
