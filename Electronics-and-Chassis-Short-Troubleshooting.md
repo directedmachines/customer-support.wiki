@@ -63,6 +63,10 @@ There are a number of symptoms that might indicate a short:
    - [M- on RMC](#motor-controllers---003007) to Backplane. Should not beep
    - Modem frame to Backplane. Should not beep
 
+## Frame Sort Pico Tray Diagnosis
+
+Before performing a physical diagnosis, please review [frame sort warning](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#frame-short-detected), including this [presentation](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Eej4GSVo2HtNpt14TuwlrocBGSeXskhhdiBYJR88X5HeBw?e=9mxoWw)
+
 ## Physical Diagnosis
 - If one of the above tests fail, use the following steps to locate the issue
    - Note the above continuity testing may not find a short inside a USB device
