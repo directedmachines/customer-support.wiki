@@ -88,6 +88,9 @@ Check that the db9 connector is fully seated in the AUX MC. If that does not fix
 
 Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. If there is not high growth, or if the current does not return to a normal value (under 100A with no growth, or under 200A with low growth), review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
 
+### 'AUX MC Sample Late'
+The same conditions as the above warning my cause an 'AUX MC Sample Late' alert in manual UI. A reboot may be necessary if the current does not reduce or the warning persists in areas of low growth.
+
 ### Frame short detected
 `PicoTray4260: Frame short detected`
 See details here: https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#frame-short-detected
