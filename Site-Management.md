@@ -82,6 +82,8 @@ All sites should have the following plans
 1. Overview
 1. Access Roads
 
+ > PDF and KML files for sites should be placed on SharePoint under Operations/<Customer Name>/Maps
+
 # Plan Naming Conventions
 When creating plans for a site follow the following naming convention
 
@@ -198,9 +200,7 @@ KML files contain civil engineering data used for site construction. Our UI code
    2. Reset tilt + compass (View -> reset -> tilt + compass)
    3. Google Earth may open in a 0x0 window. On windows machines, to fix this, left click Google Earth Pro on your taskbar, and press Alt+Space, release, and press M for Maximize (or select Maximize if able), this will maximize the window and display it properly.
 2. Open the KML file in Google Earth Pro and remove any unnecessary layers. Try to keep the file as small as possible. 
-   1. Set the line width of each folder to 0.1 to decrease clutter: [Set line width screenshot](https://github.com/directedmachines/customer-support/assets/8184416/d227d33a-a2a0-41d6-91a8-ad27c9e318f3).
-   2. Remove any images from the KMZ. These will have a distinct name scheme vs the outlining that we want (FTD for images, 20070 for outline, for example)
-   3. Save as a KML
+   1. Save as a KML
 3. Save the file with a filename created using `uuidgen`:
    1. `4bfe2580-dd85-472c-ba18-39d6579e016e-<customer>-<site-name>.kml`
 4. Upload the image to the AWS image folder `s3://retail-ui-media/maps/`, ensure you make the file public.
