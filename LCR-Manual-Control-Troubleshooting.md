@@ -98,4 +98,15 @@ See details here: https://github.com/directedmachines/customer-support/wiki/LCR-
 ### Inertial (IMU) Sensor Fault
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
+### Self Monitoring Fault
+- Check self-monitoring text(stream) and ensure it updates on refresh
+- Check if the robot is capable of editing its state (service is started)
+   - If not, stop the runtime, delete this file, restart the run time, and SYNCH self monitoring state
+```
+sudo systemctl stop dcentralizedcaphost.service
+rm config/mgmt-self-monitoring-tasks-default.LCR24ZS0-74409952820396a88.json
+sudo systemctl restart dcentralizedcaphost.service
+```
+- Verify Manual UI is operational
+
 # AUX Operation
