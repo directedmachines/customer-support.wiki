@@ -258,7 +258,7 @@ Generic catch all for pose-estimator issues. Please check
 
 and if the above fails, we reboot the robot with `sudo reboot now`
 
-If all fails, you might need to open caster side enclosure and check USB C connection to Pico Brain device.
+If all fails, you might need to open caster side enclosure and check USB C connection to Pico Brain device, or possibly the self monitoring state has become corrupted, for this see [self monitoring fault troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#self-monitoring-fault)
 
 ## Electrical
 ### "power draw too low on AUX motor"
