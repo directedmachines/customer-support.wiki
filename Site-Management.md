@@ -77,6 +77,13 @@ To associate a robot with site plans (assuming the robot does not have any plans
 1. Avoid making changes to site plans, directly on the robot. Use Fleet Management instead, then synchronize on the robots.
 1. Any change made to a site associated plan affects **all** robots
 
+If robots coming from another site, we need to remove old plans from that site. Do the following:
+1. SSH into each robot
+1. `cd dCentralizedSystems/cap-config`
+1. `git status` (this will give you a list of all local files not tracked by git, these are plans synchronized in the past)
+1. `rm config/navigation-graphs-(old site name)-*`
+1. exit (stops ssh session)
+
 # Plans for all sites
 All sites should have the following plans
 1. Overview
