@@ -136,6 +136,8 @@ The output of the Pico IMU can be found at the following link when connected to 
 4. If it shows up, restart the runtime and see if it connects. Look at the robot logs/data stream and see if the pico successfully connects on startup.
 5. If it does not you can ssh into the robot and connect to the device directly to over serial and see if it responds to commands (contact software team to assist)
 6. Reboot the robot, wait for the runtime to start, and check the robot logs/data stream and see if the pico successfully connects on startup.
+7. If this does not work, and the IMU is connected but still not updating, try power cycling the USB Hub via the tray relay. Note, you will need to restart the robot after this to re-enumerate the Motor Controllers after this.
+8. If all else fails, the IMU will need replaced.
 
 # Pico Tray Brain
 - The 004260 Pico Tray is the "brain" of the 004679 DM (A) Tray Brain and 003988 DM (A) SCC Alternative (AKA AltSCC). 
