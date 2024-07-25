@@ -66,6 +66,8 @@ The warning displays when multiple users are active (the listed OS and ID follow
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Disconnected"
 For a LEFT or RIGHT MOTOR disconnect, review the [Drivetrain Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Drivetrain-Troubleshooting#disconnected-motor)
 
+If the problem is present on ALL motor controllers, this will result in a [battery voltage not detected alert](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#battery-voltage-not-detected) and may be indicative of a [short](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting/_edit#frame-short-detected)
+
 For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#disconnected-motor)
 
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Unenumerated"
@@ -81,7 +83,6 @@ If the problem persists, have the panel switch, wiring and motor brushes inspect
 
 This problem has also been known to be caused by a MC that is not properly secured.
 
-If the problem is present on ALL motor controllers, this will result in a [battery voltage not detected alert](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#battery-voltage-not-detected) and may be indicative of a [short](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting/_edit#frame-short-detected)
 
 ### 'Invalid db9 switch state'
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
