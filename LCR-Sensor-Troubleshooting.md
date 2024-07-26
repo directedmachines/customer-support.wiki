@@ -118,8 +118,17 @@ The output of the Pico IMU can be found at the following link when connected to 
 1. Check if the data stream at the link above contains IMU data and if it updates on a refresh. Example data stream: 
 ``` {"timeMicros":1666371365451000,"flags":["ENABLED","FROZEN"],"scalars":{"pitchDeg":1.69,"temp":38.74,"headingDeg":308.0217624867827,"magHeadingDeg":308.0217624867827,"temp/IMU":30.5,"magHeadingOffDeg":-90.0,"magAccDeg":10.0,"rollDeg":0.43,"faultStatusFlag":0.0},"scalarMaps":{"volts":{"CHANNEL1":0.175,"CHANNEL2":0.587,"CHANNEL0":0.628,"CHANNEL3_ONE_THIRD_VSYS":0.583}},"vectors":{"magXYZ":{"x":0.09701124219518159,"y":-0.0924756391276567,"z":0.07585284622423812},"IMUAccelGyroAxisX":{"x":-1.0,"y":0.0,"z":0.0},"IMUAccelGyroAxisY":{"x":0.0,"y":0.0,"z":-1.0},"IMUAccelGyroAxisZ":{"x":0.0,"y":1.0,"z":0.0},"rawAngVel":{"x":0.976,"y":0.884,"z":-0.366},"IMUMagAxisX":{"x":-1.0,"y":0.0,"z":0.0},"IMUMagAxisZ":{"x":0.0,"y":1.0,"z":0.0},"IMUMagAxisY":{"x":0.0,"y":0.0,"z":1.0},"angVel":{"x":1.159,"y":0.5489999999999999,"z":-0.884},"accel":{"x":0.053,"y":1.08,"z":0.035},"rawMagXYZ":{"x":0.2643,"y":-0.5286,"z":0.0387}},"tags":{"activeIMUModel":"ICM20948","id":"LCR24ZS0-706798070153183e7"},"documentVersion":4654,"documentKind":"cap-ds","documentSelfLink":"/data-streams/actuators/pico-controllers/brain-4216","documentUpdateTimeMicros":1666371365451005,"documentUpdateAction":"PATCH","documentExpirationTimeMicros":0,"documentAuthPrincipalLink":"/core/authz/system-user"} ```
 2. Check the robot logs to see if there are any warnings associated with the PicoControlService
-3. If the device is not updating ensure it shows on the list of serial devices (ssh into robot and run `ls -al /dev/serial/by-id`). If it shows up skip the subsections below and continue at step 4. 
->   3.i. Check if there are any kernel logs of the device dropping in/out by running `dmesg -T`:
+3. If this does not work, and the IMU is connected but still not updating, try power cycling the USB Hub via the tray relay. Note, you will need to restart the robot after this to re-enumerate the Motor Controllers after this.
+
+This is done by navigating to the settings menu and searching for the tray (4260) as seen below ![352334740-9dc7181b-ba89-4715-9d8f-18acaabbc0e0](https://github.com/user-attachments/assets/9d72ae71-b2d1-44cb-940b-2ed31b13bf72)
+
+Then in the relay control, turn the USB hub first off, then turn back on. 
+![352334802-a7f6d546-a988-4003-96d3-0a69cf8dd582](https://github.com/user-attachments/assets/db958316-7ce3-4863-80a0-c859dcbdb153)
+
+Finally, after restarting the robot, check the system log of the robot and verify the device is back, and verify it is reporting through the pico brain stream(text).
+
+4. If the device is not updating ensure it shows on the list of serial devices (ssh into robot and run `ls -al /dev/serial/by-id`). If it shows up skip the subsections below and continue at step 4. 
+>   4.i. Check if there are any kernel logs of the device dropping in/out by running `dmesg -T`:
 > ```
 > [Fri Oct 21 09:00:14 2022] usb 1-1.4.4: USB disconnect, device number 26
 > [Fri Oct 21 09:00:15 2022] usb 1-1.4.4: new full-speed USB device number 52 using xhci_hcd
@@ -130,13 +139,12 @@ The output of the Pico IMU can be found at the following link when connected to 
 > [Fri Oct 21 09:00:15 2022] usb 1-1.4.4: SerialNumber: DF6098C0D7614B27
 > [Fri Oct 21 09:00:15 2022] cdc_acm 1-1.4.4:1.0: ttyACM6: USB ACM device
 > ``` 
->   3.ii. If it is not showing up visually inspect the USB connections on both sides to see that they are plugged in and that the end nearest the microcontroller is not plugged in upside down.  
->   3.iii. Power cycle the pico by physically unplugging and replugging and restart the runtime. 
+>   4.ii. If it is not showing up visually inspect the USB connections on both sides to see that they are plugged in and that the end nearest the microcontroller is not plugged in upside down.  
+>   4.iii. Power cycle the pico by physically unplugging and replugging and restart the runtime. 
 
-4. If it shows up, restart the runtime and see if it connects. Look at the robot logs/data stream and see if the pico successfully connects on startup.
-5. If it does not you can ssh into the robot and connect to the device directly to over serial and see if it responds to commands (contact software team to assist)
-6. Reboot the robot, wait for the runtime to start, and check the robot logs/data stream and see if the pico successfully connects on startup.
-7. If this does not work, and the IMU is connected but still not updating, try power cycling the USB Hub via the tray relay. Note, you will need to restart the robot after this to re-enumerate the Motor Controllers after this.
+5. If it shows up, restart the runtime and see if it connects. Look at the robot logs/data stream and see if the pico successfully connects on startup.
+6. If it does not you can ssh into the robot and connect to the device directly to over serial and see if it responds to commands (contact software team to assist)
+7. Reboot the robot, wait for the runtime to start, and check the robot logs/data stream and see if the pico successfully connects on startup.
 8. If all else fails, the IMU will need replaced.
 
 # Pico Tray Brain
