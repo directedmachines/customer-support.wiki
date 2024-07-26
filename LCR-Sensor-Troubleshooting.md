@@ -127,8 +127,12 @@ Then in the relay control, turn the USB hub first off, then turn back on.
 
 Finally, after restarting the robot, check the system log of the robot and verify the device is back, and verify it is reporting through the pico brain stream(text).
 
-4. If the device is not updating ensure it shows on the list of serial devices (ssh into robot and run `ls -al /dev/serial/by-id`). If it shows up skip the subsections below and continue at step 4. 
->   4.i. Check if there are any kernel logs of the device dropping in/out by running `dmesg -T`:
+4. If the device is not updating ensure it shows on the list of serial devices `actuators/pico-controllers/brain-4216`. If it shows up skip the subsections below and continue at step 4. 
+>   4.i. Check if there are any kernel logs of the device dropping in/out by navigating to the stream(text) of the kernel log as pictured
+
+![Screenshot (2051)](https://github.com/user-attachments/assets/9b3660d7-2719-476a-8843-c9c206bfbfd8)
+
+The logs may look like this:
 > ```
 > [Fri Oct 21 09:00:14 2022] usb 1-1.4.4: USB disconnect, device number 26
 > [Fri Oct 21 09:00:15 2022] usb 1-1.4.4: new full-speed USB device number 52 using xhci_hcd
