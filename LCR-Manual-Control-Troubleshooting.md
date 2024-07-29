@@ -108,7 +108,7 @@ See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Trouble
 - If stream not updating, stop the runtime, delete this file, restart the run time, and SYNCH self monitoring state
 ```
 sudo systemctl stop dcentralizedcaphost.service
-rm config/mgmt-self-monitoring-tasks-default.LCR24ZS0-74409952820396a88.json
+rm ~/dCentralizedSystems/cap-config/config/mgmt-self-monitoring-tasks-default.`hostname`.json
 sudo systemctl restart dcentralizedcaphost.service
 ```
 - Verify Manual UI is operational
