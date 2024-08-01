@@ -156,3 +156,11 @@ Manual: [MD25HV Datasheet.pdf](https://github.com/directedmachines/customer-supp
 ### If the issue is with software control of the actuator only
 * Check if the pico tray light is flashing
 * Check connections between pico tray and cytron motor controller 
+
+## Battery voltage not reported
+
+If the battery voltage isn't reported we need to check each MC stream and check their reported voltages. The AUX MC stream is found at `actuators/motor-controllers/aux1`, after opening the stream(text) json, the user will find the battery voltage as displayed in the picture 
+![image](https://github.com/user-attachments/assets/df428daa-62e5-43f2-aca8-9da09ef0708d)
+This image is also how the voltage will display in the drive MC stream. The drive MC stream is located at `actuators/motor-controllers`.
+
+If these streams are not reporting the battery voltage, either not displaying any voltage or are otherwise displaying an unexpected readout, there is damage to the corresponding motor controller and it will need to be replaced.
