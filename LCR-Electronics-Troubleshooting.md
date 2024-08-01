@@ -11,6 +11,7 @@
   * [Pi Troubleshooting](#pi-troubleshooting)
   * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
   * [SD Card Troubleshooting](#sd-card-troubleshooting)
+  * [Rapid Battery Discharge](#rapid-battery-discharge)
 
 # Overview
 
@@ -351,3 +352,10 @@ Information on testing for continuity between various electronics and components
 - You must have an internet connection
 - You must be signed into github with valid access to our private github
 - See [RaspberryPiSetup provisioning](https://github.com/dCentralizedSystems/provisioning/wiki/RaspberryPiSetUp#provisioning) for further details on script to run. In the field, given a valid new, flashed SD card you should be able to start at step 6 and continue from there.
+
+# Rapid Battery Discharge
+
+- If the battery seems to be rapidly discharging, please check the self monitoring stream(text) json and find `wattHours/override` and the voltage reported by this same json. The voltages reported for the drive MCs and the AUX MC should read out to the battery voltage.
+
+- If these voltages aren't reported in the self monitoring stream, they are able to be found elsewhere, in the AUX MC and Drive MC streams. The AUX MC stream is found at `actuators/motor-controllers/aux1` and the drive MC is found at `actuators/motor-controllers`, in both cases open the stream(text) json and find "volts", where you should find the battery reporting its voltage. Any other number is indicative of some issue with the corresponding motor controller.
+
