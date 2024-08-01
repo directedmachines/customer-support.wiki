@@ -357,5 +357,5 @@ Information on testing for continuity between various electronics and components
 
 - If the battery seems to be rapidly discharging, please check the self monitoring stream(text) json and find `wattHours/override` and the voltage reported by this same json. The voltages reported for the drive MCs and the AUX MC should read out to the battery voltage.
 
-- If these voltages aren't reported in the self monitoring stream, they are able to be found elsewhere, in the AUX MC and Drive MC streams. The AUX MC stream is found at `actuators/motor-controllers/aux1` and the drive MC is found at `actuators/motor-controllers`, in both cases open the stream(text) json and find "volts", where you should find the battery reporting its voltage. Any other number is indicative of some issue with the corresponding motor controller.
+- If these voltages aren't reported in the self monitoring stream, we need to check the [motor controller diagnostic for missing battery voltage](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#battery-voltage-not-reported)
 
