@@ -49,7 +49,7 @@ Verify robot details are correct in fleet management before associating a robot 
  * Stage is set to DEPLOYED
  * Model is set to LCR24Z
  * Site ID is set to desired site
- * If any changes are made sure make sure to commit them
+ * If any changes are made, please commit them
 
 # Plan aggregation
 
