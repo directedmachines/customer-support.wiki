@@ -61,6 +61,8 @@ The album name template is
 
  > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
 
+ > Make sure robot **stage** is set to **DEPLOYED** and **model** is set to **LCR24Z**
+
 To associate a robot with site plans (assuming the robot does not have any plans associated with the site ID)
 
 1. Connect to one of the robots that will operate on the site
