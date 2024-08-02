@@ -43,6 +43,14 @@ The album name template is
  * (Site ID) (Alias) Activity
  * (Robot ID) (Alias) Activity
 
+# Fleet Management Information
+
+Verify robot details are correct in fleet management before associating a robot with a site:
+ * Stage is set to DEPLOYED
+ * Model is set to LCR24Z
+ * Site ID is set to desired site
+ * If any changes are made sure make sure to commit them
+
 # Plan aggregation
 
 ## Site-Associated Plans
@@ -59,9 +67,9 @@ The album name template is
 
 ## Initial synchronization
 
- > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
 
- > Make sure robot **stage** is set to **DEPLOYED** and **model** is set to **LCR24Z**
+
+ > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
 
 To associate a robot with site plans (assuming the robot does not have any plans associated with the site ID)
 
