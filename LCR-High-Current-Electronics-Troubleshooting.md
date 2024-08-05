@@ -14,6 +14,7 @@
  * Make sure robot e-stop is active
  * Disable drive motors using side rotary switch
  * If tray cover is opened, you might need to disconnect batteries from tray
+ * [Full shutdown Instructions](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-HighCurrentPowerCycle.pdf)
 
 # Batteries
 ## 004175 Battery LiFePO4 48V
