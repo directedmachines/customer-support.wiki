@@ -45,10 +45,12 @@ On occasion the MCs will be stuck in DFU mode (FW update mode) and runtime or le
  1. wait for all MCs to be updated
  1. restart runtime - `sudo systemctl stop dcentralizedcaphost.service`
 
-### Potential Fixes
-1. Restarting the CAP runtime 
-2. Resetting the USB serial driver using `/cap-provisioning/pi/scripts/resetSingleUSBDevice.sh` (this is done automatically by CAP as well) 
-3. Rebooting the robot 
+### Recovery Steps
+The steps below pertain for MCs not enumerating on USB bus. If the kernel logs show the "STM Bootloader" logs, then controller is in DFU mode and different steps apply (see unenumerated controller section)
+To attempt recovery of MC, so its seen by USB bus:
+1. Restart the CAP runtime 
+2. Reboot
+3. Use the Pico Tray UI to power cycle the USB Hub Relay, then restart the runtime
 4. Power cycling the logic side of the faulty motor controller. This can be done for a motor controller by unplugging and replugging the USB cable if in person, or running `/cap-provisioning/pi/scripts/cycleHubPower.sh` if cycling remotely and 60W 7-port HUB is installed.
 5. Power cycling the USB hub by unplugging and replugging the barrel connector (ensure it is not powering the Pi before doing this)
 6. Full [power cycle](https://github.com/directedmachines/customer-support/wiki/LCR-Technical-Bulletins).
@@ -122,6 +124,7 @@ Verify that motor controllers are plugged into the correct ports.
     - SSH in the robot and execute the command `dfu-util -l`
   - If in DFU mode:
     - restart runtime, may successfully kick them out of dfu mode
+    - [Update firmware](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#300-amp-motor-controllers-fw-update)
     - Full robot battery disconnect/power cycle 
 - USB hub is damaged due to ground loop. Look at kernel log messages, look for USB errors activating USB ports, and no USB peripherals are enumerating.
 
