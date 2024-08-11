@@ -4,6 +4,7 @@
   * [Batteries](#batteries)
   * [Motor controllers](#motor-controllers)
     * [300 Amp Motor Controllers](#300-amp-motor-controllers)
+    * [300 Amp Motor Controller FW Update](#300-amp-motor-controllers-fw-update)
     * [25A Cytron Motor controller](#25a-cytron-motor-controller)
 
 # Overview
@@ -27,8 +28,22 @@ Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal
 - 300A Motor Controllers power Left/Right drive and AUX motors (e.g, mower, PTO).
 - They are located inside the electronics tray and plugged into the USB hub
 
-## Software/Firmware
-If it is an issue with the motor controller you can add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service. 
+### Logging
+Detailed logging is available if add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service.
+ > Remember to restore JSON file to original configuration
+
+## 300 Amp Motor Controllers FW Update
+
+On occasion the MCs will be stuck in DFU mode (FW update mode) and runtime or leaveDFU.sh script will fail to recover them. Forcing a FW update will usually restore them to normal operation
+
+1. SSH into robot
+1. stop runtime - `sudo systemctl stop dcentralizedcaphost.service`
+1. `cd dCentralizedSystems/cap-provisioning/pi/scripts/`
+1. `cd firmware`
+1. `cd DM_MC300A_32L/`
+1. `./updateFirmwareDM300AMC.sh`
+ 1. wait for all MCs to be updated
+ 1. restart runtime - `sudo systemctl stop dcentralizedcaphost.service`
 
 ### Potential Fixes
 1. Restarting the CAP runtime 
