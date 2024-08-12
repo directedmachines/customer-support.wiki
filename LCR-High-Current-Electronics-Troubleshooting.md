@@ -29,8 +29,9 @@ Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal
 - They are located inside the electronics tray and plugged into the USB hub
 
 ### Logging
-Detailed logging is available if add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service.
- > Remember to restore JSON file to original configuration
+- Detailed logging is available if add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service.
+- Logs only printed when the motor controller receives non-zero motor commands so the robot must be driving or with the drive switch off + motor commands sent to see logs. 
+- Remember to restore JSON file to original configuration
 
 ## 300 Amp Motor Controllers FW Update
 
