@@ -251,7 +251,7 @@ Generic catch all for pose-estimator issues. Please check
 
 ![image](https://github.com/user-attachments/assets/72111316-f94f-4ca8-9a69-21dee2f51289)
 
-  *If you note the field "parsedGpsMesaageCount" updating, then the gps board is functional, and antenna is not
+  * If you note the field "parsedGpsMesaageCount" updating, then the gps board is functional, and antenna is not
     
  * If issue persists, please proceed to [gps troubleshooting steps](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault)
  * If the GPS is showing up in the serial list but is not communicating, do the following:
