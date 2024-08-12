@@ -247,7 +247,12 @@ Generic catch all for pose-estimator issues. Please check
  * Pico Brain (004216) serial device listed in serial devices list (in /devices/serial, shows as Pi_Pico_004216_*)
  * GPS Serial Device listed in serial devices list (in /devices/serial, shows as u-blox_GNSS_receiver)
  * Pico Brain Stream Sample updating with compass / IMU data (check 004216 stream(text))
- * GPS Stream sample updating with GPS data (check ublox-gps-serial stream(text))
+ * GPS Stream sample updating with GPS data (check ublox-gps-serial stats(text))
+
+![image](https://github.com/user-attachments/assets/72111316-f94f-4ca8-9a69-21dee2f51289)
+
+     * If you note the field "parsedGpsMesaageCount" updating, then the gps board is functional, and antenna is not
+    
  * If issue persists, please proceed to [gps troubleshooting steps](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault)
  * If the GPS is showing up in the serial list but is not communicating, do the following:
 1. SSH into robot
