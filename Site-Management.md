@@ -79,10 +79,10 @@ To associate a robot with site plans (assuming the robot does not have any plans
 1. Verify default plan does not have a site ID
 1. Create a new plan using the following naming scheme: `<robot-alias>-<site alias>-<onboarding>`
 1. Edit the plan and associate the site ID with the plan
-  1. Click anywhere on the map
-  1. Copy and paste the site ID into the input box of the dialog, then close the dialog
-  1. Click anywhere on the map
-  1. Select "Synchronize Plan"
+>   1. Click anywhere on the map
+>   1. Copy and paste the site ID into the input box of the dialog, then close the dialog
+>   1. Click anywhere on the map
+>   1. Select "Synchronize Plan"
   1. the Plan Selector will now show all plans associated with the site. A page refresh might be required
 1. Repeat with all the remaining robots for the site
 1. Avoid making changes to site plans, directly on the robot. Use Fleet Management instead, then synchronize on the robots.
