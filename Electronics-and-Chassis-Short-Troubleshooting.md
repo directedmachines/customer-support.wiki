@@ -86,10 +86,14 @@ Before performing a physical diagnosis, please review [frame sort warning](https
 - Disconnect both antenna SMA connectors from the modem and test continuity
 - Disconnect motor Anderson connectors from the tray and test for continuity between + and - leads of the 175A Anderson connectors to the frame.
 - Disconnect dock anderson from tray and test for continuity between the ground contact plate and the frame
+- Disconnect Molex connectors to the linear actuators and test if they are shorted
 - If tray brain + motors + dock are all disconnected and there is still a frame short:
   - do a full LCR shutdown
   - unplug the 350A battery connector
   - test continuity between the GND contact on the batteries and the frame
+  - Test MC ground shorts
+     - Use a wrench to unscrew the ground connection from each of the motor controller BATT- inputs
+     - Once removed test continuity between the BATT- posts and the frame, if shorted the thermal pad may need to be replaced on that MC. 
 
 
 # Parts
