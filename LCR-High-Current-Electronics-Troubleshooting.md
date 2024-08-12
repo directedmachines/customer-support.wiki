@@ -39,12 +39,9 @@ On occasion the MCs will be stuck in DFU mode (FW update mode) and runtime or le
 
 1. SSH into robot
 1. stop runtime - `sudo systemctl stop dcentralizedcaphost.service`
-1. `cd dCentralizedSystems/cap-provisioning/pi/scripts/`
-1. `cd firmware`
-1. `cd DM_MC300A_32L/`
-1. `./updateFirmwareDM300AMC.sh`
+1. Run FW update script: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/DM_MC300A_32L/updateFirmwareDM300AMC.sh`
  1. wait for all MCs to be updated
- 1. restart runtime - `sudo systemctl stop dcentralizedcaphost.service`
+ 1. restart runtime - `sudo systemctl start dcentralizedcaphost.service`
 
 ### Recovery Steps
 The steps below pertain for MCs not enumerating on USB bus. If the kernel logs show the "STM Bootloader" logs, then controller is in DFU mode and different steps apply (see unenumerated controller section)
