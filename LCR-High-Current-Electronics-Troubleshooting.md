@@ -32,6 +32,8 @@ Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal
 - Detailed logging is available if add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service.
 - Logs only printed when the motor controller receives non-zero motor commands so the robot must be driving or with the drive switch off + motor commands sent to see logs. 
 - Remember to restore JSON file to original configuration
+- If console logging is enabled and needs disabled, navigate to the corresponding MC UI and simply toggle the green CONSOLE_LOGGING button and restart the robot, when you navigate back the console logging button will be grey, showing that it's disabled.
+- If console logging is stuck in an on state, first try to restore defaults in the MC UI and restart the robot. If console logging is still stuck ON, we want to SSH into the robot, and `git checkout actuators-dcentralized-motor-controllers-default.(ROBOT-ID).json`, then restart the robot. If this fails, SSH back into the robot, manually remove the file with `rm actuators-dcentralized-motor-controllers-default.(ROBOT-ID).json` and restart the robot.
 
 ## 300 Amp Motor Controllers FW Update
 
