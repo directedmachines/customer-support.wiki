@@ -86,10 +86,10 @@ Controller is using maximum current. Can be caused by:
 
 #### Over-current when idle
 If the LCR is idle and has an over-current fault it is likely due to:
-     1. LCR is undergoing maintenance but the drive motor switch is still on (Left and Right motors), or the 175A Anderson connector for the Aux motor is still connected (AUX) but mower is being rotated by hand (very dangerous). Contact customer or support engineer and reiterate the safe maintenance procedures. 
-     2. LCR is being transported in a vehicle and rolling is causing motor regen. Motor disconnect switch can be turned off during transport to suppress these errors.
-     3. LCR was parked on a hill and is rolling down it. See example photo of telemetry showing steep pitch and motor regen (negative watts) leading to fault: [current-when-idle-hill.png](https://github.com/directedmachines/customer-support/assets/8184416/45b0d39c-c077-481b-ac82-4f031be9b04b). Contact customer or support engineer and reiterate the safe operation/parking procedures.
-     4. A short or damage to the motor controller. Contact customer or support engineer to diagnose further.
+1. LCR is undergoing maintenance but the drive motor switch is still on (Left and Right motors), or the 175A Anderson connector for the Aux motor is still connected (AUX) but mower is being rotated by hand (very dangerous). Contact customer or support engineer and reiterate the safe maintenance procedures. 
+2. LCR is being transported in a vehicle and rolling is causing motor regen. Motor disconnect switch can be turned off during transport to suppress these errors.
+3. LCR was parked on a hill and is rolling down it. See example photo of telemetry showing steep pitch and motor regen (negative watts) leading to fault: [current-when-idle-hill.png](https://github.com/directedmachines/customer-support/assets/8184416/45b0d39c-c077-481b-ac82-4f031be9b04b). Contact customer or support engineer and reiterate the safe operation/parking procedures.
+4. A short or damage to the motor controller. Contact customer or support engineer to diagnose further.
 See the following email alert as an example and note it is idle ("I: 1" in the report):
 
 <code>RIGHT_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:027.15C T2:026.90C VB:54.77V M+:06.97V M-:10.69V IF:-000.06A IR:-000.28A W:900 MF:1 FS:4194320(0) ES:1 I:1
