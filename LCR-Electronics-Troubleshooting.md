@@ -170,6 +170,12 @@ Make sure the SIM card is well seated into the correct slot on the modem.
 
 If the modem still cannot detect the SIM card, try swapping it for a different SIM card in the same slot. Wait for the modem to detect the new SIM card, then swap the old SIM card back into the slot. The modem should now detect it.
 
+#### Modem with Dual SIM Cards not Switching SIMs after Losing Connection
+If a modem set to use Both SIMs is not switching SIMs after losing connection, its possible the modem is no longer detecting both SIM cards.
+To test this, first switch the modem to SIM A Only. Ensure the modem is now detecting SIM A and attempting to connect. Then switch the modem to SIM B only and ensure the same.
+
+If the modem states "No SIM Card Detected" for either SIM A or SIM B, follow the [No Sim Card Detected Troubleshooting]()
+
 ### Rebooting and Resetting
 
 #### Reboot
