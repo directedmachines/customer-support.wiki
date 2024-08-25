@@ -252,8 +252,15 @@ You can also find charge rate and time to full, by clicking the battery icon, in
  * Touch the "bars" icon on the lower left corner to bring up the telemetry dashboard
 <img src="https://user-images.githubusercontent.com/978440/181065433-f768440b-00b3-4acd-b05a-cf22df4169df.png" width=400>
 
- * Type "wattSecs" in the "Inspect Telemetry" -> "Search stats" input box
-<img src="https://user-images.githubusercontent.com/978440/181065411-9659fa66-5b0c-4c89-8cc0-92d733d2f5d3.png" width=500>
+
+ * Select Time Span > last 6 hours
+
+![SelectTimeframe](https://github.com/user-attachments/assets/dc3c8af0-2a5b-4f98-8345-94c2b32caeef)
+
+ * View Energy Produced
+
+![kwhcheck](https://github.com/user-attachments/assets/e98eec38-fa0c-4eb0-8a6f-ea889a9f2e8d)
+
 
 ## Data Multiplexing Service Stream
 You can view the metrics directly from the data multiplexing service
