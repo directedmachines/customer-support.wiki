@@ -139,9 +139,9 @@ Check the following wiring points:
 * Perform a continuity test with a multimeter to make sure each motor lead all the way to motor controller MOT+ and MOT- is connected. This might require two people to do safely
 * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
 
-If the above findings do not produce positive results, indications may lead to a burnt motor. 
-* Swap the left and right motor Anderson connectors to test functional motor with faulted motor input. 
-* Run a telemetry report, searching for drive (left or right) motor Amps, and analyze the time series for any notable current spikes or further indications of a burnt motor such as prolonged over current. 
-* A 'rescue panel' is likely necessary until motor replacement arrives if the motor is verified inoperable.
+If the above findings do not produce positive results, indications may lead to a burnt motor 
+* Swap the left and right motor Anderson connectors to test functional motor with faulted motor input
+* Run a telemetry report, searching for drive (left or right) motor Amps, and analyze the time series for any notable current spikes or further indications of a burnt motor such as prolonged over current
+* A 'rescue panel' is likely necessary until motor replacement arrives if the motor is verified inoperable
 ### 300A MC Troubleshooting
 See [Troubleshooting: 300 Amp Motor Controllers](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#300-amp-motor-controllers) for detailed 300A MC debugging. 
