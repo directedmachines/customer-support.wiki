@@ -138,6 +138,7 @@ Check the following wiring points:
 * Motor leads (check left and right motors) to 175 Anderson - make sure lugs are secure on motor terminal studs
 * Perform a continuity test with a multimeter to make sure each motor lead all the way to motor controller MOT+ and MOT- is connected. This might require two people to do safely
 * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
+
 If the above findings do not produce positive results, indications may lead to a burnt motor. 
 * Swap the left and right motor Anderson connectors to test functional motor with faulted motor input. 
 * Run a telemetry report, searching for drive (left or right) motor Amps, and analyze the time series for any notable current spikes or further indications of a burnt motor such as prolonged over current. 
