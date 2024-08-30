@@ -288,7 +288,7 @@ If you do not see a negative wattSecs number, robot is not charging from the sun
 
 If no charging is reported, this could mean the pico tray is not reporting.
  * Look at the adc-sensor-array/tray-4260-current stream in the CAP UI
-  * ![pico current sensor](https://github.com/user-attachments/assets/4cd22038-c72a-4bee-b44e-4f23d9fcd02b)
+  * ![pico current sensor](https://github.com/user-attachments/assets/7e0074b0-6df2-41be-9387-8cf32e61e63c)
  * If the stream is not updating, reboot the robot to restore the pico
  * if Pico tray light not flashing, replace Pico
  * check Pico tray 4260 stream for ADC faults, current sensor might be faulty
