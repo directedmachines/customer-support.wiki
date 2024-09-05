@@ -172,8 +172,7 @@ The following bands should be selected based on the network carrier:
 - T-Mobile: Bands 5 and 12
 - Soracom (Verizon): Bands 5 and 13
 
-![image](https://github.com/user-attachments/assets/2c15ff3a-380f-4147-a1da-1a2fd375cbfe)
-
+![image](https://github.com/user-attachments/assets/e20b8fa2-1bb7-4e9f-af03-ee3a95937d09)
 
 #### No SIM Card Detected
 Make sure the SIM card is well seated into the correct slot on the modem.
