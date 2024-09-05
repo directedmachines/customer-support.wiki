@@ -165,6 +165,16 @@ Rather than rebooting the modem in person, the modem can be scheduled to reboot 
 
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/53b91620-e186-4579-805c-1c1a87aeba1d)
 
+#### Network Band Selection
+Connectivity can sometimes be improved by limiting the modem to only use low frequency bands. These bands can have greater coverage but reduced bandwidth. Bands can be selected per SIM card on the modem cell details page.
+
+The following bands should be selected based on the network carrier:
+- T-Mobile: Bands 5 and 12
+- Soracom (Verizon): Bands 5 and 13
+
+![image](https://github.com/user-attachments/assets/2c15ff3a-380f-4147-a1da-1a2fd375cbfe)
+
+
 #### No SIM Card Detected
 Make sure the SIM card is well seated into the correct slot on the modem.
 
