@@ -174,6 +174,9 @@ The following bands should be selected based on the network carrier:
 
 ![image](https://github.com/user-attachments/assets/e20b8fa2-1bb7-4e9f-af03-ee3a95937d09)
 
+#### Dual SIM Modem Settings
+Dual SIM can be activated by using the modem cell settings described on [this slide](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EabV9ICbjfRJlNv_xo3TUyMBxjkuJM8Bwu8FC9220-znfA?e=NogZaa&nav=eyJzSWQiOjQ5MCwiY0lkIjoxMjQ3NTAwNTQwfQ). Using this option, the modem will automatically switch between SIM A and SIM B when it loses connection on one of the SIMs.
+
 #### No SIM Card Detected
 Make sure the SIM card is well seated into the correct slot on the modem.
 
