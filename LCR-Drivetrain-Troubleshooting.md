@@ -110,6 +110,10 @@ Here are images of the primary 50-2 chain with a bent / broken link, causing it 
 </details>
 
 ## Shaft 2 Repair
+<details>
+<summary>Click to View</summary>
+<br>
+
 In the event shaft 2 has walked out of alignment and requires re-alignment, follow the below steps
  * Turn OFF motor disconnect switch on side of the LCR
  * Press E-Stop
