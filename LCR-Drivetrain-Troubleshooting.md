@@ -125,6 +125,10 @@ In the event shaft 2 has walked out of alignment and requires re-alignment, foll
  * Use loctite and tighten shaft collar set screws to torque spec
  * Re-install track & test run at low speeds to ensure proper operation
 
+</pre>
+</details>
+
+
 
 ## Motor Terminal Repair
 If motor terminal breaks: follow [Motor Terminal Repair](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ef6d5-vwNLtLnQhgu8CRqJIBU5F3EbPubgKYFmW2Rx3_NQ?e=WU2obZ) Instructions
