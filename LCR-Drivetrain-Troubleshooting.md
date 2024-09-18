@@ -109,6 +109,19 @@ Here are images of the primary 50-2 chain with a bent / broken link, causing it 
 </pre>
 </details>
 
+## Shaft 2 Repair
+In the event shaft 2 has walked out of alignment and requires re-alignment, follow the below steps
+ * Turn OFF motor disconnect switch on side of the LCR
+ * Press E-Stop
+ * Remove 3PT Hitch from the LCR
+ * Jack up the LCR and place jack stands to support the LCR
+ * Remove track on the affected side (note this is may not be necessary)
+ * Loosen shaft collar set screws
+ * Gently hammer shaft 2 back into place
+ * Use loctite and tighten shaft collar set screws to torque spec
+ * Re-install track & test run at low speeds to ensure proper operation
+
+
 ## Motor Terminal Repair
 If motor terminal breaks: follow [Motor Terminal Repair](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/Ef6d5-vwNLtLnQhgu8CRqJIBU5F3EbPubgKYFmW2Rx3_NQ?e=WU2obZ) Instructions
 
