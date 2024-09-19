@@ -35,6 +35,15 @@ Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal
 - If console logging is enabled and needs disabled, navigate to the corresponding MC UI and simply toggle the green CONSOLE_LOGGING button and restart the robot, when you navigate back the console logging button will be grey, showing that it's disabled.
 - If console logging is stuck in an on state, first try to restore defaults in the MC UI and restart the robot. If console logging is still stuck ON, we want to SSH into the robot, and `git checkout actuators-dcentralized-motor-controllers-default.(ROBOT-ID).json`, then restart the robot. If this fails, SSH back into the robot, manually remove the file with `rm actuators-dcentralized-motor-controllers-default.(ROBOT-ID).json` and restart the robot.
 
+### Serial Port Error
+The MC serial port driver can occasionally fail to initialize properly. This can manifest itself with a spamming of the following logs:
+
+`"[Trying with port name variation /dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0-port0, failure opening name /dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0: jssc.SerialPortException: Port name - /dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0; Method name - openPort(); Exception type - Permission denied.]",`
+
+`"[8000/actuators/dcentralized-motor-controllers/default][initializeMotorControllers][jssc.SerialPortException: Port name - /dev/serial/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.3.2:1.0-port0; Method name - openPort(); Exception type - Port not found.",`
+
+This is usually resolved by rebooting the Pi runtime or following the [Recovery Steps](#recovery-steps) below. If this does not resolve the issue, the MC, USB cable, and USB hub should be inspected.
+
 ## 300 Amp Motor Controllers FW Update
 
 On occasion the MCs will be stuck in DFU mode (FW update mode) and runtime or leaveDFU.sh script will fail to recover them. Forcing a FW update will usually restore them to normal operation
