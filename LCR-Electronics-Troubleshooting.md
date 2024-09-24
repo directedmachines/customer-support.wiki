@@ -200,7 +200,7 @@ A modem reboot can be done by following these steps:
 #### Reset
 A full modem reboot can take upwards of 10 minutes to complete. If only a reset is necessary, it can be done by following these steps:
 - Connect to the modem wifi and access the dashboard
-- Go to the cell connection details page, and click the question mark in the top right of the cellular settings section to find the option to reset
+- Go to the cell connection details page, and click the question mark in the top right of the Cellular Settings section to find the option to reset
 
 ![image](https://github.com/directedmachines/customer-support/assets/38078467/aeb9c002-78f7-4ef2-9a22-9e47167f1196)
 
