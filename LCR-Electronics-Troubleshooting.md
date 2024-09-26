@@ -353,7 +353,7 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 - Before conducting repairs that require touching 12v components/wires, it's important to safely power down the 12v system.
 To safely power down the LCR's 12v system, follow the below steps:
    - Connect to the LCR's wifi.
-   - add "?allowShutdown to the end of the webpage's URL.
+   - add "?allowShutdown" to the end of the webpage's URL.
    - Press the Gear icon, then the Power icon.
    - Select shutdown.
 - Once the above steps are complete, ensure:
