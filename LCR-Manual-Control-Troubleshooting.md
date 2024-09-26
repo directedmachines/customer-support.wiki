@@ -101,7 +101,8 @@ See details here: https://github.com/directedmachines/customer-support/wiki/LCR-
 A short that results in all MCs suddenly going away from the USB bus will result in both a [MC disconnect error](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting/_edit#leftrightaxle_aux_motor-disconnected) on all 3 MCs, as well as a [battery voltage not detected alert](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#battery-voltage-not-detected).
 
 ### Inertial (IMU) Sensor Fault
-See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
+
+if GPS antenna has been moved from optimal position, for example, during robot moves or repairs, the GPS chip will loose contact with satellites and will need either power cycle or FW upgrade to force a reset, if this does not fix the problem, see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### Self Monitoring Fault
 - Check self-monitoring text(stream) and ensure it updates on refresh
