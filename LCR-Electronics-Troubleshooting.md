@@ -9,6 +9,7 @@
   * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
   * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
   * [Pi Troubleshooting](#pi-troubleshooting)
+  * [Tray Controller Troubleshooting](#Tray-Controller-Troubleshooting)
   * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
   * [SD Card Troubleshooting](#sd-card-troubleshooting)
   * [Rapid Battery Discharge](#rapid-battery-discharge)
@@ -358,7 +359,7 @@ To safely power down the LCR's 12v system, follow the below steps:
    - add "?allowShutdown to the end of the webpage's URL.
    - Press the Gear icon, then the Power icon.
    - Select shutdown.
-Once the above steps are complete ensure:
+- Once the above steps are complete, ensure:
    - E-stops are engaged and the motor switch is in the off/vertical position.
    - Unplug the MC4 connector from the solar panel.
    - Unplug the weather-tight 12v quick connect fitting by the bus bar.
