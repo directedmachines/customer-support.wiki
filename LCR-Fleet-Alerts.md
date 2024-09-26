@@ -101,6 +101,8 @@ It can also be caused by the Pi receiving undervoltage. Details here: [LCR Pi Tr
 This email is sent when the robot stops receiving the "R: 0" report strings from a motor controller (AUX1, LEFT_MOTOR, or RIGHT_MOTOR). We automatically close and re-open the serial connection after this alert is sent so it should recover on its own.
 **Note** that this can be a symptom of a Realsense Camera causing serious USB faults, please see [Camera Troubleshooting](LCR-Realsense-Camera-Troubleshooting) for details and more detailed diagnostics.
 
+If reported on Drive Motor, Disable the AUX motor and drive the robot a bit. If the issue still occurs, there is likely a short in the AUX motor (leads to motor frame, damaged brush ring). 
+
 #### Device No Longer Exists
 `LEFT_MOTOR: device address opened previously but no longer exists, check for USB disconnects or chassis shorts` 
 
