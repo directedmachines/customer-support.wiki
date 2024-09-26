@@ -351,6 +351,19 @@ If the wattSecs is not indicating a number of 700W or more of charging:
 # Continuity and Shorts Troubleshooting
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
+# Tray Controller Troubleshooting
+- Before conducting repairs that require touching 12v components/wires, it's important to safely power down the 12v system.
+To safely power down the LCR's 12v system, follow the below steps:
+   - Connect to the LCR's wifi.
+   - add "?allowShutdown to the end of the webpage's URL.
+   - Press the Gear icon, then the Power icon.
+   - Select shutdown.
+Once the above steps are complete ensure:
+   - E-stops are engaged and the motor switch is in the off/vertical position.
+   - Unplug the MC4 connector from the solar panel.
+   - Unplug the weather-tight 12v quick connect fitting by the bus bar.
+   - Ensure all lights on the Pi/12v systems are turned off and check for voltage to ensure the board is safe to work on.
+
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
 - Possible causes of SD card failure may result from an issue with the pi, or any USB connection to the pi (axle/caster camera, for example)
