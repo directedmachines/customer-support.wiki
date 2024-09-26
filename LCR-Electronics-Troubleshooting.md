@@ -364,6 +364,7 @@ To safely power down the LCR's 12v system, follow the below steps:
    - Unplug the MC4 connector from the solar panel.
    - Unplug the weather-tight 12v quick connect fitting by the bus bar.
    - Ensure all lights on the Pi/12v systems are turned off and check for voltage to ensure the board is safe to work on.
+-Once the LCR has been successfully shutdown, proper testing for continuity can be checked on the 12v systems, for more info go [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) for more information
 
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
