@@ -349,9 +349,6 @@ If the wattSecs is not indicating a number of 700W or more of charging:
    - A sudden Pi reboot or restart
 - Diagnose by wiggling the USB C to USB C cable connecting the Pi to the tray brain. If this causes Pi LEDs to flicker or shutoff, the USB cable needs to be replaced.
 
-# Continuity and Shorts Troubleshooting
-Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
-
 # Tray Controller Troubleshooting
 - Before conducting repairs that require touching 12v components/wires, it's important to safely power down the 12v system.
 To safely power down the LCR's 12v system, follow the below steps:
@@ -364,7 +361,10 @@ To safely power down the LCR's 12v system, follow the below steps:
    - Unplug the MC4 connector from the solar panel.
    - Unplug the weather-tight 12v quick connect fitting by the bus bar.
    - Ensure all lights on the Pi/12v systems are turned off and check for voltage to ensure the board is safe to work on.
--Once the LCR has been successfully shutdown, proper testing for continuity can be checked on the 12v systems, for more info go [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) for more information
+- Once the LCR has been successfully shutdown, proper testing for continuity can be checked on the 12v systems, for more information go [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
+
+# Continuity and Shorts Troubleshooting
+Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
