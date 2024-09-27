@@ -102,7 +102,7 @@ A short that results in all MCs suddenly going away from the USB bus will result
 
 ### Inertial (IMU) Sensor Fault
 
-if GPS antenna has been moved from optimal position, for example, during robot moves or repairs, the GPS chip will loose contact with satellites and will need either power cycle or FW upgrade to force a reset, if this does not fix the problem, see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
+if GPS antenna has been moved from optimal position, for example, during robot moves or repairs, the GPS chip will loose contact with satellites and will need either power cycle or [FW upgrade](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#gps-accuracy-troubleshooting) to force a reset, if this does not fix the problem, see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
 ### Self Monitoring Fault
 - Check self-monitoring text(stream) and ensure it updates on refresh
