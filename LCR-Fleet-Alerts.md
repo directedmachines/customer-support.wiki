@@ -163,6 +163,7 @@ Check for damaged USB peripherals, motors, antennas, or wiring.
 #### Unexpected ADC reference voltage
 `Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico Tray 004260 and sensor wiring.`
 
+- NOTE: robots with an unexpected ADC reference will not report charge current (the Pico Tray assumes the sensor reading is inaccurate). 
 - See [Pico Tray: ADC Reference Voltage Alert](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#adc-reference-voltage-alert)
 
 ### Pico Brain 004216
