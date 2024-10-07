@@ -5,14 +5,15 @@
   * [Speakers](#speakers)
   * [Charging State](#charging-state)
   * [Telemetry Details Dashboard UI](#telemetry-details-dashboard-ui)
-  * [Solar Troubleshooting](#solar-troubleshooting)
-  * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
-  * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
   * [Pi Troubleshooting](#pi-troubleshooting)
   * [Tray Controller Troubleshooting](#Tray-Controller-Troubleshooting)
   * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
+  * [E-Stop Troubleshooting](#e-stop-troubleshooting)
   * [SD Card Troubleshooting](#sd-card-troubleshooting)
   * [Rapid Battery Discharge](#rapid-battery-discharge)
+  * [Solar Troubleshooting](#solar-troubleshooting)
+  * [AC (shore power) Troubleshooting](#ac-shore-power-troubleshooting)
+  * [AC (Renogy 48V inverter) Troubleshooting](#ac-renogy-48v-inverter-troubleshooting)
 
 # Overview
 
@@ -286,41 +287,6 @@ You can view the metrics directly from the data multiplexing service
 <img src="https://user-images.githubusercontent.com/978440/181065617-a8917e90-c824-4f9f-904a-831c34a9b60c.png" width=400>
 
 
-# Solar Troubleshooting
-
-If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
- * Make sure panel is receiving solar radiation
- * E-stop robot
- * Open panel
- * Verify panel + and - cables going to inside of high current electronics (HCE) tray are connected to the Solar Charge Controller (SCC)
- * Use a Clamp current meter on the positive + cable from solar panel to determine if current is flowing
- * Check connections from SCC to battery bus bar
- * Check lights on solar charge controllers
-   * Alt SCC Genasun: Should be green or flashing green
-   * DM SCC board: Should be flashing green. If the "solar fault" LED is flashing red, press the small black "reset" button just below the DB9 connector and restart the robot from the UI ([video here](https://photos.google.com/share/AF1QipNvZtEqpTsDjNCTseuqYyp-uBklF9qv8fD-S8Cn_Jb0doJumddsqUGJ85pzAy_Wsg?key=LURXLXNxMjVxeWx1c2I5U2prY3A4UTZOVGd4TkpR)).
-
-If no charging is reported, this could mean the pico tray is not reporting.
- * Look at the adc-sensor-array/tray-4260-current stream in the CAP UI
-  * ![pico current sensor](https://github.com/user-attachments/assets/7e0074b0-6df2-41be-9387-8cf32e61e63c)
- * If the stream is not updating, reboot the robot to restore the pico
- * if Pico tray light not flashing, replace Pico
- * check Pico tray 4260 stream for ADC faults, current sensor might be faulty
-   * ![pico tray 4260 stream](https://github.com/user-attachments/assets/0a6fe385-7446-4463-8c5c-66419f10c4f7)
-   * ![Healthy pico tray stream](https://github.com/user-attachments/assets/916ca72f-a6f4-4645-a80b-e0ddf8595e2f)
-# AC (shore power) Troubleshooting
-
-The robot will charge from AC if the robot onboard charger unit is connected through an extension cord to an AC 110V circuit (or 240V).
-If the wattSecs is not indicating a number of 700W or more of charging:
-
- * Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
- * Verify charging unit inside robot has Green blinking LED, or Yellow LED on. If robot has new batteries, unplug extension cord, wait 1 minute, plug back in, check wattSecs (sometimes charger stops charging, the first time, on new batteries)
- * Verify AC circuit provides current - use a AC current clamp meter to measure current flowing from AC plug. Sometimes circuit breaker trips
-
-# AC (Renogy 48V inverter) Troubleshooting
-* Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
-* Make sure Renogy is powered on once it is plugged in (using remote switch) 
-* If circuit trips need to check the max current setting (Setting #28). It depends what the circuit breaker is rated for, (MaxBreakerCurrent*120V)/58V = Current Setting. 20A is good if we're limiting it to 10A from the outlet. 30A is better if the outlet can handle 15A.
-
 # Pi Troubleshooting
 
 ## Pi LED Blink Patterns
@@ -366,6 +332,9 @@ To safely power down the LCR's 12v system, follow the below steps:
 # Continuity and Shorts Troubleshooting
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
+# E-Stop Troubleshooting
+temp
+
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
 - Possible causes of SD card failure may result from an issue with the pi, or any USB connection to the pi (axle/caster camera, for example)
@@ -403,3 +372,37 @@ Information on testing for continuity between various electronics and components
 
 - If these voltages aren't reported in the self monitoring stream, we need to check the [motor controller diagnostic for missing battery voltage](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#battery-voltage-not-reported)
 
+# Solar Troubleshooting
+
+If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
+ * Make sure panel is receiving solar radiation
+ * E-stop robot
+ * Open panel
+ * Verify panel + and - cables going to inside of high current electronics (HCE) tray are connected to the Solar Charge Controller (SCC)
+ * Use a Clamp current meter on the positive + cable from solar panel to determine if current is flowing
+ * Check connections from SCC to battery bus bar
+ * Check lights on solar charge controllers
+   * Alt SCC Genasun: Should be green or flashing green
+   * DM SCC board: Should be flashing green. If the "solar fault" LED is flashing red, press the small black "reset" button just below the DB9 connector and restart the robot from the UI ([video here](https://photos.google.com/share/AF1QipNvZtEqpTsDjNCTseuqYyp-uBklF9qv8fD-S8Cn_Jb0doJumddsqUGJ85pzAy_Wsg?key=LURXLXNxMjVxeWx1c2I5U2prY3A4UTZOVGd4TkpR)).
+
+If no charging is reported, this could mean the pico tray is not reporting.
+ * Look at the adc-sensor-array/tray-4260-current stream in the CAP UI
+  * ![pico current sensor](https://github.com/user-attachments/assets/7e0074b0-6df2-41be-9387-8cf32e61e63c)
+ * If the stream is not updating, reboot the robot to restore the pico
+ * if Pico tray light not flashing, replace Pico
+ * check Pico tray 4260 stream for ADC faults, current sensor might be faulty
+   * ![pico tray 4260 stream](https://github.com/user-attachments/assets/0a6fe385-7446-4463-8c5c-66419f10c4f7)
+   * ![Healthy pico tray stream](https://github.com/user-attachments/assets/916ca72f-a6f4-4645-a80b-e0ddf8595e2f)
+# AC (shore power) Troubleshooting
+
+The robot will charge from AC if the robot onboard charger unit is connected through an extension cord to an AC 110V circuit (or 240V).
+If the wattSecs is not indicating a number of 700W or more of charging:
+
+ * Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
+ * Verify charging unit inside robot has Green blinking LED, or Yellow LED on. If robot has new batteries, unplug extension cord, wait 1 minute, plug back in, check wattSecs (sometimes charger stops charging, the first time, on new batteries)
+ * Verify AC circuit provides current - use a AC current clamp meter to measure current flowing from AC plug. Sometimes circuit breaker trips
+
+# AC (Renogy 48V inverter) Troubleshooting
+* Make sure AC extension cable is connect to robot side plug and to AC plug on wall / infrastructure
+* Make sure Renogy is powered on once it is plugged in (using remote switch) 
+* If circuit trips need to check the max current setting (Setting #28). It depends what the circuit breaker is rated for, (MaxBreakerCurrent*120V)/58V = Current Setting. 20A is good if we're limiting it to 10A from the outlet. 30A is better if the outlet can handle 15A.
