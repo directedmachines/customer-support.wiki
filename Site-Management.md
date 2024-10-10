@@ -122,7 +122,7 @@ The plan view in fleet management should be used to generate activity reports. F
  1. Create a plan (or clone an existing site plan) using this naming scheme: `<org>-<site>-overview`
  1. Associate plan with siteId if it was not cloned
  1. Create a parameter domain for each section of the site that needs to be tracked, or one large domain covering the entire site
-   1. ![Example showing per inverter parameter domains](https://github.com/user-attachments/assets/7de62d6a-cdc4-4af7-9341-6eeadcb615bc)
+   1.<img src="https://github.com/user-attachments/assets/42152be3-3132-4bec-9dae-39f3aac9e727" width=600>
  1. Enter a name for each domain and **Commit Changes**
  1. Set the **Work Unit** to a distance or area unit, for each domain (towing vs mowing tasks)
  1. In Plan Settings set the implement width (for mowing applications)
