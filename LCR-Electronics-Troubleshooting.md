@@ -333,7 +333,14 @@ To safely power down the LCR's 12v system, follow the below steps:
 Information on testing for continuity between various electronics and components can be found [here](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
 
 # E-Stop Troubleshooting
-temp
+If the LCR E-Stop triggers suddenly, the buttons should first be inspected as its possible they were pressed by a bird or tree.
+If the button is not pressed but the e-stop warning is still showing, the following can be inspected:
+- Inspect the E-Stop board on the Tray Controller. If its LEDs are partially lit up or if it is buzzing, a poor connection might be the cause
+- Inspect the red/green/black e-stop wiring from the buttons through the motor controllers to the e-stop board. Gently wiggle this wiring throughout the tray and listen for buzzing to indicate a loose connection. Ensure all connectors are firmly in place and are well crimped onto the wires.
+   - ![image_480](https://github.com/user-attachments/assets/04f51ccf-5ab8-4faa-a971-2fbb8ab91537)
+- Inspect the E-Stop board power wiring. Ensure the ring terminals are secure on the 12V posts. Wiggle the wiring going into the elevator and watch for flickering LEDs. Make sure the wires are tightly in place in the elevator terminals.
+   - ![image_480](https://github.com/user-attachments/assets/04515143-0e30-42f1-a148-83a240f7a3e3)
+
 
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
