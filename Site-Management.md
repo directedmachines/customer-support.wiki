@@ -67,8 +67,6 @@ Verify robot details are correct in fleet management before associating a robot 
 
 ## Initial synchronization
 
-
-
  > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
 
 To associate a robot with site plans (assuming the robot does not have any plans associated with the site ID)
@@ -124,6 +122,7 @@ The plan view in fleet management should be used to generate activity reports. F
  1. Create a plan (or clone an existing site plan) using this naming scheme: `<org>-<site>-overview`
  1. Associate plan with siteId if it was not cloned
  1. Create a parameter domain for each section of the site that needs to be tracked, or one large domain covering the entire site
+   1. ![Example showing per inverter parameter domains](https://github.com/user-attachments/assets/7de62d6a-cdc4-4af7-9341-6eeadcb615bc)
  1. Enter a name for each domain and **Commit Changes**
  1. Set the **Work Unit** to a distance or area unit, for each domain (towing vs mowing tasks)
  1. In Plan Settings set the implement width (for mowing applications)
