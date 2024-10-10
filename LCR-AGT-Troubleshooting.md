@@ -466,4 +466,12 @@ The simplest possible cause of this symptom is incorrect Date/Time on the user's
 
 ### Cause 2- Corrupted Host Specific Default Graph:
 
-  To alleviate this, we need to SSH into the robot and delete the host specific default graph.  Once ssh'd into the robot, perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where <hostname> is the robots identification.
+To alleviate this, we need to SSH into the robot and delete the host specific default autonomous ground tasks file:
+- SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
+- Perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where `<hostname>` is the robots identification
+- Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
+
+If the issue is not resolved, next SSH into the robot and delete the host specific default graph:
+- SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
+- Perform the following command: `rm config/navigation-graphs-default.<hostname>.json` where `<hostname>` is the robots identification
+- Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
