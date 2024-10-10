@@ -334,7 +334,7 @@ Information on testing for continuity between various electronics and components
 
 # E-Stop Troubleshooting
 If the LCR E-Stop triggers suddenly, the buttons should first be inspected as its possible they were pressed by a bird or tree.
-If the button is not pressed but the e-stop warning is still showing, the following can be inspected:
+If the buttons are not pressed but the e-stop warning is still showing, do the following troubleshooting steps:
 - Inspect the E-Stop board on the Tray Controller. If its LEDs are partially lit up or if it is buzzing, a poor connection might be the cause
 - Inspect the red/green/black e-stop wiring from the buttons through the motor controllers to the e-stop board. Gently wiggle this wiring throughout the tray and listen for buzzing to indicate a loose connection. Ensure all connectors are firmly in place and are well crimped onto the wires.
    - ![image_480](https://github.com/user-attachments/assets/04f51ccf-5ab8-4faa-a971-2fbb8ab91537)
