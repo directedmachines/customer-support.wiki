@@ -120,7 +120,6 @@ Using the user interface windows, the operate first should determine LCR state:
   * Active direction selected (Casters vs Axle FWD)
   * task speed - do not exceed 20% in structured environments unless authorized; start with 15% if it is the first time
   * client timeout - if connection is poor or close supervision required set connection timeout to 5 seconds
-    * <img src="https://github.com/directedmachines/customer-support/assets/978440/f3fa64f9-adfb-4cbb-b774-13d0d5ca17fe" width=200>
   * Obstacle policy - in structure, it should be set to AVOID, to prevent false positive stops
     * <img src="https://user-images.githubusercontent.com/978440/178157429-0b8ff3b3-e892-4918-9ca6-06b2485f8c80.png" width=200>
   * Zero turn should be enabled, so we can link sharp turns, outside rows
