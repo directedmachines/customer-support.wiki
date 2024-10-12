@@ -36,10 +36,7 @@ Some examples of statistics to display telemetry data for are as follows:<br>
 "e-stop"<br>
 "temp" - degrees in Celsius
 
-
-![](https://github.com/directedmachines/customer-support/assets/8802194/d59e0e18-1580-41b9-8817-09fd13caf47e)
-
-
+![250152863-d59e0e18-1580-41b9-8817-09fd13caf47e](https://github.com/user-attachments/assets/a6e76177-3473-4486-88d3-000a50ea847e)
 <!--![](https://user-images.githubusercontent.com/978440/91234801-e959d080-e6e8-11ea-8a38-cec605f42048.png)-->
 
 The video below shows the sequence from fleet management page all the way to clicking on the robot motion path and typing in the metrics you want to visualize for that point in the path:
