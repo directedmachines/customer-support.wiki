@@ -16,9 +16,6 @@ In the robot specific page, called the Details View, click on the "Inspect Telem
 A heatmap will not be displayed until a time span has been selected and you click refresh.
 All times and dates use GMT in the format: YYYY-MM-DDTHH:MM:SS (I.E. "2023-06-28T10:32:00")
 
-A more detailed walkthrough of the sequence can be seen in the video:
-
-[Visualizing motion and metrics video](https://photos.app.goo.gl/AcBp9ixWRoUQYWG97)
 
 ## Charge state
 
@@ -26,8 +23,6 @@ Click / touch the battery icon on the upper left corner to see the latest charge
 
 ![Screenshot from 2022-11-18 11-58-13](https://user-images.githubusercontent.com/978440/202792469-0f6a1cab-3466-4025-b9f1-c9f5c1db79fe.png)
 ![Screenshot from 2022-11-18 11-58-25](https://user-images.githubusercontent.com/978440/202792474-f7bc4ddd-24a1-4a71-91ee-a563c2e3a8ac.png)
-
-
 
 ## Metrics and motion path
 
