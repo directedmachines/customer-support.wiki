@@ -198,12 +198,18 @@ Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico 
       "CHANNEL3_ONE_THIRD_VSYS": 1.646
     }
 ```
-- If the CHANNEL 0 and 1 voltages above do not look correct, the blue current sensor (004317 - Sensor, Current LEM 50A) may be broken, or the plug may not be fully seated, or the wiring between the current sensor plug and the pico may be disconnected.
-  - Measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
+- If the CHANNEL 0 and 1 voltages above do not look correct, the blue current sensor (004317 - Sensor, Current LEM 50A) may
+   - be broken
+   - the plug may not be fully seated
+   - the wiring between the current sensor plug and the pico may be disconnected
+   - may require a power cycle
+- If debugging remotely:
+  - attempt to reboot the pi to power cycle the Pico Tray and current sensor (Pico Tray must be connected to the Pi USB port directly, if connected to USB Hub a hub power cycle must be done)
+- If debugging in person:
+  - measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
     - `OCD`: Skip, not connected
     - `Vref`: Should be ~1.65V
     - `Vout`: Should be ~1.65V
     - `GND`: Should be 0V and have continuity with 12V GND on the Tray Brain
     - `+Uc`: Should be 3.3V
 ![pxl_20240408_192612396](https://github.com/directedmachines/customer-support/assets/8184416/dbe3505d-e0ec-4062-832d-e1569802683a)
-
