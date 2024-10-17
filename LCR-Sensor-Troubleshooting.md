@@ -205,6 +205,7 @@ Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico 
    - may require a power cycle
 - If debugging remotely:
   - attempt to reboot the pi to power cycle the Pico Tray and current sensor (Pico Tray must be connected to the Pi USB port directly, if connected to USB Hub a hub power cycle must be done)
+  - If this fails, schedule an in person visit to debug further.
 - If debugging in person:
   - measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
     - `OCD`: Skip, not connected
