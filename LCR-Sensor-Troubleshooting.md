@@ -214,3 +214,4 @@ Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico 
     - `GND`: Should be 0V and have continuity with 12V GND on the Tray Brain
     - `+Uc`: Should be 3.3V
 ![pxl_20240408_192612396](https://github.com/directedmachines/customer-support/assets/8184416/dbe3505d-e0ec-4062-832d-e1569802683a)
+- If there appears to be physical damage, shorting, or the current sensor isn't reporting properly in person and appears physically undamaged, then we will need to replace the current sensor.
