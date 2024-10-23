@@ -180,7 +180,8 @@ The following bands should be selected based on the network carrier:
 Dual SIM can be activated by using the modem cell settings described on [this slide](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EabV9ICbjfRJlNv_xo3TUyMBxjkuJM8Bwu8FC9220-znfA?e=NogZaa&nav=eyJzSWQiOjQ5MCwiY0lkIjoxMjQ3NTAwNTQwfQ). Using this option, the modem will automatically switch between SIM A and SIM B when it loses connection on one of the SIMs.
 
 When using dual SIM on the new Peplink HW3 modems, the Signal Threshold Setting (found on the cell details page) must be set. If the signal threshold is not set, the modem can get stuck in a loop switching between SIM A and SIM B.
-![image](https://github.com/user-attachments/assets/310e64ac-db6d-4fb9-a7d6-aa7b924ca539)
+
+![image](https://github.com/user-attachments/assets/985cbb15-75c9-4335-a273-e0c399b8aafe)
 
 #### Modem with Dual SIM Cards not Switching SIMs after Losing Connection
 If a modem set to use Both SIMs is not switching SIMs after losing connection, its possible the modem is no longer detecting both SIM cards.
