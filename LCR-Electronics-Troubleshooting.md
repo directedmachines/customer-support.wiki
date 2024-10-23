@@ -176,6 +176,13 @@ The following bands should be selected based on the network carrier:
 
 ![image](https://github.com/user-attachments/assets/e20b8fa2-1bb7-4e9f-af03-ee3a95937d09)
 
+#### SIM Active on Soracom but not Connecting
+Occasionally, a Soracom SIM will have an Active / Online status, but the modem still cannot be remotely accessed and cannot be pinged. In this case, one possible solution is to Deactivate the SIM through Soracom, and then immediately Activate it again. This has been seen to kick the SIM card back into connecting.
+
+![image](https://github.com/user-attachments/assets/28f33cf4-a423-437a-9572-62ce7c2188e7)
+
+![image](https://github.com/user-attachments/assets/519e80aa-24d2-4fbc-a851-610278a2cce6)
+
 #### Dual SIM Modem Settings
 Dual SIM can be activated by using the modem cell settings described on [this slide](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EabV9ICbjfRJlNv_xo3TUyMBxjkuJM8Bwu8FC9220-znfA?e=NogZaa&nav=eyJzSWQiOjQ5MCwiY0lkIjoxMjQ3NTAwNTQwfQ). Using this option, the modem will automatically switch between SIM A and SIM B when it loses connection on one of the SIMs.
 
