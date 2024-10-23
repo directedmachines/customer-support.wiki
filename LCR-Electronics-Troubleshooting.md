@@ -179,16 +179,19 @@ The following bands should be selected based on the network carrier:
 #### Dual SIM Modem Settings
 Dual SIM can be activated by using the modem cell settings described on [this slide](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EabV9ICbjfRJlNv_xo3TUyMBxjkuJM8Bwu8FC9220-znfA?e=NogZaa&nav=eyJzSWQiOjQ5MCwiY0lkIjoxMjQ3NTAwNTQwfQ). Using this option, the modem will automatically switch between SIM A and SIM B when it loses connection on one of the SIMs.
 
-#### No SIM Card Detected
-Make sure the SIM card is well seated into the correct slot on the modem.
-
-If the modem still cannot detect the SIM card, try swapping it for a different SIM card in the same slot. Wait for the modem to detect the new SIM card, then swap the old SIM card back into the slot. The modem should now detect it.
+When using dual SIM on the new Peplink HW3 modems, the Signal Threshold Setting (found on the cell details page) must be set. If the signal threshold is not set, the modem can get stuck in a loop switching between SIM A and SIM B.
+![image](https://github.com/user-attachments/assets/310e64ac-db6d-4fb9-a7d6-aa7b924ca539)
 
 #### Modem with Dual SIM Cards not Switching SIMs after Losing Connection
 If a modem set to use Both SIMs is not switching SIMs after losing connection, its possible the modem is no longer detecting both SIM cards.
 To test this, first switch the modem to SIM A Only. Ensure the modem is now detecting SIM A and attempting to connect. Then switch the modem to SIM B only and ensure the same.
 
 If the modem states "No SIM Card Detected" for either SIM A or SIM B, follow the [No Sim Card Detected Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-sim-card-detected)
+
+#### No SIM Card Detected
+Make sure the SIM card is well seated into the correct slot on the modem.
+
+If the modem still cannot detect the SIM card, try swapping it for a different SIM card in the same slot. Wait for the modem to detect the new SIM card, then swap the old SIM card back into the slot. The modem should now detect it.
 
 ### Rebooting and Resetting
 
