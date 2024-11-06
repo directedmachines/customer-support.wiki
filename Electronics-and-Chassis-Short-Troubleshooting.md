@@ -94,6 +94,9 @@ Before performing a physical diagnosis, please review [frame sort warning](https
   - Test MC ground shorts
      - Use a wrench to unscrew the ground connection from each of the motor controller BATT- inputs
      - Once removed test continuity between the BATT- posts and the frame, if shorted the thermal pad may need to be replaced on that MC. 
+- Intermittent frame shorts can be caused by the aux motor being clogged with grass
+   - Remove the aux motor hat and clean grass from the brushes
+   - ![image](https://github.com/user-attachments/assets/02708117-ada4-42cb-ab8d-66a5294464ca)
 
 
 # Parts
