@@ -91,6 +91,9 @@ See Autonomous Task Guides for more information: https://github.com/directedmach
 # Warnings
 Please search this page for the text seen on the AGT screen, to find the correct sub section
 
+## "Disabled due to Software out of date"
+This means AGT is disabled due to a software change not being pushed in a long while and is fleet-wide. Need to let software team know and have them push an update. Robots you are active with, select "restart + build source", idle robots will restart automatically.
+
 ## "Communication error, reload page"
 UI lost connection, refresh to fix. If persists, troubleshoot [connectivity](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#connectivity).
 
