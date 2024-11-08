@@ -61,6 +61,8 @@ There are a number of symptoms that might indicate a short:
    - [M- on LMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M+ on RMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M- on RMC](#motor-controllers---003007) to Backplane. Should not beep
+   - POS post on the Aux Motor to the Motor frame
+   - GND post on the Aux Motor to the Motor frame
    - Modem frame to Backplane. Should not beep
    - USB Hub to Backplane. Should not beep.
      - If it does beep, disconnect Axle camera, check again. Should not beep.
