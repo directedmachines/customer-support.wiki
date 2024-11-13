@@ -1,5 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
+  * [Logs](#logs)
   * [SSH Access](#ssh-access)
   * [Realsense Cameras](#realsense-cameras)
   * [GPS Sensor](#gps-sensor)
@@ -16,6 +17,15 @@ We want to avoid physically touching the robot during the sensor debugging excep
 3. Can it be recovered with a command line script? (In the future we could run this script automatically from CAP)
 4. Can it be recovered with a Pi reboot?
 5. Can it be recovered with a physical power cycle (unplug/replug, last resort)
+
+## Logs
+
+All logs are available through the user interface:
+* system log - contains all log messages and is persisted across boot cycles. Search for "system" in the input search box
+* kernel log - kernel messages, relevant for USB debugging
+* process log - CAP runtime log for our runtime
+
+<img width="296" alt="Screenshot 2024-11-13 at 6 59 27 AM" src="https://github.com/user-attachments/assets/2a09774a-35cd-40bf-9f62-2b17b0f57e98">
 
 ## SSH Access
 
