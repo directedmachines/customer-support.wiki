@@ -38,7 +38,7 @@ Troubleshooting may require a connection to the robot operating system through S
   1. if the ping is not successful, try ping with either 192.168.8.100 or 192.168.50.10 as the IP address
   1. select the IP address that worked
   1. `ssh pi@<ipaddress>`
- 1. you will be prompted for a password. The password will either be given to you by the software team, or, your PC will have a private key file that enables it to connect without password
+ 1. you will be prompted for a password. The password is emailed to the credentials group, per robot, or, your PC will have a private key file that enables it to connect without password. If you cant find the password, ask the software team
 
 ## List Connected USB Serial Devices
 - Serial devices can be listed by their [USB port topology](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#usb-port-topology) path (by-path) or by more human readable description (by-id)
