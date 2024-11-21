@@ -201,6 +201,10 @@ Robot motion is software-disabled. This automatically happens after a reboot or 
 ## "High current detected on Axle AUX Motor"
 - Review [LCR Mowing Deck Aux Alerts Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#excessive-faultsalerts-from-aux) to troubleshoot
 
+## "Low current detected on Axle AUX Motor"
+- Possibly the core belt popped off the mower. Sometimes visible from side cams or the pi cam, requires in person attention to repair belt and any issue that may have led to the belt popping off.
+- Also possible your LCR is mowing growth but at low resistance. Very unlikely and requires specific conditions, small deck with no extensions and low growth but growth needing cut. In this case, set the robots low amperage disable to 20A
+
 ## "Graph cost 11 (hours) is too high, remove waypoints"
 - The number of waypoints has exceeded cost limits per plan. Resolve by dividing plan into sections (north/south) to minimize waypoints.
 
