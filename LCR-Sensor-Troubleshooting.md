@@ -217,6 +217,7 @@ Unexpected ADC reference voltage (measured: 0.89, expected: 1.65). Inspect Pico 
   - attempt to reboot the pi to power cycle the Pico Tray and current sensor (Pico Tray must be connected to the Pi USB port directly, if connected to USB Hub a hub power cycle must be done)
   - If this fails, schedule an in person visit to debug further.
 - If debugging in person:
+  - First try unplugging the Pico Tray from the Pi, then unplugging/replugging the current sensor. Restart the robot and check if the robot is now reporting the expected wattage
   - measure the output voltages from the current sensor with a multimeter to see if the plug is powered properly and outputting correct voltages.
     - `OCD`: Skip, not connected
     - `Vref`: Should be ~1.65V
