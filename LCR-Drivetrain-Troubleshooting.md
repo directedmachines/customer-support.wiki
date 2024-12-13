@@ -160,6 +160,13 @@ Check the following wiring points:
 * Perform a continuity test with a multimeter to make sure each motor lead all the way to motor controller MOT+ and MOT- is connected. This might require two people to do safely
 * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
 
+A motor disconnect alert can also be caused by a dirty / clogged motor:
+- ![image](https://github.com/user-attachments/assets/575d2439-c350-422b-b1a8-fbbaba538804)
+- Remove the motor from the LCR and pull off the motor vent cover
+- Thoroughly clean out the motor, taking care not to lose any of its internal parts
+- Replace the motor vent cover and test continuity between the motor frame and motor leads. There should not be continuity
+- Replace the motor in the LCR and test
+
 If the above findings do not produce positive results, indications may lead to a burnt motor 
 * Swap the left and right motor Anderson connectors to test functional motor with faulted motor input
 * Run a telemetry report, searching for drive (left or right) motor Amps, and analyze the time series for any notable current spikes or further indications of a burnt motor such as prolonged over current
