@@ -161,6 +161,7 @@ Check the following wiring points:
 * Perform a continuity test between BATT+ on motor controllers (check all of the motor controllers) and battery bus bar
 
 A motor disconnect alert can also be caused by a dirty / clogged motor:
+
 ![image](https://github.com/user-attachments/assets/3feb1f4e-3db0-414b-8dd1-bc117d7dcf0c)
 - Remove the motor from the LCR and pull off the motor vent cover
 - Thoroughly clean out the motor, taking care not to lose any of its internal parts
