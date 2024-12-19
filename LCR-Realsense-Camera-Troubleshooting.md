@@ -21,6 +21,7 @@ The LCR uses 2x Realsense D435 / D455 cameras for visual navigation. The cameras
  * "Obstacle close" warning stays on even if they are no obstacles
  * Image is not displayed in Manual UI (blank screen)
  * "Another user is active" warning stays on in Manual UI and AGT / Pose estimation is not working as expected
+ * Camera stream is cutting in and out (flickering) from either Axle or Caster camera
 
 Please see below for more detailed descriptions and mitigation
 
