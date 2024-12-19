@@ -101,6 +101,8 @@ If the GPS never reaches float/fix, check the following:
    - Login to the modem and go to Advanced -> Firewall -> Content Blocking
    - Check that IPs 40.121.5.206 and 69.44.86.36 are included in the Exempted Subnets
    - ![Screenshot from 2024-01-29 17-15-44](https://github.com/directedmachines/customer-support/assets/38078467/99b03a3b-0797-46a3-93a8-f841b005d3e7)
+- If all is accurate and still no response from NTRIP, send an email to all three listed emails, do not email the support email directly. They may respond, but will take longer.
+![396639819-0f39ee24-ece8-40b3-a68b-bc5cd4131ddf](https://github.com/user-attachments/assets/fc693b2f-9932-40c0-ba08-18212e01d6a3)
 
 
 # Inertial Measurement Unit
