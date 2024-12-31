@@ -105,6 +105,7 @@ You can connect to the wifi network but the UI does not show up when you try any
 #### Wifi connected, UI not Loading: Fixes (Ensure Modem is healthy and PI is active)
 * Ensure the url is correct (192.168.50.10:8000, 192.168.8.100:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues see: [LCR Electronics Troubleshooting - No LTE connection](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
 * Runtime may be syncing and rebuilding. You can wait ~2 minutes or SSH into the robot and tail the logs (`tail /var/log/syslog`) to see if it is rebuilding.
+* There is a condition where PI is healthy, OS is healthy, runtime is running, but due to modem reset, we never re connected to the OS network stack, so, we need to SSH in and restart the runtime
 * Check robot status in Soracom. If online, the problem is either with the Pi4 or the modem to Pi4 connection. Attempt to power cycle the Raspberry Pi4.  To do this, unplug the PI4 USB from the USB Station, then re-plug it in .
 ![Screenshot from 2023-10-09 17-04-35 (1)](https://github.com/directedmachines/customer-support/assets/38078467/644dee3e-0296-48cb-b305-e8f9bd3c2785)
 * The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
