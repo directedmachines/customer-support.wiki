@@ -106,6 +106,32 @@ You can connect to the wifi network but the UI does not show up when you try any
 * Ensure the url is correct (192.168.50.10:8000, 192.168.8.100:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues see: [LCR Electronics Troubleshooting - No LTE connection](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
 * Runtime may be syncing and rebuilding. You can wait ~2 minutes or SSH into the robot and tail the logs (`tail /var/log/syslog`) to see if it is rebuilding.
 * There is a condition where PI is healthy, OS is healthy, runtime is running, but due to modem reset, we never re connected to the OS network stack, so, we need to SSH in and restart the runtime
+If this is the case, you may see the following logs
+
+Kernel: `[  99.791935] mmc0: Got data interrupt 0x00000002 even though no data operation was in progress.`
+
+or the following binary messages:
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: Error: A JNI error has occurred, please check your installation and try again`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: Exception in thread "main" java.lang.ClassFormatError: Truncated class file`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.lang.ClassLoader.defineClass1(Native Method)`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.lang.ClassLoader.defineClass(ClassLoader.java:756)`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:142)`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at [java.net](http://java.net/).URLClassLoader.defineClass(URLClassLoader.java:473)`
+
+`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at [java.net](http://java.net/).URLClassLoader.access$100(URLClassLoader.java:74)`
+
+If you see either of the messages above, please contact a member of the software team. They will continue below:
+- stop runtime and the build loop
+- verify all GIT files are synchronized, not corrupt or checked out
+- do mvn clean / mvn install in core and cap directories
+- restart runtime
+
 * Check robot status in Soracom. If online, the problem is either with the Pi4 or the modem to Pi4 connection. Attempt to power cycle the Raspberry Pi4.  To do this, unplug the PI4 USB from the USB Station, then re-plug it in .
 ![Screenshot from 2023-10-09 17-04-35 (1)](https://github.com/directedmachines/customer-support/assets/38078467/644dee3e-0296-48cb-b305-e8f9bd3c2785)
 * The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
