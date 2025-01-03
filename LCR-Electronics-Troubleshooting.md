@@ -74,7 +74,7 @@ The LCR is connected to the internet through LTE using a modem (pepwave/peplink)
 
 Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
 
-## Wifi
+# Wifi
 
 ### No Wifi signal
 #### No Wifi signal: Symptoms
@@ -132,12 +132,22 @@ If you see either of the messages above, please contact a member of the software
 - do mvn clean / mvn install in core and cap directories
 - restart runtime
 
+Further, if the robot is on Soracom:
+
 * Check robot status in Soracom. If online, the problem is either with the Pi4 or the modem to Pi4 connection. Attempt to power cycle the Raspberry Pi4.  To do this, unplug the PI4 USB from the USB Station, then re-plug it in .
 ![Screenshot from 2023-10-09 17-04-35 (1)](https://github.com/directedmachines/customer-support/assets/38078467/644dee3e-0296-48cb-b305-e8f9bd3c2785)
 * The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
 * When connecting to the wifi network it may warn for you to "use this network as is" if you don't select this you won't have access to the UI. Forget the network and reconnect. 
 
-## Cellular Internet
+# SD Card Corruption
+
+* If there is a steady, regular pattern of blinking for the LED on the pi, there may be an SD Card corruption. 
+
+* If the pi has a poor connection, has sustained damage, or has a history of cutting in and out, this may also corrupt the SD card.
+
+If it seems the SD card has been corrupted, please provision a new SD card for the robot.
+
+# Cellular Internet
 
 The following diagnostics involve the cellular modem. The modem is configured with custom configuration at the factory.
 
