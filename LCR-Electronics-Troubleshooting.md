@@ -108,7 +108,11 @@ You can connect to the wifi network but the UI does not show up when you try any
 * There is a condition where PI is healthy, OS is healthy, runtime is running, but due to modem reset, we never re connected to the OS network stack, so, we need to SSH in and restart the runtime
 If this is the case, you may see the following logs
 
-Kernel: `[  99.791935] mmc0: Got data interrupt 0x00000002 even though no data operation was in progress.`
+#### Wifi Connected, UI loading, strange UI behavior
+
+There might SD card corruption causing some content not to load properly, check kernel log for:
+
+ > Kernel: `[  99.791935] mmc0: Got data interrupt 0x00000002 even though no data operation was in progress.`
 
 or the following binary messages:
 
@@ -395,7 +399,8 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
 
 ## SD Card Reprovisioning
 
-- If an SD card needs to be re-provisioned, changed from one robot to another, follow these steps:
+### SD Card Repurpose
+- If an SD card from another robot is used, follow these steps:
 1. SSH into the robot
 1. `sudo raspi-config`
 1. Select "System"
@@ -415,7 +420,7 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
 1. type "USB"
 1. enable Dock, Left, and Right cams by clicking on the main link for each
 
-## Provisioning an SD Card
+### Provisioning an SD Card from image
 - You must have an internet connection
 - You must be signed into github with valid access to our private github
 - See [RaspberryPiSetup provisioning](https://github.com/dCentralizedSystems/provisioning/wiki/RaspberryPiSetUp#provisioning) for further details on script to run. In the field, given a valid new, flashed SD card you should be able to start at step 6 and continue from there.
