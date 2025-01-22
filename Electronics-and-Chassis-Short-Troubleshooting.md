@@ -24,7 +24,7 @@ There are a number of symptoms that might indicate a short:
 `Nov 30 09:27:46 LCR24ZS0-698843510034ccf56 systemd-modules-load[141]: Inserted module 'i2c_dev'",`
 
 # Reproduction
-- A repro must be established before diagnosis continue. If you do not have a repro, work on creating one
+- A repro of the short must be established before diagnosis continue. If you do not have a repro, work on creating one
    - The repro can be dynamic or static
    - If you fail to create a repro within 20 minutes of trying, ask help from the R&D team
 - Once a repro is established, diagnosis can continue with a disciplined process of elimination
