@@ -98,7 +98,7 @@ Before performing a physical diagnosis, please review [frame sort warning](https
 - The latest 3.3.2 Motor Controller can cause a short if it is screwed down too tightly onto the frame
    - See [This thread in Slack](https://dcentralized.slack.com/archives/C076UJGV4EQ/p1730397566582889?thread_ts=1730135004.969829&cid=C076UJGV4EQ)
    - Loosening or removing the following screw can resolve the issue:
-   - ![image](https://github.com/user-attachments/assets/f2aacd9d-2395-48a7-bd20-351e2369306a)
+   - ![image](https://github.com/user-attachments/assets/6f0ebfd3-06b3-46ad-a681-d028a714fc69)
 - If tray brain + motors + dock are all disconnected and there is still a frame short:
   - do a full LCR shutdown
   - unplug the 350A battery connector
