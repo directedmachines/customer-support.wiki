@@ -23,7 +23,13 @@ There are a number of symptoms that might indicate a short:
    - `\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000`  
 `Nov 30 09:27:46 LCR24ZS0-698843510034ccf56 systemd-modules-load[141]: Inserted module 'i2c_dev'",`
 
-
+# Reproduction
+- A repro must be established before diagnosis continue. If you do not have a repro, work on creating one
+   - The repro can be dynamic or static
+   - If you fail to create a repro within 20 minutes of trying, ask help from the R&D team
+- Once a repro is established, diagnosis can continue with a disciplined process of elimination
+   - Remove a component, repro, remove next component, repro, ... 
+   - Continue removing components until the faulty component is found (when the short can no longer be reproduced)
 
 # Diagnosis
 - Use a multimeter to test for the voltages and continuity of the following. A manual of our multimeter can be accessed [here](https://github.com/directedmachines/customer-support/files/13506582/ms8233d.pdf)
