@@ -26,7 +26,7 @@ There are a number of symptoms that might indicate a short:
 # Reproduction
 - A repro of the short must be established before diagnosis continue. If you do not have a repro, work on creating one
    - The repro can be dynamic or static
-   - If you fail to create a repro within 20 minutes of trying, ask help from the R&D team
+   - If you fail to create a repro within 20 minutes of trying, ask for help from the R&D team
 - Once a repro is established, diagnosis can continue with a disciplined process of elimination
    - Remove a component, repro, remove next component, repro, ... 
    - Continue removing components until the faulty component is found (when the short can no longer be reproduced)
