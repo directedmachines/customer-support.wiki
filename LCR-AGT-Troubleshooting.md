@@ -383,7 +383,8 @@ Steps:
 * Click on "Create / Restore Plan"
 * Type the exact name of the plan that was deleted
 * Page will refresh and plan will load, with a warning: "Pending Delete"
-* To restore the plan, click "Edit Plan"
+* Add "?allowEdit&forceEdit" to the URL
+* To restore the plan, click "Edit Plan", then freeze the plan and reload
 
 ![Screenshot 2023-07-09 at 8 39 48 PM](https://github.com/directedmachines/customer-support/assets/978440/778931b9-8ec9-4057-b7df-ccc52528ecb7)
 ![Screenshot 2023-07-09 at 8 40 06 PM](https://github.com/directedmachines/customer-support/assets/978440/9b377f2b-4273-4e92-9130-6446b54f6f4f)
