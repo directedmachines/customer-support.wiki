@@ -234,13 +234,22 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 <summary>Click here to expand instructions dropdown</summary>
 <br>
 
-### Belt comes off
+### Core belt constantly popping off
 
-If the belt keeps coming of the pulleys, check
+If the belt keeps coming off the pulleys, check
 
 * Is tensioner eyebolt, attached to idler arm pulley properly tightened?
 * Is idler arm pivot bushing / bolt secure (not wobbly) on mowing deck?
 * Are idler pulley bearings in place, healthy? Check for seized or damaged bearings
+
+### Extension belt constantly popping off
+
+If the extension belt keeps coming off the pulleys, or if the belt is over-tensioned check
+
+* Is the extension flush against the core deck?
+* If there is a gap between the core and the extension, loosen the bolts holding the extension and bring it closer to the deck
+* ![image](https://github.com/user-attachments/assets/7fed15d2-a002-4492-ab0d-776003e05737)
+
 
 ### X-Wing Repairs
 
