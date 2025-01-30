@@ -9,8 +9,8 @@
   * [Attaching mowing deck to LCR](#attaching-mowing-deck)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
   * [Repair Broken Motor Lead](#repair-broken-motor-lead)
-  * [Common issues and solutions](#common-issues-and-solutions)
 * [Troubleshooting](#troubleshooting)
+  * [Common issues and solutions](#common-issues-and-solutions)
   * [Drive Train](#drive-train)
   * [Mower Mechanics](#mower-mechanics)
   * [Mower auto disables when clicked in the manual ui](#mower-auto-disables-when-clicked-in-the-manual-ui)
@@ -229,6 +229,14 @@ For even or flat decks, make adjustments based on your judgment by balancing the
 </pre>
 </details>
 
+
+# Troubleshooting
+## SAFETY
+- keep clear of mower while troubleshooting
+- If you need to get close or inspect parts of mower you MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
+- Turn motor disconnect switch to OFF so you can test aux without robot moving
+- Once safe protocol and conditions are established, you may proceed
+
 ## Common Issues and Solutions
 <details>
 <summary>Click here to expand instructions dropdown</summary>
@@ -278,14 +286,6 @@ Force should only need to be applied in a single direction here.  You can use th
 Ensure lift arm brackets are back to an acceptable position.
 
 </details>
-
-
-# Troubleshooting
-## SAFETY
-- keep clear of mower while troubleshooting
-- If you need to get close or inspect parts of mower you MUST follow [safety checklist](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#safety-checklist) at top of page to deactivate mower
-- Turn motor disconnect switch to OFF so you can test aux without robot moving
-- Once safe protocol and conditions are established, you may proceed
 
 ## Drive Train
 Check the following from the Drive Train Troubleshooting Page:
