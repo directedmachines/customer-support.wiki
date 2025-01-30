@@ -59,7 +59,6 @@ The link for the data stream can be seen in the "documentSelfLink" field in the 
    1. SSH into robot
    1. execute the following commands, to delete the local runtime index and restart:
       1. `sudo systemctl stop dcentralizedcaphost.service`
-      1. `rm -rf /var/local/xenon/8000`
       1. `sudo systemctl restart dcentralizedcaphost.service`
 
 ## Accessing Logs
