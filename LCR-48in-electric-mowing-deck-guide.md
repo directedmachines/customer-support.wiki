@@ -90,6 +90,11 @@ Please review the following videos:
 
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
+### Reattaching without tools
+ * When a belt has popped off its pulleys but is undamaged, it can be remounted onto the pulleys without tools
+ * Get the belt seated on all pulleys and all 
+ * *add video here*
+
 ## Blade Sharpening and Spindle Clearing
 <details>
 <summary>Click here to expand instructions dropdown</summary>
