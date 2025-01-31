@@ -390,6 +390,8 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
 - Inspect the E-Stop board on the Tray Controller. If its LEDs are partially lit up or if it is buzzing, a poor connection might be the cause
 - Inspect the red/green/black e-stop wiring from the buttons through the motor controllers to the e-stop board. Gently wiggle this wiring throughout the tray and listen for buzzing to indicate a loose connection. Ensure all connectors are firmly in place and are well crimped onto the wires.
    - ![image_480](https://github.com/user-attachments/assets/04f51ccf-5ab8-4faa-a971-2fbb8ab91537)
+- If a connector is not fully crimped onto the wire, firmly recrimp it using channel lock pliers.
+   - ![image](https://github.com/user-attachments/assets/87ce8e86-53bf-4bea-a5f8-c9fe29e3a080)
 - Inspect the E-Stop board power wiring. Ensure the ring terminals are secure on the 12V posts. Wiggle the wiring going into the elevator and watch for flickering LEDs. Make sure the wires are tightly in place in the elevator terminals.
    - ![image_480](https://github.com/user-attachments/assets/04515143-0e30-42f1-a148-83a240f7a3e3)
 
