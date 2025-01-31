@@ -9,6 +9,7 @@
   * [Tray Controller Troubleshooting](#Tray-Controller-Troubleshooting)
   * [Continuity and Shorts Troubleshooting](#pi-troubleshooting)
   * [E-Stop Troubleshooting](#e-stop-troubleshooting)
+  * [Charge Relay Troubleshooting](#charge-relay-troubleshooting)
   * [SD Card Troubleshooting](#sd-card-troubleshooting)
   * [Rapid Battery Discharge](#rapid-battery-discharge)
   * [Solar Troubleshooting](#solar-troubleshooting)
@@ -392,6 +393,19 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
 - Inspect the E-Stop board power wiring. Ensure the ring terminals are secure on the 12V posts. Wiggle the wiring going into the elevator and watch for flickering LEDs. Make sure the wires are tightly in place in the elevator terminals.
    - ![image_480](https://github.com/user-attachments/assets/04515143-0e30-42f1-a148-83a240f7a3e3)
 
+# Charge Relay Troubleshooting
+The charge relay should turn off/on the LCR's charging capabilities. If the LCR is able to charge with the relay off, the robot should be inspected to determine where the problem is.
+
+![image](https://github.com/user-attachments/assets/128a3b07-f81f-4df0-a2d8-ce17304502c9)
+
+Troubleshooting:
+- Ensure that the LCR has a charge relay installed.
+- Open the Pico Tray 4260 service and confirm that the 48V Charge Relay is set to OFF. If the charge relay state in the pico service does not match the charge relay state in the manual UI, contact the software team
+   - ![image](https://github.com/user-attachments/assets/0792a00c-6cb8-4447-b497-a9a4549f4f3c)
+- Ensure the relay wires are fully inserted into the Charge Relay elevator, and that the elevator is functioning. With the charge relay set to OFF, test the voltage across the elevator. The voltage should be 0V. Then set the charge relay to ON and test the voltage again. It should now be 12V. If either of these voltage checks fail, its possible the tray controller board is broken.
+   - ![image](https://github.com/user-attachments/assets/bd398db3-1e92-48af-bdb0-4233c47f0ff9)
+- Ensure the charge relay is functioning. With the charge relay set to OFF, test for continuity across the relay. There should be no continuity. Then set the charge relay to ON and test the voltage again. There should be continuity. If either of these continuity checks fail, the charge relay is broken and should be replaced
+   - ![image](https://github.com/user-attachments/assets/b17d8ab0-3390-458a-b354-53d7f8240261)
 
 # SD Card Troubleshooting
 - SD Card issues may arise in a few possible circumstances, you may need to reprovision an SD card from one robot to another, you may need to configure a new SD card for a robot if an old card fails.
