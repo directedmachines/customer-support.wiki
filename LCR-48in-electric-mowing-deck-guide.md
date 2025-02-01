@@ -91,10 +91,10 @@ Please review the following videos:
 https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 
 ### Reattaching without tools
- * When a belt has popped off its pulleys but is undamaged, it can be remounted onto the pulleys without tools
- * Get the belt seated on the correct path for all pulleys and all spindles except for one of the outer spindles, where the belt should be in between the top and bottom V's of the spindle
- * Use both hands to pull the belt along and walk the belt into the bottom V of the outer spindle.
- * Review the [reattaching core belt without tools video](https://photos.app.goo.gl/SMWVTYuofwbAFe9c7) for a demonstration
+ * When a belt has popped off its pulleys but is undamaged, it can be remounted onto the pulleys without tools.
+ * Get the belt seated on the correct path for all pulleys and all spindles except for one of the outer spindles, where the belt should be in between the top and bottom V's of the spindle.
+ * Use both hands to pull the belt along and walk the belt into the bottom V of the outer spindle until the belt is fully mounted correctly onto the spindle.
+ * Review the [reattaching core belt without tools video](https://photos.app.goo.gl/SMWVTYuofwbAFe9c7) for a demonstration.
 
 
 
