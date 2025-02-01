@@ -255,9 +255,9 @@ If the belt keeps coming off the pulleys, check
 * Is idler arm pivot bushing / bolt secure (not wobbly) on mowing deck?
 * Are idler pulley bearings in place, healthy? Check for seized or damaged bearings
 
-### Extension belt constantly popping off
+### Extension belt constantly popping off / Extension spring constantly breaking
 
-If the extension belt keeps coming off the pulleys, or if the belt is over-tensioned check
+If the extension belt keeps coming off the pulleys, if the belt is over-tensioned, or if the extension spring is constantly breaking, check:
 
 * Is the extension flush against the core deck?
 * If there is a gap between the core and the extension, loosen the bolts holding the extension and bring it closer to the deck
