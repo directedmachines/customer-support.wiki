@@ -260,7 +260,7 @@ If the belt keeps coming off the pulleys, check
 If the extension belt keeps coming off the pulleys, if the belt is over-tensioned, or if the extension spring is constantly breaking, check:
 
 * Is the extension flush against the core deck?
-* If there is a gap between the core and the extension, loosen the bolts holding the extension and bring it closer to the deck
+* If there is a gap between the core and the extension, loosen the bolts holding the extension and bring it closer to the core deck
 * ![image](https://github.com/user-attachments/assets/7fed15d2-a002-4492-ab0d-776003e05737)
 
 
