@@ -111,7 +111,13 @@ If this is the case, you may see the following logs
 
 #### Wifi Connected, UI loading, strange UI behavior
 
-There might SD card corruption causing some content not to load properly, check kernel log for:
+- If the UI seems to come and go regularly, and if we see credential alerts appearing periodically, we may be in a restart loop
+
+This can be caused by build issues or git sync issues. For example, we can look for this message associated with every restart:
+
+`[8000/mgmt/self-monitoring-tasks/default][processRepoEntryGitHubResponse][Git source has updates: file:/home/pi/dCentralizedSystems/core]`
+
+- If some content isn't loading properly, there might be an SD card corruption, check kernel log for:
 
  > Kernel: `[  99.791935] mmc0: Got data interrupt 0x00000002 even though no data operation was in progress.`
 
