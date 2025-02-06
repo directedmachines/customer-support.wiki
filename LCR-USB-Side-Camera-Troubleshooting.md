@@ -114,8 +114,9 @@ lrwxrwxrwx 1 root root  13 Aug  4 07:27 platform-fd500000.pcie-pci-0000:01:00.0-
 ```
 /home/pi/dCentralizedSystems/cap-config/config/sensors-generic-cameras-usbcam-left-color.LCR24ZS0-7369413914fe9514c.json
 /home/pi/dCentralizedSystems/cap-config/config/sensors-generic-cameras-usbcam-right-color.LCR24ZS0-7369413914fe9514c.json
-
 ```
+
+ * If USB port mapping does not appear to align as expected, such as routing to the secondary hub with only a primary hub present, press RESTORE_DEFAUlTS under the camera specific 'state' button as listed [below](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting/_edit#restore-defaults)
 
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
 
