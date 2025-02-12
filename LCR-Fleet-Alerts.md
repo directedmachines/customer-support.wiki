@@ -32,7 +32,11 @@ No action should be taken unless this message repeats periodically due to a rest
 
 When the code branch is mismatched and runtime did not self PATCH correctly,  the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
 
-If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost. 
+If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost.
+
+### Low Disk Space Detected
+
+Low disk space can lead to un safe, un predictable behavior. SSH into the device and determine remaining disk usage, check log file sizes
 
 ### Failure loading config mgmt-self-monitoring-tasks-default.json
 
@@ -43,8 +47,6 @@ This type of alert indicates a corruption of the self monitoring state. Syslog m
 The cause of this issue may be one of two things:
 1. The Pi is not powered properly. In this case, verify the wiring is not damaged, and is routed properly before further diagnosis is required.
 2. The SD card is not seated properly or is otherwise corrupt. In this case, verify the SD card is seated properly before further diagnosis on the SD card is required.
-
-
 
 ### Self Monitoring Possibly Stuck
 `Large delta (1800 s) since last sample, self monitoring possibly stuck`
