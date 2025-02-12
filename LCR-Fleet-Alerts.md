@@ -26,8 +26,11 @@ Self monitoring service could not sense battery voltage, likely because all moto
 See [Motor Controller Disconnected Section](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-disconnected)
 
 ### Code Branch Mismatch
-Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to master
-When the code branch is mismatched the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
+`Code branch mismatch: GIT branch set to development, service state (JSON configuration) set to production`
+
+No action should be taken unless this message repeats periodically due to a restart loop.
+
+When the code branch is mismatched and runtime did not self PATCH correctly,  the UI will periodically restart+rebuild to try to sync the latest code. To fix this error, either SSH into the robot and switch the git branch to the correct branch, or patch the "sourceBranch" for "cap" in the self-monitoring-tasks ui: `http://<ROBOT_IP>:8000/dashboard/services/ui/?path=/mgmt/self-monitoring-tasks/default`
 
 If this happened suddenly without explanation it could be caused by data corruption on the SD card. When corruption is detected the configuration files are reloaded and changes may be lost. 
 
@@ -48,10 +51,14 @@ The cause of this issue may be one of two things:
 
 Some false positives are possible with this alert, its general purpose is to prompt some careful examination of the robot software runtime state. Some possible causes:
  * The robot might have been disconnected from the internet / cell network and just synchronized time. Alert can be ignored after operator verifies robot state
- * The CAP runtime is no longer updating state in critical services such as the self monitoring task service. Software team member should check the statistics (/stats) JSON of the self-mon service and see if maintenance stat version is incrementing. If not, they need to check the maint. stat counter at other key services, such as pose-estimators/default, navigators/default and determine if periodic updates happened around the same time. The runtime logs should be captured along with syslog and kernel logs and added to an issue tracking "stuck" runtime occurances
+ * The CAP runtime is no longer updating state in critical services such as the self monitoring task service. Software team member should check the statistics (/stats) JSON of the self-mon service and see if maintenance stat version is incrementing. If not, they need to check the maint. stat counter at other key services, such as pose-estimators/default, navigators/default and determine if periodic updates happened around the same time. The runtime logs should be captured along with syslog and kernel logs and added to an issue tracking "stuck" runtime occurrences
  * The host specific (override) JSON file is corrupt. SSH into robot
   * delete file: dCentralizedSystems/cap-config/config/mgmt-self-monitoring-task-default.<ROBOT-ID>.json
   * restart CAP runtime
+
+### System Log Size
+
+System log has grown and might take up remaining free space on the SD card. SSH into the reporting device and inspect the log, delete if necessary
 
 ### Slow Update Rate
 A slow update rate will occur when a plan has too many items in it, or too long of paths.  This means that the topological planner is taking too long to localize. To verify the topological planner is the issue, in the logs you can search for `java.util.concurrent.CancellationException: queue limit exceeded (operationQueue for update on /navigation/topological-path-planners/default)]`
