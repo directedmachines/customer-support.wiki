@@ -372,3 +372,13 @@ The top of the heat shrink is a common failure point, where we apply multiple la
 ![20240613_130707](https://github.com/directedmachines/customer-support/assets/109101735/fe3e405c-881d-4e7c-badc-d0b39e89916c)
 
 The heat shrink is a common failure point, but we of course need to also re-seal the enclosure itself. This is done with Silicon, applied anywhere water may be able to get into the enclosure after cracking it open.
+
+## Converting from 2 usb hubs to 1 after removing usb side cameras
+
+* To convert a robot to 1 usb hub, after removing nonfunctional usb side cameras, we simply disconnect the second usb hub from port 4 of usb hub 1, remove the dock usb camera from hub 2, and put it into port 7 of hub 1. Remove the speakers if present in port 7.
+
+* After the conversion is done, please remove the secondary hub and its side cameras entirely, secure the first hub in the tray, and trigger a runtime restart.
+
+![pxl_20250122_002541738 mp_720](https://github.com/user-attachments/assets/fe4ee1a4-59b0-41fd-9d98-001f969106f5)
+
+* When the robot has returned from the runtime restart, navigate to the dock camera in the UI, and enable the dock cam. Ensure the camera enumerates on port 
