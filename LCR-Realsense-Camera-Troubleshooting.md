@@ -382,13 +382,3 @@ Sometimes causes the cameras to fail to enumerate. Follow the [Electronics and C
 
     *The correct configuration for the realsense camera is the "region left" is 0.02 and the "region width" is 
       0.98. The top and height values are automatic. 
-
-## Converting from 2 usb hubs to 1 after removing realsense side cameras
-
-* To convert a robot to 1 usb hub, after removing nonfunctional realsense side cameras, we simply disconnect the second usb hub from port 4 of usb hub 1, remove the dock Realsense camera from hub 2, and put it into port 7 of hub 1. Remove the speakers if present in port 7.
-
-* After the conversion is done, please remove the secondary hub and its side cameras entirely, secure the first hub in the tray, and trigger a runtime restart.
-
-![pxl_20250122_002541738 mp_720](https://github.com/user-attachments/assets/fe4ee1a4-59b0-41fd-9d98-001f969106f5)
-
-* When the robot has returned from the runtime restart, navigate to the dock camera in the UI, and enable the dock cam. Ensure the camera enumerates on port 
