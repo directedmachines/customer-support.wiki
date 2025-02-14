@@ -51,67 +51,6 @@ Verify robot details are correct in fleet management before associating a robot 
  * Site ID is set to desired site
  * If any changes are made, please commit them
 
-# Plan aggregation
-
-## Site-Associated Plans
-* AGT plans can either be:
-  1. Robot-specific - editable on robots, not shared
-  2. Site-associated - editable on the site's page in the fleet management dashboard, shared between robots.
-* If a robot is associated with a site, its plans should, in general, also be associated with that site so they can be shared with other LCRs
-* To synchronize site plans, a user must click **Synchronize** on the robot AGT UI.
-* How to create site associated plans:
-  * Associate an existing plan with a siteID (see [Initial Synchronization](#initial-synchronization))
-  * Create a new plan on the LCR from a plan already associated with a site (siteID is automatically applied)
-  * Create a new plan from within an existing plan in the fleet management dashboard
-* Associate a KML with the plan (see section below)
-
-## Initial synchronization
-
- > Once you have at least one plan associated with the same site, across all robots, you can synchronize with that plan selected, and **all** site plans will be brought down to a robot.
-
-To associate a robot with site plans (assuming the robot does not have any plans associated with the site ID)
-
-1. Connect to one of the robots that will operate on the site
-1. Using a web browser, navigate to the AGT UI
-1. Load the *default* plan on the robot AGT UI
-1. Verify default plan does not have a site ID
-1. Create a new plan using the following naming scheme: `<robot-alias>-<site alias>-<onboarding>`
-1. Edit the plan and associate the site ID with the plan
-    *    Click anywhere on the map
-    *    Copy and paste the site ID into the input box of the dialog, then close the dialog
-    *    Click anywhere on the map
-    *    Select "Synchronize Plan"
-1. the Plan Selector will now show all plans associated with the site. A page refresh might be required
-1. Repeat with all the remaining robots for the site
-1. Avoid making changes to site plans, directly on the robot. Use Fleet Management instead, then synchronize on the robots.
-1. Any change made to a site associated plan affects **all** robots
-
-If robots coming from another site, we need to remove old plans from that site. Do the following:
-1. SSH into each robot
-1. `cd dCentralizedSystems/cap-config`
-1. `git status` (this will give you a list of all local files not tracked by git, these are plans synchronized in the past)
-1. `rm config/navigation-graphs-<org>-<old site name>-*`
-1. exit (stops ssh session)
-
-# Plans for all sites
-All sites should have the following plans
-1. Overview
-1. Access Roads
-
- > PDF and KML files for sites should be placed on SharePoint under Operations/<Customer Name>/Maps
-
-# Plan Naming Conventions
-When creating plans for a site follow the following naming convention
-
-* `<organization>-<site name>-inv<lower number>-<higher number>-(oa)`
-* `<organization>` - use acronym if possibly.  for example `dm` for directed machines
-* `<site name>` - primary name of a site.  If a solar site is called Sunfields Solar Array, just use `sunfields`
-* `<lower number>` - if creating a plan for multiple inverters put the lower number here.  If doing a block of inverters from 1101 to 1104 put `1101` here
-* `<higher number>` - if creating a plan for multiple inverters put the higher number here.  If doing a block of inverters from 1101 to 1104 put `1104` here
-* (oa) - include `oa` if this is a plan for open areas
-
-Complete example: `dm-sunfields-inv1101-1104` for rows and `dm-sunfields-inv1101-1104-oa` for open areas around those inverters 
-
 # Work Reports
 
 The plan view in fleet management should be used to generate activity reports. First, a special "overview" plan needs to be associated with the site
