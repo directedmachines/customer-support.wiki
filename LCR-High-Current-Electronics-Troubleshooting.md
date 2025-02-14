@@ -18,6 +18,9 @@
  * [Full shutdown Instructions](https://github.com/directedmachines/customer-support/raw/master/documentation/instructions/DM-HighCurrentPowerCycle.pdf)
 
 # Batteries
+## Accessing the Battery Compartment
+For instructions on how to access the battery compartment while in the field, follow [this presentation](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/ER7S1CH0ssdBmJySwbR2oIgBbgogDuY0GrVd2qCU-J_SRQ?e=peXYks)
+
 ## 004175 Battery LiFePO4 48V
 Here is a video showing the process of replacing a terminal on the LiFePO4 batteries:
 https://dcentralized.sharepoint.com/:v:/s/dCentralizedSystems/ESdk0eRiADVKn4fOQktm5pUBmMIzwwHOZeqqAxTNtCAxxg?e=wq7zfS
