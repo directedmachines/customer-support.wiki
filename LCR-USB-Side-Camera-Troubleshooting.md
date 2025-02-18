@@ -385,13 +385,13 @@ The heat shrink is a common failure point, but we of course need to also re-seal
 
 1. Press the "Gear" icon to bring the service input search dialog, type "dock"
 1. Click on the "state" button under the usbcam-dock-color entry
-  1. ![Screenshot 2025-02-18 at 1 17 59 PM](https://github.com/user-attachments/assets/ed549947-88ca-4be7-81c9-77eb41be4af4)
+  * ![Screenshot 2025-02-18 at 1 17 59 PM](https://github.com/user-attachments/assets/ed549947-88ca-4be7-81c9-77eb41be4af4)
 1. Click on the RESTORE_DEFAULTS button
-  1. ![Screenshot 2025-02-18 at 1 22 46 PM](https://github.com/user-attachments/assets/c0751124-3550-406f-95cb-d55ae0c4c276)
+  * ![Screenshot 2025-02-18 at 1 22 46 PM](https://github.com/user-attachments/assets/c0751124-3550-406f-95cb-d55ae0c4c276)
 1. Restart runtime
-  1. ![Screenshot 2025-02-18 at 1 20 21 PM](https://github.com/user-attachments/assets/898da072-c38a-4ad9-8449-13a0b34cfa59)
+  * ![Screenshot 2025-02-18 at 1 20 21 PM](https://github.com/user-attachments/assets/898da072-c38a-4ad9-8449-13a0b34cfa59)
 1. After runtime is restart, repeat step 2 above and type "true" in the isEnabled field
-  1. Press PATCH
+  * Press PATCH
 1. Restart runtime
 1. Verify dock camera is streaming
 
