@@ -379,6 +379,6 @@ The heat shrink is a common failure point, but we of course need to also re-seal
 
 ![pxl_20250122_002541738 mp_720](https://github.com/user-attachments/assets/fe4ee1a4-59b0-41fd-9d98-001f969106f5)
 
-* [Restore Default for the dock camera](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#restore-defaults)
+* [Restore Defaults for the dock camera](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#restore-defaults)
 
 
