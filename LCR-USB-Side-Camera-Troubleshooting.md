@@ -28,8 +28,24 @@ Please see below for more detailed descriptions and mitigation
 
 **Note**: A USB level fault will cause other USB peripherals, such as motor controllers and GPS, to also malfunction. If GPS is not reporting, the cause is likely a bad camera.
 
-## SSH
-The operator is expected to have SSH access to the robot, so they can log in and use a terminal session to issues the commands listed in the following sections
+
+# Inspect Camera UI
+
+First thing to check is to ensure that the camera(s) are enumerated and being picked up by the system.
+
+## Check Camera Enumeration
+
+Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
+Devices on the 1-1 usb1 path are likely the USB color cameras.
+
+To check video enumeration through the UI, search for "video".
+
+![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
+
+Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1/1-1.xx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
+
+## Advanced steps through SSH
+Only follow these instructions if authorized by the software team and runtime/UI is not available. The UI gives you everything you need in almost all cases.
 
 ### Useful commands when sshing
 1. See all image files being created: `ls -al /var/tmp/images`
@@ -120,37 +136,20 @@ lrwxrwxrwx 1 root root  13 Aug  4 07:27 platform-fd500000.pcie-pci-0000:01:00.0-
 
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
 
-# Inspect Camera UI
-
-First thing to check is to ensure that the camera(s) are enumerated and being picked up by the system.
-
-### Check Camera Enumeration
-
-Enumerate the video devices using the command below and expect to find devices linked to /dev/video12 (right camera), /dev/video14(left camera). Note the other camera devices are likely the Realsense depth cameras.
-Devices on the 1-1 usb1 path are likely the USB color cameras.
-
-To check video enumeration through the UI, search for "dashboard/devices/video".
-
-![image](https://github.com/directedmachines/customer-support/assets/8802194/2d449f09-3c84-479d-969b-ed0e52a6b86b)
-
-Verify the cameras are listed.  The side cameras prefix will start with usb1/1-1/1-1.xx.  The side cameras should have a similar look to: "../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.4/1-1.4.2/1-1.4.2.3/1-1.4.2.3.3/1-1.4.2.3.3:1.0/video4linux/video28".  
-
-
 ## Cameras are not enumerating
 ### Restore Defaults
  * Open the settings (click the cogwheel)
- * Search for `sensors/generic-cameras/usbcam-left-color' or 'sensors/generic-cameras/usbcam-right-color'
-
-![image](https://github.com/directedmachines/customer-support/assets/8802194/f31cdd50-861e-4455-9d60-43f90b8d7cea)
+ * Search for `usbcam' and for the camera you want to restore, for example `usbcam-left` or `usbcam-dock`
+![Screenshot 2025-02-18 at 1 17 59 PM](https://github.com/user-attachments/assets/a4c1a98a-c308-4052-89e6-e6cad9b61036)
  * Click on the "state" button
  * Press `RESTORE_DEFAULT`. Then press the `Patch` button.
-
-![image](https://github.com/directedmachines/customer-support/assets/8802194/2fd9c5bb-e59d-4a93-b36f-65a45f697220)
- * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart`
- * Once restarted, use the same search query as above, and click on the white button. (i.e. `sensors/generic-cameras/usbcam-right-color`)
+![Screenshot 2025-02-18 at 1 22 46 PM](https://github.com/user-attachments/assets/589a62ba-2752-4716-9e9d-ed82603e3ef1)
+ * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart Runtime`
+![Screenshot 2025-02-18 at 1 34 10 PM](https://github.com/user-attachments/assets/0e481aa8-78ac-4248-95cd-d1bf945299a9)
+ * Once restarted, use the same search query as above, and click on the large button for the service UI
+![Screenshot 2025-02-18 at 1 37 22 PM](https://github.com/user-attachments/assets/5ef87012-dabd-4fc1-9a0c-836f8b007f5c)
  * Click `Enable`
-
-
+![Screenshot 2025-02-18 at 1 38 45 PM](https://github.com/user-attachments/assets/95266193-1311-4a68-957a-38ff68d0c196)
 
 # From Manual UI (Cameras are Enumerating)
  * Once confirmed cameras are enumerated, continue with the following steps
@@ -381,9 +380,6 @@ The heat shrink is a common failure point, but we of course need to also re-seal
 
 ![pxl_20250122_002541738 mp_720](https://github.com/user-attachments/assets/fe4ee1a4-59b0-41fd-9d98-001f969106f5)
 
-### Restoring defaults for dock camera and enabling
-
-* Follow these [steps](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#cameras-are-not-enumerating), but for the dock camera
-  * ![Screenshot 2025-02-18 at 1 17 59 PM](https://github.com/user-attachments/assets/ed549947-88ca-4be7-81c9-77eb41be4af4)
+* [Restore Default for the dock camera](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting#cameras-are-not-enumerating)
 
 
