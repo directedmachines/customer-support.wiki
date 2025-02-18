@@ -145,11 +145,10 @@ Contact a software team member if the cameras in the list above have the usb1/1-
  * Press `RESTORE_DEFAULT`. Then press the `Patch` button.
 ![Screenshot 2025-02-18 at 1 22 46 PM](https://github.com/user-attachments/assets/589a62ba-2752-4716-9e9d-ed82603e3ef1)
  * Perform a runtime restart by pressing the power icon in the bottom left, and select `Restart Runtime`
-![Screenshot 2025-02-18 at 1 34 10 PM](https://github.com/user-attachments/assets/0e481aa8-78ac-4248-95cd-d1bf945299a9)
+![Screenshot 2025-02-18 at 1 20 21 PM](https://github.com/user-attachments/assets/6872f890-af2d-4c01-b41c-7dc528d8f468)
  * Once restarted, use the same search query as above, and click on the large button for the service UI
 ![Screenshot 2025-02-18 at 1 37 22 PM](https://github.com/user-attachments/assets/5ef87012-dabd-4fc1-9a0c-836f8b007f5c)
  * Click `Enable`
-![Screenshot 2025-02-18 at 1 38 45 PM](https://github.com/user-attachments/assets/95266193-1311-4a68-957a-38ff68d0c196)
 
 # From Manual UI (Cameras are Enumerating)
  * Once confirmed cameras are enumerated, continue with the following steps
