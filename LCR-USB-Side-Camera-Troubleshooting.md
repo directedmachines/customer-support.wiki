@@ -377,8 +377,21 @@ The heat shrink is a common failure point, but we of course need to also re-seal
 
 * To convert a robot to 1 usb hub, after removing nonfunctional usb side cameras, we simply disconnect the second usb hub from port 4 of usb hub 1, remove the dock usb camera from hub 2, and put it into port 7 of hub 1. Remove the speakers if present in port 7.
 
-* After the conversion is done, please remove the secondary hub and its side cameras entirely, secure the first hub in the tray, and trigger a runtime restart.
+* After the conversion is done, please remove the secondary hub and its side cameras entirely, secure the first hub in the tray.
 
 ![pxl_20250122_002541738 mp_720](https://github.com/user-attachments/assets/fe4ee1a4-59b0-41fd-9d98-001f969106f5)
 
-* When the robot has returned from the runtime restart, navigate to the dock camera in the UI, and enable the dock cam. Ensure the camera enumerates on port 
+### Restoring defaults for dock camera and enabling
+
+1. Press the "Gear" icon to bring the service input search dialog, type "dock"
+1. Click on the "state" button under the usbcam-dock-color entry
+  1. ![Screenshot 2025-02-18 at 1 17 59 PM](https://github.com/user-attachments/assets/ed549947-88ca-4be7-81c9-77eb41be4af4)
+1. Click on the RESTORE_DEFAULTS button
+  1. ![Screenshot 2025-02-18 at 1 22 46 PM](https://github.com/user-attachments/assets/c0751124-3550-406f-95cb-d55ae0c4c276)
+1. Restart runtime
+  1. ![Screenshot 2025-02-18 at 1 20 21 PM](https://github.com/user-attachments/assets/898da072-c38a-4ad9-8449-13a0b34cfa59)
+1. After runtime is restart, repeat step 2 above and type "true" in the isEnabled field
+  1. Press PATCH
+1. Restart runtime
+1. Verify dock camera is streaming
+
