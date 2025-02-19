@@ -5,7 +5,7 @@
 
 # Overview
 
-The Obstacle Avoidance (O.A) Path planner is a software component used for both manual and autonomous navigation. It integrates several sensors to provide the following functionality
+The Obstacle Avoidance (O.A) Path planner is a software component used for both manual and autonomous navigation. It integrates several sensors to provide the following functionality:
 
  * Avoid obstacles in the direction of motion
  * Integrate virtual obstacles with physical obstacles, and avoid them, using GPS and IMU data (magnetic heading, odometry) to localize the user defined exclusion areas in relation to robot position
