@@ -81,26 +81,55 @@ The realsense cameras use stero visuals in order to create the depth image.  Whe
 #### Missing Camera Device List
 
 We use two realsense cameras, each produces 6 video devices, for a total of 12.
-In the device listing (available from the UI service list, "video"), note that only one camera, in the USB device tree `usb2/2-1/2-1`, is present.
-
+Cameras can be listed by ID or by PATH.
+The UI video list provides both
 ```
-$ ls -la /sys/class/video4linux/
-total 0
-drwxr-xr-x  2 root root 0 Jul 25 09:07 .
-drwxr-xr-x 65 root root 0 Feb 14  2019 ..
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video0 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video0
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video1 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video1
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video2 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video2
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video3 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video3
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video4 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.3/video4linux/video4
-lrwxrwxrwx  1 root root 0 Jul 25 09:07 video5 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.3/video4linux/video5
-
+  "devs_by_id": {
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index3": "../../video28",
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index2": "../../video27",
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index1": "../../video26",
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index0": "../../video25",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523065226-video-index0": "../../video17",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523065226-video-index1": "../../video24",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523065226-video-index2": "../../video8",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523065226-video-index3": "../../video9",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523062177-video-index1": "../../video1",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523062177-video-index0": "../../video0",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523062177-video-index3": "../../video3",
+    "/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_455_Intel_R__RealSense_TM__Depth_Camera_455_218523062177-video-index2": "../../video2"
+  },
+  "devs_by_path": {
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0-video-index0": "../../video25",
+    "/dev/v4l/by-path/platform-bcm2835-isp-video-index0": "../../video13",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0-video-index1": "../../video26",
+    "/dev/v4l/by-path/platform-bcm2835-isp-video-index1": "../../video21",
+    "/dev/v4l/by-path/platform-bcm2835-isp-video-index2": "../../video22",
+    "/dev/v4l/by-path/platform-bcm2835-isp-video-index3": "../../video16",
+    "/dev/v4l/by-path/platform-fe801000.csi-video-index0": "../../video29",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0-video-index2": "../../video27",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1.4.4:1.0-video-index3": "../../video28",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.0-video-index3": "../../video9",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.0-video-index2": "../../video8",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.0-video-index1": "../../video7",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.3-video-index0": "../../video17",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.0-video-index0": "../../video6",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:2:1.3-video-index1": "../../video24",
+    "/dev/v4l/by-path/platform-bcm2835-codec-video-index0": "../../video31",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.3-video-index1": "../../video5",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.0-video-index3": "../../video3",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.0-video-index2": "../../video2",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.3-video-index0": "../../video4",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.0-video-index1": "../../video1",
+    "/dev/v4l/by-path/platform-feb10000.codec-video-index0": "../../video19",
+    "/dev/v4l/by-path/platform-fd500000.pcie-pci-0000:01:00.0-usb-0:1:1.0-video-index0": "../../video0"
+  },
 ```
-
 #### Camera Enumerated as USB2.0 mode (vs 3.0)
 
 The device listing below has all video devices, for both axle and caster camera, but, one camera is enumerated as USB2.0.
 Properly enumerated cameras will be USB3.0 devices which appear under the 'usb2' sub path. If they enumerate in reduced function mode they enumerate as USB2.0 under the 'usb1' subpath - e.g., `/usb1/1-1/1-1.2/1-1.2:1.3/video4linux`
+
+A reduced function camera will also show up Depth Camera 400, vs Depth Camera 455
 
 ```
 
