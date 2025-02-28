@@ -2,7 +2,6 @@
   * [Overview](#overview)
   * [Symptoms](#symptoms)
   * [Root Causes](#root-causes)
-  * [SSH](#ssh)
   * [Persistent "Obstacles Close" Warning / Corrupted Depth Image](#persistent-obstacles-close-warning--corrupted-depth-image)
   * [Image frozen or missing](#image-frozen-or-missing)
   * ["Another user is active" Stuck in Manual UI](#another-user-is-active-stuck-in-manual-ui)
@@ -34,32 +33,6 @@ Please see below for more detailed descriptions and mitigation
  * Camera frame touches the aluminum mount. Camera must be electrically isolated from frame
 
 **Note**: A USB level fault will cause other USB peripherals, such as motor controllers and GPS, to also malfunction. If GPS is not reporting, the cause is likely a bad camera.
-
-## SSH
-The operator is expected to have SSH access to the robot, so they can log in and use a terminal session to issues the commands listed in the following sections
-
- * SSH into the robot using the robot IP address (either IP addressed used when connected through WIFI (usually 192.168.8.100), or static VPN IP)
- * issue the command listed before the text output, in the sections below. For example, type: "dmesg" + ENTER to get kernel log output
-
-### Useful commands when sshing
-1. See all image files being created: `ls -al /var/tmp/images`
-1. List all running dm-capture processes: `ps aux | grep dm-capture | grep -v grep`
-1. View image capture log files. Logs are automatically deleted on CAP restart
-   1. Print all logs `cat /var/tmp/images/*.log`
-   1. Tail all logs `tail -f /var/tmp/images/*.log`
-1. list all cameras
-   1. Legacy method: `ls -al /sys/class/video4linux`
-   1. Updated dev method:
-      1. By ID (warning not all devices shown): `ls -al /dev/v4l/by-id` 
-      1. By path: `ls -al /dev/v4l/by-path` 
-      1. By path, proper video streams only: `ls -al /dev/v4l/by-path | grep index0 | grep usb`
-1. List device info about a video device (e.g., video0): `udevadm info /dev/video0`
-1. Get info about a specific stream (`-d4` is short for `--device=/dev/video4`) : `v4l2-ctl -d4 --list-formats-ext`
-1. RealSense SDK-Based Scripts
-   1. Enumerate rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/rs-enumerate-devices`
-   1. Reset rs devices: `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/dm-rs-reset`
-   1. Upgrade rs firmware:  `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/REALSENSE/updateFirmwareRealsense.sh`
-1. List if pi camera is detected: `vcgencmd get_camera`
 
 ## Persistent "Obstacles Close" Warning / Corrupted Depth Image
 
@@ -104,13 +77,11 @@ The realsense cameras use stero visuals in order to create the depth image.  Whe
  * Once restarted, use the same search query as above, and click on the white button. (i.e. `sensors/realsense-cameras/casters-color`)
  * Click `Enable`
 
-## SSH
-* issue the `ls -la /sys/class/video4linux` linux command to enumerate video devices. Expect 12 devices, 6 per realsense camera. Note: you may see additional devices if side USB cameras are installed (usually 2x per camera). 
 
 #### Missing Camera Device List
 
 We use two realsense cameras, each produces 6 video devices, for a total of 12.
-In the device listing below, note that only one camera, in the USB device tree `usb2/2-1/2-1`, is present.
+In the device listing (available from the UI service list, "video"), note that only one camera, in the USB device tree `usb2/2-1/2-1`, is present.
 
 ```
 $ ls -la /sys/class/video4linux/
@@ -132,10 +103,7 @@ The device listing below has all video devices, for both axle and caster camera,
 Properly enumerated cameras will be USB3.0 devices which appear under the 'usb2' sub path. If they enumerate in reduced function mode they enumerate as USB2.0 under the 'usb1' subpath - e.g., `/usb1/1-1/1-1.2/1-1.2:1.3/video4linux`
 
 ```
-$ ls -la /sys/class/video4linux/
-total 0
-drwxr-xr-x  2 root root 0 Jul 25 09:07 .
-drwxr-xr-x 65 root root 0 Feb 14  2019 ..
+
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video0 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video0
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video1 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video1
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video10 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.2/1-1.2:1.3/video4linux/video10
