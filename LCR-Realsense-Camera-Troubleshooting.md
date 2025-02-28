@@ -131,6 +131,16 @@ Properly enumerated cameras will be USB3.0 devices which appear under the 'usb2'
 
 A reduced function camera will also show up Depth Camera 400, vs Depth Camera 455
 
+There will be an email alert when this happens:
+![Screenshot 2025-02-28 at 1 02 05 PM](https://github.com/user-attachments/assets/4d86e212-0ed9-489f-a8b7-6e7dcb77aae4)
+
+Reduced function suffix
+```
+usb-0:1.2:1.3-video-index0
+```
+
+Example reduced function state below
+
 ```
 
 lrwxrwxrwx  1 root root 0 Jul 25 09:07 video0 -> ../../devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb2/2-1/2-1:1.0/video4linux/video0
