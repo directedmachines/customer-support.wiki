@@ -19,6 +19,7 @@
 # Overview
 
 This page covers diagnosis of low current electrical and electronics components.
+Please review the [diagnostics decision tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=4yFwMc) to determine best course of action, when you are unsure what steps to take our what peripheral is at fault.
 
 # USB Port Topology
 The USB topology is like a tree, and the ports further down the branches have longer addresses based on where the earlier hubs are plugged in. 
