@@ -115,9 +115,8 @@ You can connect to the wifi network but the UI does not show up when you try any
  * http://192.168.50.10:8000
 #### Wifi connected, UI not Loading: Fixes (Ensure Modem is healthy and PI is active)
 * Ensure the url is correct (192.168.50.10:8000, 192.168.8.100:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues see: [LCR Electronics Troubleshooting - No LTE connection](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
-* Runtime may be syncing and rebuilding. You can wait ~2 minutes or SSH into the robot and tail the logs (`tail /var/log/syslog`) to see if it is rebuilding.
+* Runtime may be syncing and rebuilding. The web browser will load the current system log showing code build status
 * There is a condition where PI is healthy, OS is healthy, runtime is running, but due to modem reset, we never re connected to the OS network stack, so, we need to SSH in and restart the runtime
-If this is the case, you may see the following logs
 
 #### Wifi Connected, UI loading, strange UI behavior
 
