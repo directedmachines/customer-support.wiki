@@ -98,6 +98,15 @@ Wifi network is seen on phone, unable to connect when selecting the wifi network
 * Ensure the wifi signal strength is sufficient. Move device near the pi and retry. 
 * SSH into the robot and run `~/dCentralizedSystems/cap-provisioning/pi/scripts/install-hotspot.sh` with <HOTSPOT_NAME> and <HOTSPOT_PASSWORD> as arguments to reinstall the wifi hotspot. 
 
+#### WiFi visible, cant connect to HTTP or SSH
+
+* Note the Modem LED status and report on slack
+* Power cycle the modem
+  * verify modem power connection is solid, cables are properly inserted in elevator
+  * perform continuity test between modem SMA gold connector and tray. No Continuity expected
+  * Verify ethernet cable is plugged in all the way into Pi and modem ends
+* wait for WifI SSID to re-appear then connect to modem dashboard, then repeat connection steps
+
 ### Wifi connected, UI not Loading
 #### Wifi connected, UI not Loading: Symptoms
 You can connect to the wifi network but the UI does not show up when you try any of the following URLs
