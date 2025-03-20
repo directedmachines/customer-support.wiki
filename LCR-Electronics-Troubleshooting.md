@@ -411,11 +411,13 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
    - ![image_480](https://github.com/user-attachments/assets/04515143-0e30-42f1-a148-83a240f7a3e3)
 
 # Charge Relay Troubleshooting
-The charge relay should turn off/on the LCR's charging capabilities. If the LCR is able to charge with the relay off, the robot should be inspected to determine where the problem is.
+### Symptoms
+- The charge relay should turn off/on the LCR's charging capabilities. If the LCR is able to charge with the relay off, the robot should be inspected to determine where the problem is.
+- If an LCR gets a "Charging interrupted" email alert at night, this indicates a fused relay, charging the SCC capacitors. When the relay gets unstuck, inrush current causes the alert
 
 ![image](https://github.com/user-attachments/assets/128a3b07-f81f-4df0-a2d8-ce17304502c9)
 
-Troubleshooting:
+### Diagnosis
 - Ensure that the LCR has a charge relay installed.
 - Open the Pico Tray 4260 service and confirm that the 48V Charge Relay is set to OFF. If the charge relay state in the pico service does not match the charge relay state in the manual UI, contact the software team
    - ![image](https://github.com/user-attachments/assets/0792a00c-6cb8-4447-b497-a9a4549f4f3c)
