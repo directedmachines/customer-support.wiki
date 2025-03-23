@@ -136,6 +136,10 @@ lrwxrwxrwx 1 root root  13 Aug  4 07:27 platform-fd500000.pcie-pci-0000:01:00.0-
 
 Contact a software team member if the cameras in the list above have the usb1/1-1/1-1.xx prefix and are **not** streaming images
 
+### Disabling Legacy Pi Cam Support through SSH
+
+ * If installing 005123 Wide Pi Camera Kit refer to the [assembly instructions](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EaNNbrssr0pHrKBYeWKGax8Bm0Vcc9nIB5mR-ym3Zos8Og?e=i33hwa&nav=eyJzSWQiOjQ0NiwiY0lkIjoxMDY0MzI3NDMwfQ) for disabling legacy pi cam support through SSH. Follow these steps or ask an engineer for help once the pi cam has been installed
+
 ## Cameras are not enumerating
 ### Restore Defaults
  * Open the settings (click the cogwheel)
