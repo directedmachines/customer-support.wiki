@@ -241,7 +241,8 @@ Usually caused by a high current for an extended period of time. This is general
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
-This is a warning that pauses autonomy. Should start again on its own, otherwise debug the [GPS sensor](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
+This is a warning that pauses autonomy due a high dilution of precision reported by the GPS sensor. It can happen when under structure (solar panels or trees). It usually resolves on its own. If it does not, see [topological planner precision slide](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EereBIV3ClVGgRZBaQScplABMEFQdHWNyVO_rl3hhC9CYg?e=XUv9Sg&nav=eyJzSWQiOjQzNywiY0lkIjo0MTc0MzIzMzk0fQ).
+If the warning occurs under open sky perform [GPS sensor diagnostics](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#gps-sensor-fault). 
 
 ### "Magnetic calibration required"
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
