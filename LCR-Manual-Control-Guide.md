@@ -87,7 +87,7 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
 
 ## Controller plan settings
 
-The robot can move faster with the controller if you do the following steps:
+The robot can move faster with the controller if you edit the plan the robot is on. Note that this should only be done for traversals, not for in-row. If you do make these changes, do the following to properly set the parameters:
 
 1. enable obstacle avoidance
 2. Load AGT screen
