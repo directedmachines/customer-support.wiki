@@ -85,6 +85,20 @@ A gamepad controller can be used to control robot motion, plus start / stop auto
 
  > Obstacle avoidance, if enabled, **will affect the behavior of the robot** while the controller is used, similar to the touch screen joystick.
 
+## Controller plan settings
+
+The robot can move faster with the controller if you do the following steps:
+
+1. enable obstacle avoidance
+2. Load AGT screen
+3. Load default plan, Edit plan
+4. Remove all existing elements in plan
+5. Add a parameter domain over your current robot location
+6. In the Any orientation set obstacles avoidance parameters the same as in the Autonomy - in row GPS presentation, max z 3200mm, max x1000mm, min height 950mm, max height 1050mm, min object width 450mm
+7. Commit Changes
+8. Add a single WP so you have a valid plan.
+9. Freeze plan, return to manual ui and continue.
+
 ### Safety
 The robot **will** move when you accidentally touch the right thumb stick and manual control is enabled.
 
