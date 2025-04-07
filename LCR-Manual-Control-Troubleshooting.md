@@ -73,7 +73,7 @@ For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Gui
 ### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Unenumerated"
 The motor controllers communicate with USB to the CPU and USB enumeration failed. 
 
-Follow the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
+Follow the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42) or the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
 
 ### "LEFT|RIGHT|AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
 
