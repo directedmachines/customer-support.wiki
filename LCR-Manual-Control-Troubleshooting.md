@@ -94,6 +94,8 @@ Usually caused by a high current for an extended period of time. This is general
 ### 'AUX MC Sample Late'
 The same conditions as the above warning my cause an 'AUX MC Sample Late' alert in manual UI. A reboot may be necessary if the current does not reduce or the warning persists in areas of low growth.
 
+If the warning persists, use the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42)
+
 ### Frame short detected
 `PicoTray4260: Frame short detected`
 See details here: https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#frame-short-detected
