@@ -3,6 +3,7 @@
   * [Safety](#safety)
   * [Batteries](#batteries)
   * [Motor controllers](#motor-controllers)
+    * [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42)
     * [300 Amp Motor Controllers](#300-amp-motor-controllers)
     * [300 Amp Motor Controller FW Update](#300-amp-motor-controllers-fw-update)
     * [25A Cytron Motor controller](#25a-cytron-motor-controller)
@@ -30,6 +31,7 @@ Only execute this process if you have a screwdriver, 1/2" wrench, extra terminal
 ## 300 Amp Motor Controllers
 - 300A Motor Controllers power Left/Right drive and AUX motors (e.g, mower, PTO).
 - They are located inside the electronics tray and plugged into the USB hub
+- Diagnose MC issues using the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42)
 
 ### Logging
 - Detailed logging is available if add `"options":["CONSOLE_LOGGING"],` in the configuration file for the faulty motor controller(s) and restart CAP to enable verbose logging from the motor controller service.
