@@ -73,6 +73,8 @@ A slow update rate will occur when a plan has too many items in it, or too long 
 
 ### 300A Motor Controller (300AMC)
 
+Diagnose MC issues using the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42)
+
 #### Hardware/Firmware Fault
 `AXLE_AUX_MOTOR HW fault: R: M:0 T:0 P:0 V:0 T1:076.70C T2:063.70C VB:52.33V M+:10.90V M-:10.55V IF:-000.68A IR:-000.49A W:1500 MF:1 FS:4719104(1544) ES:0 I:0` 
 
