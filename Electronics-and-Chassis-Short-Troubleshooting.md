@@ -106,6 +106,10 @@ Before performing a physical diagnosis, please review [frame sort warning](https
   - Test MC ground shorts
      - Use a wrench to unscrew the ground connection from each of the motor controller BATT- inputs
      - Once removed test continuity between the BATT- posts and the frame. If shorted, the thermal pad may need to be replaced on that MC. 
+- A shorted SCC can cause a frame short 
+   - After a full power down, remove the BATT +/- wires from the SCC and test continuity
+   - If continuity is found, the SCC is shorted and should be replaced
+   - ![image](https://github.com/user-attachments/assets/e6c0941f-077b-4625-84e9-c435b19a6018)
 - Intermittent frame shorts can be caused by the aux motor being clogged with grass
    - Remove the aux motor hat and clean grass from the brushes
    - ![image](https://github.com/user-attachments/assets/02708117-ada4-42cb-ab8d-66a5294464ca)
