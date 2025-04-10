@@ -482,5 +482,5 @@ To alleviate this, we need to SSH into the robot and delete the host specific de
 
 If the issue is not resolved, next SSH into the robot and delete the host specific default graph:
 - SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
-- Perform the following command: `rm config/navigation-graphs-default.<hostname>.json` where `<hostname>` is the robots identification
+- Perform the following command: `rm dCentralized/cap-configconfig/navigation-graphs-default.<hostname>.json` where `<hostname>` is the robots identification
 - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
