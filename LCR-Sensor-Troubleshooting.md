@@ -85,9 +85,8 @@ All robots have a GPS sensor positioned above the intersection of the robot midl
 
 ### GPS Accuracy Troubleshooting
 - An inaccurate GPS reading can be resolved by forcing a firmware update using the following steps:
-   - SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
-   - Run the script `~/dCentralizedSystems/cap-provisioning/pi/scripts/firmware/GPS/ZED-F9P/updateFirmwareZEDF9P.sh` and ensure it exits successfully
-   - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
+   - Connect to the LCR and perform a Runtime Restart + GPS Firmware Update
+   - ![image](https://github.com/user-attachments/assets/c5926135-32cd-4f1f-abdb-37d78a3856b4)
    - Connect to the LCR and confirm the GPS is achieving float/fix.
 
 ### GPS NTRIP Float/Fix
