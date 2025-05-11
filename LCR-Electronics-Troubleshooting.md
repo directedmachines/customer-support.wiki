@@ -465,6 +465,7 @@ If the buttons are not pressed but the e-stop warning is still showing, do the f
 - If these voltages aren't reported in the self monitoring stream, we need to check the [motor controller diagnostic for missing battery voltage](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#battery-voltage-not-reported)
 
 # Solar Troubleshooting
+Use the [Charging Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=z8zGXg) if the issue is with charging off a charge station
 
 If you do not see a negative wattSecs number, robot is not charging from the sun. The following steps make sense if solar is expected, so during the day, cloudy or sunny, with the solar panel clean and not shaded
  * Make sure panel is receiving solar radiation
