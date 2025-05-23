@@ -184,6 +184,17 @@ The logs may look like this:
 - If not a false positive, follow steps in [Electronics and Chassis Short Troubleshooting](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting) to diagnose the cause of the short.
 
 ## Current Sensor
+### Different Models: 50-S vs 100-S
+LCRs will have one of two current sensors.
+
+- The 50-S is the correct model number, and no action needs to be taken.
+- If the LCR has a 100-S, the charge rate reported while charging will be half of the actual charge rate. To fix this, Alt + Left Click on the Battery in the LCR UI to access the Configure Components page and switch the Current Sensor Type to LEM_HO_100_S.
+
+![image](https://github.com/user-attachments/assets/7e688c35-cc53-4f1e-b43b-4b976c145ed3) 
+
+![image](https://github.com/user-attachments/assets/3d7729be-2350-42ff-a63d-15605e189b4d)
+
+
 ### Out of range output
 ```
 Out of range output detected (-72.79 amps). Inspect Pico Tray 004260 and sensor wiring.
