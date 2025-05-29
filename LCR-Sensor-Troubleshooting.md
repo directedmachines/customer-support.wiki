@@ -69,7 +69,7 @@ Troubleshooting may require a connection to the robot operating system through S
 [Camera Sensor Troubleshooting](LCR-Realsense-Camera-Troubleshooting)
 
 # GPS Sensor
-All robots have a GPS sensor positioned above the intersection of the robot midline and the main drive axles. 
+All robots have a GPS sensor positioned above the intersection of the robot midline and the main drive axles. If you see an error with the GPS sensor, consult the [GPS Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=PQcHBI)
 
 ## RTK/NTRIP/RTCM
 * Real-time kinematic positioning (RTK) is the application of surveying to correct for common errors in current satellite navigation (GNSS) systems
