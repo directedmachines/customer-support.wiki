@@ -330,6 +330,8 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 
 
 ## Troubleshooting Decision Tree
+There is a visual tree to follow linked [here](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q?e=dxmnzk)
+
 ### Disconnected Motor
    1. Diagnosing:
       1. Expected Warnings / Alerts:
