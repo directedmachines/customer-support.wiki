@@ -2,7 +2,7 @@
   * [Overview](#overview)
   * [General Alerts](#general-alerts)
   * [Hardware Issues](#hardware-issues)
-  * [Software Issues](#software-issues)
+  * [GPS Issues](#gps-issues)
 
 ## Overview
 Email alerts are sent from: "[fleet-alerts@directedmachines.com](mailto:fleet-alerts@directedmachines.com)" with the subject
@@ -201,9 +201,25 @@ See:
 [LCR Realsense Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)  
 [LCR USB Side Camera Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-USB-Side-Camera-Troubleshooting)
 
-## Software Issues
+## GPS Issues
+### GPS Antenna Fault
+`GPS Antenna Fault(s)` email alert indicate issues with the GPS antenna. The list of fault messages should give details (e.g. `ANT1:GPS antenna max gain threshold exceeded`). Antenna issues are usually caused by one of the following:
+1. Missing GPS antenna (SMA disconnected or wire severed)
+2. GPS antenna has fallen and has bad signal
+3. GPS antenna is water damaged
+
+Example below:
+```
+GPS Antenna Fault(s):
+ANT1:GPS antenna max gain threshold exceeded
+Antenna Status Message
+UBXMonRFData:
+version: 0
+nBlocks: 2
+Block[0]: RFBlock { blockId=0, flags=2, antStatus=2, antPower=1, postStatus=0x00000000, noisePerMS=69, agcCnt=7020, cwSuppression=11, ofsI=8, magI=234, ofsQ=14, magQ=214, rfBand=0 }
+Block[1]: RFBlock { blockId=1, flags=0, antStatus=2, antPower=1, postStatus=0x00000000, noisePerMS=48, agcCnt=7020, cwSuppression=8, ofsI=8, magI=231, ofsQ=-3, magQ=205, rfBand=0 }
+```
 
 ### Failure initializing GPS
 `Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout`
-
 The GPS can be reset by following the [GPS Accuracy Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#gps-accuracy-troubleshooting)
