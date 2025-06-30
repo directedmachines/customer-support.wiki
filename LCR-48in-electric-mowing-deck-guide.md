@@ -15,6 +15,7 @@
   * [Mower Mechanics](#mower-mechanics)
   * [Mower auto disables when clicked in the manual ui](#mower-auto-disables-when-clicked-in-the-manual-ui)
   * [Excessive Faults/Alerts from AUX](#excessive-faultsalerts-from-aux)
+  * [Sharepoint Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q?e=t1jAMz&action=edit&or=PrevEdit)
   * [Troubleshooting Decision Tree](#troubleshooting-decision-tree)
 
 # Overview
