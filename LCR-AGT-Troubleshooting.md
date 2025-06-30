@@ -2,7 +2,7 @@
   * [Overview](#overview)
   * [Symptoms](#symptoms)
   * [Notifications](#notifications)
-  * [Warnings](#warning)
+  * [Warnings](#warnings)
   * [Self Disable Causes](#self-disable-causes)
   * [Advanced Topics](#advanced-topics)
     * [Plan Copy between existing plans](#plan-copy-between-existing-plans)
