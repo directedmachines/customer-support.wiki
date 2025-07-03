@@ -42,11 +42,9 @@ There are a number of symptoms that might indicate a short:
    - Ensure the red lead is connected to the right hole labeled "VΩHzLive"
 - Measure the voltage between:
    - [Large copper GND busbar](#busbars---002770) and [large copper 48V busbar](#busbars---002770). Should read ~50-57V
-   - [Large copper GND busbar](#busbars---002770) and GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~0V
-   - [Large copper GND busbar](#busbars---002770) and 12V post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should read ~12V
-   - [Large copper GND busbar](#busbars---2770) and 12V post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if [AltSCC](#altscc-on-old-lcrs---003988) installed). Should read ~5V
-   - The GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---4679) and 12V post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~12V
-   - The GND post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---4679) and VBUS post on the [Green/Red Tray Controller Breakout](https://m.media-amazon.com/images/I/81eSRTvW6VL._AC_SL1500_.jpg) (if [AltSCC](#altscc-on-old-lcrs---003988) installed). Should read ~5V
+   - [Large copper GND busbar](#busbars---002770) and GND post on [Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~0V
+   - [Large copper GND busbar](#busbars---002770) and 12V post on [Tray Brain](#tray-brain-on-new-lcrs---4679). Should read ~12V
+   - The GND post on [Tray Brain](#tray-brain-on-new-lcrs---4679) and 12V post on [Tray Brain](#tray-brain-on-new-lcrs---004679). Should read ~12V
 
 ## Continuity checks
 - Multimeter setup:
@@ -56,11 +54,11 @@ There are a number of symptoms that might indicate a short:
    - The buzzer will sound if the resistance of a circuit under test is less than 100Ω
 - Check continuity between:
    - [Large copper GND busbar](#busbars---002770) and [large copper 48V busbar](#busbars---002770). Should not beep
-   - [Large copper GND busbar](#busbars---002770) and GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---4679). Should beep (unless [isolated 48V -> 12V converter](https://github.com/directedmachines/customer-support/assets/38078467/f72076cd-beef-42c7-9516-63da1150dc6d) is used)
-   - [Large copper GND busbar](#busbars---002770) to 12V post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should not beep
+   - [Large copper GND busbar](#busbars---002770) and GND post on [Tray Brain](#tray-brain-on-new-lcrs---4679). Should beep (unless [isolated 48V -> 12V converter](https://github.com/directedmachines/customer-support/assets/38078467/f72076cd-beef-42c7-9516-63da1150dc6d) is used)
+   - [Large copper GND busbar](#busbars---002770) to 12V post on [Tray Brain](#tray-brain-on-new-lcrs---004679). Should not beep
    - [Large copper GND busbar](#busbars---002770) to backplane. Should not beep.
-   - The GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679) to 12V post on [AltSCC](#altscc-on-old-lcrs---3988)/[Tray Brain](#tray-brain-on-new-lcrs---004679). Should not beep
-   - The GND post on [AltSCC](#altscc-on-old-lcrs---003988)/[Tray Brain](#tray-brain-on-new-lcrs---004679) to backplane. Should not beep
+   - The GND post on [Tray Brain](#tray-brain-on-new-lcrs---004679) to 12V post on [Tray Brain](#tray-brain-on-new-lcrs---004679). Should not beep
+   - The GND post on [Tray Brain](#tray-brain-on-new-lcrs---004679) to backplane. Should not beep
    - [M+ on AUXMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M- on AUXMC](#motor-controllers---003007) to Backplane. Should not beep
    - [M+ on LMC](#motor-controllers---003007) to Backplane. Should not beep
