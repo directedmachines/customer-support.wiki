@@ -26,6 +26,7 @@ Please see below for more detailed descriptions and mitigation
 
 # Root Causes
 
+ * Camera stream is disabled (check camera UI: e.g., `http://<ROBOT_IP>:8000/sensors/realsense-cameras/front-depth/ui/`)
  * USB Cable to camera and to Raspberry PI is loose or damaged
  * USB Hub or port is damaged or not compatible with camera
  * Camera connector is corroded or damaged
