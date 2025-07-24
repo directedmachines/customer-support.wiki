@@ -247,6 +247,12 @@ If the warning occurs under open sky perform [GPS sensor diagnostics](https://gi
 ### "Magnetic calibration required"
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
+### "large temp. delta. recalibrate" 
+- There is a large temperature difference between the current temperature and the temperature when the IMU magnetometer was calibrated
+- Calibrations can be reset, and additional calibrations can be added here: `http://<ROBOT-IP>:8000/navigation/calibration-tasks/default/ui/`
+- If not in a safe place to recalibrate, warning can be temporarily overridden with `Override IMU Calibration Temp Delta Check` button
+<img width="560" height="341" alt="image" src="https://github.com/user-attachments/assets/d2a3b857-0a3a-48b6-b192-536d2888089b" />
+
 ### "Inertial (IMU) Sensor Fault"
 See https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration
 
