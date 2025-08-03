@@ -8,6 +8,7 @@
   * [Calibration Instructions](#calibration-instructions)
   * [Troubleshooting](#troubleshooting)
   * [Next Steps](#next-steps)
+  * [Calibration Copying Guide](#calibration-copying)
 
 # Overview
 
@@ -67,3 +68,5 @@ Note correctionDeg is 19deg, which is added to mag heading, to give us a nice du
 
 # Next Steps
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
+
+# Calibration Copying
