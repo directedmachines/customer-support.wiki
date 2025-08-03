@@ -70,3 +70,19 @@ Note correctionDeg is 19deg, which is added to mag heading, to give us a nice du
 * [Autonomous Task Guide Level 1](LCR-Autonomous-Ground-Task-Guide-Level-1)
 
 # Calibration Copying
+
+* If the LCR is not able to rotate smoothly during the calibration despite raising the rotation speed and the "Magnetic Calibration Required" error persists with the LCR unable to turn during calibration, use the following steps to copy calibration from a nearby, functional robot:
+
+  - SSH into _both_ the "good" LCR (who does not have the magnetic calibration error) _and_ the "bad" LCR affected by the magnetic calibration error
+  - On both SSH windows, `cd dCentralized/cap-config/config`
+  - On the "good" LCR, "cat" the LCR specific pico brain JSON, `cat actuators-pico-controllers-brain-4216.L [tab complete]`
+  - On the "bad" LCR, "nano" the LCR specific pico brain JSON, `nano actuators-pico-controllers-brain-4216.L [tab complete]`
+  - Delete the contents of the JSON from the "bad LCR"
+  - _Copy_ the contents of the JSON from the "good" LCR 
+  - _Paste_ the contents in the "bad" LCRs (now empty) JSON
+  - Save JSON on the "bad" LCR, using an identical name as the LCR had before (do not change name when prompted, leave with autofilled name)
+  - Verify both LCRs have identical JSON files
+  - Restart "bad" LCR
+  - Close terminal windows on both
+
+* After this is done, if done properly, the originally affected LCR will now no longer have the magnetic calibration warning, and be able to move autonomously again. If this is not the case, please contact the software team.
