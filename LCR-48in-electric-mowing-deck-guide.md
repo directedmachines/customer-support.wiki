@@ -6,6 +6,7 @@
   * [Disconnecting mowing deck From LCR](#disconnecting-mower-from-lcr)
   * [Belt Change](#belt-change)
   * [Blade Sharpening and Spindle Clearing](#blade-sharpening-and-spindle-clearing)
+  * [Deck Unloading (Swivel Crane)](#deck-unloading-swivel-crane)
   * [Attaching mowing deck to LCR](#attaching-mowing-deck)
   * [Mowing Deck Adjustments and Conditions](#mowing-deck-adjustments-and-conditions)
   * [Repair Broken Motor Lead](#repair-broken-motor-lead)
@@ -157,6 +158,17 @@ https://photos.app.goo.gl/pdcpYdWaDgXxQh5a8s
 #### Done
 
 </pre>
+</details>
+
+## Deck Unloading (Swivel Crane)
+<details>
+<summary>Click here to expand instructions dropdown</summary>
+<br>
+
+**Unloading mower decks from shipping crates using the vehicle or robot mounted swivel crane.**  
+
+📎 [View Deck Unloading PowerPoint – SharePoint Link](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EXVy3GuDuXlMgAmB9_HK628Bq6xP5fVIVJdGLUfPKw9Iuw?e=cDIeob)
+
 </details>
 
 ## Attaching mowing deck
