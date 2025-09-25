@@ -54,4 +54,4 @@ Available as internal documentation
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
 * [Mower Deck](LCR-48in-electric-mowing-deck-guide)
-* [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q?e=t1jAMz&action=edit&or=PrevEdit)
+* [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
