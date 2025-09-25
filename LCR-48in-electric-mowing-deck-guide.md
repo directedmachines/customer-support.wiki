@@ -16,7 +16,7 @@
   * [Mower Mechanics](#mower-mechanics)
   * [Mower auto disables when clicked in the manual ui](#mower-auto-disables-when-clicked-in-the-manual-ui)
   * [Excessive Faults/Alerts from AUX](#excessive-faultsalerts-from-aux)
-  * [Sharepoint Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q?e=t1jAMz&action=edit&or=PrevEdit)
+  * [Sharepoint Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
   * [Troubleshooting Decision Tree](#troubleshooting-decision-tree)
 
 # Overview
@@ -344,7 +344,7 @@ If the amps are higher than the values above, follow the [stalled motor guide](#
 
 
 ## Troubleshooting Decision Tree
-There is a visual tree to follow linked [here](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q?e=dxmnzk)
+There is a visual tree to follow linked [here](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
 
 ### Disconnected Motor
    1. Diagnosing:
