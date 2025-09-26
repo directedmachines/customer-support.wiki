@@ -9,6 +9,7 @@
   * [Chain Reduction Diagnosis](#chain-reduction-diagnosis)
   * [Motor Terminal Repair](#motor-terminal-repair)
   * [Motor Replacement](#motor-replacement)
+  * [L Bracket Replacement](#L-Bracket-Replacement)
   * [Electrical](#electrical)
     * [Disconnected Motor](#disconnected-motor)
     * [300A MC Troubleshooting](#300a-mc-troubleshooting)
@@ -136,6 +137,8 @@ If motor terminal breaks: follow [Motor Terminal Repair](https://dcentralized.sh
 ## Motor Replacement
 ME1602 / ME0909 Motor Replacement [Linked Here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/ERwCszvMQ7tAnL_-ECXFw4wBMxAjvJ2rYTzbACkzU6f6mQ?e=RSrG0H)
 
+## L Bracket Replacement
+If LCR has reduction access covers on the bottom, these can be used to access the nut holding the L brackets on. Follow attached PPT on how to complete this upgrade without having to remove reductions or batteries. PPT [linked here](https://dcentralized.sharepoint.com/:p:/s/dCentralizedSystems/EbeWM9gZtkxHma1WB0y6ASQBS7YhFcj2t5mW0BEIaMiBog?e=4GLPio)
 
 ## Electrical
 The drive (and AUX) motors are connected to the DM Motor controllers inside the high current electronics tray (HCE tray). The following will cause drive train problems or complete lack of motion:
