@@ -482,11 +482,23 @@ The simplest possible cause of this symptom is incorrect Date/Time on the user's
 ### Cause 2- Corrupted Host Specific Default Graph:
 
 To alleviate this, we need to SSH into the robot and delete the host specific default autonomous ground tasks file:
-- SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
+
+
+- Reset robot state by doing 
+    `cd dCentralizedSystems/cap-config`
+- Then, perform the following command: `git clean -f`
+
+<img width="720" height="188" alt="image" src="https://github.com/user-attachments/assets/2ef4b439-d586-4cf1-9935-035d123b59ba" />
+
+
+If the issue is not resolved, do the following:
+- SSH into the robot and stop the runtime: 
+    `sudo systemctl stop dcentralizedcaphost.service`
 - Perform the following command: `rm config/navigation-autonomous-ground-tasks-default.<hostname>.json` where `<hostname>` is the robots identification
 - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
 
 If the issue is not resolved, next SSH into the robot and delete the host specific default graph:
-- SSH into the robot and stop the runtime: `sudo systemctl stop dcentralizedcaphost.service`
+- SSH into the robot and stop the runtime: 
+`sudo systemctl stop dcentralizedcaphost.service`
 - Perform the following command: `rm config/navigation-graphs-default.<hostname>.json` where `<hostname>` is the robots identification
 - Restart the runtime: `sudo systemctl restart dcentralizedcaphost.service`
