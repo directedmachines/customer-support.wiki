@@ -5,14 +5,14 @@
   * [Device Management](#device-management)
 
 # Overview
-Our software [management service](https://directedmachines.com/dashboard/ui/), gives you 24/7 access to your devices. This tutorial focuses on how to generate a summary report of the activity and stats for your fleet of devices, as well as how to track an individual device in your fleet.
+Our software [management service](https://fleet.directedmachines.com/dashboard/ui/), gives you 24/7 access to your devices. This tutorial focuses on how to generate a summary report of the activity and stats for your fleet of devices, as well as how to track an individual device in your fleet.
 
 ### [Click here to watch the instructional video.](https://www.youtube.com/watch?v=n_8PuLvX8ho)
 
 ## Logging In
 
 1.  Open any web browser.
-2.  Navigate to https://directedmachines.com/dashboard/ui/.
+2.  Navigate to https://fleet.directedmachines.com/dashboard/ui/.
 3.  Enter the login credentials provided in your onboarding email / welcome packet.
 ![screenshot](https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png)
 ## Fleet Management
