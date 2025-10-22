@@ -49,7 +49,7 @@ You can find your IPv4 address by going to: https://www.whatismyip.com/<br>
 Once you load the site, copy and paste your IPv4 and send it in Slack.<br>
 ## Logging In
 1.  Open any web browser.
-2.  Navigate to https://directedmachines.com/dashboard/ui/.
+2.  Navigate to https://fleet.directedmachines.com/dashboard/ui/.
 3.  Enter the login credentials provided in your onboarding email.
  > <img src="https://directedmachines-website.s3-us-west-2.amazonaws.com/media/LoginPageScreenshot.png" width=300>
 
