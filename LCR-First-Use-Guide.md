@@ -96,7 +96,7 @@ Please always keep the following in mind:
 
 # End User Agreement
 Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
-> [End User Agreement](https://directedmachines.com/DirectedMachinesEULA.pdf)
+> [End User Agreement](https://fleet.directedmachines.com/DirectedMachinesEULA.pdf)
 
 # Unpacking
 
