@@ -25,7 +25,7 @@ The O.A planner is configured through the use of [parameter domain areas](https:
 Key configuration parameters are also defined in the AGT task settings and summarized below
 
  * **Implement Width** (found in AGT Settings) - Defines the width of the robot + implement and guides OA in finding openings and structure. If this setting is not accurate, the LCR will **not be safe to operate**
- * Detection distances (X,Z) - Define the active region of detection (X is left/right, Z is forward). Set through parameter domains and visualized in through the point cloud visualization UI
+ * Detection distances (X,Z) - Define the active region of detection (X is left/right, Z is forward). Set through parameter domains and visualized in  the point cloud visualization UI
  * Obstacle height min/max - Define the height of obstacles that will be considered during motion, set through parameter domains
 
 ## Rows
