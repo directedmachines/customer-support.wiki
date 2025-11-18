@@ -70,11 +70,6 @@ If the problem is present on ALL motor controllers, this will result in a [batte
 
 For an AXLE_AUX_MOTOR disconnect, review the [Mowing Deck Disconnected Motor Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#disconnected-motor)
 
-### "LEFT|RIGHT|AXLE_AUX_MOTOR Controller Unenumerated"
-The motor controllers communicate with USB to the CPU and USB enumeration failed. 
-
-Follow the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42) or the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
-
 ### "LEFT|RIGHT|AUX_MOTOR disconnected (check panel switch, wiring, motor brushes)"
 
 First, attempt a remote recovery and follow the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
@@ -83,6 +78,22 @@ If the problem persists, have the panel switch, wiring and motor brushes inspect
 
 This problem has also been known to be caused by a MC that is not properly secured.
 
+### "LEFT_MOTOR|RIGHT_MOTOR|AXLE_AUX_MOTOR Controller Unenumerated"
+- The motor controllers communicate with USB to the CPU and USB enumeration failed. 
+- Follow the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42) or the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
+
+### "LEFT_MOTOR|RIGHT_MOTOR|AXLE_AUX_MOTOR MC Pending firmware initialization"
+- Motor controller is enumerated, but failed to be initialized successfully
+- Usually means serial connection is in a bad state (send/receive commands fail).
+
+Recovery Steps (check for restored functionality after each step): 
+1. CAP restart
+2. Robot reboot 
+3. MC firmware update
+4. USB Hub Power Cycle
+5. In person USB plug unplug
+6. Full robot battery disconnect power cycle
+7. Full MC replacement
 
 ### 'Invalid db9 switch state'
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
