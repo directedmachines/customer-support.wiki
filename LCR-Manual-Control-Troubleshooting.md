@@ -99,13 +99,7 @@ Recovery Steps (check for restored functionality after each step):
 Check that the db9 connector is fully seated in the AUX MC. If that does not fix it, double-check the order and routing of the USB cables, cables may be in wrong port.
 
 ### 'Disabled due to AUX Motor sample is late or marked UNSAFE'
-
 Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. If there is not high growth, or if the current does not return to a normal value (under 100A with no growth, or under 200A with low growth), review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
-
-### 'AUX MC Sample Late'
-The same conditions as the above warning my cause an 'AUX MC Sample Late' alert in manual UI. A reboot may be necessary if the current does not reduce or the warning persists in areas of low growth.
-
-If the warning persists, use the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42)
 
 ### Frame short detected
 `PicoTray4260: Frame short detected`
