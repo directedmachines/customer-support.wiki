@@ -237,7 +237,14 @@ Obstacles are present **opposite** the direction of motion (casters or axle FWD)
 Obstacles are present in the direction of motion, or depth sensor for that direction (casters or axle FWD) has a fault. See [LCR AGT Troubleshooting - Motion disabled due to obstacles](#Motion-disabled-due-to-obstacles)
 
 ### "Disabled due to AUX Motor sample is late or marked UNSAFE"
-Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck. If there is not high growth, or if the current does not return to a normal value (under 100A with no growth, or under 200A with low growth), review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
+Usually caused by a high current for an extended period of time. This is generally caused by high growth, or something stuck in the mowing deck.
+ * If the AUX Motor amps are high and there is not high growth, or if the current does not return to a normal value (under 100A with no growth, or under 200A with low growth)
+  * review the [Mowing Deck Diagnostics Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQBtNR-THT5pSpS-ZkfpmpyMAYPLD6TaWivD5Vb6gxUQXdE?e=Gk61G8)
+  * review the [Stalled Motor Troubleshooting Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#stalled-motor)
+ * If there is no to low growth its possible to get this warning due to regeneration causing high current flowing back to batteries, when AGT slows down or abruptly stops the mowing. Reduce AUX power to 65% or less.
+  * <img width="470" height="327" alt="Screenshot from 2025-12-16 13-52-08" src="https://github.com/user-attachments/assets/c0521d6f-b91a-4cd5-ac83-472b5796140d" />
+
+
 
 ## GPS/IMU
 ### "Low GPS accuracy (%d mm)"
