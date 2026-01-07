@@ -37,7 +37,10 @@ Further diagnosis requires the robot to be e-stopped.
 # Warnings
 ### 'High Log Count Detected'
 
-A component of the software runtime is producing warning messages at a high rate. Please contact the software team (send email to support)
+A component of the software runtime is producing warning messages at a high rate. Please
+ * contact the software team, tag them on slack
+ * open issue and include process log by downloading it from robot
+ * If SW team is not available within 15 minutes, attempt recovery by restarting runtime
 
 ### 'AXLE_3PT_LIFT fault'
 Cause: the pico tray 004260 stopped responding over USB
