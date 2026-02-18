@@ -297,7 +297,7 @@ This alert is sent when there is large current draw on the drive motors when tur
 ## Safety Features
 ### "Large heading error, switching to IDLE"
 Magnetic heading (combined with GPS sensor) indicate that robot orientation is too far from path for current waypoint.
- * LCR was not aligned with path when autonomy started
+ * LCR was not aligned with path when autonomy started, ensure the tx is +/-3% before beginning
  * Acute angle between two nearby edges causing a false positive
  * Magnetic calibration might be required if compass indicator is not agreeing with robot orientation (see https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#calibration)
 
