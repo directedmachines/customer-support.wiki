@@ -220,3 +220,11 @@ Block[1]: RFBlock { blockId=1, flags=0, antStatus=2, antPower=1, postStatus=0x00
 ### Failure initializing GPS
 `Failure initializing GPS device:java.lang.IllegalStateException: Device query timeout`
 The GPS can be reset by following the [GPS Accuracy Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Sensor-Troubleshooting#gps-accuracy-troubleshooting)
+
+### Peplink Modem
+#### Out of date Modem firmware version
+`Out of date firmware version detected (Actual: #.#.# build ####) (Min Supported: #_#_#)`
+
+Can be caused by:
+- HW1 peplink modem (upgrade to HW3 to fix the issue)
+- HW3 modem with old firmware version (update firmware version through UI, either in person or using the SSH passhthrough to access the UI remotely)
