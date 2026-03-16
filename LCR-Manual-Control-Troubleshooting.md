@@ -85,6 +85,11 @@ This problem has also been known to be caused by a MC that is not properly secur
 - The motor controllers communicate with USB to the CPU and USB enumeration failed. 
 - Follow the [Motor Controller Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=2X8n42) or the [Motor Controller Unenumerated guide](https://github.com/directedmachines/customer-support/wiki/LCR-High-Current-Electronics-Troubleshooting#leftrightaxle_aux_motor-controller-unenumerated)
 
+### "LEFT_MOTOR|RIGHT_MOTOR|AXLE_AUX_MOTOR controller fault"
+- There is a fault from the 300AMC motor driver chip
+- Check email alerts for information on the fault. 
+- See 300AMC debugging steps here: https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts#300a-motor-controller-300amc
+
 ### "LEFT_MOTOR|RIGHT_MOTOR|AXLE_AUX_MOTOR MC Pending firmware initialization"
 - Motor controller is enumerated, but failed to be initialized successfully
 - Usually means serial connection is in a bad state (send/receive commands fail).
