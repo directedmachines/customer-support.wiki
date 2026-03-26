@@ -66,6 +66,7 @@ The AGT User Interface will display various warnings to aid the operator in reso
  * LCR state
    * sensor health
    * battery state
+   * mowing deck health, paying close attention to buildup of grass on belts - This may require a buddy check
    * actuator health
    * LCR location and orientation
  * Operational environment
