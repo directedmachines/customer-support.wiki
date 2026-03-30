@@ -1,7 +1,6 @@
 # Table of Contents
   * [Overview](#overview)
   * [USB Port Topology](#usb-port-topology)
-  * [Connectivity](#connectivity)
   * [Speakers](#speakers)
   * [Charging State](#charging-state)
   * [Telemetry Details Dashboard UI](#telemetry-details-dashboard-ui)
@@ -32,95 +31,6 @@ Please review the [diagnostics decision tree](https://dcentralized.sharepoint.co
 ## Kernel messages
 ### Error: clear tt 1 (10a1) error -71
 Indicates chip in the USB hub is damaged, potentially from a device shorting to robot frame.
-
-# Connectivity
-## Connectivity Overview
-The LCR is connected to the internet through LTE using a modem (pepwave/peplink) and sim card. The LCR also broadcasts a local wifi connection that allows operators to connect locally but does not provide connected devices access to the internet/LTE signal.
-
-Operators can connect to the robot UI either through a VPN + the LTE connection OR through the local wifi connection broadcast by the LCR.
-
-# Wifi
-
-### No Wifi signal
-#### No Wifi signal: Symptoms
-If the WiFi signal from the robot is not broadcasting, the robot CPU (Raspberry PI) is likely not powered on. This could also be caused by a bad antenna/weak signal, or by an improper hotspot configuration. 
-
-#### No Wifi signal: Fixes
-* Ensure the Pi is powered on.
-  * If not powered on but lights are on, the pi may have been intentionally shutdown. Unplug and replug the pi usb-c power cable to reboot. 
-  * If no lights are on check for a wiring fault (loose wiring, short, battery connector disconnected, busbar connector disconnected). 
-* Ensure the wifi antenna is properly connected to the Pi SMA connector and insulated with electrical tape, and that the small end is properly connected to the pi board (LINK IMAGE HERE). Put your device very close to the pi and see if there is a weak signal. 
-* SSH into the robot and run `~/dCentralizedSystems/cap-provisioning/pi/scripts/install-hotspot.sh` with <HOTSPOT_NAME> and <HOTSPOT_PASSWORD> as arguments to reinstall the wifi hotspot. 
-
-### Wifi visible, can't connect
-#### Wifi visible, can't connect: Symptoms
-Wifi network is seen on phone, unable to connect when selecting the wifi network. 
-
-#### Wifi visible, can't connect: Fixes
-* Ensure Wifi password is correct
-* Ensure the wifi signal strength is sufficient. Move device near the pi and retry. 
-* SSH into the robot and run `~/dCentralizedSystems/cap-provisioning/pi/scripts/install-hotspot.sh` with <HOTSPOT_NAME> and <HOTSPOT_PASSWORD> as arguments to reinstall the wifi hotspot. 
-
-#### WiFi visible, cant connect to HTTP or SSH
-
-* Note the Modem LED status and report on slack
-* Power cycle the modem
-  * verify modem power connection is solid, cables are properly inserted in elevator
-  * perform continuity test between modem SMA gold connector and tray. No Continuity expected
-  * Verify ethernet cable is plugged in all the way into Pi and modem ends
-* wait for WifI SSID to re-appear then connect to modem dashboard, then repeat connection steps
-
-### Wifi connected, UI not Loading
-#### Wifi connected, UI not Loading: Symptoms
-You can connect to the wifi network but the UI does not show up when you try any of the following URLs
- * http://edge.directedmachines.com:8000
- * http://192.168.8.100:8000
- * http://192.168.50.10:8000
-#### Wifi connected, UI not Loading: Fixes (Ensure Modem is healthy and PI is active)
-* Ensure the url is correct (192.168.50.10:8000, 192.168.8.100:8000 or edge.directedmachines.com:8000). If the edge.directedmachines.com url is not working there may be LTE connectivity issues see: [LCR Electronics Troubleshooting - No LTE connection](https://github.com/directedmachines/customer-support/wiki/LCR-Electronics-Troubleshooting#no-lte-connection)
-* Runtime may be syncing and rebuilding. The web browser will load the current system log showing code build status
-* There is a condition where PI is healthy, OS is healthy, runtime is running, but due to modem reset, we never re connected to the OS network stack, so, we need to SSH in and restart the runtime
-
-#### Wifi Connected, UI loading, strange UI behavior
-
-- If the UI seems to come and go regularly, and if we see credential alerts appearing periodically, we may be in a restart loop
-
-This can be caused by build issues or git sync issues. For example, we can look for this message associated with every restart:
-
-`[8000/mgmt/self-monitoring-tasks/default][processRepoEntryGitHubResponse][Git source has updates: file:/home/pi/dCentralizedSystems/core]`
-
-- If some content isn't loading properly, there might be an SD card corruption, check kernel log for:
-
- > Kernel: `[  99.791935] mmc0: Got data interrupt 0x00000002 even though no data operation was in progress.`
-
-or the following binary messages:
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: Error: A JNI error has occurred, please check your installation and try again`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: Exception in thread "main" java.lang.ClassFormatError: Truncated class file`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.lang.ClassLoader.defineClass1(Native Method)`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.lang.ClassLoader.defineClass(ClassLoader.java:756)`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:142)`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at [java.net](http://java.net/).URLClassLoader.defineClass(URLClassLoader.java:473)`
-
-`Dec 30 08:08:49 LCR24ZS0-671293224bd1dc5ce runLoop.sh[602440]: #011at [java.net](http://java.net/).URLClassLoader.access$100(URLClassLoader.java:74)`
-
-If you see either of the messages above, please contact a member of the software team. They will continue below:
-- stop runtime and the build loop
-- verify all GIT files are synchronized, not corrupt or checked out
-- do mvn clean / mvn install in core and cap directories
-- restart runtime
-
-Further, if the robot is on Soracom:
-
-* Check robot status in Soracom. If online, the problem is either with the Pi4 or the modem to Pi4 connection. Attempt to power cycle the Raspberry Pi4.  To do this, unplug the PI4 USB from the USB Station, then re-plug it in .
-![Screenshot from 2023-10-09 17-04-35 (1)](https://github.com/directedmachines/customer-support/assets/38078467/644dee3e-0296-48cb-b305-e8f9bd3c2785)
-* The CAP service may be disabled. Run `top` and see if a "java" service is running. If not, start the runtime with `sudo systemctl start dcentralizedcaphost.service`
-* When connecting to the wifi network it may warn for you to "use this network as is" if you don't select this you won't have access to the UI. Forget the network and reconnect. 
 
 # SD Card Corruption
 
