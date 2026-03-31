@@ -6,7 +6,6 @@ Please contact support@directedmachines.com for any questions.
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
 * [Manual Control Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
-* [Charging Guidance](Charging-Guidance)
 * Autonomous Task Guides
   * [Level 1 - Work Areas and Task Settings](LCR-Autonomous-Ground-Task-Guide-Level-1)
   * [Level 2 - Advanced Work Areas and Exclusion Areas](LCR-Autonomous-Ground-Task-Guide-Level-2)
