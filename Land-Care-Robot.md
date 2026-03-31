@@ -27,7 +27,7 @@ Please contact support@directedmachines.com for any questions.
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
 * [Electronics / Chassis Short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
-* [Main Electronics Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/ETEgTn9020ZHpg2Qj1kpF-QB8kv610AfIVkcIBrDiQQPUQ?e=or4O5U)
+* [Main Electronics Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
