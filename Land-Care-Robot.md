@@ -1,11 +1,8 @@
 # Overview
-
 Welcome to the Land Care Robot User Guides.
-
 Please contact support@directedmachines.com for any questions.
 
 # Operation
-
 * [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
 * [Manual Control Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
@@ -18,15 +15,7 @@ Please contact support@directedmachines.com for any questions.
   * Other advanced topics covered in internal documentation
 * [Obstacle Avoidance Overview and Guide](LCR-Obstacle-Avoidance-Guide)
 
-# Fleet Management
-
-Available as internal documentation
-
-# Maintenance
-* [Electronics Maintenance](LCR-Electronics-Maintenance)
-* [Mowing deck 48in Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
-* [Trimmer Maintenance](https://github.com/directedmachines/customer-support/wiki/Trimmer-Maintenance)
-
+# Troubleshooting
 #### Warnings and Alerts
 * [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
 * [Autonomous Ground Task (AGT) Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
@@ -46,5 +35,6 @@ Available as internal documentation
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
+* [Trimmer Maintenance](https://github.com/directedmachines/customer-support/wiki/Trimmer-Maintenance)
 * [Mowing Deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#troubleshooting)
 * [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
