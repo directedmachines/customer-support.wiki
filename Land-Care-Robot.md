@@ -13,6 +13,8 @@ Please contact support@directedmachines.com for any questions.
 * Autonomous Task Guides
   * [Level 1 - Work Areas and Task Settings](LCR-Autonomous-Ground-Task-Guide-Level-1)
   * [Level 2 - Advanced Work Areas and Exclusion Areas](LCR-Autonomous-Ground-Task-Guide-Level-2)
+  * [Level 3 - Waypoint Path Creation, Route Creation, Connecting Waypoints to WOrk Areas, Converting a motion trace](LCR-Autonomous-Ground-Task-Guide-Level-3)
+  * [Level 4 - Plan creation in structured rows, path parameters, routes in rows](LCR-Autonomous-Ground-Task-Guide-Level-4)
   * Other advanced topics covered in internal documentation
 * [Obstacle Avoidance Overview and Guide](LCR-Obstacle-Avoidance-Guide)
 
