@@ -23,17 +23,9 @@ Please contact support@directedmachines.com for any questions.
 Available as internal documentation
 
 # Maintenance
-
 * [Electronics Maintenance](LCR-Electronics-Maintenance)
 * [Mowing deck 48in Guide](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide)
 * [Trimmer Maintenance](https://github.com/directedmachines/customer-support/wiki/Trimmer-Maintenance)
-
-# Troubleshooting
-* [LCR Self Repair Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Self-Repair-Guide)
-* [General](LCR-Troubleshooting)
-* [Mowing Deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#troubleshooting)
-* [DM Solar Charge Station Troubleshooting](https://github.com/directedmachines/customer-support/files/15183478/DM.Solar.Charge.Station.Troubleshooting.PPT.pdf)
-
 
 #### Warnings and Alerts
 * [Manual Control Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings) 
@@ -54,5 +46,5 @@ Available as internal documentation
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
-* [Mower Deck](LCR-48in-electric-mowing-deck-guide)
+* [Mowing Deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#troubleshooting)
 * [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
