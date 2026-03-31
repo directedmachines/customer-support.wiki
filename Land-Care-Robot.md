@@ -21,7 +21,7 @@ Please contact support@directedmachines.com for any questions.
 * [Fleet Email Alerts](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts)
 
 #### Electronics
-* [Electronics / Wiring/ Connectivity Troubleshooting](LCR-Electronics-Troubleshooting)
+* [Electronics / Wiring/ Troubleshooting](LCR-Electronics-Troubleshooting)
 * [Sensor Troubleshooting](LCR-Sensor-Troubleshooting)
   * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
