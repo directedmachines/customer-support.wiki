@@ -15,7 +15,7 @@ Please contact support@directedmachines.com for any questions.
 * [Obstacle Avoidance Overview and Guide](LCR-Obstacle-Avoidance-Guide)
 
 # Troubleshooting
-* [Troubleshooting Guide: First Steps](wiki/LCR-Troubleshooting)
+* [Troubleshooting Guide: First Steps](LCR-Troubleshooting)
 #### Warnings and Alerts
 * [Manual Control Warnings + Troubleshooting](LCR-Manual-Control-Troubleshooting#warnings)
 * [Autonomous Ground Task (AGT) Warnings + Troubleshooting](LCR-AGT-Troubleshooting#warnings)
