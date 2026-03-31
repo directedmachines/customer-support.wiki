@@ -3,8 +3,8 @@ Welcome to the Land Care Robot User Guides.
 Please contact support@directedmachines.com for any questions.
 
 # Operation
-* [First Use Guide](https://github.com/directedmachines/customer-support/wiki/LCR-First-Use-Guide)
-* [Manual Control Guide](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Guide)
+* [First Use Guide](LCR-First-Use-Guide)
+* [Manual Control Guide](LCR-Manual-Control-Guide)
 * [Calibration Guide](LCR-Calibration-Guide)
 * Autonomous Task Guides
   * [Level 1 - Work Areas and Task Settings](LCR-Autonomous-Ground-Task-Guide-Level-1)
@@ -15,22 +15,22 @@ Please contact support@directedmachines.com for any questions.
 * [Obstacle Avoidance Overview and Guide](LCR-Obstacle-Avoidance-Guide)
 
 # Troubleshooting
-* [Troubleshooting Guide: First Steps](https://github.com/directedmachines/customer-support/wiki/LCR-Troubleshooting)
+* [Troubleshooting Guide: First Steps](wiki/LCR-Troubleshooting)
 #### Warnings and Alerts
-* [Manual Control Warnings + Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-Manual-Control-Troubleshooting#warnings)
-* [Autonomous Ground Task (AGT) Warnings + Troubleshooting](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
-* [Fleet Email Alerts](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts)
+* [Manual Control Warnings + Troubleshooting](LCR-Manual-Control-Troubleshooting#warnings)
+* [Autonomous Ground Task (AGT) Warnings + Troubleshooting](LCR-AGT-Troubleshooting#warnings)
+* [Fleet Email Alerts](LCR-Fleet-Alerts)
 
 #### Electronics
 * [Electronics / Wiring/ Troubleshooting](LCR-Electronics-Troubleshooting)
 * [Sensor Troubleshooting](LCR-Sensor-Troubleshooting)
-  * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
+  * [Realsense Cameras](LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
-* [Electronics / Chassis Short](https://github.com/directedmachines/customer-support/wiki/Electronics-and-Chassis-Short-Troubleshooting)
-* [Main Electronics Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
+* [Electronics / Chassis Short](Electronics-and-Chassis-Short-Troubleshooting)
+* [EXTERNAL: Main Electronics Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
-* [Mowing Deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#troubleshooting)
-   * [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
+* [Mowing Deck](LCR-48in-electric-mowing-deck-guide#troubleshooting)
+   * [EXTERNAL: Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
