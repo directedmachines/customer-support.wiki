@@ -21,12 +21,12 @@ Please contact support@directedmachines.com for any questions.
 * [Autonomous Ground Task (AGT) Warnings](https://github.com/directedmachines/customer-support/wiki/LCR-AGT-Troubleshooting#warnings)
 * [Fleet Email Alerts](https://github.com/directedmachines/customer-support/wiki/LCR-Fleet-Alerts)
 #### Robot Control 
-* [Manual Control](LCR-Manual-Control-Troubleshooting)
-* [Autonomous Ground Task (AGT)](LCR-AGT-Troubleshooting)
+* [Manual Control Troubleshooting](LCR-Manual-Control-Troubleshooting)
+* [Autonomous Ground Task (AGT) Troubleshooting](LCR-AGT-Troubleshooting)
 
 #### Electronics
-* [Electronics / Wiring/ Connectivity](LCR-Electronics-Troubleshooting)
-* [Sensors](LCR-Sensor-Troubleshooting)
+* [Electronics / Wiring/ Connectivity Troubleshooting](LCR-Electronics-Troubleshooting)
+* [Sensor Troubleshooting](LCR-Sensor-Troubleshooting)
   * [Realsense Cameras](https://github.com/directedmachines/customer-support/wiki/LCR-Realsense-Camera-Troubleshooting)
   * [USB Color Cameras](LCR-USB-Side-Camera-Troubleshooting)
 * [High Current Electrical](LCR-High-Current-Electronics-Troubleshooting)
