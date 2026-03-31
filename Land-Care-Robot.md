@@ -31,6 +31,5 @@ Please contact support@directedmachines.com for any questions.
 
 #### Mechanical
 * [Drive Train](Lcr-Drivetrain-Troubleshooting)
-* [Trimmer Maintenance](https://github.com/directedmachines/customer-support/wiki/Trimmer-Maintenance)
 * [Mowing Deck](https://github.com/directedmachines/customer-support/wiki/LCR-48in-electric-mowing-deck-guide#troubleshooting)
-* [Mowing Deck Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/EW01H5MdPmlKlL5mR-manIwBg8sPpNpaK8PlVvqDFRBd0Q)
+* [Main Electronics Troubleshooting Tree](https://dcentralized.sharepoint.com/:u:/s/dCentralizedSystems/IQAxIE5_dNtGR6YNkI9ZKRfkAfJL-tdAHyFZHCAaw4kED1E?e=FJlv80)
