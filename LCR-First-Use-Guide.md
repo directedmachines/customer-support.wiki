@@ -3,9 +3,6 @@
   * [Community](#community)
   * [Safety](#safety)
   * [Product Features](#product-features)
-  * [EULA](#end-user-agreement)
-  * [Unpacking](#unpacking)
-  * [Protection](#protection)
 
 <!-- toc -->
 
@@ -91,28 +88,3 @@ Please always keep the following in mind:
 * Stay at least 10 feet clear of the LCR (including any implements and/or attachments) whenever it is in operation - regardless of whether it is being controlled by a human (including yourself) or performing an autonomous task. This should allow you to react in time in case the LCR turns or moves towards you. 
 
 * If the LCR does not react as expected to your input, or exhibits unpredictable behavior, **press the LCR's e-stop button**  as soon as it is safe to do so, stop using the LCR and contact customer support ( support @ directedmachines . com )
-
-# End User Agreement
-Review the agreement carefully and reply to your onboarding email confirming you have read it and agree with its terms. Please let us know of any questions at anytime.
-> [End User Agreement](https://fleet.directedmachines.com/DirectedMachinesEULA.pdf)
-
-# Unpacking
-
-If your Land Care Robot arrived in a crate, please follow these steps:
-
-1. Check for any signs of damage during shipment and report to directed machines. Do not use LCR if visible damage to sensors, drive train, solar panel or electronics
-1. Remove straps that hold casters together
-1. Remove straps that hold chassis to crate / base
-1. Remove straps and protective material around solar panel. Be careful of nails.
-1. Remove any packing material surrounding the robot
-1. Remove the bubble wrapped Pixel XL phone, tucked in the side of batteries, inside the frame.
-1. Power on your Pixel phone.
-1. Your LCR will be in E-Stop mode and will require you to release one or more E-Stop buttons, then enable manual control.
-1. Please review the Connectivity section, then Manual Control Tutorial
-
-
-# Protection
-* When charging the LCR or using inverter outlets on the LCR, renogy must be ON.
-* The renogy must be OFF unless AC charging or using inverter. It must always be off if not in one of those conditions.
-* The outlet must be able to provide a continuous 15 Amps.
-* Protect the LCR from weather and pests, especially over the stormy season or winter. It needs to be put away during winter whenever not in use. This is for weather protection and critter protection. Wherever you park it, you need to cover the mower from the elements when not in use.
